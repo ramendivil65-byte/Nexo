@@ -1,11 +1,53 @@
 {
-  "actualizado": "2026-11-29T02:31:21.366639+00:00",
+  "actualizado": "2026-11-29T11:01:42.453765+00:00",
   "categorias": {
     "politica": [
       {
+        "titulo": "Daniel Hadad en baja: declinó candidatura presidencial y vende parte de sus medios",
+        "link": "https://www.ambito.com/politica/daniel-hadad-baja-declino-candidatura-presidencial-y-vende-parte-sus-medios-n6350448",
+        "imagen": "",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 28 Nov 2026 23:49:00 -0300"
+      },
+      {
+        "titulo": "Dos mazazos, un respiro y el nerviosismo que se apodera del Gobierno y el mercado",
+        "link": "https://www.clarin.com/politica/mazazos-respiro-nerviosismo-se-apodera-gobierno-mercado_0_CkfWRsb1XP.html",
+        "imagen": "https://www.clarin.com/img/2026/11/26/sEH9m9Q69_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sun, 29 Nov 2026 03:07:19 +0000"
+      },
+      {
+        "titulo": "España va a las urnas bajo la mirada de la Argentina: Pedro Sánchez busca seguir y la derecha apuesta a una mayoría con Vox",
+        "link": "https://www.ambito.com/mundo/espana-va-las-urnas-la-mirada-la-argentina-pedro-sanchez-busca-seguir-y-la-derecha-apuesta-una-mayoria-vox-n6350449",
+        "imagen": "https://media.ambito.com/p/5a82049210cbffc78572bb79de733783/adjuntos/239/imagenes/043/800/0043800389/1200x675/smart/debate-espana.jpg",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Sat, 28 Nov 2026 23:50:00 -0300"
+      },
+      {
+        "titulo": "Un fallo judicial desató la desconfianza entre actores clave del Gobierno",
+        "link": "https://www.c5n.com/politica/un-fallo-judicial-desato-la-desconfianza-actores-clave-del-gobierno-n255562",
+        "imagen": "",
+        "fuente": "C5N",
+        "fecha": "Sun, 29 Nov 2026 00:05:00 -0300"
+      },
+      {
+        "titulo": "El armado de Kicillof busca un acuerdo para su candidatura presidencial y el kirchnerismo exige definiciones",
+        "link": "https://www.infobae.com/politica/2026/11/29/el-armado-de-kicillof-busca-un-acuerdo-para-su-candidatura-presidencial-y-el-kirchnerismo-exige-definiciones/",
+        "imagen": "https://www.infobae.com/resizer/v2/3UKHE74PGVCFTH2TSBOCOE5FR4.jpg?auth=c9dd7991354809b90c9bfadc2f5eaf0859188f01cab8036f705d6b24bacfbb57&smart=true&width=1920&height=1280",
+        "fuente": "Infobae",
+        "fecha": "Sun, 29 Nov 2026 05:01:24 +0000"
+      },
+      {
+        "titulo": "Los escenarios que evalúa el peronismo para resolver su interna sin las PASO",
+        "link": "https://www.tiempoar.com.ar/ta_article/los-escenarios-que-evalua-el-peronismo-para-resolver-su-interna-sin-las-paso/",
+        "imagen": "",
+        "fuente": "Tiempo Argentino",
+        "fecha": "Sun, 29 Nov 2026 01:23:23 +0000"
+      },
+      {
         "titulo": "A horas de las elecciones en España, Sergio Massa devuelve gentilezas y envía apoyo a Pedro Sánchez",
         "link": "https://www.ambito.com/politica/a-horas-las-elecciones-espana-sergio-massa-devuelve-gentilezas-y-envia-apoyo-pedro-sanchez-n6350432",
-        "imagen": "https://media.ambito.com/p/1903a5d538d02a1bf89984d90cfccb03/adjuntos/239/imagenes/043/803/0043803011/1200x675/smart/pedro-sanchez.png",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Sat, 28 Nov 2026 21:26:00 -0300"
       },
@@ -24,60 +66,18 @@
         "fecha": "Sat, 28 Nov 2026 21:46:00 -0300"
       },
       {
-        "titulo": "Germán Martínez en TVR: \"Discutir entre Caputo y Sturzenegger es como hacerlo entre Milei y Bullrich\"",
-        "link": "https://www.c5n.com/politica/german-martinez-tvr-discutir-caputo-y-sturzenegger-es-como-hacerlo-milei-y-bullrich-n255581",
-        "imagen": "https://media.c5n.com/p/a69dbc99851891121027cf8f8d484c43/adjuntos/326/videos/000/409/0000409875/1200x675/smart/lo-importante-va-ser-una-nueva-alternativa-politica-german-martinez-tvr.png",
-        "fuente": "C5N",
-        "fecha": "Sat, 28 Nov 2026 22:59:00 -0300"
-      },
-      {
-        "titulo": "Con Nicolás Kreplak como vocero, el espacio de Kicillof convocó desde Córdoba a un acuerdo federal de salud",
-        "link": "https://www.infobae.com/politica/2026/11/29/con-nicolas-kreplak-como-vocero-el-espacio-de-kicillof-convoco-desde-cordoba-a-un-acuerdo-federal-de-salud/",
-        "imagen": "https://www.infobae.com/resizer/v2/OENFRPW6SFHTBBO34ERIC5RVOU.jpg?auth=a00644cedeb21d3520d6c103c590df9e2ef2f0e953c643befcf507b1cb9a54fb&smart=true&width=4707&height=3138",
-        "fuente": "Infobae",
-        "fecha": "Sun, 29 Nov 2026 00:34:15 +0000"
-      },
-      {
-        "titulo": "Los escenarios que evalúa el peronismo para resolver su interna sin las PASO",
-        "link": "https://www.tiempoar.com.ar/ta_article/los-escenarios-que-evalua-el-peronismo-para-resolver-su-interna-sin-las-paso/",
+        "titulo": "Javier Milei cerró una mala semana con una victoria política local y una aplastante derrota internacional",
+        "link": "https://www.c5n.com/politica/javier-milei-cerro-una-mala-semana-una-victoria-politica-local-y-una-aplastante-derrota-internacional-n255576",
         "imagen": "",
-        "fuente": "Tiempo Argentino",
-        "fecha": "Sun, 29 Nov 2026 01:23:23 +0000"
-      },
-      {
-        "titulo": "Malvinas: piden la renuncia de Pablo Quirno tras el fallo del Tribunal del Mar",
-        "link": "https://www.ambito.com/politica/malvinas-piden-la-renuncia-pablo-quirno-el-fallo-del-tribunal-del-mar-n6350426",
-        "imagen": "https://media.ambito.com/p/515ace165a79841fc71632d5769e3b40/adjuntos/239/imagenes/043/563/0043563671/pablo-quirno-conferencia-visita-del-papa.jpeg",
-        "fuente": "Ámbito",
-        "fecha": "Sat, 28 Nov 2026 20:22:00 -0300"
-      },
-      {
-        "titulo": "José Luis Manzano se asocia con Daniel Hadad y compra una parte de la operación internacional de Infobae",
-        "link": "https://www.clarin.com/politica/jose-luis-manzano-asocia-daniel-hadad-compra-parte-operacion-internacional-infobae_0_DYgTGDeelo.html",
-        "imagen": "https://www.clarin.com/img/2026/11/28/tCUIOotja_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Sat, 28 Nov 2026 21:35:35 +0000"
-      },
-      {
-        "titulo": "Imputaron en Paraguay por lavado al exministro de Economía de Santiago Peña y pidieron su prisión preventiva",
-        "link": "https://www.ambito.com/mundo/imputaron-paraguay-lavado-al-exministro-economia-santiago-pena-y-pidieron-su-prision-preventiva-n6350423",
-        "imagen": "https://media.ambito.com/p/052123abc67771c53a18adb32744486b/adjuntos/239/imagenes/043/802/0043802947/1200x675/smart/paraguay.png",
-        "fuente": "Ámbito Mundo",
-        "fecha": "Sat, 28 Nov 2026 20:58:00 -0300"
-      },
-      {
-        "titulo": "Javier Milei volvió a tildar de \"corrupto y presidiario\" a Lula da Silva: \"No me invitó a su asunción y tampoco tengo interés\"",
-        "link": "https://www.c5n.com/politica/javier-milei-volvio-tildar-corrupto-y-presidiario-lula-da-silva-no-me-invito-su-asuncion-y-tampoco-tengo-interes-n255577",
-        "imagen": "https://media.c5n.com/p/4eb2ceecee131707cd2bea9a89d25192/adjuntos/326/imagenes/000/393/0000393947/1200x675/smart/lula-da-silva-y-javier-milei.jpg",
         "fuente": "C5N",
-        "fecha": "Sat, 28 Nov 2026 21:52:00 -0300"
+        "fecha": "Sun, 29 Nov 2026 00:04:00 -0300"
       },
       {
-        "titulo": "Milei dijo que \"no tiene ningún interés\" en ser invitado a la asunción de Lula en Brasil",
-        "link": "https://www.infobae.com/politica/2026/11/28/milei-dijo-que-no-tiene-ningun-interes-en-ser-invitado-a-la-asuncion-de-lula-en-brasil/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZXGJRMBN65FPJLJ7UGQWZTO4YU.JPG?auth=d11c6c520c184c72d2e42bf5a0ed011a46e111e5fc39f21405168c580f557ce3&smart=true&width=3052&height=2035",
+        "titulo": "Obras sociales: un llamado urgente del Gobierno para negociar y el colapso del sistema si no aparecen $50 mil millones antes de fines de año",
+        "link": "https://www.infobae.com/politica/2026/11/29/obras-sociales-un-llamado-urgente-del-gobierno-para-negociar-y-el-colapso-del-sistema-si-no-aparecen-50-mil-millones-antes-de-fines-de-ano/",
+        "imagen": "https://www.infobae.com/resizer/v2/RULCCCTB7JBRZFER6A7QXSINO4.jpg?auth=63fe2f58d8004705d905e833d326ce8dfb2c1f3d6da62aa5a13162e62dc2bc24&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 28 Nov 2026 21:58:57 +0000"
+        "fecha": "Sun, 29 Nov 2026 05:00:54 +0000"
       },
       {
         "titulo": "Malvinas: en Casa Rosada hablan de «triunfo»",
@@ -89,11 +89,11 @@
     ],
     "economia": [
       {
-        "titulo": "El diario íntimo del Papa Francisco en Argentina: cuándo sale, cuánto cuesta y dónde comprarlo",
-        "link": "https://www.ambito.com/economia/el-diario-intimo-del-papa-francisco-argentina-cuando-sale-cuanto-cuesta-y-donde-comprarlo-n6349559",
-        "imagen": "https://media.ambito.com/p/48d7342d49db5cc5e1595fbd7aeb37ed/adjuntos/239/imagenes/043/055/0043055290/papa-francisco.png",
+        "titulo": "Daniel Marx, sobre el 2001: \"No sé si había conciencia de la profundidad del problema en la Argentina\"",
+        "link": "https://www.ambito.com/economia/daniel-marx-el-2001-no-se-si-habia-conciencia-la-profundidad-del-problema-la-argentina-n6350192",
+        "imagen": "https://media.ambito.com/p/7bfc14d2c5ce55082466fd99664b4327/adjuntos/239/imagenes/043/801/0043801839/1200x675/smart/de-la-rua-daniel-marx-ricardo-lopez-murphy.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sat, 28 Nov 2026 15:00:00 -0300"
+        "fecha": "Sun, 29 Nov 2026 00:00:00 -0300"
       },
       {
         "titulo": "Las cinco razones por las cuales Javier Milei está delante de una oportunidad, según Ricardo Arriazu",
@@ -110,11 +110,11 @@
         "fecha": "Sat, 28 Nov 2026 14:28:00 -0300"
       },
       {
-        "titulo": "La recesión técnica dejó un “arrastre estadístico” positivo para el cierre del año, según un informe privado",
-        "link": "https://www.infobae.com/economia/2026/11/28/la-recesion-tecnica-dejo-un-arrastre-estadistico-positivo-para-el-cierre-del-ano-segun-un-informe-privado/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZKANDNFU55DGZOO6QGZHY3EAUQ.jpg?auth=1dff24509db8c6a5695168328374ef39b504bff8fd74d5bf1e521548e3e09546&smart=true&width=979&height=577",
+        "titulo": "Más madera para el euríbor: sube en noviembre al 3,31% y eleva en 1.240 euros anuales el coste medio de las hipotecas tras dispararse un 49% en un año",
+        "link": "https://www.infobae.com/economia/2026/11/29/mas-madera-para-el-euribor-sube-en-noviembre-al-331-y-eleva-en-1240-euros-anuales-el-coste-medio-de-las-hipotecas-tras-dispararse-un-49-en-un-ano/",
+        "imagen": "https://www.infobae.com/resizer/v2/ZCGJKRIEQFH5LJKZHF3NZYLAMQ.JPG?auth=5832fdb6cca3b6932a50045ba1a23a25e7a57a5be4107c50ca84fbdfd6687f0c&smart=true&width=800&height=588",
         "fuente": "Infobae",
-        "fecha": "Sat, 28 Nov 2026 23:51:03 +0000"
+        "fecha": "Sun, 29 Nov 2026 06:00:00 +0000"
       },
       {
         "titulo": "Los dólares de la balanza comercial son récord, pero no cubren la demanda",
@@ -124,11 +124,11 @@
         "fecha": "Sun, 29 Nov 2026 01:52:52 +0000"
       },
       {
-        "titulo": "El costo de la transformación productiva: la economía perdió más de 31.500 empleadores y crece la brecha entre sectores",
-        "link": "https://www.ambito.com/economia/el-costo-la-transformacion-productiva-la-perdio-mas-31500-empleadores-y-crece-la-brecha-sectores-n6350182",
-        "imagen": "https://media.ambito.com/p/379153c9b45f48dcc4f3ab1fcd50b792/adjuntos/239/imagenes/043/793/0043793387/1200x675/smart/colapso-industrial-frente-persianas-cerradas.png",
+        "titulo": "Swap con China: el apresurado anuncio de Luis Caputo y el gesto que Pekín espera de Javier Milei",
+        "link": "https://www.ambito.com/economia/swap-china-el-apresurado-anuncio-luis-caputo-y-el-gesto-que-pekin-espera-javier-milei-n6350344",
+        "imagen": "https://media.ambito.com/p/eaba82554c17523063d06f18afee3c83/adjuntos/239/imagenes/043/423/0043423979/1200x675/smart/swap-china-banco-central-dolares.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sat, 28 Nov 2026 08:00:00 -0300"
+        "fecha": "Sun, 29 Nov 2026 00:00:00 -0300"
       },
       {
         "titulo": "La Argentina nuclear: quién dice que todo está perdido",
@@ -145,11 +145,11 @@
         "fecha": "Sat, 28 Nov 2026 10:58:00 -0300"
       },
       {
-        "titulo": "El fundador de Binance reconoció que la “complacencia” de los líderes de la empresa facilitó el ataque por USD 6.300 millones",
-        "link": "https://www.infobae.com/economia/2026/11/28/el-fundador-de-binance-reconocio-que-la-complaciencia-de-los-lideres-de-la-empresa-facilito-el-ataque-por-usd-6300-millones/",
-        "imagen": "https://www.infobae.com/resizer/v2/WJ34C26QCRD2PGQFKQCKSIWEBA.jpg?auth=2cae1bcfe9ccb993e59bf77133c582e35d801c4a01fd8e38e55e297424641bee&smart=true&width=2560&height=1706",
+        "titulo": "El Gobierno atravesó con éxito el vendaval externo: calmó al dólar y enfrenta el año electoral con otra energía",
+        "link": "https://www.infobae.com/economia/2026/11/29/el-gobierno-atraveso-con-exito-el-vendaval-externo-calmo-al-dolar-y-enfrenta-el-ano-electoral-con-otra-energia/",
+        "imagen": "https://www.infobae.com/resizer/v2/T4QBAYEBRRHS7IFAN34JKGQSVU.jpg?auth=84254b031709d1933d9a2769e86dac71587c15b5a8ca90e0ff1cc699ec43f644&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 28 Nov 2026 22:51:01 +0000"
+        "fecha": "Sun, 29 Nov 2026 05:25:29 +0000"
       },
       {
         "titulo": "Caputo arma un plan de emergencia para pagar los bonos que vencen en enero",
@@ -159,11 +159,11 @@
         "fecha": "Sun, 29 Nov 2026 01:15:06 +0000"
       },
       {
-        "titulo": "Más allá del turismo: cómo República Dominicana busca convertirse en un hub logístico del Caribe",
-        "link": "https://www.ambito.com/economia/mas-alla-del-turismo-como-republica-dominicana-busca-convertirse-un-hub-logistico-del-caribe-n6350138",
-        "imagen": "https://media.ambito.com/p/0f059be0df2f307c405e4bf3905dada4/adjuntos/239/imagenes/043/801/0043801576/1200x675/smart/republica-dominicana.jpg",
+        "titulo": "Hernán Lacunza: “El estancamiento de la actividad económica es producto de usar el dólar como ancla”",
+        "link": "https://www.ambito.com/economia/hernan-lacunza-el-estancamiento-la-actividad-economica-es-producto-usar-el-dolar-como-ancla-n6350394",
+        "imagen": "https://media.ambito.com/p/d4e443b48100605d2998b4ec61d6ce33/adjuntos/239/imagenes/043/793/0043793952/hernan-lacunza.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sat, 28 Nov 2026 00:00:00 -0300"
+        "fecha": "Sun, 29 Nov 2026 00:00:00 -0300"
       },
       {
         "titulo": "El largo camino de ida y de vuelta del aceite de oliva",
@@ -182,53 +182,53 @@
         "fecha": "Sat, 28 Nov 2026 21:53:00 -0300"
       },
       {
-        "titulo": "Fernando Muslera, del dolor por la derrota de Estudiantes ante Palmeiras a un anuncio para la TV: se retira del fútbol",
-        "link": "https://www.clarin.com/deportes/fernando-muslera-dolor-derrota-estudiantes-palmeiras-anuncio-tv-retira-futbol_0_YLZT0b9AyX.html",
-        "imagen": "https://www.clarin.com/img/2026/11/28/iDk53hhom_1200x630__1.jpg",
+        "titulo": "F1 GP de Qatar con Franco Colapinto, EN VIVO: horario, grilla de partida y cómo ver la carrera de la Fórmula 1",
+        "link": "https://www.clarin.com/deportes/f1-gp-qatar-franco-colapinto-vivo-horario-grilla-partida-ver-carrera-formula-1_0_HJGRdpZXud.html",
+        "imagen": "https://www.clarin.com/img/2026/11/29/NowKybbl3_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 28 Nov 2026 23:43:08 +0000"
+        "fecha": "Sun, 29 Nov 2026 06:00:48 +0000"
       },
       {
-        "titulo": "Instituto vs. River por el Torneo Clausura 2026 EN VIVO: resultado, goles y minuto a minuto",
-        "link": "https://www.c5n.com/deportes/instituto-river-cuartos-final-torneo-clausura-28-noviembre-2026",
-        "imagen": "",
+        "titulo": "Cuándo vuelve a jugar River tras el triunfo ante Instituto de Córdoba",
+        "link": "https://www.c5n.com/deportes/cuando-vuelve-a-jugar-river-tras-el-partido-con-instituto-28-noviembre-2026",
+        "imagen": "https://media.c5n.com/p/10b52ed148718469ac9a4253d57bca43/adjuntos/326/imagenes/000/409/0000409881/1200x675/smart/river-instituto-2.jpg",
         "fuente": "C5N",
-        "fecha": "Sat, 28 Nov 2026 21:00:00 -0300"
+        "fecha": "Sun, 29 Nov 2026 00:02:00 -0300"
       },
       {
-        "titulo": "River Plate vence a Instituto en Alta Córdoba por los cuartos de final del Torneo Clausura",
-        "link": "https://www.infobae.com/deportes/2026/11/28/river-plate-buscara-pisar-fuerte-ante-instituto-en-cordoba-para-meterse-en-las-semifinales-del-clausura-hora-tv-y-posibles-formaciones/",
-        "imagen": "https://www.infobae.com/resizer/v2/EORSSKXYGFALNJ2FHCE6W5LHUM.JPG?auth=0fb32905ad51a4b570437f948f2a091f0ceda6ec3a0820dc60ee05a9ce2a9f9a&smart=true&width=2766&height=1556",
+        "titulo": "La respuesta de Guillermo Barros Schelotto sobre su continuidad en Vélez tras la eliminación en el Torneo Clausura",
+        "link": "https://www.infobae.com/deportes/2026/11/29/la-respuesta-de-guillermo-barros-schelotto-sobre-su-continuidad-en-velez-tras-la-eliminacion-en-el-torneo-clausura/",
+        "imagen": "https://www.infobae.com/resizer/v2/IAERG2LNIJEZXHYDSEYXL55OJY.JPG?auth=6c1ab74253f1f6f579fd2e742c8e7579996bb6659df31df507b47b4450986841&smart=true&width=6048&height=4024",
         "fuente": "Infobae",
-        "fecha": "Sun, 29 Nov 2026 02:28:02 +0000"
+        "fecha": "Sun, 29 Nov 2026 10:53:57 +0000"
       },
       {
-        "titulo": "Los mejores memes de la clasificación de Independiente a las semis del Clausura",
-        "link": "https://www.ole.com.ar/futbol-primera/memes-clasificacion-independiente-torneo-clausura_0_A7rROAOxdM.html",
-        "imagen": "https://www.ole.com.ar/images/2026/11/29/aN09VarE7_1200x630__1.jpg",
+        "titulo": "Dominio total y una docena de goles errados: el River de Ponzio dio un pasó importante y se metió en semifinales",
+        "link": "https://www.ole.com.ar/futbol-primera/instituto-vs-river-vivo-hora-ver-hoy-torneo-clausura-cuartos-final-tv-online-formaciones_0_Bf5vSWVNHD.html",
+        "imagen": "https://www.ole.com.ar/images/2026/11/29/-R16kkg51_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Sun, 29 Nov 2026 02:03:54 +0000"
+        "fecha": "Sun, 29 Nov 2026 03:32:00 +0000"
       },
       {
-        "titulo": "Uno por uno: el boletín de calificaciones de los jugadores de Estudiantes vs. Palmeiras",
-        "link": "https://www.eldia.com/deportes/uno-por-uno-el-boletin-de-calificaciones-de-los-jugadores-de-estudiantes-vs-palmeiras-deportes_1795914000",
+        "titulo": "El éxodo a Montevideo, un recuerdo para siempre en la memoria del Pincha",
+        "link": "https://www.eldia.com/deportes/el-exodo-a-montevideo-un-recuerdo-para-siempre-en-la-memoria-del-pincha-deportes_1795949400",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Sun, 29 Nov 2026 01:00:22 GMT"
+        "fecha": "Sun, 29 Nov 2026 10:59:12 GMT"
       },
       {
-        "titulo": "VIDEO | La irónica reacción de Azzaro tras la derrota de Estudiantes ante Palmeiras",
-        "link": "https://www.eldia.com/deportes/video-la-ironica-reaccion-de-azzaro-tras-la-derrota-de-estudiantes-ante-palmeiras-deportes_1795913582",
+        "titulo": "El sueño se terminó: el Pincha se quedó sin la Copa",
+        "link": "https://www.eldia.com/deportes/el-sueno-se-termino-el-pincha-se-quedo-sin-la-copa-deportes_1795938537",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Sun, 29 Nov 2026 00:53:10 GMT"
+        "fecha": "Sun, 29 Nov 2026 10:22:32 GMT"
       },
       {
-        "titulo": "Medina y su continuidad: \"Veremos como seguimos, hoy se termina un ciclo\"",
-        "link": "https://www.eldia.com/deportes/medina-hablo-en-conferencia-tras-la-derrota-de-estudiantes-el-tramite-lo-decide-un-desajuste-nuestro-deportes_1795907654",
+        "titulo": "Apostó a bloquear a Palmeiras y cuando tuvo que atacar le faltaron argumentos de eficacia",
+        "link": "https://www.eldia.com/deportes/aposto-a-bloquear-a-palmeiras-y-cuando-tuvo-que-atacar-le-faltaron-argumentos-de-eficacia-deportes_1795938477",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Sat, 28 Nov 2026 23:39:01 GMT"
+        "fecha": "Sun, 29 Nov 2026 09:36:30 GMT"
       },
       {
         "titulo": "Boca vs. Gimnasia por el Torneo Clausura: hora, TV, cómo verlo en vivo y formaciones",
@@ -268,18 +268,18 @@
         "fecha": "Sat, 28 Nov 2026 18:22:43 +0000"
       },
       {
-        "titulo": "Un tren de cargas descarriló cerca de Bahía Blanca y crecen las dudas por el estado de las vías",
-        "link": "https://www.c5n.com/sociedad/un-tren-cargas-descarrilo-cerca-bahia-blanca-y-crecen-las-dudas-el-estado-las-vias-n255583",
-        "imagen": "https://media.c5n.com/p/6984d598251ea639f49a8c5ad76fb6e0/adjuntos/326/imagenes/000/409/0000409877/1200x675/smart/tren-roca-descarrilado.jpg",
+        "titulo": "El futuro después de la secundaria: las claves para que los padres ayuden a sus hijos a elegir una carrera",
+        "link": "https://www.c5n.com/sociedad/el-futuro-despues-la-secundaria-las-claves-que-los-padres-ayuden-sus-hijos-elegir-una-carrera-n255332",
+        "imagen": "https://media.c5n.com/p/057ef1516268080e20a3018be05a1003/adjuntos/326/imagenes/000/409/0000409286/1200x675/smart/padres-sus-hijos.png",
         "fuente": "C5N",
-        "fecha": "Sat, 28 Nov 2026 23:22:00 -0300"
+        "fecha": "Sun, 29 Nov 2026 00:08:00 -0300"
       },
       {
-        "titulo": "Imputaron y dictaron prisión preventiva para el nieto de la mujer de 92 años asesinada en Cipolletti",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/11/28/imputaron-y-dictaron-prision-preventiva-para-el-nieto-de-la-mujer-de-92-anos-asesinada-en-cipolletti/",
-        "imagen": "https://www.infobae.com/resizer/v2/JNBZV4VZS5E6RL2BZSQJ3X43DQ.jpg?auth=e63c9cfb603e4022e0037bc1c839e6e593f65daac45174550203603f8ba11f0c&smart=true&width=1920&height=1080",
+        "titulo": "La autopsia a la bebé que murió en Chaco descartó un accidente doméstico y complicó a los padres",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/11/29/la-autopsia-a-la-bebe-que-murio-en-chaco-descarto-un-accidente-domestico-y-complico-a-los-padres/",
+        "imagen": "https://www.infobae.com/resizer/v2/H6J7W4VTLZEHZPQXW62HIIZGCU.png?auth=023cec7b883a1a081e755005e4a20c0dc012d6ed48b238f703e969d434e09ca1&smart=true&width=850&height=475",
         "fuente": "Infobae",
-        "fecha": "Sat, 28 Nov 2026 23:01:27 +0000"
+        "fecha": "Sun, 29 Nov 2026 07:43:23 +0000"
       },
       {
         "titulo": "Un arsenal con más de 6.000 municiones: desbaratan una banda que hacía delivery de armas clandestinas",
@@ -289,18 +289,18 @@
         "fecha": "Sat, 28 Nov 2026 17:48:48 +0000"
       },
       {
-        "titulo": "Loto Plus: resultado del sorteo 3939 del sábado 28 de noviembre de 2026",
-        "link": "https://www.c5n.com/sociedad/loto-plus-resultado-del-sorteo-3939-del-sabado-28-noviembre-2026-n255580",
-        "imagen": "https://media.c5n.com/p/8443571ef8a981a6d6797b92eeb229b4/adjuntos/326/imagenes/000/159/0000159967/1200x675/smart/loto-plus.jpg",
+        "titulo": "Se cansó de pagar y creó su propia plataforma: el invento argentino que desafía al negocio de las apps de citas",
+        "link": "https://www.c5n.com/sociedad/se-canso-pagar-y-creo-su-propia-plataforma-el-invento-argentino-que-desafia-al-negocio-las-apps-citas-n255507",
+        "imagen": "https://media.c5n.com/p/8cec015683a1f63841bc7bfecdb3c5e4/adjuntos/326/imagenes/000/409/0000409556/1200x675/smart/qulear-2-apps-citas.jpg",
         "fuente": "C5N",
-        "fecha": "Sat, 28 Nov 2026 22:44:00 -0300"
+        "fecha": "Sun, 29 Nov 2026 00:06:00 -0300"
       },
       {
-        "titulo": "Rosario: se entregó el hombre que golpeó a traición al empleado de un kiosco luego de que le negaran el uso del baño",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/11/28/rosario-se-entrego-el-hombre-que-golpeo-a-traicion-al-empleado-de-un-kiosco-luego-de-que-le-negaran-el-uso-del-bano/",
-        "imagen": "https://www.infobae.com/resizer/v2/7GZKVUW5LFHHPF66IUL3IAEH2E.png?auth=ac52cce5460885abbdf8855846721499bee39277a5333f32eb6d0b1caf1d8fe2&smart=true&width=1024&height=683",
+        "titulo": "Investigan un enigmático incendio en una escuela de Santa Fe: hallaron una amenaza en el pizarrón",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/11/29/investigan-un-enigmatico-incendio-en-una-escuela-de-santa-fe-hallaron-una-amenaza-en-el-pizarron/",
+        "imagen": "https://www.infobae.com/resizer/v2/PJJ4TAPX2JBG3PRFQREZ6W2CEI.jfif?auth=1a732f7c02c04149e6f8a8e29fd003638d5e856ff09067b0521d14cb04c7c27d&smart=true&width=1080&height=720",
         "fuente": "Infobae",
-        "fecha": "Sat, 28 Nov 2026 20:03:52 +0000"
+        "fecha": "Sun, 29 Nov 2026 04:21:33 +0000"
       },
       {
         "titulo": "Socios para el crimen: tres bandas se unieron para dar un golpe de más de un millón de dólares",
@@ -310,18 +310,18 @@
         "fecha": "Sat, 28 Nov 2026 09:00:40 +0000"
       },
       {
-        "titulo": "Hallaron a dos hombres muertos dentro de un auto en Entre Ríos: investigan qué pasó",
-        "link": "https://www.c5n.com/sociedad/hallaron-dos-hombres-muertos-dentro-un-auto-rios-investigan-que-paso-n255566",
-        "imagen": "https://media.c5n.com/p/29bc42f5593a31ab681450862e0834d6/adjuntos/326/imagenes/000/409/0000409819/1200x675/smart/hallazgo-rios.jpg",
+        "titulo": "Un tren de cargas descarriló cerca de Bahía Blanca y crecen las dudas por el estado de las vías",
+        "link": "https://www.c5n.com/sociedad/un-tren-cargas-descarrilo-cerca-bahia-blanca-y-crecen-las-dudas-el-estado-las-vias-n255583",
+        "imagen": "https://media.c5n.com/p/6984d598251ea639f49a8c5ad76fb6e0/adjuntos/326/imagenes/000/409/0000409877/1200x675/smart/tren-roca-descarrilado.jpg",
         "fuente": "C5N",
-        "fecha": "Sat, 28 Nov 2026 20:11:00 -0300"
+        "fecha": "Sat, 28 Nov 2026 23:22:00 -0300"
       },
       {
-        "titulo": "Doble crimen en Entre Ríos: encontraron muertos a dos hombres dentro de un auto",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/11/28/doble-crimen-en-entre-rios-encontraron-muertos-a-dos-hombres-dentro-de-un-auto/",
-        "imagen": "https://www.infobae.com/resizer/v2/YCWAR5YUMBEKNN24OA4VGCPMHM.png?auth=3a620fe47e52d94abf0e204943160838536e7a73fbe154f38a0d08db7979dac9&smart=true&width=979&height=549",
+        "titulo": "Denunciaron un brutal ataque en grupo contra un enfermero en Salta y buscan identificar a los agresores",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/11/29/denunciaron-un-brutal-ataque-en-grupo-contra-un-enfermero-en-salta-y-buscan-identificar-a-los-agresores/",
+        "imagen": "https://www.infobae.com/resizer/v2/DAY43ADEE5GPDBZQ7HBNRLPAPE.jpg?auth=e83e06bde087d12fcc17bc3d92b039aeab29707cf8f9367b6c6a6bad4caa0264&smart=true&width=1980&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 28 Nov 2026 19:04:29 +0000"
+        "fecha": "Sun, 29 Nov 2026 04:09:03 +0000"
       },
       {
         "titulo": "\"¿Cómo robo una Hilux?\": la insólita consulta a la IA que permitió descubrir una banda que robaba camionetas 4x4 en la Ciudad",
@@ -331,21 +331,49 @@
         "fecha": "Sat, 28 Nov 2026 01:24:11 +0000"
       },
       {
-        "titulo": "Le consultó a la IA cómo robar una Hilux y terminó preso",
-        "link": "https://www.c5n.com/sociedad/le-consulto-la-ia-como-robar-una-hilux-y-termino-preso-n255563",
-        "imagen": "https://media.c5n.com/p/f7922f7f1a0684dd67ccbcbb0ba3be1f/adjuntos/326/imagenes/000/409/0000409795/1200x675/smart/hilux-robo-ia.jpeg",
+        "titulo": "Loto Plus: resultado del sorteo 3939 del sábado 28 de noviembre de 2026",
+        "link": "https://www.c5n.com/sociedad/loto-plus-resultado-del-sorteo-3939-del-sabado-28-noviembre-2026-n255580",
+        "imagen": "https://media.c5n.com/p/8443571ef8a981a6d6797b92eeb229b4/adjuntos/326/imagenes/000/159/0000159967/1200x675/smart/loto-plus.jpg",
         "fuente": "C5N",
-        "fecha": "Sat, 28 Nov 2026 19:46:00 -0300"
+        "fecha": "Sat, 28 Nov 2026 22:44:00 -0300"
       },
       {
-        "titulo": "El operativo sorpresa para detener a “Yani la Pistolera” en Esteban Echeverría: armas ocultas y droga por toda la casa",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/11/28/el-operativo-sorpresa-para-detener-a-yani-la-pistolera-en-esteban-echeverria-armas-ocultas-y-droga-por-toda-la-casa/",
-        "imagen": "https://www.infobae.com/resizer/v2/FQB5UWZDGZF4VKE2H7KIVOACGY.jpg?auth=93fee8ffb7782434d06dbbffff8bc3769b7a7a499785109603c0004e37f48a39&smart=true&width=1920&height=1081",
+        "titulo": "El sofisticado plan de “la banda del country” para robar una casa en Ingeniero Maschwitz: una casa alquilada, una RAM y una novia policía",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/11/29/una-casa-alquilada-una-ram-y-una-novia-policia-el-sofisticado-plan-de-la-banda-del-country-para-robar-una-casa-en-ingeniero-maschwitz/",
+        "imagen": "https://www.infobae.com/resizer/v2/BLSZE35DLVFZ3FQELQFQZMGWY4.jpg?auth=2055e4072f557f01fa005a2face35ec5ad4bf3bafef67d2cf11ac20479d64097&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 28 Nov 2026 18:53:53 +0000"
+        "fecha": "Sun, 29 Nov 2026 03:30:00 +0000"
       }
     ],
     "internacional": [
+      {
+        "titulo": "España va a las urnas bajo la mirada de la Argentina: Pedro Sánchez busca seguir y la derecha apuesta a una mayoría con Vox",
+        "link": "https://www.ambito.com/mundo/espana-va-las-urnas-la-mirada-la-argentina-pedro-sanchez-busca-seguir-y-la-derecha-apuesta-una-mayoria-vox-n6350449",
+        "imagen": "https://media.ambito.com/p/5a82049210cbffc78572bb79de733783/adjuntos/239/imagenes/043/800/0043800389/1200x675/smart/debate-espana.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 28 Nov 2026 23:50:00 -0300"
+      },
+      {
+        "titulo": "Caso Ueno Bank: imputaron por lavado al exministro de Economía de Santiago Peña",
+        "link": "https://www.c5n.com/mundo/caso-ueno-bank-imputaron-lavado-al-exministro-economia-santiago-pena-n255584",
+        "imagen": "https://media.c5n.com/p/28fc4d19be7f76566c0d256d57e19f6e/adjuntos/326/imagenes/000/409/0000409879/1200x675/smart/carlos-fernandez-valdovinos-y-santiago-pena.png",
+        "fuente": "C5N",
+        "fecha": "Sat, 28 Nov 2026 23:45:00 -0300"
+      },
+      {
+        "titulo": "Elecciones en España: el pueblo vasco de Arrigorriaga va a las urnas bajo la sombra del terror de ETA",
+        "link": "https://www.clarin.com/mundo/elecciones-espana-pueblo-vasco-arrigorriaga-va-urnas-sombra-terror-eta_0_0XZqF8LUii.html",
+        "imagen": "https://www.clarin.com/img/2026/11/28/naEAzqU8z_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sat, 28 Nov 2026 22:47:52 +0000"
+      },
+      {
+        "titulo": "El colapso de la cumbre climática, Greta Thunberg y la iglesia católica",
+        "link": "https://www.infobae.com/america/opinion/2026/11/29/el-colapso-de-la-cumbre-climatica-greta-thunberg-y-la-iglesia-catolica/",
+        "imagen": "https://www.infobae.com/resizer/v2/I53JYGTGRFCW3B3XZ3UN7UKCAA.JPG?auth=d5173bb6d01e501d5168a7eb60f2e36b02e5d5c089c194454b3e00bcc9aca4e1&smart=true&width=8038&height=4707",
+        "fuente": "Infobae",
+        "fecha": "Sun, 29 Nov 2026 10:40:11 +0000"
+      },
       {
         "titulo": "Gadi Eisenkot pidió reunirse con Benjamín Netanyahu y evaluar en 24 horas un Gobierno de unidad",
         "link": "https://www.ambito.com/mundo/gadi-eisenkot-pidio-reunirse-benjamin-netanyahu-y-evaluar-24-horas-un-gobierno-unidad-n6350434",
@@ -361,18 +389,18 @@
         "fecha": "Sat, 28 Nov 2026 22:17:00 -0300"
       },
       {
-        "titulo": "Elecciones en España: el pueblo vasco de Arrigorriaga va a las urnas bajo la sombra del terror de ETA",
-        "link": "https://www.clarin.com/mundo/elecciones-espana-pueblo-vasco-arrigorriaga-va-urnas-sombra-terror-eta_0_0XZqF8LUii.html",
-        "imagen": "https://www.clarin.com/img/2026/11/28/naEAzqU8z_1200x630__1.jpg",
+        "titulo": "La excarcelación de pederastas desata una tormenta política en Chile y golpea al gobierno de José Antonio Kast",
+        "link": "https://www.clarin.com/mundo/excarcelacion-pederastas-desata-tormenta-politica-chile-golpea-gobierno-jose-antonio-kast_0_oRgyW4LNog.html",
+        "imagen": "https://www.clarin.com/img/2026/11/28/OrZwo4E0p_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 28 Nov 2026 22:47:52 +0000"
+        "fecha": "Sat, 28 Nov 2026 21:17:36 +0000"
       },
       {
-        "titulo": "Río de Janeiro encendió su tradición árbol flotante de Navidad de 60 metros: se celebran más de 30 años de historia",
-        "link": "https://www.infobae.com/america/america-latina/2026/11/29/rio-de-janeiro-encendio-su-tradicion-arbol-flotante-de-navidad-de-60-metros-de-altura-se-celebran-mas-de-30-anos-de-historia/",
-        "imagen": "https://www.infobae.com/resizer/v2/X3O2RJB5XVCCRCRJTIGIPUZ3RY.JPG?auth=eb224ebdf92215b0be780c6872f2267e92d610dec357199b0def28748eaef059&smart=true&width=5272&height=3515",
+        "titulo": "Netanyahu y Eisenkot se reúnen en el cuartel general de las FDI para negociar el proyecto de un gobierno de rotación en Israel",
+        "link": "https://www.infobae.com/america/mundo/2026/11/29/netanyahu-y-eisenkot-se-reunen-en-el-cuartel-general-de-las-fdi-para-negociar-el-proyecto-de-un-gobierno-de-rotacion-en-israel/",
+        "imagen": "https://www.infobae.com/resizer/v2/WIH4VOSU5FCMJKKURXUFKBR7TU.jpg?auth=1c4ff6aacd6a404ee1070c63fca4f0050394ec98684bf686d7de411f22d1b721&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sun, 29 Nov 2026 02:08:41 +0000"
+        "fecha": "Sun, 29 Nov 2026 08:43:55 +0000"
       },
       {
         "titulo": "Imputaron en Paraguay por lavado al exministro de Economía de Santiago Peña y pidieron su prisión preventiva",
@@ -384,37 +412,9 @@
       {
         "titulo": "Elecciones en España: crecimiento económico con alquileres imposibles y el rol del Estado bajo prueba",
         "link": "https://www.c5n.com/mundo/elecciones-espana-crecimiento-economico-alquileres-imposibles-y-el-rol-del-estado-prueba-n255574",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/d44e231d85b9df10f68827802e1e25eb/adjuntos/326/imagenes/000/409/0000409858/1200x675/smart/pedro-sanchez.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 28 Nov 2026 21:05:00 -0300"
-      },
-      {
-        "titulo": "La excarcelación de pederastas desata una tormenta política en Chile y golpea al gobierno de José Antonio Kast",
-        "link": "https://www.clarin.com/mundo/excarcelacion-pederastas-desata-tormenta-politica-chile-golpea-gobierno-jose-antonio-kast_0_oRgyW4LNog.html",
-        "imagen": "https://www.clarin.com/img/2026/11/28/OrZwo4E0p_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Sat, 28 Nov 2026 21:17:36 +0000"
-      },
-      {
-        "titulo": "Activista cubano cuestionó su detención tras ser liberado mientras pintaba un mural: “No hubo una explicación”",
-        "link": "https://www.infobae.com/cuba/2026/11/29/activista-cubano-cuestiono-su-detencion-tras-ser-liberado-mientras-pintaba-un-mural-no-hubo-una-explicacion/",
-        "imagen": "https://www.infobae.com/resizer/v2/TTFKHFIDEJG5FAB47ZYGWJE6EM.jpg?auth=5acb7a7115ce70f65ac259c3c8d6a7e01a3fa350fe422e5dfa076ed4418b6bfa&smart=true&width=790&height=450",
-        "fuente": "Infobae",
-        "fecha": "Sun, 29 Nov 2026 01:59:17 +0000"
-      },
-      {
-        "titulo": "Taiwán: el principal partido de la oposición retiene la capital y ciudad más poblada",
-        "link": "https://www.ambito.com/mundo/taiwan-el-principal-partido-la-oposicion-retiene-la-alcaldia-taipei-n6350422",
-        "imagen": "https://media.ambito.com/p/92fb8debebb480d442702edbd99e6044/adjuntos/239/imagenes/043/802/0043802948/1200x675/smart/el-alcalde-taipei-chiang-wan-an.png",
-        "fuente": "Ámbito",
-        "fecha": "Sat, 28 Nov 2026 19:58:00 -0300"
-      },
-      {
-        "titulo": "Israel bombardeó una clínica en Gaza y mató a dos integrantes de Médicos Sin Fronteras",
-        "link": "https://www.c5n.com/mundo/israel-bombardeo-una-clinica-gaza-y-mato-dos-integrantes-medicos-fronteras-n255552",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Sat, 28 Nov 2026 17:58:00 -0300"
       },
       {
         "titulo": "La España que vota: Montblanc, el pueblo independentista catalán que no se da por vencido",
@@ -424,11 +424,11 @@
         "fecha": "Sat, 28 Nov 2026 20:21:49 +0000"
       },
       {
-        "titulo": "Panamá se acerca a los tres millones de visitantes anuales con un fuerte crecimiento del turismo sudamericano",
-        "link": "https://www.infobae.com/panama/2026/11/29/panama-se-acerca-a-los-tres-millones-de-visitantes-anuales-con-un-fuerte-crecimiento-del-turismo-sudamericano/",
-        "imagen": "https://www.infobae.com/resizer/v2/3K66XBBUC5CMTO57DZELLMHF2M.jpg?auth=819b9ecd9a7f440c210262f9bdf31ae14245cd9ca4178b7143456d9196f04fc9&smart=true&width=5472&height=3648",
+        "titulo": "El ajuste de cuentas narco que terminó con cuatro colombianos asesinados por la banda chilena que los había contratado",
+        "link": "https://www.infobae.com/america/america-latina/2026/11/29/el-ajuste-de-cuentas-narco-que-termino-con-cuatro-colombianos-asesinados-por-la-banda-chilena-que-los-habia-contratado/",
+        "imagen": "https://www.infobae.com/resizer/v2/2PQAC556SVD6PK635KGMH2BH4M.jpeg?auth=1d404b3ecf9804b8bcfb686c5a34a9d2503785e000997195b1476de389ba6252&smart=true&width=763&height=402",
         "fuente": "Infobae",
-        "fecha": "Sun, 29 Nov 2026 01:45:53 +0000"
+        "fecha": "Sun, 29 Nov 2026 07:00:00 +0000"
       }
     ],
     "espectaculos": [
@@ -447,18 +447,18 @@
         "fecha": "Sat, 28 Nov 2026 22:28:00 -0300"
       },
       {
-        "titulo": "Dave Keuning, guitarrista de The Killers, sufrió un grave derrame cerebral y estuvo al borde de la muerte",
-        "link": "https://www.clarin.com/espectaculos/dave-keuning-guitarrista-the-killers-sufrio-grave-derrame-cerebral-borde-muerte_0_FOZzPqWVs0.html",
-        "imagen": "https://www.clarin.com/img/2026/11/28/oTYVRaAID_1200x630__1.jpg",
+        "titulo": "Murió Mike Love, cofundador y vocalista de los Beach Boys, y miembro del Salón de la Fama del Rock & Roll",
+        "link": "https://www.clarin.com/espectaculos/murio-mike-love-co-fundador-beach-boys-miembro-salon-fama-rock-roll_0_QA153U0Eq0.html",
+        "imagen": "https://www.clarin.com/img/2026/11/29/afpqKKxnN_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 28 Nov 2026 18:36:33 +0000"
+        "fecha": "Sun, 29 Nov 2026 05:41:50 +0000"
       },
       {
-        "titulo": "Tamara Báez celebró la fiesta de revelación de género de su bebé: total white, globos y juegos",
-        "link": "https://www.infobae.com/teleshow/2026/11/29/tamara-baez-celebro-la-fiesta-de-revelacion-de-genero-de-su-bebe-total-white-globos-y-juegos/",
-        "imagen": "https://www.infobae.com/resizer/v2/T7K7F7YO4ZDZVHTTSOTW7JVPBU.png?auth=4769a2aea14f566d45736a9b3ffd54cff1df2f12b4a6c3c4b51c6d476c30a471&smart=true&width=1920&height=1080",
+        "titulo": "Toto Rovito, entre el legado familiar, Gordon y su deseo de vivir de la música",
+        "link": "https://www.infobae.com/teleshow/2026/11/29/toto-rovito-entre-el-legado-familiar-gordon-y-su-deseo-de-vivir-de-la-musica/",
+        "imagen": "https://www.infobae.com/resizer/v2/T3R2FPW225ANFO4MJQP6UPT24A.jpg?auth=886d9f2a199e75388bc10834a4768494f0f36c1a837c99a1a88e5576b89a24a7&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sun, 29 Nov 2026 02:00:56 +0000"
+        "fecha": "Sun, 29 Nov 2026 05:00:00 +0000"
       },
       {
         "titulo": "Primavera Sound Buenos Aires 2026: horarios, accesos y lo que tenés que saber sobre el festival",
@@ -475,18 +475,18 @@
         "fecha": "Sat, 28 Nov 2026 21:46:00 -0300"
       },
       {
-        "titulo": "El compositor argentino Gabriel Sivak estrena en Francia una ópera sobre la memoria y la violencia",
-        "link": "https://www.clarin.com/espectaculos/compositor-argentino-gabriel-sivak-estrena-francia-opera-memoria-violencia_0_uPCuauRsuD.html",
-        "imagen": "https://www.clarin.com/img/2026/11/28/D1Cxf2pjZ_1200x630__1.jpg",
+        "titulo": "Dave Keuning, guitarrista de The Killers, sufrió un grave derrame cerebral y estuvo al borde de la muerte",
+        "link": "https://www.clarin.com/espectaculos/dave-keuning-guitarrista-the-killers-sufrio-grave-derrame-cerebral-borde-muerte_0_FOZzPqWVs0.html",
+        "imagen": "https://www.clarin.com/img/2026/11/28/oTYVRaAID_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 28 Nov 2026 15:40:59 +0000"
+        "fecha": "Sat, 28 Nov 2026 18:36:33 +0000"
       },
       {
-        "titulo": "Emilia Mernes recordó la llamativa condición que le impusieron para entrar a Rombai: \"Fue el trampolín de mi vida”",
-        "link": "https://www.infobae.com/teleshow/2026/11/29/emilia-mernes-recordo-la-llamativa-condicion-que-le-impusieron-para-entrar-a-rombai-fue-el-trampolin-de-mi-vida/",
-        "imagen": "https://www.infobae.com/resizer/v2/R4L2MFM5JVCBPAPE5AECVFO5OI.png?auth=92be3c572e7d2337c516755375f216854a5e88b7900188c9dc06999323d723a6&smart=true&width=1920&height=1080",
+        "titulo": "Leticia Brédice vuelve al teatro tras enfrentarse a sus propios miedos: “Esto me sana, esto es lo que soy”",
+        "link": "https://www.infobae.com/teleshow/2026/11/29/leticia-bredice-vuelve-al-teatro-tras-enfrentarse-a-sus-propios-miedos-esto-me-sana-esto-es-lo-que-soy/",
+        "imagen": "https://www.infobae.com/resizer/v2/SUITTG77OBFNFHRWTPYU6B7TZY.jpg?auth=437c09f9f49798f38cd242d3fa6de976f0fcf408031ffb4361d2a10b4ceaf764&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sun, 29 Nov 2026 01:28:19 +0000"
+        "fecha": "Sun, 29 Nov 2026 05:00:00 +0000"
       },
       {
         "titulo": "El clásico infantil de los 90 que volvió a HBO Max y conquista a una nueva generación",
@@ -503,18 +503,18 @@
         "fecha": "Sat, 28 Nov 2026 20:45:00 -0300"
       },
       {
-        "titulo": "El Barro cambia de cárcel, suma nuevas villanas y prepara dos temporadas más con María Becerra, Nicki Nicole y la China Suárez",
-        "link": "https://www.clarin.com/espectaculos/barro-cambia-carcel-suma-nuevas-villanas-prepara-temporadas-maria-becerra-nicki-nicole-china-suarez_0_byQp5WShgf.html",
-        "imagen": "https://www.clarin.com/img/2026/11/28/UXuZMgE_B_1200x630__1.jpg",
+        "titulo": "El compositor argentino Gabriel Sivak estrena en Francia una ópera sobre la memoria y la violencia",
+        "link": "https://www.clarin.com/espectaculos/compositor-argentino-gabriel-sivak-estrena-francia-opera-memoria-violencia_0_uPCuauRsuD.html",
+        "imagen": "https://www.clarin.com/img/2026/11/28/D1Cxf2pjZ_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 28 Nov 2026 14:50:43 +0000"
+        "fecha": "Sat, 28 Nov 2026 15:40:59 +0000"
       },
       {
-        "titulo": "El romántico mensaje de Martín Migueles a Wanda Nara: “Siempre con vos”",
-        "link": "https://www.infobae.com/teleshow/2026/11/29/el-romantico-mensaje-de-martin-migueles-a-wanda-nara-siempre-con-vos/",
-        "imagen": "https://www.infobae.com/resizer/v2/D2AI4WVW7JGKRPTZRGXDUPKUEU.png?auth=7100fe01a08160d5eb7aad3afa1de292c43fee092c0f1817e604f6efac19417c&smart=true&width=1920&height=1080",
+        "titulo": "Lucía Adúriz, protagonista de “Las Adoro”: “El teatro independiente vive momentos de mucho vapuleo”",
+        "link": "https://www.infobae.com/teleshow/2026/11/29/lucia-aduriz-protagonista-de-las-adoro-el-teatro-independiente-vive-momentos-de-mucho-vapuleo/",
+        "imagen": "https://www.infobae.com/resizer/v2/4NILN6RENNBATM46JJKCPFOTHY.jpg?auth=212ca301f576e83c57964d43828a651bf93ae2787d24fe2699e31da5696a89a2&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sun, 29 Nov 2026 00:43:16 +0000"
+        "fecha": "Sun, 29 Nov 2026 05:00:00 +0000"
       }
     ],
     "tecnologia": [
@@ -533,11 +533,11 @@
         "fecha": "Sat, 28 Nov 2026 20:42:00 -0300"
       },
       {
-        "titulo": "Anuncios de medicamentos pueden influir en los consejos médicos de la IA, revela estudio",
-        "link": "https://www.infobae.com/tecno/2026/11/29/anuncios-de-medicamentos-pueden-influir-en-los-consejos-medicos-de-la-ia-revela-estudio/",
-        "imagen": "https://www.infobae.com/resizer/v2/IA2Y37CRCZF2PG2MW6WZC52J5E.jpg?auth=77a6c73b654a22444872ead1467aa20f29ea05a02e8d0efbdb52046e1dfab5b0&smart=true&width=1920&height=1092",
+        "titulo": "Cómo facturar y revisar nóminas por WhatsApp: aplica desde pymes",
+        "link": "https://www.infobae.com/tecno/2026/11/29/como-facturar-y-revisar-nominas-por-whatsapp-aplica-desde-pymes/",
+        "imagen": "https://www.infobae.com/resizer/v2/LERLELSMCRHT7DIWG62BTLUWEM.JPG?auth=9e094e99a7e7f6d7f9fda4215bc41936858fc21517b2642fca26fc54a049988d&smart=true&width=4000&height=2671",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 29 Nov 2026 02:09:28 +0000"
+        "fecha": "Sun, 29 Nov 2026 06:25:59 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -545,13 +545,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
-      },
-      {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "GTA VI sorprendió con referencias argentinas: insultos, música nacional y el guiño viral a El Bananero",
@@ -568,11 +561,11 @@
         "fecha": "Sat, 28 Nov 2026 19:23:00 -0300"
       },
       {
-        "titulo": "WhatsApp modo Las guerreras K-pop: 4 pasos para activarlo en diciembre 2026",
-        "link": "https://www.infobae.com/tecno/2026/11/29/whatsapp-modo-las-guerreras-k-pop-4-pasos-para-activarlo-en-diciembre-2026/",
-        "imagen": "https://www.infobae.com/resizer/v2/3TBDMZVOMZH4VHB6ZERTEFGFUE.jpg?auth=96a307adc8b743336db1c6e76281af9cc85fba65b6747eea410a5a98094d9373&smart=true&width=3840&height=1608",
+        "titulo": "ASUS advierte que las computadoras básicas “podrían pasar a tener 8 GB de RAM”",
+        "link": "https://www.infobae.com/tecno/2026/11/29/asus-advierte-que-las-computadoras-basicas-podrian-pasar-a-tener-8-gb-de-ram/",
+        "imagen": "https://www.infobae.com/resizer/v2/FZHGJR67LVGSNLEHPV7XVVMAPE.jpg?auth=e3c41873565def9f48e9905846008e5b06fee270d294b0a8ba7359f186b0403b&smart=true&width=1920&height=1280",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 29 Nov 2026 02:03:58 +0000"
+        "fecha": "Sun, 29 Nov 2026 02:55:41 +0000"
       },
       {
         "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
@@ -580,13 +573,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
-      },
-      {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Ciberseguridad en la era de la IA: cómo se adaptan las empresas y dónde están las oportunidades de inversión",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/aae6638c89e74bbf62dccb5061b9c6f9/adjuntos/326/imagenes/000/409/0000409584/1200x675/smart/whatsapp-stickers-audio.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 27 Nov 2026 23:10:00 -0300"
+      },
+      {
+        "titulo": "Actualización 3.0 de Infinity Nikki ya disponible en PS5",
+        "link": "https://www.infobae.com/tecno/2026/11/29/actualizacion-30-de-infinity-nikki-ya-disponible-en-ps5/",
+        "imagen": "https://www.infobae.com/resizer/v2/6D6RTCNVGNGHXE43WV6V43D6CI.png?auth=afdedea6e3f0aff05e6ef69669bcb6c5c613ba88793193590ce1ef627d1fd858&smart=true&width=1088&height=612",
+        "fuente": "Infobae Tecno",
+        "fecha": "Sun, 29 Nov 2026 02:48:35 +0000"
+      },
+      {
+        "titulo": "Premian un desarrollo científico que busca optimizar las cirugías de epilepsias que no responden a la medicación",
+        "link": "https://www.agenciacyta.org.ar/2026/10/premian-un-desarrollo-cientifico-que-busca-optimizar-las-cirugias-de-epilepsias-que-no-responden-a-la-medicacion/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 23 Oct 2026 18:01:54 +0000"
       }
     ],
     "autos": [
@@ -763,55 +763,55 @@
     ],
     "vida_sana": [
       {
-        "titulo": "La forma educada de cancelar planes a última hora, según especialistas en vínculos",
-        "link": "https://www.infobae.com/salud/2026/11/28/la-forma-educada-de-cancelar-planes-a-ultima-hora-segun-especialistas-en-vinculos/",
-        "imagen": "https://www.infobae.com/resizer/v2/EXK6WSVCENHYJGHIOSLVXXL33Y.png?auth=458d1ef6fd9bb3831aee78bc4c6c5ce25a1dbacbd41f20240cd15403c67a71e2&smart=true&width=2752&height=1536",
+        "titulo": "El Niño reaviva el miedo a los hongos venenosos en California: cuatro muertos y un invierno húmedo",
+        "link": "https://www.infobae.com/estados-unidos/2026/11/29/el-nino-reaviva-el-miedo-a-los-hongos-venenosos-en-california-cuatro-muertos-y-un-invierno-humedo/",
+        "imagen": "https://www.infobae.com/resizer/v2/7TRTA5YA3BBMTMCTWAZ7YXJDOQ.png?auth=5bd88e4d2883bf6b0da4da5bbe813ec5c89cd3a6e92661848ee2a883b7f3ac24&smart=true&width=904&height=509",
         "fuente": "Infobae Salud",
-        "fecha": "Sat, 28 Nov 2026 22:52:00 +0000"
+        "fecha": "Sun, 29 Nov 2026 10:49:20 +0000"
       },
       {
-        "titulo": "Pérdida de peso sostenible: cinco pasos para construir hábitos que perduren",
-        "link": "https://www.infobae.com/salud/2026/11/28/perdida-de-peso-sostenible-cinco-pasos-para-construir-habitos-que-perduren/",
-        "imagen": "https://www.infobae.com/resizer/v2/M4XXRRPO7JGIJHQXLMMUSMT3YA.png?auth=e40b8d8cab5ce510065b73aa1f61d1c1f757d5627a2e7d45821a9b54ef43de56&smart=true&width=2752&height=1536",
+        "titulo": "Grasa abdominal: qué actividad física resulta más efectiva para reducirla",
+        "link": "https://www.infobae.com/salud/2026/11/29/grasa-abdominal-que-actividad-fisica-resulta-mas-efectiva-para-reducirla/",
+        "imagen": "https://www.infobae.com/resizer/v2/N53CJ7V6IZGMJBSKSSM6RS7NPQ.png?auth=cc2f11d19484e451b614cb9a664d2692b4674a024d9efbd3f5a9ad51dd0fe4fb&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Sat, 28 Nov 2026 22:00:57 +0000"
+        "fecha": "Sun, 29 Nov 2026 07:00:00 +0000"
       },
       {
-        "titulo": "Culpa por descansar: qué hay detrás de las personas que necesitan estar siempre ocupadas",
-        "link": "https://www.infobae.com/salud/2026/11/28/culpa-por-descansar-que-hay-detras-de-las-personas-que-necesitan-estar-siempre-ocupadas/",
-        "imagen": "https://www.infobae.com/resizer/v2/TXSGFWUBZNFHLPDGTUVNEDMAXI.png?auth=bddae452a6720b4a6dfcce67f32f08f4bd2b2bcf030b58cea43219c9a3ab7923&smart=true&width=2752&height=1536",
+        "titulo": "Alacranes en verano: por qué aumenta su presencia y cómo identificar a los venenosos",
+        "link": "https://www.infobae.com/salud/2026/11/29/alacranes-en-verano-por-que-aumenta-su-presencia-y-como-identificar-a-los-venenosos/",
+        "imagen": "https://www.infobae.com/resizer/v2/PKLWU53TXZCQPE6MNLWXUCTVBY.png?auth=8eda60fb9809958af42467d6fc43f9d64574cb848720bf31f8114d84c26aef57&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Sat, 28 Nov 2026 21:05:14 +0000"
+        "fecha": "Sun, 29 Nov 2026 07:00:00 +0000"
       },
       {
-        "titulo": "Por qué el vaso sobre el desagüe puede evitar olores al volver de viaje",
-        "link": "https://www.infobae.com/salud/2026/11/28/por-que-el-vaso-sobre-el-desague-puede-evitar-olores-al-volver-de-viaje/",
-        "imagen": "https://www.infobae.com/resizer/v2/EB5UMVNKE5F3BBCE4CXBEG2THY.png?auth=3652e9bfa8df03811ef9c30113d66dc2d9bd576650e6c5f2269b59c7ef3c6386&smart=true&width=2752&height=1536",
+        "titulo": "“No busquen más, Trainini ya lo encontró en Buenos Aires”: los hallazgos de un cardiólogo argentino sobre el funcionamiento del corazón",
+        "link": "https://www.infobae.com/generacion-silver/2026/11/29/no-busquen-mas-trainini-ya-lo-encontro-en-buenos-aires-los-hallazgos-de-un-cardiologo-argentino-sobre-el-funcionamiento-del-corazon/",
+        "imagen": "https://www.infobae.com/resizer/v2/NBQ5RFQA5JAGVMB7XFQV3GTXRI.jpg?auth=634b7fd99b45d589b4989e244a67215ea603658b9a97d24d1204da21b0f2edf5&smart=true&width=1920&height=1080",
         "fuente": "Infobae Salud",
-        "fecha": "Sat, 28 Nov 2026 20:46:04 +0000"
+        "fecha": "Sun, 29 Nov 2026 05:59:54 +0000"
       },
       {
-        "titulo": "Olvidos frecuentes: cómo dormir mal puede afectar la memoria y cuándo consultar al médico",
-        "link": "https://www.infobae.com/salud/ciencia/2026/11/28/olvidos-frecuentes-como-dormir-mal-puede-afectar-la-memoria-y-cuando-consultar-al-medico/",
-        "imagen": "https://www.infobae.com/resizer/v2/VP22P52AC5D65PXJK2BUTMOR6U.png?auth=422aad75e16463233a5d008a45fba4dda1514b3e1ca60e1229406298b0a678fd&smart=true&width=2752&height=1536",
+        "titulo": "7 hábitos clave para reducir la grasa abdominal después de los 45 años",
+        "link": "https://www.infobae.com/salud/2026/11/29/siete-habitos-clave-para-reducir-la-grasa-abdominal-despues-de-los-45-anos/",
+        "imagen": "https://www.infobae.com/resizer/v2/44I22INM4BFPTBYP4OBCIHJZW4.png?auth=fe2da6625db5bda6627242a00e7dfaaf3e5cd1677397af26bc2f1dd858f6fc0f&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Sat, 28 Nov 2026 20:02:21 +0000"
+        "fecha": "Sun, 29 Nov 2026 05:00:00 +0000"
       },
       {
-        "titulo": "Presión arterial alta: por qué recortar la sal es el primer cambio que recomiendan los cardiólogos",
-        "link": "https://www.infobae.com/salud/2026/11/28/presion-arterial-alta-por-que-recortar-la-sal-es-el-primer-cambio-que-recomiendan-los-cardiologos/",
-        "imagen": "https://www.infobae.com/resizer/v2/AHKBCCQISBH5HI7SUAGT3V6DJY.jpg?auth=7e7fafeb5a63e39e08c70e6823d52f60f347bd21168b536bcf1ed118fc97aa28&smart=true&width=1920&height=1080",
+        "titulo": "Rostro más hidratado y luminoso: 14 tratamientos aliados para mejorar la calidad de la piel antes de cerrar el año",
+        "link": "https://www.infobae.com/tendencias/2026/11/29/rostro-mas-hidratado-y-luminoso-14-tratamientos-aliados-para-mejorar-la-calidad-de-la-piel-antes-de-cerrar-el-ano/",
+        "imagen": "https://www.infobae.com/resizer/v2/DYKH3X6JJVAAZHDQWEMQMU7AAI.png?auth=e4ef9f005532a0d0f7fbca057857967f7f9dc00b7d3bcd1a346bf87eaf6fae86&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Sat, 28 Nov 2026 19:03:23 +0000"
+        "fecha": "Sun, 29 Nov 2026 05:00:00 +0000"
       }
     ],
     "local": [
       {
-        "titulo": "Sube la temperatura y ya rige en La Plata una alerta amarilla por calor extremo",
-        "link": "https://www.0221.com.ar/la-plata/sube-la-temperatura-y-ya-rige-la-plata-una-alerta-amarilla-calor-extremo-n138228",
-        "imagen": "https://media.0221.com.ar/p/c4d1dd717fdd8b1e727a54677619ba0d/adjuntos/357/imagenes/100/141/0100141722/1200x630/1743x868:1763x888/clima-verano-ola-calor-2jpg.jpg",
+        "titulo": "Diciembre llega con aumentos en los micros, los servicios públicos, las prepagas y los alquileres",
+        "link": "https://www.0221.com.ar/la-plata/diciembre-llega-aumentos-los-micros-los-servicios-publicos-las-prepagas-y-los-alquileres-n138188",
+        "imagen": "https://media.0221.com.ar/p/9c6ea66ee821e6cd04afab9e1ce8dc36/adjuntos/357/imagenes/100/306/0100306468/1200x630/1014x454:1034x474/portada.png",
         "fuente": "0221",
-        "fecha": "Sat, 28 Nov 2026 21:28:00 -0300"
+        "fecha": "Sun, 29 Nov 2026 07:47:00 -0300"
       },
       {
         "titulo": "Los Nodocentes de la Facultad de Astronomía se pronunciaron tras la muerte del trabajador en el Observatorio",
@@ -828,18 +828,18 @@
         "fecha": "Sat, 28 Nov 2026 09:27:00 -0300"
       },
       {
-        "titulo": "Escribir con un dedo contra la adversidad",
-        "link": "https://www.eldia.com/septimo-dia/escribir-con-un-dedo-contra-la-adversidad-septimo-dia_1795918087",
+        "titulo": "A elegir bien: qué app de IA conviene usar para cada tarea",
+        "link": "https://www.eldia.com/informacion-general/a-elegir-bien-que-app-de-ia-conviene-usar-para-cada-tarea-informacion-general_1795940479",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 29 Nov 2026 02:08:07 GMT"
+        "fecha": "Sun, 29 Nov 2026 08:21:19 GMT"
       },
       {
-        "titulo": "Dos heridos en un choque entre una moto y un auto en plena Ruta 2",
-        "link": "https://www.0221.com.ar/la-plata/dos-heridos-un-choque-una-moto-y-un-auto-plena-ruta-2-n138218",
-        "imagen": "https://media.0221.com.ar/p/a09b70dd25c11100f4d9b69cf0088b62/adjuntos/357/imagenes/100/306/0100306412/1200x630/813x493:833x513/choque-auto-y-moto-ruta-2-1.jpeg",
+        "titulo": "La Justicia ordenó indemnizar a jubilados de La Plata por una heladera que incendió su casa",
+        "link": "https://www.0221.com.ar/la-plata/la-justicia-ordeno-indemnizar-jubilados-la-plata-una-heladera-que-incendio-su-casa-n138200",
+        "imagen": "https://media.0221.com.ar/p/ea9a0ce4892e12e3a77350fa5728dadc/adjuntos/357/imagenes/100/211/0100211796/1200x630/3473x1968:3493x1988/pareja-manos-abuelos-jubiladosjpeg.jpeg",
         "fuente": "0221",
-        "fecha": "Sat, 28 Nov 2026 18:56:00 -0300"
+        "fecha": "Sun, 29 Nov 2026 07:47:00 -0300"
       },
       {
         "titulo": "Extienden la convocatoria al Premio Daniel Azpiazu para investigar el impacto económico de la dictadura",
@@ -856,18 +856,18 @@
         "fecha": "Fri, 27 Nov 2026 09:23:00 -0300"
       },
       {
-        "titulo": "La inocencia, el deseo y los fantasmas de Estados Unidos",
-        "link": "https://www.eldia.com/septimo-dia/la-inocencia-el-deseo-y-los-fantasmas-de-estados-unidos-septimo-dia_1795917907",
+        "titulo": "El sueño se terminó: el Pincha se quedó sin la Copa",
+        "link": "https://www.eldia.com/deportes/el-sueno-se-termino-el-pincha-se-quedo-sin-la-copa-deportes_1795938537",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 29 Nov 2026 02:05:07 GMT"
+        "fecha": "Sun, 29 Nov 2026 10:22:32 GMT"
       },
       {
-        "titulo": "Un incendio destruyó un comedor comunitario y una casa en La Plata",
-        "link": "https://www.0221.com.ar/la-plata/un-incendio-destruyo-un-comedor-comunitario-y-una-casa-la-plata-n138212",
-        "imagen": "https://media.0221.com.ar/p/41b63ed384799da0a921cd501028c7d9/adjuntos/357/imagenes/100/306/0100306357/1200x630/1062x611:1082x631/incendio-comedor-comunitario-la-plata-2.png",
+        "titulo": "Sube la temperatura y ya rige en La Plata un alerta amarillo por calor extremo",
+        "link": "https://www.0221.com.ar/la-plata/sube-la-temperatura-y-ya-rige-la-plata-una-alerta-amarilla-calor-extremo-n138228",
+        "imagen": "https://media.0221.com.ar/p/c4d1dd717fdd8b1e727a54677619ba0d/adjuntos/357/imagenes/100/141/0100141722/1200x630/1743x868:1763x888/clima-verano-ola-calor-2jpg.jpg",
         "fuente": "0221",
-        "fecha": "Sat, 28 Nov 2026 17:46:00 -0300"
+        "fecha": "Sat, 28 Nov 2026 21:28:00 -0300"
       },
       {
         "titulo": "La facultad de Artes presenta muestras interactivas, videojuegos y mitología griega con realidad aumentada",
@@ -884,11 +884,11 @@
         "fecha": "Fri, 27 Nov 2026 08:21:00 -0300"
       },
       {
-        "titulo": "La Plata",
-        "link": "https://www.eldia.com/septimo-dia/la-plata-septimo-dia_1795917607",
+        "titulo": "VIDEO | El adiós de Muslera entre la emoción y amargura",
+        "link": "https://www.eldia.com/deportes/adios-a-una-carrera-brillante-muslera-confirmo-que-se-retira-deportes_1795906650",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 29 Nov 2026 02:00:07 GMT"
+        "fecha": "Sun, 29 Nov 2026 09:05:13 GMT"
       }
     ]
   }
