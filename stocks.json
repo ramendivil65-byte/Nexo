@@ -1,32 +1,36 @@
 {
-  "actualizado": "2026-12-01T05:20:35.117515+00:00",
+  "actualizado": "2026-12-02T00:45:56.779379+00:00",
   "merval": {
     "subas": [
       {
-        "simbolo": "BMA",
-        "porcentaje": 5.17373
-      },
-      {
-        "simbolo": "SUPV",
-        "porcentaje": 4.78088
-      },
-      {
-        "simbolo": "GGAL",
-        "porcentaje": 3.98861
-      },
-      {
         "simbolo": "YPF",
-        "porcentaje": 3.95604
+        "porcentaje": 4.16793
       },
       {
-        "simbolo": "BBAR",
-        "porcentaje": 3.67966
+        "simbolo": "TX",
+        "porcentaje": 2.02927
       }
     ],
     "bajas": [
       {
-        "simbolo": "CRESY",
-        "porcentaje": -1.1628
+        "simbolo": "BBAR",
+        "porcentaje": -7.30689
+      },
+      {
+        "simbolo": "SUPV",
+        "porcentaje": -7.034227
+      },
+      {
+        "simbolo": "GGAL",
+        "porcentaje": -6.67808
+      },
+      {
+        "simbolo": "BMA",
+        "porcentaje": -4.99183
+      },
+      {
+        "simbolo": "PAM",
+        "porcentaje": -2.17089
       }
     ]
   },
@@ -34,33 +38,37 @@
     "subas": [
       {
         "simbolo": "CAT",
-        "porcentaje": 1.87632
+        "porcentaje": 3.09813
       },
       {
         "simbolo": "NVDA",
-        "porcentaje": 1.36886
+        "porcentaje": 2.70075
+      },
+      {
+        "simbolo": "JPM",
+        "porcentaje": 0.55846477
       }
     ],
     "bajas": [
       {
-        "simbolo": "HD",
-        "porcentaje": -1.89424
-      },
-      {
-        "simbolo": "KO",
-        "porcentaje": -1.49897
+        "simbolo": "MSFT",
+        "porcentaje": -2.40969
       },
       {
         "simbolo": "MCD",
-        "porcentaje": -1.48609
+        "porcentaje": -2.37052
+      },
+      {
+        "simbolo": "KO",
+        "porcentaje": -2.042943
       },
       {
         "simbolo": "AAPL",
-        "porcentaje": -1.26625
+        "porcentaje": -0.79378462
       },
       {
-        "simbolo": "MSFT",
-        "porcentaje": -1.14639
+        "simbolo": "HD",
+        "porcentaje": -0.0028173507
       }
     ]
   }
