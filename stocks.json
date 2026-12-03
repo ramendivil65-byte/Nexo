@@ -1,74 +1,70 @@
 {
-  "actualizado": "2026-12-02T00:45:56.779379+00:00",
+  "actualizado": "2026-12-03T01:21:24.582675+00:00",
   "merval": {
     "subas": [
       {
-        "simbolo": "YPF",
-        "porcentaje": 4.16793
-      },
-      {
         "simbolo": "TX",
-        "porcentaje": 2.02927
+        "porcentaje": 0.573722
       }
     ],
     "bajas": [
       {
         "simbolo": "BBAR",
-        "porcentaje": -7.30689
-      },
-      {
-        "simbolo": "SUPV",
-        "porcentaje": -7.034227
-      },
-      {
-        "simbolo": "GGAL",
-        "porcentaje": -6.67808
+        "porcentaje": -2.81532
       },
       {
         "simbolo": "BMA",
-        "porcentaje": -4.99183
+        "porcentaje": -2.52197
       },
       {
-        "simbolo": "PAM",
-        "porcentaje": -2.17089
+        "simbolo": "GGAL",
+        "porcentaje": -2.23853
+      },
+      {
+        "simbolo": "SUPV",
+        "porcentaje": -2.044988
+      },
+      {
+        "simbolo": "CRESY",
+        "porcentaje": -1.67866
       }
     ]
   },
   "dowjones": {
     "subas": [
       {
-        "simbolo": "CAT",
-        "porcentaje": 3.09813
+        "simbolo": "MCD",
+        "porcentaje": 2.4943
       },
       {
-        "simbolo": "NVDA",
-        "porcentaje": 2.70075
+        "simbolo": "KO",
+        "porcentaje": 0.63843206
       },
       {
         "simbolo": "JPM",
-        "porcentaje": 0.55846477
+        "porcentaje": 0.30545827
+      },
+      {
+        "simbolo": "HD",
+        "porcentaje": 0.29553811
+      },
+      {
+        "simbolo": "MSFT",
+        "porcentaje": 0.22715204
       }
     ],
     "bajas": [
       {
-        "simbolo": "MSFT",
-        "porcentaje": -2.40969
+        "simbolo": "NVDA",
+        "porcentaje": -3.15951
       },
       {
-        "simbolo": "MCD",
-        "porcentaje": -2.37052
-      },
-      {
-        "simbolo": "KO",
-        "porcentaje": -2.042943
+        "simbolo": "CAT",
+        "porcentaje": -0.65253751
       },
       {
         "simbolo": "AAPL",
-        "porcentaje": -0.79378462
-      },
-      {
-        "simbolo": "HD",
-        "porcentaje": -0.0028173507
+        "porcentaje": -0.068336295
       }
     ]
   }
