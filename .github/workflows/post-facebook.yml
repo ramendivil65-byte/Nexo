@@ -1,1 +1,55 @@
+name: Publicar en Facebook
+
+on:
+  schedule:
+    # Horario UTC. Argentina = UTC menos 3 horas.
+    # 09:30, 11:30, 13:30, 15:30, 17:30, 19:30, 21:30 y 23:30 UTC
+    # = 6:30, 8:30, 10:30, 12:30, 14:30, 16:30, 18:30 y 20:30 en Argentina.
+    # Todos los dias (lunes a domingo). La ultima sale a las 20:30.
+    - cron: "30 9,11,13,15,17,19,21,23 * * *"
+  workflow_dispatch:
+    inputs:
+      solo_prueba:
+        description: "Escribi 1 para probar sin publicar en Facebook"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+# Misma cola que la actualizacion de noticias, para que no se pisen al subir cambios.
+concurrency:
+  group: nexo-repo-write
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Bajar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r scripts/requirements.txt
+
+      - name: Publicar la siguiente nota
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          SOLO_PRUEBA: ${{ github.event.inputs.solo_prueba }}
+        run: python scripts/post_facebook.py
+
+      - name: Guardar lo publicado
+        run: |
+          git config user.name "Nexo Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add scripts/estado/publicadas.json
+          git diff --staged --quiet || git commit -m "Registro de notas publicadas en Facebook"
+          git pull --rebase
+          git push
 
