@@ -1,1 +1,189 @@
+#!/usr/bin/env python3
+"""
+Publica UNA nota en la pagina de Facebook de Nexo cada vez que corre.
+
+- Lee news.json (lo genera scripts/fetch_news.py).
+- Toma las categorias en rotacion fija (ORDEN) y de cada una elige la nota mas
+  nueva que todavia no se publico, que tenga foto y que no sea repetida de otra
+  ya publicada (comparando titulos, aunque venga de otro medio).
+- Guarda lo publicado en scripts/estado/publicadas.json para no repetir.
+- Si faltan los datos de acceso a Facebook, NO publica: solo muestra lo que
+  publicaria (modo prueba).
+
+Datos de acceso (se guardan como Secrets del repositorio, nunca en el codigo):
+  FB_PAGE_ID     numero de la pagina de Facebook
+  FB_PAGE_TOKEN  token de acceso de la pagina
+Opcional:
+  SOLO_PRUEBA=1  fuerza el modo prueba aunque haya datos de acceso
+"""
+
+import json
+import os
+import re
+import sys
+import unicodedata
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+import requests
+
+RAIZ = Path(__file__).resolve().parent.parent
+NEWS = RAIZ / "news.json"
+ESTADO = RAIZ / "scripts" / "estado" / "publicadas.json"
+
+# Orden de rotacion (el mismo del menu del sitio)
+ORDEN = [
+    "local", "politica", "internacional", "economia", "deportes",
+    "espectaculos", "tecnologia", "autos", "turismo",
+    "policiales_actualidad", "vida_sana",
+]
+
+EXIGIR_FOTO = True          # saltear notas sin foto
+MAX_HORAS_ANTIGUEDAD = 36   # no publicar notas mas viejas que esto
+UMBRAL_REPETIDA = 0.6       # parecido de titulos a partir del cual es "la misma noticia"
+DIAS_HISTORIAL = 4          # cuanto tiempo se acuerda de lo publicado
+GRAPH = "https://graph.facebook.com/v21.0"
+
+STOP = set("a al ante con contra de del desde el ella ellos en entre es esta este esto la las lo los me mi muy ni no nos o para pero por que se sin su sus un una uno y ya como mas tras sobre ser fue son han ha hay le les tu".split())
+
+
+def normalizar(texto):
+    t = unicodedata.normalize("NFD", texto.lower())
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
+    return re.findall(r"[a-z0-9]+", t)
+
+
+def claves(titulo):
+    return {p for p in normalizar(titulo) if p not in STOP and len(p) > 2}
+
+
+def parecido(a, b):
+    ka, kb = claves(a), claves(b)
+    if not ka or not kb:
+        return 0.0
+    # coeficiente de solapamiento: tolera titulos de distinto largo
+    return len(ka & kb) / min(len(ka), len(kb))
+
+
+def cargar_estado():
+    if ESTADO.exists():
+        return json.loads(ESTADO.read_text(encoding="utf-8"))
+    return {"siguiente": 0, "publicadas": []}
+
+
+def guardar_estado(estado):
+    ESTADO.parent.mkdir(parents=True, exist_ok=True)
+    ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def fecha_nota(nota):
+    try:
+        return parsedate_to_datetime(nota.get("fecha", ""))
+    except Exception:
+        return None
+
+
+def es_candidata(nota, estado, ahora):
+    link = nota.get("link", "")
+    titulo = nota.get("titulo", "").strip()
+    if not link or not titulo:
+        return False
+    if EXIGIR_FOTO and not nota.get("imagen"):
+        return False
+    f = fecha_nota(nota)
+    if f is not None and ahora - f > timedelta(hours=MAX_HORAS_ANTIGUEDAD):
+        return False
+    for p in estado["publicadas"]:
+        if p["link"] == link or parecido(p["titulo"], titulo) >= UMBRAL_REPETIDA:
+            return False
+    return True
+
+
+def tiene_imagen_de_vista_previa(nota):
+    """Entra a la nota y busca la imagen que Facebook usaria en la vista previa
+    (etiqueta og:image). Si la pagina carga y no la tiene, devuelve False.
+    Si no se puede entrar (el medio bloquea o no responde), usa como respaldo
+    la foto que trae news.json."""
+    try:
+        r = requests.get(
+            nota["link"], timeout=15,
+            headers={"User-Agent": "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)"},
+        )
+        if r.status_code == 200:
+            html = r.text[:300000]
+            return bool(re.search(r'<meta[^>]+(?:property|name)=["\']og:image["\'][^>]*content=["\'][^"\']+', html, re.I)
+                        or re.search(r'<meta[^>]+content=["\'][^"\']+["\'][^>]*(?:property|name)=["\']og:image["\']', html, re.I))
+    except Exception:
+        pass
+    return bool(nota.get("imagen"))
+
+
+def elegir(news, estado, ahora):
+    cats = news["categorias"]
+    n = len(ORDEN)
+    for paso in range(n):
+        i = (estado["siguiente"] + paso) % n
+        cat = ORDEN[i]
+        candidatas = [x for x in cats.get(cat, []) if es_candidata(x, estado, ahora)]
+        if not candidatas:
+            continue
+        candidatas.sort(key=lambda x: fecha_nota(x) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
+        for nota in candidatas[:6]:
+            if not EXIGIR_FOTO or tiene_imagen_de_vista_previa(nota):
+                return cat, (i + 1) % n, nota
+            print(f"Se saltea (sin imagen de vista previa): {nota['titulo'][:70]}")
+    return None, estado["siguiente"], None
+
+
+def publicar(nota, page_id, token):
+    r = requests.post(
+        f"{GRAPH}/{page_id}/feed",
+        data={"message": nota["titulo"], "link": nota["link"], "access_token": token},
+        timeout=30,
+    )
+    if r.status_code != 200:
+        # no mostramos el token; solo el error que devuelve Facebook
+        raise RuntimeError(f"Facebook respondio {r.status_code}: {r.text[:300]}")
+    return r.json().get("id", "")
+
+
+def main():
+    ahora = datetime.now(timezone.utc)
+    news = json.loads(NEWS.read_text(encoding="utf-8"))
+    estado = cargar_estado()
+    estado["publicadas"] = [
+        p for p in estado["publicadas"]
+        if ahora - datetime.fromisoformat(p["cuando"]) < timedelta(days=DIAS_HISTORIAL)
+    ]
+
+    cat, siguiente, nota = elegir(news, estado, ahora)
+    if nota is None:
+        print("No hay notas nuevas para publicar ahora. No se publica nada.")
+        guardar_estado(estado)
+        return 0
+
+    print(f"Categoria: {cat}\nTitulo: {nota['titulo']}\nLink: {nota['link']}")
+    page_id = os.environ.get("FB_PAGE_ID", "").strip()
+    token = os.environ.get("FB_PAGE_TOKEN", "").strip()
+    prueba = os.environ.get("SOLO_PRUEBA") == "1" or not (page_id and token)
+
+    if prueba:
+        print("MODO PRUEBA: no se publica en Facebook (faltan los datos de acceso o SOLO_PRUEBA=1).")
+    else:
+        post_id = publicar(nota, page_id, token)
+        print(f"Publicada en Facebook. id={post_id}")
+
+    # En modo prueba tambien se registra, para poder simular la rotacion.
+    estado["publicadas"].append({
+        "titulo": nota["titulo"], "link": nota["link"], "categoria": cat,
+        "cuando": ahora.isoformat(),
+    })
+    estado["siguiente"] = siguiente
+    guardar_estado(estado)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
 
