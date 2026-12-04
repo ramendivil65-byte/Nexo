@@ -1,70 +1,65 @@
 {
-  "actualizado": "2026-12-03T01:21:24.582675+00:00",
+  "actualizado": "2026-12-04T03:45:29.383857+00:00",
   "merval": {
-    "subas": [
-      {
-        "simbolo": "TX",
-        "porcentaje": 0.573722
-      }
-    ],
+    "subas": [],
     "bajas": [
       {
-        "simbolo": "BBAR",
-        "porcentaje": -2.81532
-      },
-      {
-        "simbolo": "BMA",
-        "porcentaje": -2.52197
-      },
-      {
-        "simbolo": "GGAL",
-        "porcentaje": -2.23853
+        "simbolo": "YPF",
+        "porcentaje": -4.80656
       },
       {
         "simbolo": "SUPV",
-        "porcentaje": -2.044988
+        "porcentaje": -4.38413
       },
       {
-        "simbolo": "CRESY",
-        "porcentaje": -1.67866
+        "simbolo": "BBAR",
+        "porcentaje": -3.012749
+      },
+      {
+        "simbolo": "PAM",
+        "porcentaje": -2.61954
+      },
+      {
+        "simbolo": "BMA",
+        "porcentaje": -2.46962
       }
     ]
   },
   "dowjones": {
     "subas": [
       {
+        "simbolo": "CAT",
+        "porcentaje": 1.69749
+      },
+      {
         "simbolo": "MCD",
-        "porcentaje": 2.4943
+        "porcentaje": 0.8614479
       },
       {
         "simbolo": "KO",
-        "porcentaje": 0.63843206
-      },
-      {
-        "simbolo": "JPM",
-        "porcentaje": 0.30545827
-      },
-      {
-        "simbolo": "HD",
-        "porcentaje": 0.29553811
-      },
-      {
-        "simbolo": "MSFT",
-        "porcentaje": 0.22715204
+        "porcentaje": 0.28546906
       }
     ],
     "bajas": [
       {
-        "simbolo": "NVDA",
-        "porcentaje": -3.15951
+        "simbolo": "MSFT",
+        "porcentaje": -1.97885
       },
       {
-        "simbolo": "CAT",
-        "porcentaje": -0.65253751
+        "simbolo": "JPM",
+        "porcentaje": -1.28883
       },
       {
         "simbolo": "AAPL",
-        "porcentaje": -0.068336295
+        "porcentaje": -1.16826
+      },
+      {
+        "simbolo": "NVDA",
+        "porcentaje": -0.75797119
+      },
+      {
+        "simbolo": "HD",
+        "porcentaje": -0.40973017
       }
     ]
   }
