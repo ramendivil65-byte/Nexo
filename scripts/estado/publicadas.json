@@ -1,5 +1,5 @@
 {
- "siguiente": 2,
+ "siguiente": 3,
  "publicadas": [
   {
    "titulo": "El jueves amaneció en La Plata con una mañana de frío y terminará con sol y muy buen clima",
@@ -12,6 +12,12 @@
    "link": "https://www.infobae.com/politica/2026/12/04/el-renar-reglamento-la-regularizacion-de-armas-no-registradas-como-sera-el-tramite/",
    "categoria": "politica",
    "cuando": "2026-12-04T09:16:12.675957+00:00"
+  },
+  {
+   "titulo": "Hallaron un cuerpo momificado con un anillo de oro tras 70 años en un glaciar suizo",
+   "link": "https://www.infobae.com/america/mundo/2026/12/04/hallaron-un-cuerpo-momificado-con-un-anillo-de-oro-tras-70-anos-en-un-glaciar-suizo/",
+   "categoria": "internacional",
+   "cuando": "2026-12-04T18:18:27.695216+00:00"
   }
  ]
 }
