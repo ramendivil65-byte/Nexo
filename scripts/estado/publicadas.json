@@ -1,5 +1,5 @@
 {
- "siguiente": 4,
+ "siguiente": 5,
  "publicadas": [
   {
    "titulo": "El jueves amaneció en La Plata con una mañana de frío y terminará con sol y muy buen clima",
@@ -24,6 +24,12 @@
    "link": "https://www.infobae.com/economia/2026/12/04/ypf-anuncio-que-aplicara-a-las-garrafas-un-buffer-de-precios-similar-al-que-ya-usa-en-los-combustibles/",
    "categoria": "economia",
    "cuando": "2026-12-05T02:00:28.362809+00:00"
+  },
+  {
+   "titulo": "River, a todo o nada ante Independiente: los antecedentes en semis que preocupan y entusiasman",
+   "link": "https://www.ole.com.ar/river-plate/river-semifinales-independiente-monumental_0_Sbo1XXDRIv.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-05T18:21:18.815070+00:00"
   }
  ]
 }
