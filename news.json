@@ -1,7 +1,49 @@
 {
-  "actualizado": "2026-12-05T07:53:20.088885+00:00",
+  "actualizado": "2026-12-05T16:56:51.383044+00:00",
   "categorias": {
     "politica": [
+      {
+        "titulo": "Javier Milei desembarca en Rosario y activa el armado libertario con la mira puesta en 2027",
+        "link": "https://www.ambito.com/politica/javier-milei-desembarca-rosario-y-activa-el-armado-libertario-la-mira-puesta-2027-n6352898",
+        "imagen": "https://media.ambito.com/p/6bf551860d78db0130aa2373f1f54f5e/adjuntos/239/imagenes/042/702/0042702497/javier-milei-acto-junin.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 05 Dec 2026 09:14:46 -0300"
+      },
+      {
+        "titulo": "Tras el cruce en la Cumbre del Mercosur, Javier Milei volvió a apuntar contra Lula: \"Tiembla la peronería y sus siniestros socios\"",
+        "link": "https://www.clarin.com/politica/cruce-cumbre-mercosur-javier-milei-volvio-apuntar-lula-tiembla-peroneria-siniestros-socios_0_OVxkg3puD4.html",
+        "imagen": "https://www.clarin.com/img/2026/12/04/ATWn1iAHM_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sat, 05 Dec 2026 14:02:40 +0000"
+      },
+      {
+        "titulo": "Quién es el piloto que lanzó panfletos políticos desde una avioneta en La Habana",
+        "link": "https://www.ambito.com/mundo/quien-es-el-piloto-que-lanzo-panfletos-politicos-una-avioneta-la-habana-n6352906",
+        "imagen": "https://media.ambito.com/p/ccdda3db2571baa37805a03abec5bea2/adjuntos/239/imagenes/043/817/0043817854/steven-edwin-mylrea-piloto-la-habana.jpeg",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Sat, 05 Dec 2026 11:29:00 -0300"
+      },
+      {
+        "titulo": "El Gobierno en modo campaña 2027: Javier Milei participa de un acto en Rosario",
+        "link": "https://www.c5n.com/politica/javier-milei-congreso-juventud-nacional-lla-rosario-5-diciembre-2026",
+        "imagen": "",
+        "fuente": "C5N",
+        "fecha": "Sat, 05 Dec 2026 10:39:00 -0300"
+      },
+      {
+        "titulo": "La juventud karinista tendrá su primer acto con Javier Milei y buscan ganar poder rumbo a las elecciones del 2027",
+        "link": "https://www.infobae.com/politica/2026/12/05/la-juventud-karinista-tendra-su-primer-acto-con-javier-milei-y-buscan-ganar-poder-rumbo-a-las-elecciones-del-2027/",
+        "imagen": "https://www.infobae.com/resizer/v2/76PGKEDCYVEPLMM2KENVOF7S24.jpg?auth=0be88adc0a9a0676180e42717fbfe60468d988aa034ad7618ced2642f8adeb88&smart=true&width=1920&height=1281",
+        "fuente": "Infobae",
+        "fecha": "Sat, 05 Dec 2026 16:42:41 +0000"
+      },
+      {
+        "titulo": "Grabois se reunió con la Liga de Intendentes del PJ: acercamientos para enfrentar a Milei",
+        "link": "https://www.tiempoar.com.ar/ta_article/grabois-intendentes-pj-milei/",
+        "imagen": "",
+        "fuente": "Tiempo Argentino",
+        "fecha": "Sat, 05 Dec 2026 11:33:47 +0000"
+      },
       {
         "titulo": "Cuenta regresiva: universidades y el Gobierno buscan la cifra del consenso que destrabe el Presupuesto 2027",
         "link": "https://www.ambito.com/politica/cuenta-regresiva-universidades-y-el-gobierno-buscan-la-cifra-del-consenso-que-destrabe-el-presupuesto-2027-n6352836",
@@ -10,18 +52,18 @@
         "fecha": "Sat, 05 Dec 2026 00:00:00 -0300"
       },
       {
-        "titulo": "Las señales de Karina Milei en la carrera contra el reloj",
-        "link": "https://www.clarin.com/politica/senales-karina-milei-carrera-reloj_0_iEiWnl35bw.html",
-        "imagen": "https://www.clarin.com/img/2026/12/02/2ohAU2wZe_1200x630__1.jpg",
+        "titulo": "Corrupción en la AFA: se frena el pliego de Rafecas en el Senado mientras avanza la investigación por el escándalo de las mansiones de Pilar",
+        "link": "https://www.clarin.com/politica/corrupcion-afa-daniel-rafecas-pidio-frenar-pliego-senado-investigar-escandalo-mansiones-pilar_0_T9aUfrBH08.html",
+        "imagen": "https://www.clarin.com/img/2019/12/06/dGK15lQw_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 05 Dec 2026 00:32:13 +0000"
+        "fecha": "Sat, 05 Dec 2026 13:37:46 +0000"
       },
       {
-        "titulo": "Una avioneta arrojó panfletos en La Habana con un mensaje contra el gobierno de Miguel Díaz-Canel",
-        "link": "https://www.ambito.com/mundo/una-avioneta-arrojo-panfletos-la-habana-un-mensaje-contra-el-gobierno-miguel-diaz-canel-n6352685",
-        "imagen": "https://media.ambito.com/p/439b1c80834463189bdd5683d6f3cc0c/adjuntos/239/imagenes/043/816/0043816552/1200x675/836x393:856x413/image-53.jpg",
+        "titulo": "Donald Trump aseguró que Cuba \"pronto será libre\" tras el incidente de la avioneta en La Habana",
+        "link": "https://www.ambito.com/mundo/donald-trump-aseguro-que-cuba-pronto-sera-libre-el-incidente-la-avioneta-la-habana-n6352907",
+        "imagen": "https://media.ambito.com/p/ca15624272455485fb85ed2b3ad281e7/adjuntos/239/imagenes/043/721/0043721161/donald-trump.jpeg",
         "fuente": "Ámbito Mundo",
-        "fecha": "Fri, 04 Dec 2026 15:46:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 10:29:00 -0300"
       },
       {
         "titulo": "El Gobierno declaró la emergencia ígnea en la Patagonia ante los posibles efectos de El Niño",
@@ -31,11 +73,11 @@
         "fecha": "Fri, 04 Dec 2026 22:26:00 -0300"
       },
       {
-        "titulo": "La penosa disputa por la pobreza y el llamativo síntoma de la pulseada con las universidades",
-        "link": "https://www.infobae.com/opinion/2026/12/05/la-penosa-disputa-por-la-pobreza-y-el-llamativo-sintoma-de-la-pulseada-con-las-universidades/",
-        "imagen": "https://www.infobae.com/resizer/v2/FDBNC7ZIPNDKNMOJCKPMB3V62Q.png?auth=5ba6e2481f2143ccc00ee3164774dd26c39fc24bf14e3af7dadba3e40c38dcd0&smart=true&width=1920&height=1079",
+        "titulo": "¿Presión o riesgo real de ruptura? Cómo sigue el Mercosur después de la tensa cumbre y el enfrentamiento Milei-Lula",
+        "link": "https://www.infobae.com/politica/2026/12/05/presion-o-riesgo-real-de-ruptura-como-sigue-el-mercosur-despues-de-la-tensa-cumbre-y-el-enfrentamiento-milei-lula/",
+        "imagen": "https://www.infobae.com/resizer/v2/4ZHQZZ4FSJBI5OV7YDZSQ2U4OI.jpg?auth=f9b1ba4dc8c453385bdbcba02919a078b2311e01d86f134e749ad4557b4bcb4d&smart=true&width=1920&height=1336",
         "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 05:44:29 +0000"
+        "fecha": "Sat, 05 Dec 2026 16:25:35 +0000"
       },
       {
         "titulo": "Escándalo en la causa $Libra: apartaron a la jueza que evitaba el cierre de la investigación",
@@ -43,78 +85,71 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Fri, 04 Dec 2026 23:11:34 +0000"
-      },
-      {
-        "titulo": "Cumbre del Mercosur: los Estados parte crearán un grupo para abordar las diferencias comerciales",
-        "link": "https://www.ambito.com/uruguay/cumbre-del-mercosur-los-estados-parte-crearan-un-grupo-abordar-las-diferencias-comerciales-n6352856",
-        "imagen": "https://media.ambito.com/p/19a9191040781b828eac01919acfe6e2/adjuntos/351/imagenes/043/817/0043817561/1200x675/smart/cumbre-mercosur.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Fri, 04 Dec 2026 21:19:00 -0300"
-      },
-      {
-        "titulo": "Los mercados dudan de Milei y la sociedad ya eligió: no le gusta la violencia",
-        "link": "https://www.clarin.com/politica/mercados-dudan-milei-sociedad-eligio-gusta-violencia_0_HoETUm7u5v.html",
-        "imagen": "https://www.clarin.com/img/2026/12/04/kdI7yPqtZ_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Fri, 04 Dec 2026 23:17:17 +0000"
-      },
-      {
-        "titulo": "Lula Da Silva cuestionó la política de acuerdos comerciales de Javier Milei",
-        "link": "https://www.ambito.com/mundo/mercosur-lula-da-silva-cuestiono-la-politica-acuerdos-comerciales-javier-milei-n6352647",
-        "imagen": "https://media.ambito.com/p/f25ca26c2a1b9cb2d5e8d0c05f9936a9/adjuntos/239/imagenes/043/816/0043816323/1200x675/626x282:646x302/lula-da-silva-mercosur-captura.jpg",
-        "fuente": "Ámbito Mundo",
-        "fecha": "Fri, 04 Dec 2026 12:44:00 -0300"
-      },
-      {
-        "titulo": "Roxana Monzón presentó un proyecto en repudio al discurso de Javier Milei en la Cumbre del MERCOSUR",
-        "link": "https://www.c5n.com/politica/roxana-monzon-presento-un-proyecto-repudio-al-discurso-javier-milei-la-cumbre-del-mercosur-n256157",
-        "imagen": "https://media.c5n.com/p/ce97b5fa2c2a17fd7c2b5759a9a8c677/adjuntos/326/imagenes/000/411/0000411422/1200x675/smart/roxana-monzon.jpg",
-        "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 19:27:00 -0300"
-      },
-      {
-        "titulo": "En busca del derrame: las medidas que ensayan los gobiernos del norte para retener los dólares mineros",
-        "link": "https://www.infobae.com/politica/2026/12/05/en-busca-del-derrame-las-medidas-que-ensayan-los-gobiernos-del-norte-para-retener-los-dolares-mineros/",
-        "imagen": "https://www.infobae.com/resizer/v2/KS64XRFJO4Z7PYQUEVZLOFMRME.jpg?auth=4e056d4c622a7733640be47f3c54fe11cefbe7b486e26d33300fc55b8346599a&smart=true&width=5299&height=3560",
-        "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 05:43:24 +0000"
-      },
-      {
-        "titulo": "Mercosur: Lula apuntó contra las negociaciones “unilaterales” de Milei con EE UU",
-        "link": "https://www.tiempoar.com.ar/ta_article/mercosur-lula-contra-negociaciones-unilaterales-milei-ee-uu/",
-        "imagen": "",
-        "fuente": "Tiempo Argentino",
-        "fecha": "Fri, 04 Dec 2026 20:04:38 +0000"
       }
     ],
     "economia": [
       {
-        "titulo": "Los salarios formales se recuperan, pero el ingreso familiar disponible sigue en caída",
-        "link": "https://www.ambito.com/economia/los-salarios-formales-se-recuperan-pero-el-ingreso-familiar-disponible-sigue-caida-n6352821",
-        "imagen": "https://media.ambito.com/p/96272d592eabe3ce10305a9678d24023/adjuntos/239/imagenes/042/063/0042063299/1200x675/smart/trabajadores-mineria-digital.png",
+        "titulo": "Domingo Cavallo reclamó el fin del cepo al dólar y explicó cómo reactivar la economía sin generar un \"efecto inflacionario\"",
+        "link": "https://www.ambito.com/economia/domingo-cavallo-reclamo-el-fin-del-cepo-al-dolar-y-explico-como-reactivar-la-generar-un-efecto-inflacionario-n6352934",
+        "imagen": "https://media.ambito.com/p/52ebfb2bc1dcb72a5a136d452b019d49/adjuntos/239/imagenes/043/140/0043140458/1200x675/601x136:621x156/domingo-cavallo-2026.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sat, 05 Dec 2026 00:00:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 12:40:00 -0300"
       },
       {
-        "titulo": "Se consolida la alianza entre Trump y Silicon Valley en un boom económico provocado por la IA",
-        "link": "https://www.clarin.com/economia/consolida-alianza-trump-silicon-valley-boom-economico-provocado-ia_0_RDZzaXw7xv.html",
-        "imagen": "https://www.clarin.com/img/2026/12/04/N5RowJKq7_1200x630__1.jpg",
+        "titulo": "Las finanzas perdieron dos colosos en 2026: Alan Greenspan y Warrent Buffet",
+        "link": "https://www.clarin.com/economia/finanzas-perdieron-colosos-2026-alan-greenspan-warrent-buffet_0_Tgdi2Y2sBp.html",
+        "imagen": "https://www.clarin.com/img/2026/12/05/VfOdXXJyG_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 05 Dec 2026 03:58:01 +0000"
+        "fecha": "Sat, 05 Dec 2026 09:14:05 +0000"
       },
       {
-        "titulo": "Derrumbe cripto: Bitcoin perforó los u$s50 mil y tocó su nivel más bajo en dos años",
-        "link": "https://www.c5n.com/economia/derrumbe-cripto-bitcoin-perforo-los-us50-mil-y-toco-su-nivel-mas-dos-anos-n256166",
-        "imagen": "",
+        "titulo": "El Gobierno reenvió al Congreso la Ley de Competitividad Financiera: apunta a votarla el 22 de diciembre",
+        "link": "https://www.c5n.com/economia/el-gobierno-reenvio-al-congreso-la-ley-competitividad-financiera-apunta-votarla-el-22-diciembre-n256192",
+        "imagen": "https://media.c5n.com/p/2194e988a67633f9eb33cb3c98b6d023/adjuntos/326/imagenes/000/409/0000409363/1200x675/smart/sesion-diputados-presupuesto-2027-jueves-26-noviembre-2027.jpg",
         "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 22:05:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 13:24:00 -0300"
       },
       {
-        "titulo": "El factor económico detrás de la suspensión de las PASO: qué busca evitar el Gobierno y el antecedente que sacudió al dólar",
-        "link": "https://www.infobae.com/economia/2026/12/05/el-factor-economico-detras-de-la-suspension-de-las-paso-que-busca-evitar-el-gobierno-y-el-antecedente-que-sacudio-al-dolar/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZHJPCCXBAJDVJL6RBIOL5IM33I.jpg?auth=04cfc14470d1d968d0d96f247bd89ed8d8f367c25539de7c01380c679ed8e6a2&smart=true&width=1920&height=1280",
+        "titulo": "Para evitar multas durante el fin de semana largo: qué documentación hay que llevar sí o sí al salir a la ruta",
+        "link": "https://www.infobae.com/economia/2026/12/05/para-evitar-multas-durante-el-fin-de-semana-largo-que-documentacion-hay-que-llevar-si-o-si-al-salir-a-la-ruta/",
+        "imagen": "https://www.infobae.com/resizer/v2/Q4DOLWY5CNDJBP5PBD6VRQPD5Y.jpg?auth=b4a96dff6b07d73f804b3fba2cea0da1d306e69b1b1316bb63fd9af392be84f4&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 04:47:07 +0000"
+        "fecha": "Sat, 05 Dec 2026 15:45:17 +0000"
+      },
+      {
+        "titulo": "Derrumbe histórico del bitcoin: cayó a U$S 51.800 tras una alerta de seguridad en Estados Unidos",
+        "link": "https://www.tiempoar.com.ar/ta_article/derrumbe-historico-del-bitcoin-cayo-a-us-51-800-tras-una-alerta-de-seguridad-en-estados-unidos/",
+        "imagen": "",
+        "fuente": "Tiempo Argentino",
+        "fecha": "Sat, 05 Dec 2026 11:43:48 +0000"
+      },
+      {
+        "titulo": "La clase media al límite: el estrés económico llegó al 46,7% y se profundiza el riesgo de caer en la pobreza",
+        "link": "https://www.ambito.com/economia/la-clase-media-al-limite-el-estres-economico-llego-al-467-y-se-profundiza-el-riesgo-caer-la-pobreza-n6352630",
+        "imagen": "https://media.ambito.com/p/66311388ce5f526891d8b09ac45e3796/adjuntos/239/imagenes/043/816/0043816308/clase-media-argentina.jpeg",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 05 Dec 2026 08:00:00 -0300"
+      },
+      {
+        "titulo": "Fue ejecutivo de una multinacional, vivió en Estados Unidos en dos períodos y ahora maneja su propia bodega boutique",
+        "link": "https://www.clarin.com/rural/ejecutivo-multinacional-vivio-estados-unidos-periodos-ahora-maneja-propia-bodega-boutique_0_LNedOIs3Bu.html",
+        "imagen": "https://www.clarin.com/img/2026/12/04/tgqcdsupW_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sat, 05 Dec 2026 09:05:53 +0000"
+      },
+      {
+        "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 5 de diciembre",
+        "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-5-diciembre-n256185",
+        "imagen": "https://media.c5n.com/p/9a17255e8f55fbdfb1b4cf3626bec1e6/adjuntos/326/imagenes/000/304/0000304056/1200x675/smart/dolar-blue-billetes-divisas-dolares.jpg",
+        "fuente": "C5N",
+        "fecha": "Sat, 05 Dec 2026 11:09:00 -0300"
+      },
+      {
+        "titulo": "“Ley de competitividad financiera”: tras reformar el Banco Central, el gobierno busca revolucionar el mercado de capitales",
+        "link": "https://www.infobae.com/economia/2026/12/05/ley-de-competitividad-financiera-tras-reformar-el-banco-central-el-gobierno-busca-revolucionar-el-mercado-de-capitales/",
+        "imagen": "https://www.infobae.com/resizer/v2/7FGXYQYQ65GRTDE7YWWU2GYG7I.JPG?auth=86f75dfe40c4a13e1f643f8f5aadff3c2bf96dadbabac69229bf113c1de92b8b&smart=true&width=5110&height=3631",
+        "fuente": "Infobae",
+        "fecha": "Sat, 05 Dec 2026 15:14:48 +0000"
       },
       {
         "titulo": "La CGT dice que el paro de 4 horas “permite que otros sectores de la sociedad puedan expresarse”",
@@ -124,90 +159,69 @@
         "fecha": "Fri, 04 Dec 2026 19:32:46 +0000"
       },
       {
-        "titulo": "YPF aplicará a las garrafas el sistema que usa para amortiguar los aumentos de los combustibles",
-        "link": "https://www.ambito.com/economia/ypf-aplicara-las-garrafas-el-sistema-que-usa-amortiguar-los-aumentos-los-combustibles-n6352864",
-        "imagen": "https://media.ambito.com/p/51b9716a717e6cee840181259da8d926/adjuntos/239/imagenes/043/701/0043701948/1200x675/smart/ypf.jpg",
+        "titulo": "Dólares para 2027: el Gobierno anunció financiamiento e inversiones por u$s32.000 millones en las últimas 2 semanas",
+        "link": "https://www.ambito.com/economia/dolares-2027-el-gobierno-anuncio-financiamiento-e-inversiones-us32000-millones-las-ultimas-2-semanas-n6352763",
+        "imagen": "https://media.ambito.com/p/ce225748742b8a6ae79e517a54966d53/adjuntos/239/imagenes/043/804/0043804294/1200x675/921x634:941x654/dolar-billetes-dinero-plata-dolares.jpg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 04 Dec 2026 22:21:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 08:00:00 -0300"
       },
       {
-        "titulo": "Creció el déficit del comercio con Brasil: rozó los US$ 160 millones y las importaciones pegaron un pequeño salto",
-        "link": "https://www.clarin.com/economia/crecio-deficit-comercio-brasil-rozo-us-160-millones-importaciones-pegaron-pequeno-salto_0_JSHGuQmfKy.html",
-        "imagen": "https://www.clarin.com/img/2026/02/19/-Q6cBbcXa_1200x630__1.jpg",
+        "titulo": "De un hallazgo en la cordillera a una inversión de US$ 8.700 millones: la historia de Vicuña",
+        "link": "https://www.clarin.com/energia-y-mineria/hallazgo-cordillera-inversion-us-8700-millones-historia-vicuna_0_XjLbDVb78y.html",
+        "imagen": "https://www.clarin.com/img/2026/12/04/ctF7_OAhu_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Fri, 04 Dec 2026 22:19:43 +0000"
-      },
-      {
-        "titulo": "El Banco Central aceleró la compra de dólares y consiguió su mejor semana desde octubre: cuánto sumó",
-        "link": "https://www.c5n.com/economia/el-banco-central-acelero-la-compra-dolares-y-consiguio-su-mejor-semana-octubre-cuanto-sumo-n256162",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 21:57:00 -0300"
-      },
-      {
-        "titulo": "Riesgo país y errores del pasado: qué es la “prima de castigo” y cuánto tiempo cree el Gobierno que Argentina la seguirá pagando",
-        "link": "https://www.infobae.com/economia/2026/12/05/riesgo-pais-y-errores-del-pasado-que-es-la-prima-de-castigo-y-cuanto-tiempo-cree-el-gobierno-que-argentina-la-seguira-pagando/",
-        "imagen": "https://www.infobae.com/resizer/v2/CLTIMNOZEVB4NC2UWBLMCAWV7I.jpg?auth=a20add2d01553be0e48566e774c895b64af78f9988356b1a4e884d11ce9dc03f&smart=true&width=1920&height=1280",
-        "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 04:46:49 +0000"
-      },
-      {
-        "titulo": "La CGT convocó a un paro de cuatro horas el 21 de diciembre",
-        "link": "https://www.tiempoar.com.ar/ta_article/la-cgt-convoco-a-un-paro-de-cuatro-horas-el-21-de-diciembre/",
-        "imagen": "",
-        "fuente": "Tiempo Argentino",
-        "fecha": "Thu, 03 Dec 2026 21:11:58 +0000"
-      },
-      {
-        "titulo": "Aire acondicionado que no enfría: cuánto cuesta arreglarlo y cuándo conviene comprar uno nuevo",
-        "link": "https://www.ambito.com/economia/aire-acondicionado-que-no-enfria-cuanto-cuesta-arreglarlo-y-cuando-conviene-comprar-uno-nuevo-n6352642",
-        "imagen": "https://media.ambito.com/p/90a6b8fb960f82cbaa110335a641404d/adjuntos/239/imagenes/043/374/0043374074/aire-acondicionado-freepik.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Fri, 04 Dec 2026 22:00:00 -0300"
-      },
-      {
-        "titulo": "YPF congela el precio de sus garrafas: desde cuándo regirá la medida y el nuevo sistema de descuentos que se viene",
-        "link": "https://www.clarin.com/energia-y-mineria/ypf-congela-precio-garrafas-regira-medida-nuevo-sistema-descuentos-viene_0_lK5vvDLfcm.html",
-        "imagen": "https://www.clarin.com/img/2024/11/08/kT5VOH2jH_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Fri, 04 Dec 2026 22:16:12 +0000"
+        "fecha": "Sat, 05 Dec 2026 09:00:05 +0000"
       }
     ],
     "deportes": [
       {
-        "titulo": "El malestar de Franco Colapinto en las prácticas libres del viernes en Abu Dhabi: \"Está siendo bastante difícil encontrar el auto\"",
-        "link": "https://www.ambito.com/deportes/el-malestar-franco-colapinto-las-practicas-libres-del-viernes-abu-dhabi-esta-siendo-bastante-dificil-encontrar-el-auto-n6352805",
-        "imagen": "https://media.ambito.com/p/7a593626ba3447266fb8bd5dbc42aaf2/adjuntos/239/imagenes/043/817/0043817248/1200x675/1090x238:1110x258/franco-colapinto-gp-abu-dhabi.jpg",
+        "titulo": "Tensión en el Manchester United: hinchas encapuchados bloquearon la salida del micro y el partido debió retrasarse",
+        "link": "https://www.ambito.com/deportes/tension-el-manchester-united-hinchas-encapuchados-bloquearon-la-salida-del-micro-y-el-partido-debio-retrasarse-n6352923",
+        "imagen": "https://media.ambito.com/p/0bb4e1ec0409371d7a90b1dd4bb4e6fe/adjuntos/239/imagenes/043/818/0043818040/protesta-manchester-united-hinchas.jpeg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 04 Dec 2026 19:09:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 12:24:00 -0300"
       },
       {
-        "titulo": "Agostina Hein es historia pura en la natación: finalista en 400 medley en el Mundial de pileta corta con otro demoledor récord sudamericano",
-        "link": "https://www.clarin.com/deportes/agostina-hein-historia-pura-natacion-mundial-finalista-400-medley-pileta-corta-demoledor-record-sudamericano_0_gntQEESeVA.html",
-        "imagen": "https://www.clarin.com/img/2026/12/05/8eWzQihLo_1200x630__1.jpg",
+        "titulo": "Premier League: Dibu Martínez mantuvo el arco en cero y Chelsea goleó al Liverpool de Alexis Mac Allister",
+        "link": "https://www.clarin.com/deportes/premier-league-dibu-martinez-mantuvo-arco-cero-chelsea-goleo-liverpool-alexis-mac-allister_0_L7Gm2fUbW1.html",
+        "imagen": "https://www.clarin.com/img/2026/12/05/MdVVYs3Uw_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 05 Dec 2026 02:25:58 +0000"
+        "fecha": "Sat, 05 Dec 2026 14:49:24 +0000"
       },
       {
-        "titulo": "Chau Telefe: quién transmitirá la Copa Libertadores en 2027",
-        "link": "https://www.c5n.com/deportes/chau-telefe-quien-transmitira-la-copa-libertadores-2027-n256168",
-        "imagen": "https://media.c5n.com/p/6bb66c749d2996a7cf0fb0bc4b957753/adjuntos/326/imagenes/000/373/0000373495/1200x675/smart/sorteo-copa-libertadores-2026.jpg",
+        "titulo": "Nació en Estados Unidos, pero la adoptó Argentina: la pasión que convenció a Sophie Braun para jugar en la Selección",
+        "link": "https://www.c5n.com/deportes/nacio-estados-unidos-pero-la-adopto-argentina-la-pasion-que-convencio-sophie-braun-jugar-la-seleccion-n256187",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 22:32:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 12:38:00 -0300"
       },
       {
-        "titulo": "Quién es Manuel Tutu, el futbolista “menos conocido del mundo” que se convirtió en el “nuevo Tim Payne” gracias a un influencer argentino",
-        "link": "https://www.infobae.com/deportes/2026/12/05/quien-es-manuel-tutu-el-futbolista-menos-conocido-del-mundo-que-se-convirtio-en-el-nuevo-tim-payne-gracias-a-un-influencer-argentino/",
-        "imagen": "https://www.infobae.com/resizer/v2/3C3QYHEKCBAJVA26MHV5YUEOCY.png?auth=1f8b1beecfa983e2b2209b10444db51a1f70a55062c899c554cdc042a4dabfb4&smart=true&width=2752&height=1536",
+        "titulo": "Escándalo en Manchester United por una violenta protesta de los fanáticos contra el plantel que puso en riesgo el partido por Premier League",
+        "link": "https://www.infobae.com/deportes/2026/12/05/escandalo-en-el-manchester-united-los-fanaticos-impidieron-la-salida-del-micro-a-3-horas-del-partido-y-mauricio-pochettino-intervino/",
+        "imagen": "https://www.infobae.com/resizer/v2/I36KK3HWXBFYNDQN2UEMVFBXCY.jpg?auth=73507498dc648ef4e95bc8fbf88588638b5f9aa658ed643d1750a4b0731c565c&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 05:59:00 +0000"
+        "fecha": "Sat, 05 Dec 2026 16:41:17 +0000"
       },
       {
-        "titulo": "Tensión en San Lorenzo: números en rojo, contactos con la oposición y hasta amenazas de renuncia",
-        "link": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-movido-reuniones-dirigentes-oposicion-gobierno-culotta_0_xyb06MOXOp.html",
-        "imagen": "https://www.ole.com.ar/images/2026/05/30/xPxBAgZkS_1200x630__1.jpg",
+        "titulo": "River, a todo o nada ante Independiente: los antecedentes en semis que preocupan y entusiasman",
+        "link": "https://www.ole.com.ar/river-plate/river-semifinales-independiente-monumental_0_Sbo1XXDRIv.html",
+        "imagen": "https://www.ole.com.ar/images/2026/05/16/q-_PNHMYY_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Sat, 05 Dec 2026 00:03:32 +0000"
+        "fecha": "Sat, 05 Dec 2026 16:43:19 +0000"
+      },
+      {
+        "titulo": "Mundial de Natación: Agostina Hein hizo historia y consiguió la medalla de bronce en los 400 metros combinados",
+        "link": "https://www.eldia.com/deportes/mundial-de-natacion-agostina-hein-hizo-historia-y-consiguio-la-medalla-de-bronce-en-los-400-metros-combinados-deportes_1796482680",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sat, 05 Dec 2026 15:01:00 GMT"
+      },
+      {
+        "titulo": "Colapinto largará 13° la última carrera del año de la Fórmula 1 en el Gran Premio de Abu Dhabi",
+        "link": "https://www.eldia.com/deportes/franco-colapinto-afronta-la-clasificacion-del-gran-premio-de-abu-dhabi-de-formula-1-deportes_1796478360",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sat, 05 Dec 2026 15:39:08 GMT"
       },
       {
         "titulo": "Estudiantes: el contraste goleador que dejó la temporada",
@@ -217,49 +231,77 @@
         "fecha": "Sat, 05 Dec 2026 05:11:07 GMT"
       },
       {
-        "titulo": "Las Juveniles se juegan la última ficha del año",
-        "link": "https://www.eldia.com/deportes/las-juveniles-se-juegan-la-ultima-ficha-del-ano-deportes_1796447407",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sat, 05 Dec 2026 05:10:07 GMT"
-      },
-      {
-        "titulo": "Las nuevas apuestas del Pincha",
-        "link": "https://www.eldia.com/deportes/las-nuevas-apuestas-del-pincha-deportes_1796447347",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sat, 05 Dec 2026 05:09:07 GMT"
-      },
-      {
-        "titulo": "Ofrecieron a Estudiantes una de las joya de San Lorenzo y la Sub 20",
-        "link": "https://www.0221.com.ar/estudiantes/ofrecieron-estudiantes-una-las-joya-san-lorenzo-y-la-sub-20-n138571",
-        "imagen": "https://media.0221.com.ar/p/f894502496572ea2a799945f48874727/adjuntos/357/imagenes/100/307/0100307347/1200x630/582x236:602x256/cristian-gallardo-san-lorenzo-estudiantes.jpeg",
+        "titulo": "Video: un influencer inglés quedó fascinado con Gimnasia y el Bosque",
+        "link": "https://www.0221.com.ar/gimnasia/video-un-influencer-ingles-quedo-fascinado-gimnasia-y-el-bosque-n138589",
+        "imagen": "https://media.0221.com.ar/p/9de0ad1fb8782f24803835d8956f59b4/adjuntos/357/imagenes/100/196/0100196446/1200x630/1677x1280:1697x1300/gimnasia-newells-hinchada-bosque-banderajpg.jpg",
         "fuente": "0221 Deportes",
-        "fecha": "Fri, 04 Dec 2026 20:45:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 13:22:00 -0300"
       },
       {
-        "titulo": "Gimnasia realizará una nueva degustación de vinos y cervezas en el Polideportivo Víctor Nethol",
-        "link": "https://www.0221.com.ar/gimnasia/gimnasia-realizara-una-nueva-degustacion-vinos-y-cervezas-el-polideportivo-victor-nethol-n138558",
-        "imagen": "https://media.0221.com.ar/p/3d2fa0eacac3c642a8556ed72f058d56/adjuntos/357/imagenes/100/307/0100307276/1200x630/954x692:974x712/gimnasia-degustacion-vinos-y-cervezas-polideportivo-victor-nethol.png",
+        "titulo": "Video: el enojo de Franco Colapinto tras la clasificación del GP de Abu Dhabi de Fórmula 1",
+        "link": "https://www.0221.com.ar/deportes/video-el-enojo-franco-colapinto-la-clasificacion-del-gp-abu-dhabi-formula-1-n138588",
+        "imagen": "https://media.0221.com.ar/p/c53efb338c25f8e76e55c4746590f07f/adjuntos/357/imagenes/100/307/0100307395/1200x630/smart/franco-colapinto-2.jpg",
         "fuente": "0221 Deportes",
-        "fecha": "Fri, 04 Dec 2026 20:03:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 13:08:00 -0300"
       },
       {
-        "titulo": "¿Qué tiene que pasar para que Neymar venga al Bosque a enfrentar a Gimnasia por Libertadores?",
-        "link": "https://www.0221.com.ar/gimnasia/que-tiene-que-pasar-que-neymar-venga-al-bosque-enfrentar-gimnasia-libertadores-n138569",
-        "imagen": "https://media.0221.com.ar/p/44230ed0ba41375297fd31fbda638b5a/adjuntos/357/imagenes/100/307/0100307349/1200x630/903x589:923x609/neymar-santos.png",
+        "titulo": "Franco Colapinto resistió hasta Q2 y no pudo entrar en el top 10 de la grilla en Abu Dhabi",
+        "link": "https://www.0221.com.ar/deportes/franco-colapinto-resistio-q2-y-no-pudo-entrar-el-top-10-la-grilla-abu-dhabi-n138586",
+        "imagen": "https://media.0221.com.ar/p/a58e90975b973cca6e5cb4fb1d2c861d/adjuntos/357/imagenes/100/307/0100307232/1200x630/1115x562:1135x582/colapinto-abu-dhabi-2.png",
         "fuente": "0221 Deportes",
-        "fecha": "Fri, 04 Dec 2026 19:37:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 12:10:00 -0300"
       },
       {
-        "titulo": "River blindó a una de sus joyas con u$s100 millones: cobraba como jugador de Reserva y ya lo miran desde Europa",
-        "link": "https://www.ambito.com/deportes/river-blindo-una-sus-joyas-us100-millones-cobraba-como-jugador-reserva-y-ya-lo-miran-europa-n6352765",
-        "imagen": "https://media.ambito.com/p/378d5ecb68fdfac05b41a3e5451bbbb0/adjuntos/239/imagenes/043/817/0043817165/1200x675/215x735:235x755/river-renovacion-beltran.jpg",
+        "titulo": "Franco Colapinto no pudo mejorar su rendimiento y largará 13° en el Gran Premio de Abu Dhabi",
+        "link": "https://www.ambito.com/deportes/franco-colapinto-no-pudo-mejorar-su-rendimiento-y-largara-13-el-gran-premio-abu-dhabi-n6352909",
+        "imagen": "https://media.ambito.com/p/77588581b2c80309386480b567f57ccf/adjuntos/239/imagenes/043/817/0043817827/1200x675/592x1396:612x1416/colapinto-gp-abu-dhabi.png",
         "fuente": "Ámbito",
-        "fecha": "Fri, 04 Dec 2026 17:13:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 10:24:00 -0300"
       }
     ],
     "policiales_actualidad": [
+      {
+        "titulo": "La fuga de Leonardo Bertulazzi: buscan al ex terrorista italiano en el Delta del Tigre y detienen a otro sospechoso de ayudarlo a escapar",
+        "link": "https://www.clarin.com/policiales/fuga-leonardo-bertulazzi-buscan-ex-terrorista-italiano-delta-tigre-detienen-sospechoso-ayudarlo-escapar_0_NpAKptDKUP.html",
+        "imagen": "https://www.clarin.com/img/2026/12/05/_b5MoofwY_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sat, 05 Dec 2026 13:00:56 +0000"
+      },
+      {
+        "titulo": "\"Cuando innovás sos el enemigo\", aseguró el carnicero que vendía carne de paloma",
+        "link": "https://www.c5n.com/sociedad/cuando-innovas-sos-el-enemigo-aseguro-el-carnicero-que-vendia-carne-paloma-n256186",
+        "imagen": "",
+        "fuente": "C5N",
+        "fecha": "Sat, 05 Dec 2026 11:21:00 -0300"
+      },
+      {
+        "titulo": "Cayó el delincuente que mató a puñaladas a un hombre para robarle el celular cuando volvía de jugar al fútbol en José C. Paz",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/05/cayo-el-delincuente-que-mato-a-punaladas-un-hombre-que-para-robarle-el-celular-cuando-volvia-de-jugar-al-futbol-en-jose-c-paz/",
+        "imagen": "https://www.infobae.com/resizer/v2/U45553HUSBC7XNZDCFNZF7GKFI.jpg?auth=6b70a730ea8af70f58758c5ae9314928a2b996b3904a1edb10a37afe0c06e00e&smart=true&width=1920&height=1080",
+        "fuente": "Infobae",
+        "fecha": "Sat, 05 Dec 2026 15:07:54 +0000"
+      },
+      {
+        "titulo": "Estafas con camionetas 4x4: estaba por salir de la cárcel y descubrieron que había armado otra concesionaria trucha",
+        "link": "https://www.clarin.com/policiales/estafas-camionetas-4x4-salir-carcel-descubrieron-armado-concesionaria-trucha_0_4XDlk0FlIb.html",
+        "imagen": "https://www.clarin.com/img/2026/12/04/DLZ7KGlZX_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sat, 05 Dec 2026 09:00:06 +0000"
+      },
+      {
+        "titulo": "Alerta por calor extremo en Argentina: a cuánto llegarán las temperaturas en el fin de semana largo",
+        "link": "https://www.c5n.com/sociedad/alerta-calor-extremo-argentina-cuanto-llegaran-las-temperaturas-el-fin-semana-largo-n256180",
+        "imagen": "",
+        "fuente": "C5N",
+        "fecha": "Sat, 05 Dec 2026 09:51:00 -0300"
+      },
+      {
+        "titulo": "Tiros al aire y una moto quemada: así fue la despedida tumbera a un ladrón de 18 años que murió en La Plata",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/05/tiros-al-aire-y-una-moto-quemada-asi-fue-la-despedida-tumbera-a-un-ladron-de-18-anos-que-murio-en-la-plata/",
+        "imagen": "https://www.infobae.com/resizer/v2/NNAWF5GWHFCYTO3XGENG6ZCQDI.jpg?auth=616ccd9e6170b40db2c62405cf04ce328eb6e74656ca1ca1474bfe8f3be534e6&smart=true&width=1920&height=1080",
+        "fuente": "Infobae",
+        "fecha": "Sat, 05 Dec 2026 15:04:11 +0000"
+      },
       {
         "titulo": "Volvía del trabajo, su ex la esperó en la calle y la asesinó a balazos: el femicida intentó suicidarse, está en grave estado y hay conmoción en Tucumán",
         "link": "https://www.clarin.com/policiales/volvia-trabajo-ex-espero-calle-asesino-balazos-femicida-intento-suicidarse-grave-estado-conmocion-tucuman_0_y6T30uW6jA.html",
@@ -268,18 +310,18 @@
         "fecha": "Sat, 05 Dec 2026 04:45:47 +0000"
       },
       {
-        "titulo": "Preguntas tramposas en entrevistas de trabajo: las más comunes, cómo responderlas y qué evitar",
-        "link": "https://www.c5n.com/sociedad/preguntas-tramposas-entrevistas-trabajo-las-mas-comunes-como-responderlas-y-que-evitar-n255879",
-        "imagen": "https://media.c5n.com/p/fa4057e8169664d1231c63c8abc77d88/adjuntos/326/imagenes/000/410/0000410589/1200x675/smart/entrevista-laboral.jpg",
+        "titulo": "Extienden el fin de semana largo: decretaron feriado para el miércoles 9 de diciembre",
+        "link": "https://www.c5n.com/sociedad/extienden-el-fin-semana-largo-decretaron-feriado-el-miercoles-9-diciembre-n256179",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 23:54:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 09:33:00 -0300"
       },
       {
-        "titulo": "El caso de la partera\"Dolly\": convocaron a mujeres que entregaron o perdieron a sus bebés entre 1968 y 1980 en Rosario",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/05/el-caso-de-la-parteradolly-convocaron-a-mujeres-que-entregaron-o-perdieron-a-sus-bebes-entre-1968-y-1980-en-rosario/",
-        "imagen": "https://www.infobae.com/resizer/v2/WBBDIUUG4FDS7FBHNDWFI7FXZQ.jpg?auth=9d36d31e9276b8852216031cfe488dfc7b6dee0de42a962d8bed5219ce702883&smart=true&width=1980&height=1080",
+        "titulo": "Brutal crimen en Bariloche: asesinaron a un joven de 10 puñaladas y buscan al sospechoso",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/05/brutal-crimen-en-bariloche-asesinaron-a-un-joven-de-10-punaladas-y-buscan-al-sospechoso/",
+        "imagen": "https://www.infobae.com/resizer/v2/Y4CTPOED5VA4VJJFN36QJZT47E.png?auth=e8b161006774d3f1af0a3f21a11e393ad27f207de2a1c4c4e5a9af8433d2e2dc&smart=true&width=706&height=430",
         "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 07:33:30 +0000"
+        "fecha": "Sat, 05 Dec 2026 14:23:55 +0000"
       },
       {
         "titulo": "Una tumba de cemento y torturas: de quién era el esqueleto encontrado en una estación de servicio fantasma en Sierra Grande",
@@ -289,69 +331,55 @@
         "fecha": "Fri, 04 Dec 2026 17:31:56 +0000"
       },
       {
-        "titulo": "Femicidio en Tucumán: un hombre persiguió a su expareja al salir de trabajar y la mató a tiros en plena calle",
-        "link": "https://www.c5n.com/sociedad/femicidio-tucuman-un-hombre-persiguio-su-expareja-al-salir-trabajar-y-la-mato-tiros-plena-calle-n256171",
-        "imagen": "https://media.c5n.com/p/b1dcf96d466a1c0a50e92a4741244a6e/adjuntos/326/imagenes/000/411/0000411448/1200x675/smart/femicidio-tucuman.jpg",
+        "titulo": "Cortes en la avenida Lugones durante todo el fin de semana: horarios y desvíos",
+        "link": "https://www.c5n.com/sociedad/cortes-la-avenida-lugones-todo-el-fin-semana-horarios-y-desvios-n256177",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 23:23:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 08:34:00 -0300"
       },
       {
-        "titulo": "Investigan una red de corrupción y violencia en el penal de Villa María: hay nueve detenidos",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/05/investigan-una-red-de-corrupcion-y-violencia-en-el-penal-de-villa-maria-hay-nueve-detenidos/",
-        "imagen": "https://www.infobae.com/resizer/v2/2GNGKP2CMJD77B6XVSRM32W2CA.jpg?auth=c1df05ce2a51253ec9fee90c3a14fcd7d75c05292504531954e09daf6fa50395&smart=true&width=800&height=500",
+        "titulo": "Así cayó la banda de \"Moisés\", una organización narco que operaba en la Villa 20 de Villa Lugano",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/05/asi-cayo-la-banda-de-moises-una-organizacion-narco-que-operaba-en-la-villa-20-de-villa-lugano/",
+        "imagen": "https://www.infobae.com/resizer/v2/5A4VPBWF2RBEDDBUIBCJLRXPEI.jpg?auth=290346858f47e10e0ca63e36e0cce4fb730c6bd5aa6a8ccc8039d2a328383594&smart=true&width=1920&height=1920",
         "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 06:35:51 +0000"
-      },
-      {
-        "titulo": "Quién era Chaco Zamudio, el vendedor ambulante que mataron dos limpiavidrios en un semáforo y el absurdo motivo del crimen",
-        "link": "https://www.clarin.com/policiales/chaco-zamudio-vendedor-ambulante-mataron-limpiavidrios-semaforo-absurdo-motivo-crimen_0_7HS7MPZlE0.html",
-        "imagen": "https://www.clarin.com/img/2026/12/04/4O_M2C2Fm_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Fri, 04 Dec 2026 16:11:38 +0000"
-      },
-      {
-        "titulo": "Claudio Barrelier fue imputado por las amenazas a Melisa Heredia, madre de Agostina Vega",
-        "link": "https://www.c5n.com/sociedad/claudio-barrelier-fue-imputado-las-amenazas-melisa-heredia-madre-agostina-vega-n256160",
-        "imagen": "https://media.c5n.com/p/c25f1fe9e13b3f40de86a80644e958e5/adjuntos/326/imagenes/000/400/0000400496/1200x675/smart/barrelier-agostina-vega.jpg",
-        "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 20:51:00 -0300"
-      },
-      {
-        "titulo": "“Ma, yo te tengo que cuidar”: el recuerdo de la madre de Johana Ramallo y su lucha por esclarecer el femicidio",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/05/ma-yo-te-tengo-que-cuidar-el-recuerdo-de-la-madre-de-johana-ramallo-y-su-lucha-por-esclarecer-el-femicidio/",
-        "imagen": "https://www.infobae.com/resizer/v2/YUXTXRC4H5GMZGARLSSKNWEYLY.jpg?auth=5efabdeab3e1652a3bf76c15456d4478f6dcaa551dfc7516494483a362bb2cf6&smart=true&width=1200&height=800",
-        "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 03:30:00 +0000"
-      },
-      {
-        "titulo": "Mató a un docente que manejaba un auto de aplicación y le dieron perpetua: \"Las balas de la Policía son para cuidarnos, no para robar\", dijo el padre de la víctima",
-        "link": "https://www.clarin.com/policiales/condenaron-perpetua-policia-salio-robar-mato-docente-trabajaba-chofer-app-viajes_0_wbEgwW628M.html",
-        "imagen": "https://www.clarin.com/img/2026/12/04/xICesZx7t_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Fri, 04 Dec 2026 13:51:43 +0000"
-      },
-      {
-        "titulo": "Trenes, subtes, colectivos y bancos: cómo funcionarán los servicios durante el fin de semana largo",
-        "link": "https://www.c5n.com/sociedad/trenes-subtes-colectivos-y-bancos-como-funcionaran-los-servicios-el-fin-semana-largo-n256147",
-        "imagen": "https://media.c5n.com/p/312ab65ab9f4d359eda9f0a4848f4203/adjuntos/326/imagenes/000/411/0000411380/1200x675/smart/linea-roca-trenes-argentinos.jpg",
-        "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 18:42:00 -0300"
-      },
-      {
-        "titulo": "Femicidio en Tucumán: salió de trabajar, su ex la siguió y le disparó desde el interior de un auto",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/04/femicidio-en-tucuman-salio-de-trabajar-su-ex-la-siguio-y-le-disparo-desde-el-interior-de-un-auto/",
-        "imagen": "https://www.infobae.com/resizer/v2/VMWDCC7KQFGHPG5G3WNXSCDNZM.jpg?auth=c6faf493f143b5f4b50e3e5864f9e446ee1c260da8d8f8d028199f6c806ddfbf&smart=true&width=1920&height=1080",
-        "fuente": "Infobae",
-        "fecha": "Fri, 04 Dec 2026 23:41:11 +0000"
+        "fecha": "Sat, 05 Dec 2026 13:29:42 +0000"
       }
     ],
     "internacional": [
       {
-        "titulo": "Una avioneta arrojó panfletos en La Habana con un mensaje contra el gobierno de Miguel Díaz-Canel",
-        "link": "https://www.ambito.com/mundo/una-avioneta-arrojo-panfletos-la-habana-un-mensaje-contra-el-gobierno-miguel-diaz-canel-n6352685",
-        "imagen": "https://media.ambito.com/p/439b1c80834463189bdd5683d6f3cc0c/adjuntos/239/imagenes/043/816/0043816552/1200x675/836x393:856x413/image-53.jpg",
+        "titulo": "Quién es el piloto que lanzó panfletos políticos desde una avioneta en La Habana",
+        "link": "https://www.ambito.com/mundo/quien-es-el-piloto-que-lanzo-panfletos-politicos-una-avioneta-la-habana-n6352906",
+        "imagen": "https://media.ambito.com/p/ccdda3db2571baa37805a03abec5bea2/adjuntos/239/imagenes/043/817/0043817854/steven-edwin-mylrea-piloto-la-habana.jpeg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 04 Dec 2026 15:46:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 11:29:00 -0300"
+      },
+      {
+        "titulo": "Un pueblo de Italia busca agrandar su población: ofrece casas por un euro hasta 2028",
+        "link": "https://www.c5n.com/mundo/un-pueblo-italia-busca-agrandar-su-poblacion-ofrece-casas-un-euro-2028-n255987",
+        "imagen": "https://media.c5n.com/p/d92e4499df755964d5bc85ec32bd7696/adjuntos/326/imagenes/000/410/0000410905/1200x675/smart/petrella-tifernina.jpg",
+        "fuente": "C5N",
+        "fecha": "Sat, 05 Dec 2026 08:25:57 -0300"
+      },
+      {
+        "titulo": "\"Fuego amigo\", Irán apuntó a Estados Unidos por el derribo de un Caza F-16 sobre estrecho de Ormuz",
+        "link": "https://www.clarin.com/mundo/fuego-amigo-iran-apunto-estados-unidos-derribo-caza-f-16-estrecho-ormuz_0_xl6UoTEaYF.html",
+        "imagen": "https://www.clarin.com/img/2026/10/22/uiso58iKh_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sat, 05 Dec 2026 14:11:02 +0000"
+      },
+      {
+        "titulo": "La sección digital de Art Basel Miami Beach interroga sobre la supervivencia de lo humano frente a las máquinas",
+        "link": "https://www.infobae.com/cultura/2026/12/05/la-seccion-digital-de-art-basel-miami-beach-interroga-sobre-la-supervivencia-de-lo-humano-frente-a-las-maquinas/",
+        "imagen": "https://www.infobae.com/resizer/v2/KVOJ7GYUYZFXDPI6ZSH2WSYY44.jfif?auth=96e42b2682a716ac3eaabdac6ad562e620486a3442970c18040e3e39e57de6fb&smart=true&width=1213&height=520",
+        "fuente": "Infobae",
+        "fecha": "Sat, 05 Dec 2026 16:33:00 +0000"
+      },
+      {
+        "titulo": "Donald Trump aseguró que Cuba \"pronto será libre\" tras el incidente de la avioneta en La Habana",
+        "link": "https://www.ambito.com/mundo/donald-trump-aseguro-que-cuba-pronto-sera-libre-el-incidente-la-avioneta-la-habana-n6352907",
+        "imagen": "https://media.ambito.com/p/ca15624272455485fb85ed2b3ad281e7/adjuntos/239/imagenes/043/721/0043721161/donald-trump.jpeg",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 05 Dec 2026 10:29:00 -0300"
       },
       {
         "titulo": "La aldea irreductible: el histórico salto de la izquierda nacionalista vasca para liderar la resistencia a la derecha en España",
@@ -361,25 +389,25 @@
         "fecha": "Fri, 04 Dec 2026 23:45:00 -0300"
       },
       {
-        "titulo": "Un caza F-16 se estrelló en el estrecho de Ormuz y al piloto lo rescató un dron marino: investigan si fue derribado",
-        "link": "https://www.clarin.com/mundo/caza-f-16-estrello-estrecho-ormuz-piloto-rescato-dron-marino-investigan-derribado_0_fKMTTrnbsB.html",
-        "imagen": "https://www.clarin.com/img/2026/12/05/u41u0-7WC_1200x630__1.jpg",
+        "titulo": "Autos atrapados y decenas de muertos por el incendio y explosión de un camión en un túnel de China",
+        "link": "https://www.clarin.com/mundo/autos-atrapados-decenas-muertos-incendio-explosion-camion-tunel-china_0_Z8d4xuscuq.html",
+        "imagen": "https://www.clarin.com/img/2026/12/05/sHYZr3i62_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 05 Dec 2026 01:19:02 +0000"
+        "fecha": "Sat, 05 Dec 2026 11:17:17 +0000"
       },
       {
-        "titulo": "Los mensajes que Marset enviaba en una plataforma utilizada por criminales para describir asesinatos y envíos de droga",
-        "link": "https://www.infobae.com/america/america-latina/2026/12/05/los-mensajes-que-marset-enviaba-en-una-plataforma-utilizada-por-criminales-para-describir-asesinatos-y-envios-de-droga/",
-        "imagen": "https://www.infobae.com/resizer/v2/43TXDSCOSZAYBIYXWGTTWQP5WU.jpeg?auth=06405a322a5accaefb01a897d03552cbebf0860d1f1dfc9cc0f1faf8a805bc7c&smart=true&width=1920&height=1080",
+        "titulo": "¿Habrá nieve en Nueva York durante diciembre? Esto dicen los pronósticos sobre El Niño",
+        "link": "https://www.infobae.com/estados-unidos/2026/12/05/habra-nieve-en-nueva-york-durante-diciembre-esto-dicen-los-pronosticos-sobre-el-nino/",
+        "imagen": "https://www.infobae.com/resizer/v2/6BDDKKGNQ5AL5OZIQV4JPPZ5WI.JPG?auth=d4de18074af07cfde4f365312861575ef19fe200b0ab10036b0ed60c162350d2&smart=true&width=5801&height=3867",
         "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 07:00:00 +0000"
+        "fecha": "Sat, 05 Dec 2026 16:13:45 +0000"
       },
       {
-        "titulo": "Lula Da Silva cuestionó la política de acuerdos comerciales de Javier Milei",
-        "link": "https://www.ambito.com/mundo/mercosur-lula-da-silva-cuestiono-la-politica-acuerdos-comerciales-javier-milei-n6352647",
-        "imagen": "https://media.ambito.com/p/f25ca26c2a1b9cb2d5e8d0c05f9936a9/adjuntos/239/imagenes/043/816/0043816323/1200x675/626x282:646x302/lula-da-silva-mercosur-captura.jpg",
+        "titulo": "Irán responsabilizó a EEUU por el choque de un caza F-16 en el estrecho de Ormuz",
+        "link": "https://www.ambito.com/mundo/iran-responsabilizo-eeuu-el-choque-un-caza-f-16-el-estrecho-ormuz-n6352889",
+        "imagen": "https://media.ambito.com/p/c287cd0a2fcf09ddbe1bae41bea43889/adjuntos/239/imagenes/043/285/0043285916/estrecho-ormuz.jpg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 04 Dec 2026 12:44:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 09:48:00 -0300"
       },
       {
         "titulo": "¿Hay mundos todavía desconocidos en el sistema solar? Las pistas que encontraron los astrónomos",
@@ -389,49 +417,49 @@
         "fecha": "Fri, 04 Dec 2026 23:40:00 -0300"
       },
       {
-        "titulo": "Una carpa precaria y temperaturas bajo cero: Nueva York demanda a ICE para frenar un centro de detención de mujeres",
-        "link": "https://www.clarin.com/mundo/carpa-precaria-temperaturas-cero-nueva-york-demanda-ice-frenar-centro-detencion-mujeres_0_cbozfVB60L.html",
-        "imagen": "https://www.clarin.com/img/2026/06/05/VPr7zDbhc_1200x630__1.jpg",
+        "titulo": "Un caza F-16 se estrelló en el estrecho de Ormuz y al piloto lo rescató un dron marino: investigan si fue derribado",
+        "link": "https://www.clarin.com/mundo/caza-f-16-estrello-estrecho-ormuz-piloto-rescato-dron-marino-investigan-derribado_0_fKMTTrnbsB.html",
+        "imagen": "https://www.clarin.com/img/2026/12/05/u41u0-7WC_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 05 Dec 2026 00:09:52 +0000"
+        "fecha": "Sat, 05 Dec 2026 01:19:02 +0000"
       },
       {
-        "titulo": "Kast destituyó al ministro de Vivienda y Urbanismo, el cuarto de su gabinete desde su llega a La Moneda",
-        "link": "https://www.infobae.com/america/america-latina/2026/12/05/kast-destituyo-al-ministro-de-vivienda-y-urbanismo-el-cuarto-de-su-gabinete-desde-su-llega-a-la-moneda/",
-        "imagen": "https://www.infobae.com/resizer/v2/G22HH73EHZAGPDFHHJ7AYPUS4E.jpg?auth=f85e356edbe11e90f36b4b2e969eb2881a18828600d502a7a2cea528a3fe5d36&smart=true&width=1920&height=1278",
+        "titulo": "Lula reafirmó su ultimátum al Mercosur y advirtió que Brasil defenderá sus intereses: “No nos quedaremos de brazos cruzados”",
+        "link": "https://www.infobae.com/america/america-latina/2026/12/05/lula-reafirmo-su-ultimatum-al-mercosur-y-advirtio-que-brasil-defendera-sus-intereses-no-nos-quedaremos-de-brazos-cruzados/",
+        "imagen": "https://www.infobae.com/resizer/v2/YLVNTKK4XRAWDMBUA3HXYXMNYA.JPG?auth=2375dea7c8264d7c6d5c20166bf4aac6eee3b7aa9ee603e1d1fe0085f4c34b52&smart=true&width=2501&height=1667",
         "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 06:55:09 +0000"
-      },
-      {
-        "titulo": "El giro a la derecha en España trae incertidumbre para el auge de la energía limpia",
-        "link": "https://www.ambito.com/mundo/el-giro-la-derecha-espana-trae-incertidumbre-el-auge-la-energia-limpia-n6352536",
-        "imagen": "https://media.ambito.com/p/009ff00f659954dbfaf6648d30b570c9/adjuntos/239/imagenes/043/812/0043812789/feijoo-y-abascal.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Fri, 04 Dec 2026 12:11:00 -0300"
-      },
-      {
-        "titulo": "Conmoción en Nueva York: un inmigrante chino murió tras una brutal golpiza en el subte",
-        "link": "https://www.c5n.com/mundo/conmocion-nueva-york-un-inmigrante-chino-murio-una-brutal-golpiza-el-subte-n256164",
-        "imagen": "https://media.c5n.com/p/e18bb10676b796190d99d9f81b947fcc/adjuntos/326/imagenes/000/411/0000411432/1200x675/smart/liang-jie-cai-1.jpg",
-        "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 22:00:00 -0300"
-      },
-      {
-        "titulo": "Quién es el piloto canadiense que sobrevoló Cuba y tiró panfletos: iba con su perro, es fanático de Trump y transmitió todo en vivo",
-        "link": "https://www.clarin.com/mundo/piloto-canadiense-sobrevolo-cuba-tiro-panfletos-iba-perro-fanatico-trump-transmitio-vivo_0_UySVdUcYvG.html",
-        "imagen": "https://www.clarin.com/img/2026/12/04/hgZx4BtY0_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Fri, 04 Dec 2026 23:19:54 +0000"
-      },
-      {
-        "titulo": "Arabia Saudita destruyó un misil balístico de los rebeldes hutíes lanzado contra Riad",
-        "link": "https://www.infobae.com/america/mundo/2026/12/05/arabia-saudita-destruyo-un-misil-balistico-de-los-rebeldes-huties-lanzado-contra-riad/",
-        "imagen": "https://www.infobae.com/resizer/v2/2UKDM5KWJBAZZNMLSKO6VRGD3Q.jpg?auth=238129f8ec9077b685bdabdbfd4b5ab9b6184b2f8318abe0060cf11012b6c8d0&smart=true&width=1920&height=1234",
-        "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 06:40:00 +0000"
+        "fecha": "Sat, 05 Dec 2026 15:51:49 +0000"
       }
     ],
     "espectaculos": [
+      {
+        "titulo": "Quasimodo, el alma de París: de qué trata la película francesa de Netflix que atrapó a todos",
+        "link": "https://www.ambito.com/espectaculos/quasimodo-el-alma-paris-que-trata-la-pelicula-francesa-netflix-que-atrapo-todos-n6352040",
+        "imagen": "https://media.ambito.com/p/d34eb94671c949aa7c59e5bd2cf69afa/adjuntos/239/imagenes/042/904/0042904666/pareja-viendo-tv.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 05 Dec 2026 09:00:00 -0300"
+      },
+      {
+        "titulo": "Mario Pergolini hizo un importante anuncio sobre su futuro: \"Firmé todo\"",
+        "link": "https://www.c5n.com/ratingcero/mario-pergolini-hizo-un-importante-anuncio-su-futuro-firme-todo-n256194",
+        "imagen": "https://media.c5n.com/p/5b3b75fe6a33e7adb13c219f876353d4/adjuntos/326/imagenes/000/380/0000380893/1200x675/smart/pergolini.png",
+        "fuente": "C5N",
+        "fecha": "Sat, 05 Dec 2026 13:47:00 -0300"
+      },
+      {
+        "titulo": "Pop Fest 2026 en Parque Norte: en qué horario tocará cada artista, accesos y todo lo que hay que saber",
+        "link": "https://www.clarin.com/espectaculos/pop-fest-2026-parque-norte-horario-tocara-artista-accesos-saber_0_OLZiarBHLk.html",
+        "imagen": "https://www.clarin.com/img/2026/12/05/ZRA62rzYL_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sat, 05 Dec 2026 14:32:50 +0000"
+      },
+      {
+        "titulo": "Clara Darín compartió un tierno video de Dante, el hijo del Chino y Úrsula Corberó, antes de cumplir 10 meses",
+        "link": "https://www.infobae.com/teleshow/2026/12/05/clara-darin-compartio-un-tierno-video-de-dante-el-hijo-del-chino-y-ursula-corbero-antes-de-cumplir-diez-meses/",
+        "imagen": "https://www.infobae.com/resizer/v2/AFOSINYZERAI7LY4LA7TPKJ2KI.png?auth=b04096ea3be03a52f5558164c04ab428bdfdb3c5ca657cd88d2d5b98a2199f9f&smart=true&width=1920&height=1080",
+        "fuente": "Infobae",
+        "fecha": "Sat, 05 Dec 2026 16:39:34 +0000"
+      },
       {
         "titulo": "Sonnental, la nueva serie de los creadores de Dark en HBO Max: cuándo se estrena y de qué trata",
         "link": "https://www.ambito.com/espectaculos/sonnental-la-nueva-serie-los-creadores-dark-hbo-max-cuando-se-estrena-y-que-trata-n6352494",
@@ -440,25 +468,25 @@
         "fecha": "Fri, 04 Dec 2026 21:00:00 -0300"
       },
       {
-        "titulo": "Maggie Cullen, de las peñas a cantarle al Papa León XIV: las renuncias detrás del éxito y el desafío de vivir de lo que ama",
-        "link": "https://www.c5n.com/ratingcero/maggie-cullen-las-penas-cantarle-al-papa-leon-xiv-las-renuncias-detras-del-exito-y-el-desafio-vivir-lo-que-ama-n256165",
-        "imagen": "",
+        "titulo": "Preocupación por Rodrigo Tapari: qué dice el comunicado oficial sobre su salud",
+        "link": "https://www.c5n.com/ratingcero/preocupacion-rodrigo-tapari-que-dice-el-comunicado-oficial-su-salud-n256193",
+        "imagen": "https://media.c5n.com/p/de73a26dbfc8959a6086941f872835f8/adjuntos/326/imagenes/000/145/0000145654/1200x675/smart/rodrigojpgjpg.jpg",
         "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 23:45:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 13:34:20 -0300"
       },
       {
-        "titulo": "Ivonne Guzmán, de las sombras de Bandana a encontrar su voz en La Delio Valdez: \"Tenía ganas de hacerme de abajo\"",
-        "link": "https://www.clarin.com/espectaculos/ivonne-guzman-sombras-bandana-encontrar-voz-delio-valdez-ganas-hacerme-abajo_0_47mtz0k5Ng.html",
-        "imagen": "https://www.clarin.com/img/2026/12/04/Tt2IbPiEN_1200x630__1.jpg",
+        "titulo": "Chris Columbus, el director de Mi pobre angelito: estrella en el Paseo de la Fama, a 25 años de la primera Harry Potter dirigirá Gremlins 3",
+        "link": "https://www.clarin.com/espectaculos/chris-columbus-director-pobre-angelito-estrella-paseo-fama-25-anos-primera-harry-potter-dirigira-gremlins-3_0_OFk43itBhM.html",
+        "imagen": "https://www.clarin.com/img/2026/12/04/RO7uHUVZb_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Fri, 04 Dec 2026 18:12:50 +0000"
+        "fecha": "Sat, 05 Dec 2026 09:02:05 +0000"
       },
       {
-        "titulo": "La emoción de Jimena Barón luego de que su hijo Momo egresara de la primaria: “Siempre voy seré tu pista de aterrizaje”",
-        "link": "https://www.infobae.com/teleshow/2026/12/05/la-emocion-de-jimena-baron-luego-de-que-su-hijo-momo-egresara-de-la-primaria-siempre-voy-sere-tu-pista-de-aterrizaje/",
-        "imagen": "https://www.infobae.com/resizer/v2/IBMURWTHARE7XEB5T5IEQ3IGJU.png?auth=57600ef03655cc93ca68eec6cf7ccc15bd131fab090b617b800dc4e35813bac1&smart=true&width=1920&height=1080",
+        "titulo": "La reaparición pública de Luciano Castro en la boda de Esteban Lamothe y la coincidencia con Griselda Siciliani",
+        "link": "https://www.infobae.com/teleshow/2026/12/05/la-reaparicion-publica-de-luciano-castro-en-la-boda-de-esteban-lamothe-y-debora-nishimoto/",
+        "imagen": "https://www.infobae.com/resizer/v2/D7J6AELY2VDBXGAPPKRQAYEUZQ.png?auth=99f90b16500ab0d80ab394ce80a9f25874a38e016b7e170e98624d477db592b2&smart=true&width=3264&height=1836",
         "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 03:51:55 +0000"
+        "fecha": "Sat, 05 Dec 2026 15:18:38 +0000"
       },
       {
         "titulo": "Una colección de hojas con letras de canciones de Oasis escritas a mano por Noel Gallagher salen a la venta",
@@ -468,53 +496,25 @@
         "fecha": "Fri, 04 Dec 2026 20:58:00 -0300"
       },
       {
-        "titulo": "Leandro Paredes reveló qué retoque estético se hará y sorprendió con su confesión: \"Hay que cuidarse\"",
-        "link": "https://www.c5n.com/ratingcero/leandro-paredes-revelo-que-retoque-estetico-se-hara-y-sorprendio-su-confesion-hay-que-cuidarse-n256169",
-        "imagen": "",
+        "titulo": "La dolorosa revelación de Antonela Roccuzzo que nadie esperaba: \"Extrañar a alguien...\"",
+        "link": "https://www.c5n.com/ratingcero/la-dolorosa-revelacion-antonela-roccuzzo-que-nadie-esperaba-extranar-alguien-n256190",
+        "imagen": "https://media.c5n.com/p/82071a2a7349409eab7a1ca03b92f6e3/adjuntos/326/imagenes/000/311/0000311069/1200x675/smart/antonella-rocuzzo-1png.png",
         "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 22:56:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 12:50:00 -0300"
       },
       {
-        "titulo": "Qué tiene Luis Miguel que sigue provocando suspiros después de más de 40 años de carrera",
-        "link": "https://www.clarin.com/espectaculos/luis-miguel-sigue-provocando-suspiros-despues-40-anos-carrera_0_GXQ2TGLhi4.html",
-        "imagen": "https://www.clarin.com/img/2024/12/18/MBOvvAZkg_1200x630__1.jpg",
+        "titulo": "El arte de dirigir una orquesta: un referente de 86 y una promesa de 21 unidos por misma pasión",
+        "link": "https://www.clarin.com/espectaculos/arte-dirigir-orquesta-referente-86-promesa-21-unidos-misma-pasion_0_p6Nl6EWlHx.html",
+        "imagen": "https://www.clarin.com/img/2026/11/26/8C37mSOZD_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Fri, 04 Dec 2026 16:25:06 +0000"
+        "fecha": "Sat, 05 Dec 2026 09:00:04 +0000"
       },
       {
-        "titulo": "Mario Pergolini no aguantó y estalló de la risa en vivo al ver disfrazado a Agustín Rada: “Es divertido que se desinfle”",
-        "link": "https://www.infobae.com/teleshow/2026/12/05/mario-pergolini-no-aguanto-y-estallo-de-la-risa-en-vivo-al-ver-disfrazado-a-agustin-rada-es-divertido-que-se-desinfle/",
-        "imagen": "https://www.infobae.com/resizer/v2/UORRZQEEARHLZNTKMERSZI2AFU.png?auth=c7c9099f8465ed20058ed31159450376f18c21505b63ee92ea4b3864a22049bb&smart=true&width=1920&height=1080",
+        "titulo": "Se casaron Esteban Lamothe y Débora Nishimoto: 160 invitados, hermetismo y un particular requisito",
+        "link": "https://www.infobae.com/teleshow/2026/12/05/se-casaron-esteban-lamothe-y-debora-nishimoto-160-invitados-hermetismo-y-un-particular-requisito/",
+        "imagen": "https://www.infobae.com/resizer/v2/LFIDL7MVHZAWNKSOSFX2C57CZQ.png?auth=95a6dc4c65fe143a381627931c2c4a5afe57a8798384d0afad061fc6e1bf0992&smart=true&width=3264&height=1836",
         "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 03:25:59 +0000"
-      },
-      {
-        "titulo": "El cine argentino renueva su cartelera con tres historias de vocación popular",
-        "link": "https://www.ambito.com/espectaculos/el-cine-argentino-renueva-su-cartelera-tres-historias-vocacion-popular-n6352833",
-        "imagen": "https://media.ambito.com/p/cbd08933a1fbbd5e3be9ba99e54e1abc/adjuntos/239/imagenes/043/817/0043817392/1200x675/smart/maria-rosa-fugazot-y-luly-drozdek-la-navidad-la-familia-garcia.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Fri, 04 Dec 2026 20:52:00 -0300"
-      },
-      {
-        "titulo": "La furia de Lizardo Ponce cuando le preguntaron por su ausencia en la boda de Tini Stoessel: \"No sé de qué se sorprenden\"",
-        "link": "https://www.c5n.com/ratingcero/la-furia-lizardo-ponce-cuando-le-preguntaron-su-ausencia-la-boda-tini-stoessel-no-se-que-se-sorprenden-n256161",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 21:40:00 -0300"
-      },
-      {
-        "titulo": "Locura por \"Avengers: Doomsday\": Robert Downey Jr., Pedro Pascal y elenco hicieron historia en la CCXP de Brasil",
-        "link": "https://www.clarin.com/espectaculos/locura-avengers-doomsday-robert-downey-jr-pedro-pascal-elenco-hicieron-historia-ccxp-brasil_0_ObcMXFzYTF.html",
-        "imagen": "https://www.clarin.com/img/2026/12/04/063cIOkt9_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Fri, 04 Dec 2026 15:29:31 +0000"
-      },
-      {
-        "titulo": "Cande Ruggeri mostró la ecografía de su bebé y lanzó un reproche contra su papá Oscar: “Se adelantó por segunda vez”",
-        "link": "https://www.infobae.com/teleshow/2026/12/05/cande-ruggeri-mostro-la-ecografia-de-su-bebe-y-lanzo-un-reproche-contra-su-papa-oscar-se-adelanto-por-segunda-vez/",
-        "imagen": "https://www.infobae.com/resizer/v2/ABMRWQPAKJHLPLBGMLVHQOEQAE.jpg?auth=4cdd6a33f4cb9b879ee41674bdeec51c908f5ffa89da33dc3ace6cc92417d61d&smart=true&width=1440&height=1080",
-        "fuente": "Infobae",
-        "fecha": "Sat, 05 Dec 2026 02:36:56 +0000"
+        "fecha": "Sat, 05 Dec 2026 15:14:43 +0000"
       }
     ],
     "tecnologia": [
@@ -526,18 +526,18 @@
         "fecha": "Tue, 01 Dec 2026 10:03:00 -0300"
       },
       {
-        "titulo": "Samsung lanzará un robot humanoide que renueva sus baterías sin ayuda: cómo será",
-        "link": "https://www.c5n.com/tecnologia/samsung-lanzara-un-robot-humanoide-que-renueva-sus-baterias-ayuda-como-sera-n256170",
-        "imagen": "https://media.c5n.com/p/e7a34ae2d3591d94fd8a2c3cde9efce6/adjuntos/326/imagenes/000/411/0000411447/1200x675/smart/imagen-ilustrativa-un-robot-humanoide.jpg",
+        "titulo": "Motorola lanzó su celular más ambicioso para competir contra el Samsung S26 Ultra y el iPhone 18",
+        "link": "https://www.c5n.com/tecnologia/motorola-lanzo-su-celular-mas-ambicioso-competir-contra-el-samsung-s26-ultra-y-el-iphone-18-n256191",
+        "imagen": "https://media.c5n.com/p/f9d5b1fe2a6a2d67525ef39afcc0a512/adjuntos/326/imagenes/000/406/0000406661/1200x675/smart/motorola.png",
         "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 23:13:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 13:22:00 -0300"
       },
       {
-        "titulo": "Booking.com bloqueó 14 millones de intentos de fraude en 2025, un 22% más que el año anterior",
-        "link": "https://www.infobae.com/tecno/2026/12/05/bookingcom-bloqueo-14-millones-de-intentos-de-fraude-en-2025-un-22-mas-que-el-ano-anterior/",
-        "imagen": "https://www.infobae.com/resizer/v2/GGCJS7K4ZJFMTDEJ3UA64OF76Y.JPG?auth=07017d8472ee618aa5b651470cf81920d1b2b224ea2f159881bee581e1d209be&smart=true&width=3000&height=2000",
+        "titulo": "Cómo activar en Chrome la protección con Gemini contra estafas en internet",
+        "link": "https://www.infobae.com/tecno/2026/12/05/como-activar-en-chrome-la-proteccion-con-gemini-contra-estafas-en-internet/",
+        "imagen": "https://www.infobae.com/resizer/v2/ESTQEFE3GVDAVGIFDEZ5ZBFCDE.png?auth=e28bc11b83bf3381e21f56065a06c6c91ecf58f3b7650736527e9a4d49856883&smart=true&width=2752&height=1536",
         "fuente": "Infobae Tecno",
-        "fecha": "Sat, 05 Dec 2026 03:02:55 +0000"
+        "fecha": "Sat, 05 Dec 2026 15:50:13 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -561,18 +561,18 @@
         "fecha": "Tue, 01 Dec 2026 10:18:00 -0300"
       },
       {
-        "titulo": "¿Tenés un iPhone? El urgente pedido de Telegram para evitar que hackeen tu cuenta",
-        "link": "https://www.c5n.com/tecnologia/tenes-un-iphone-el-urgente-pedido-telegram-evitar-que-hackeen-tu-cuenta-n256132",
-        "imagen": "https://media.c5n.com/p/d3c4d12789e5fb4f44b6184548517858/adjuntos/326/imagenes/000/039/0000039261/1200x675/smart/telegram.jpeg",
+        "titulo": "Samsung lanzará un robot humanoide que renueva sus baterías sin ayuda: cómo será",
+        "link": "https://www.c5n.com/tecnologia/samsung-lanzara-un-robot-humanoide-que-renueva-sus-baterias-ayuda-como-sera-n256170",
+        "imagen": "https://media.c5n.com/p/e7a34ae2d3591d94fd8a2c3cde9efce6/adjuntos/326/imagenes/000/411/0000411447/1200x675/smart/imagen-ilustrativa-un-robot-humanoide.jpg",
         "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 15:26:00 -0300"
+        "fecha": "Fri, 04 Dec 2026 23:13:00 -0300"
       },
       {
-        "titulo": "Música generada con IA ya no generará ingresos en YouTube ni YouTube Music",
-        "link": "https://www.infobae.com/tecno/2026/12/05/musica-generada-con-ia-ya-no-generara-ingresos-en-youtube-ni-youtube-music/",
-        "imagen": "https://www.infobae.com/resizer/v2/7SREUWWTDZH4NNS3YYKRRLUD4E.jpg?auth=565f2bed479a6d2ce430602c54bf668ce7a4b521929c39d812c3a4b5165b2d18&smart=true&width=1920&height=1280",
+        "titulo": "Qualcomm presentará en marzo un chip dedicado a la IA para celulares y tabletas",
+        "link": "https://www.infobae.com/tecno/2026/12/05/qualcomm-presentara-en-marzo-un-chip-dedicado-a-la-ia-para-celulares-y-tabletas/",
+        "imagen": "https://www.infobae.com/resizer/v2/P2FTSSATYVDERKGU6VWWH5PO4Q.jpg?auth=d9a841ca6e94ef54c81403ff000b326c1db84adc6b8e88ee0c4db6f42fb35f84&smart=true&width=1920&height=1280",
         "fuente": "Infobae Tecno",
-        "fecha": "Sat, 05 Dec 2026 02:34:53 +0000"
+        "fecha": "Sat, 05 Dec 2026 15:49:04 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -596,11 +596,11 @@
         "fecha": "Mon, 30 Nov 2026 21:21:28 -0300"
       },
       {
-        "titulo": "Apple eliminó una app de su tienda: descubrieron que era una herramienta de espionaje",
-        "link": "https://www.c5n.com/tecnologia/apple-elimino-una-app-su-tienda-descubrieron-que-era-una-herramienta-espionaje-n256004",
-        "imagen": "https://media.c5n.com/p/2c188e55ddbd62cbbf31fbda684c8572/adjuntos/326/imagenes/000/400/0000400726/1200x675/smart/apple.jpg",
+        "titulo": "¿Tenés un iPhone? El urgente pedido de Telegram para evitar que hackeen tu cuenta",
+        "link": "https://www.c5n.com/tecnologia/tenes-un-iphone-el-urgente-pedido-telegram-evitar-que-hackeen-tu-cuenta-n256132",
+        "imagen": "https://media.c5n.com/p/d3c4d12789e5fb4f44b6184548517858/adjuntos/326/imagenes/000/039/0000039261/1200x675/smart/telegram.jpeg",
         "fuente": "C5N",
-        "fecha": "Fri, 04 Dec 2026 07:09:00 -0300"
+        "fecha": "Fri, 04 Dec 2026 15:26:00 -0300"
       }
     ],
     "autos": [
@@ -612,11 +612,11 @@
         "fecha": "Sat, 05 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Transferencia de autos usados e inscripción de 0 km: cómo funciona el nuevo descuento del 20% en el arancel registral",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/04/transferencia-de-autos-usados-e-inscripcion-de-0-km-como-funciona-el-nuevo-descuento-del-20-en-el-arancel-registral/",
-        "imagen": "https://tn.com.ar/resizer/v2/RNFVGWYPVRCORE2DLK3VKNWUCQ.png?auth=ec3899847e2ffe134d04a1c912b8331ab3a47396b64af6f2588e10ecc90642f0",
+        "titulo": "Nissan presentó la Frontier 2027: incluye cambios en el diseño",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/05/nissan-renovo-la-frontier-todos-los-cambios-que-presenta-la-nueva-pick-up/",
+        "imagen": "https://tn.com.ar/resizer/v2/FPN6PJDFKJG2BA4XWUFOIQ3QL4.webp?auth=bcc8e6d959e201038bd2a45ad25e7e62693eb195cd9c678070e946c2a614b67b",
         "fuente": "TN Autos",
-        "fecha": "2026-12-04T14:29:32-03:00"
+        "fecha": "2026-12-05T13:02:17-03:00"
       },
       {
         "titulo": "Nuevo BMW iX4: así es el SUV coupé 100% eléctrico",
@@ -626,11 +626,11 @@
         "fecha": "Fri, 04 Dec 2026 13:47:00 GMT"
       },
       {
-        "titulo": "Baja de patentes en CABA: qué autos pagarán menos desde enero de 2027 y cuáles quedarán exentos",
-        "link": "https://tn.com.ar/autos/2026/12/04/baja-de-patentes-en-caba-que-autos-pagaran-menos-desde-enero-de-2027-y-cuales-quedaran-exentos/",
-        "imagen": "https://tn.com.ar/resizer/v2/7H73454PZVFQVKKXFUMKL6OKMM.jpg?auth=e5e45c86b0a6e5ca3aae28a8d5b9a260d41fbc7e1e9279d52cba5f5eeca8a23e",
+        "titulo": "Latin NCAP: por qué el Fiat Fastback obtuvo cero estrellas",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/05/la-seguridad-del-fiat-fastback-por-que-obtuvo-cero-estrellas-en-las-pruebas-de-latin-ncap/",
+        "imagen": "https://tn.com.ar/resizer/v2/AKVNUM7EHNDSLOTAXGZP5BIMRE.jpg?auth=4fb15c9d0cc7f8887dc1fb0bc087a174b79c8f18da52d2c66ed299f7e8ba818d",
         "fuente": "TN Autos",
-        "fecha": "2026-12-04T12:09:16-03:00"
+        "fecha": "2026-12-05T13:04:28-03:00"
       },
       {
         "titulo": "Nueva etapa para Nissan en Argentina",
@@ -640,11 +640,11 @@
         "fecha": "Fri, 04 Dec 2026 13:12:26 GMT"
       },
       {
-        "titulo": "Viajes en auto al exterior: qué países aceptan el registro argentino y cómo tramitar el Permiso Internacional en el ACA",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/04/viajes-en-auto-al-exterior-que-paises-aceptan-el-registro-argentino-y-como-tramitar-el-permiso-internacional-en-el-aca/",
-        "imagen": "https://tn.com.ar/resizer/v2/OJGXVIWAWNGA5FYFNR2SCCLDG4.jpg?auth=7ed494419066c8e6a30920f1d460afdcde043deed026e766e91ea936d01802a0",
+        "titulo": "TN Autos: probamos un Smart eléctrico con más de 400 caballos",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/05/este-domingo-en-tn-autos-probamos-un-smart-electrico-con-mas-de-400-caballos/",
+        "imagen": "https://tn.com.ar/resizer/v2/ZXJSSC2RTFBOBKZ3FPJ726V6QE.jpg?auth=9e68024bc8bd1f041c47a745d6bdc274581818c6c5e4db5f5f4f27af19478e42",
         "fuente": "TN Autos",
-        "fecha": "2026-12-04T11:47:46-03:00"
+        "fecha": "2026-12-05T12:42:38-03:00"
       },
       {
         "titulo": "Nueva generación de Toyota Hilux: comenzó la producción en Argentina y tendrá dos versiones electrificadas",
@@ -654,11 +654,11 @@
         "fecha": "Fri, 04 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Vuelve el nombre Joy, pero 100% eléctrico: Chevrolet anunció su nuevo hatchback compacto para Sudamérica en 2027",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/04/vuelve-el-nombre-joy-pero-100-electrico-chevrolet-anuncio-su-nuevo-hatchback-compacto-para-sudamerica-en-2027/",
-        "imagen": "https://tn.com.ar/resizer/v2/5SKNNDX6HNGGJO7EPUEK2537A4.jpg?auth=6d8a4de7f86fc74b25ca845aac92b605e71c784504b7be2e37fc416f6767c852",
+        "titulo": "Juan José Ebenezer, mecánico: “Para que el aire acondicionado del auto enfríe más y gaste menos, esto es lo mejor que podés hacer”",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/05/juan-jose-ebenezer-mecanico-para-que-el-aire-acondicionado-del-auto-enfrie-mas-y-gaste-menos-esto-es-lo-mejor-que-podes-hacer/",
+        "imagen": "https://tn.com.ar/resizer/v2/RMXAUT47YVECBPBYTJL233PDKA.png?auth=d9afd75da0dab22cac578913185d6474fe30f4789a397eeb3a9671e4d11bb70d",
         "fuente": "TN Autos",
-        "fecha": "2026-12-04T11:28:03-03:00"
+        "fecha": "2026-12-05T08:07:33-03:00"
       },
       {
         "titulo": "Pulso Motor By Parabrisas: entrevista con Conrado Wittstatt, gerente general de Audi y Ducati Argentina",
@@ -668,11 +668,11 @@
         "fecha": "Thu, 03 Dec 2026 22:30:16 GMT"
       },
       {
-        "titulo": "Jorge Vázquez, mecánico: “Al irte de vacaciones en verano, siempre dale 2 libras más a las cubiertas, porque vas a llevar peso”",
-        "link": "https://tn.com.ar/autos/2026/12/03/jorge-vazquez-mecanico-al-irte-de-vacaciones-en-verano-siempre-dale-2-libras-mas-a-las-cubiertas-porque-vas-a-llevar-peso/",
-        "imagen": "https://tn.com.ar/resizer/v2/HWX27FP3HJHM5JOHDBP7US36OE.png?auth=5af5a0bd53c6bb32def8d8133603ecdef23e30ce2e445fbe1e5be59d5efd7f78",
+        "titulo": "Transferencia de autos usados e inscripción de 0 km: cómo funciona el nuevo descuento del 20% en el arancel registral",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/04/transferencia-de-autos-usados-e-inscripcion-de-0-km-como-funciona-el-nuevo-descuento-del-20-en-el-arancel-registral/",
+        "imagen": "https://tn.com.ar/resizer/v2/RNFVGWYPVRCORE2DLK3VKNWUCQ.png?auth=ec3899847e2ffe134d04a1c912b8331ab3a47396b64af6f2588e10ecc90642f0",
         "fuente": "TN Autos",
-        "fecha": "2026-12-03T23:51:55-03:00"
+        "fecha": "2026-12-04T14:29:32-03:00"
       },
       {
         "titulo": "Manejamos el nuevo Volkswagen Golf GTI",
@@ -682,11 +682,11 @@
         "fecha": "Thu, 03 Dec 2026 13:00:00 GMT"
       },
       {
-        "titulo": "Hasta $234.616: las multas por dejar el auto en doble fila en CABA",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/03/hasta-234616-las-multas-por-dejar-el-auto-en-doble-fila-en-caba/",
-        "imagen": "https://tn.com.ar/resizer/v2/CNBP7CHOBVENHFRXP7KDBHSJOY.jpg?auth=127ff6c6670c37b8e7975181775145755920f9a521cf1df2cce7cefe2b1db81e",
+        "titulo": "Baja de patentes en CABA: qué autos pagarán menos desde enero de 2027 y cuáles quedarán exentos",
+        "link": "https://tn.com.ar/autos/2026/12/04/baja-de-patentes-en-caba-que-autos-pagaran-menos-desde-enero-de-2027-y-cuales-quedaran-exentos/",
+        "imagen": "https://tn.com.ar/resizer/v2/7H73454PZVFQVKKXFUMKL6OKMM.jpg?auth=e5e45c86b0a6e5ca3aae28a8d5b9a260d41fbc7e1e9279d52cba5f5eeca8a23e",
         "fuente": "TN Autos",
-        "fecha": "2026-12-03T15:29:04-03:00"
+        "fecha": "2026-12-04T12:09:16-03:00"
       }
     ],
     "turismo": [
@@ -777,6 +777,20 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Dolor de cabeza: los síntomas que no se deben pasar por alto y representan una urgencia",
+        "link": "https://www.infobae.com/salud/2026/12/05/dolor-de-cabeza-los-sintomas-que-no-se-deben-pasar-por-alto-y-representan-una-urgencia/",
+        "imagen": "https://www.infobae.com/resizer/v2/GMN6BBIUXZDRDPNQYVRVTX47PU.png?auth=7cc72825c24fa7990694987e3859d82fac690d55856e4a37bf98eabb17e2e102&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Sat, 05 Dec 2026 15:51:47 +0000"
+      },
+      {
+        "titulo": "Por qué aumentan las infecciones por hongos en verano y cómo prevenirlas",
+        "link": "https://www.infobae.com/salud/2026/12/05/por-que-aumentan-las-infecciones-por-hongos-en-verano-y-como-prevenirlas/",
+        "imagen": "https://www.infobae.com/resizer/v2/ZR2LYRO6RJGDLNTR4ET7F4H37Y.png?auth=196d550e15e48c2bb1a8cb317b36677b3b9ae31b59663fc5986e6fb9d7597628&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Sat, 05 Dec 2026 12:02:03 +0000"
+      },
+      {
         "titulo": "Qué enfermedades se pueden contraer en las piletas y cómo prevenirlas",
         "link": "https://www.infobae.com/salud/2026/12/05/que-enfermedades-se-pueden-contraer-en-las-piletas-y-como-prevenirlas/",
         "imagen": "https://www.infobae.com/resizer/v2/Y3PFM5V5XZFTHAL3Q6E6DMIOAA.png?auth=a33f189d474bd7bddf59fb6657b208a247d8aa33805a27a942372d6bfd240de3&smart=true&width=2752&height=1536",
@@ -803,29 +817,15 @@
         "imagen": "https://www.infobae.com/resizer/v2/Z7B44QYFAJFUNDZ3VJ2YGKF6TA.png?auth=8821e5eec8a69c06db78da7ea63fec70818e6540c56476471868b804b0091be7&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 05 Dec 2026 05:00:00 +0000"
-      },
-      {
-        "titulo": "¿Es evitable la flacidez?: cuáles son los factores que la provocan o aceleran",
-        "link": "https://www.infobae.com/generacion-silver/2026/12/05/es-evitable-la-flacidez-cuales-son-los-factores-que-la-provocan-o-aceleran/",
-        "imagen": "https://www.infobae.com/resizer/v2/NPGE47Z4VBGFHLYS6FZCOP6LOM.jpg?auth=6851e81200541d975cbd735f5867b8603793992c0e39b1c3bf220b6a5759e444&smart=true&width=6016&height=3384",
-        "fuente": "Infobae Salud",
-        "fecha": "Sat, 05 Dec 2026 03:07:00 +0000"
-      },
-      {
-        "titulo": "Qué riesgos para la salud puede generar el humo por el incendio en Grand Bourg",
-        "link": "https://www.infobae.com/salud/2026/12/04/que-riesgos-para-la-salud-puede-generar-el-humo-por-el-incendio-en-grand-bourg/",
-        "imagen": "https://www.infobae.com/resizer/v2/GVM6V6ZNHVHRRFWV4HKXJHOTYU.PNG?auth=7597aaf67b9edc1cac78941f14d9673fb4d99ef622455b53bb4f586cd1b53263&smart=true&width=1440&height=1080",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 04 Dec 2026 18:01:33 +0000"
       }
     ],
     "local": [
       {
-        "titulo": "0221.com.ar celebró una nueva edición de adLab y presentó un estudio sobre cómo consumen los platenses",
-        "link": "https://www.0221.com.ar/la-plata/0221comar-celebro-una-nueva-edicion-adlab-y-presento-un-estudio-como-consumen-los-platenses-n138565",
-        "imagen": "https://media.0221.com.ar/p/b568235b276a6fa0bed8a7e6ca96ac9b/adjuntos/357/imagenes/100/307/0100307326/1200x630/948x489:968x509/adlab-2026.png",
+        "titulo": "Se viene un rebote de calor que impactará en La Plata y la región en pleno fin de semana largo",
+        "link": "https://www.0221.com.ar/la-plata/se-viene-un-rebote-calor-que-impactara-la-plata-y-la-region-pleno-fin-semana-largo-n138590",
+        "imagen": "https://media.0221.com.ar/p/1c9e33834279e541a6fabd948dacae7c/adjuntos/357/imagenes/100/261/0100261826/1200x630/1321x1471:1341x1491/clima-ola-calor-altas-temperaturas-6.jpg",
         "fuente": "0221",
-        "fecha": "Fri, 04 Dec 2026 19:10:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 13:55:00 -0300"
       },
       {
         "titulo": "Muerte en el Observatorio de la UNLP: la causa tuvo un giro y la familia del trabajador será querellante",
@@ -835,25 +835,25 @@
         "fecha": "Fri, 04 Dec 2026 07:08:00 -0300"
       },
       {
-        "titulo": "El músico de La Plata Agustín Parodi presentó \"Bienhechor\", su primer disco como Colocha",
-        "link": "https://www.0221.com.ar/que-hago/el-musico-la-plata-agustin-parodi-presento-bienhechor-su-primer-disco-como-colocha-n138560",
-        "imagen": "https://media.0221.com.ar/p/45627ac856652ff00e9d84cf62f45698/adjuntos/357/imagenes/100/307/0100307280/1200x630/2893x2729:2913x2749/colocha-17.jpg",
+        "titulo": "Edita, Isla Mujeres, Juan Sola y La Margarita en la agenda cultural para este fin de semana en La Plata",
+        "link": "https://www.0221.com.ar/que-hago/edita-isla-mujeres-juan-sola-y-la-margarita-la-agenda-cultural-este-fin-semana-la-plata-n138529",
+        "imagen": "",
         "fuente": "0221 ¿Qué Hago?",
-        "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "VIDEO | “Exceso en la legítima defensa”: giro judicial y detención en Tolosa",
-        "link": "https://www.eldia.com/policiales/exceso-en-la-legitima-defensa-giro-judicial-y-detencion-para-el-hombre-que-mato-a-un-delincuente-en-la-plata-policiales_1796427178",
+        "titulo": "Denuncian un calvario por el desvío de los micros en Parque Saavedra",
+        "link": "https://www.eldia.com/la-ciudad/denuncian-un-calvario-por-el-desvio-de-los-micros-en-parque-saavedra-la-ciudad_1796445886",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 05 Dec 2026 06:18:53 GMT"
+        "fecha": "Sat, 05 Dec 2026 16:15:16 GMT"
       },
       {
-        "titulo": "Alerta en un centro de rehabilitación infantil de La Plata que corta la cobertura de IOMA por una deuda",
-        "link": "https://www.0221.com.ar/la-plata/alerta-un-centro-rehabilitacion-infantil-la-plata-que-corta-la-cobertura-ioma-una-deuda-n138567",
-        "imagen": "",
+        "titulo": "Las deudas de IOMA ponen en riesgo la atención a personas con discapacidad en otro centro de La Plata",
+        "link": "https://www.0221.com.ar/la-plata/las-deudas-ioma-ponen-riesgo-la-atencion-personas-discapacidad-otro-centro-la-plata-n138559",
+        "imagen": "https://media.0221.com.ar/p/befc7a96eafb051c0ae8179bbfdca70f/adjuntos/357/imagenes/100/307/0100307400/1200x630/747x543:767x563/idani.png",
         "fuente": "0221",
-        "fecha": "Fri, 04 Dec 2026 18:37:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 09:57:00 -0300"
       },
       {
         "titulo": "Estudiantes de la facultad de Artes de la UNLP presentarán sus proyectos de graduación en una muestra especial",
@@ -863,25 +863,25 @@
         "fecha": "Thu, 03 Dec 2026 17:19:00 -0300"
       },
       {
-        "titulo": "La agenda cultural explota de opciones de la mano del Chango Spasiuk, Luz Gaggi, Mora y los Metegoles y más",
-        "link": "https://www.0221.com.ar/que-hago/la-agenda-cultural-explota-opciones-la-mano-del-chango-spasiuk-luz-gaggi-mora-y-los-metegoles-y-mas-n138481",
-        "imagen": "https://media.0221.com.ar/p/e8f34d30e17f44f3b2c155105ee30103/adjuntos/357/imagenes/100/154/0100154154/1200x630/smart/foto-chango-spasiuk-11jpg.jpg",
+        "titulo": "El músico de La Plata Agustín Parodi presentó \"Bienhechor\", su primer disco como Colocha",
+        "link": "https://www.0221.com.ar/que-hago/el-musico-la-plata-agustin-parodi-presento-bienhechor-su-primer-disco-como-colocha-n138560",
+        "imagen": "https://media.0221.com.ar/p/45627ac856652ff00e9d84cf62f45698/adjuntos/357/imagenes/100/307/0100307280/1200x630/2893x2729:2913x2749/colocha-17.jpg",
         "fuente": "0221 ¿Qué Hago?",
-        "fecha": "Fri, 04 Dec 2026 07:31:00 -0300"
+        "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
       },
       {
-        "titulo": "Estudiantes: el contraste goleador que dejó la temporada",
-        "link": "https://www.eldia.com/deportes/estudiantes-el-contraste-goleador-que-dejo-la-temporada-deportes_1796447467",
+        "titulo": "Tragedia en La Plata: un camión de residuos atropelló y mató a una mujer de 75 años",
+        "link": "https://www.eldia.com/policiales/tragedia-en-la-plata-un-camion-de-recoleccion-de-residuos-atropello-y-mato-a-una-mujer-de-75-anos-policiales_1796484120",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 05 Dec 2026 05:11:07 GMT"
+        "fecha": "Sat, 05 Dec 2026 15:27:22 GMT"
       },
       {
-        "titulo": "Se incendio una vivienda de La Plata y una mujer tuvo que ser trasladada por el SAME",
-        "link": "https://www.0221.com.ar/la-plata/se-incendio-una-vivienda-la-plata-y-una-mujer-tuvo-que-ser-trasladada-el-same-n138551",
-        "imagen": "https://media.0221.com.ar/p/c2791a4438b081c72ccb138fcfec0246/adjuntos/357/imagenes/100/307/0100307263/1200x630/535x613:555x633/bomberos-incedio.jpeg",
+        "titulo": "Faustino Oro está invicto y lidera el Campeonato Argentino de Ajedrez que se disputa en La Plata",
+        "link": "https://www.0221.com.ar/la-plata/faustino-oro-esta-invicto-y-lidera-el-campeonato-argentino-ajedrez-que-se-disputa-la-plata-n138578",
+        "imagen": "https://media.0221.com.ar/p/16010be7b7ddb816c0eff847d0471957/adjuntos/357/imagenes/100/307/0100307207/1200x630/1976x1917:1996x1937/campeonato-argentino-ajedrez-faustino-oro-3.jpg",
         "fuente": "0221",
-        "fecha": "Fri, 04 Dec 2026 16:32:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 09:27:00 -0300"
       },
       {
         "titulo": "La facultad de Ingeniería de la UNLP desarrollará un sistema de energía solar para el bombeo de agua en Gorina",
@@ -891,18 +891,18 @@
         "fecha": "Thu, 03 Dec 2026 16:19:00 -0300"
       },
       {
-        "titulo": "La Margarita cierra el año en La Plata con una función de radioteatro",
-        "link": "https://www.0221.com.ar/que-hago/la-margarita-cierra-el-ano-la-plata-una-funcion-radioteatro-n138404",
-        "imagen": "",
+        "titulo": "La agenda cultural explota de opciones de la mano del Chango Spasiuk, Luz Gaggi, Mora y los Metegoles y más",
+        "link": "https://www.0221.com.ar/que-hago/la-agenda-cultural-explota-opciones-la-mano-del-chango-spasiuk-luz-gaggi-mora-y-los-metegoles-y-mas-n138481",
+        "imagen": "https://media.0221.com.ar/p/e8f34d30e17f44f3b2c155105ee30103/adjuntos/357/imagenes/100/154/0100154154/1200x630/smart/foto-chango-spasiuk-11jpg.jpg",
         "fuente": "0221 ¿Qué Hago?",
-        "fecha": "Thu, 03 Dec 2026 08:53:00 -0300"
+        "fecha": "Fri, 04 Dec 2026 07:31:00 -0300"
       },
       {
-        "titulo": "Las nuevas apuestas del Pincha",
-        "link": "https://www.eldia.com/deportes/las-nuevas-apuestas-del-pincha-deportes_1796447347",
+        "titulo": "Mundial de Natación: Agostina Hein hizo historia y consiguió la medalla de bronce en los 400 metros combinados",
+        "link": "https://www.eldia.com/deportes/mundial-de-natacion-agostina-hein-hizo-historia-y-consiguio-la-medalla-de-bronce-en-los-400-metros-combinados-deportes_1796482680",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 05 Dec 2026 05:09:07 GMT"
+        "fecha": "Sat, 05 Dec 2026 15:01:00 GMT"
       }
     ]
   }
