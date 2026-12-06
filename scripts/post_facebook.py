@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """
-Publica UNA nota en la pagina de Facebook de Nexo cada vez que corre.
+Publica en la pagina de Facebook de Nexo TODAS las notas nuevas que encuentra
+cada vez que corre (hasta un tope por corrida, para no saturar la pagina).
 
 - Lee news.json (lo genera scripts/fetch_news.py).
-- Toma las categorias en rotacion fija (ORDEN) y de cada una elige la nota mas
-  nueva que todavia no se publico, que tenga foto y que no sea repetida de otra
-  ya publicada (comparando titulos, aunque venga de otro medio).
+- Recorre las categorias en rotacion fija (ORDEN) y de cada una toma la nota
+  mas nueva que todavia no se publico, que tenga foto y que no sea repetida de
+  otra ya publicada (comparando titulos, aunque venga de otro medio).
+- Repite la vuelta por las categorias hasta publicar MAX_POR_CORRIDA notas o
+  hasta que no quede nada nuevo. Lo que no entra por el tope sale en la
+  corrida siguiente.
 - Guarda lo publicado en scripts/estado/publicadas.json para no repetir.
 - Si faltan los datos de acceso a Facebook, NO publica: solo muestra lo que
   publicaria (modo prueba).
@@ -21,6 +25,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -43,6 +48,8 @@ EXIGIR_FOTO = True          # saltear notas sin foto
 MAX_HORAS_ANTIGUEDAD = 36   # no publicar notas mas viejas que esto
 UMBRAL_REPETIDA = 0.6       # parecido de titulos a partir del cual es "la misma noticia"
 DIAS_HISTORIAL = 4          # cuanto tiempo se acuerda de lo publicado
+MAX_POR_CORRIDA = 5         # tope de notas por corrida
+PAUSA_SEGUNDOS = 30         # espera entre una publicacion y la siguiente
 GRAPH = "https://graph.facebook.com/v21.0"
 
 STOP = set("a al ante con contra de del desde el ella ellos en entre es esta este esto la las lo los me mi muy ni no nos o para pero por que se sin su sus un una uno y ya como mas tras sobre ser fue son han ha hay le les tu".split())
@@ -119,21 +126,40 @@ def tiene_imagen_de_vista_previa(nota):
     return bool(nota.get("imagen"))
 
 
-def elegir(news, estado, ahora):
+def elegir_varias(news, estado, ahora, maximo):
+    """Devuelve una lista de (categoria, nota, siguiente) en orden de rotacion.
+    'siguiente' es la posicion de rotacion que queda despues de esa nota."""
     cats = news["categorias"]
     n = len(ORDEN)
-    for paso in range(n):
-        i = (estado["siguiente"] + paso) % n
+    elegidas = []
+    # copia de lo ya publicado + lo que se va eligiendo, para no repetir dentro de la misma corrida
+    vistas = {"publicadas": list(estado["publicadas"])}
+    descartadas = set()
+    pos = estado["siguiente"]
+    sin_novedad = 0
+    while len(elegidas) < maximo and sin_novedad < n:
+        i = pos % n
         cat = ORDEN[i]
-        candidatas = [x for x in cats.get(cat, []) if es_candidata(x, estado, ahora)]
-        if not candidatas:
-            continue
+        pos += 1
+        candidatas = [
+            x for x in cats.get(cat, [])
+            if x.get("link") not in descartadas and es_candidata(x, vistas, ahora)
+        ]
         candidatas.sort(key=lambda x: fecha_nota(x) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
-        for nota in candidatas[:6]:
-            if not EXIGIR_FOTO or tiene_imagen_de_vista_previa(nota):
-                return cat, (i + 1) % n, nota
-            print(f"Se saltea (sin imagen de vista previa): {nota['titulo'][:70]}")
-    return None, estado["siguiente"], None
+        nota = None
+        for c in candidatas[:6]:
+            if not EXIGIR_FOTO or tiene_imagen_de_vista_previa(c):
+                nota = c
+                break
+            descartadas.add(c["link"])
+            print(f"Se saltea (sin imagen de vista previa): {c['titulo'][:70]}")
+        if nota is None:
+            sin_novedad += 1
+            continue
+        sin_novedad = 0
+        elegidas.append((cat, nota, pos % n))
+        vistas["publicadas"].append({"titulo": nota["titulo"], "link": nota["link"]})
+    return elegidas
 
 
 def publicar(nota, page_id, token):
@@ -157,33 +183,46 @@ def main():
         if ahora - datetime.fromisoformat(p["cuando"]) < timedelta(days=DIAS_HISTORIAL)
     ]
 
-    cat, siguiente, nota = elegir(news, estado, ahora)
-    if nota is None:
+    elegidas = elegir_varias(news, estado, ahora, MAX_POR_CORRIDA)
+    if not elegidas:
         print("No hay notas nuevas para publicar ahora. No se publica nada.")
         guardar_estado(estado)
         return 0
 
-    print(f"Categoria: {cat}\nTitulo: {nota['titulo']}\nLink: {nota['link']}")
     page_id = os.environ.get("FB_PAGE_ID", "").strip()
     token = os.environ.get("FB_PAGE_TOKEN", "").strip()
     prueba = os.environ.get("SOLO_PRUEBA") == "1" or not (page_id and token)
-
     if prueba:
         print("MODO PRUEBA: no se publica en Facebook (faltan los datos de acceso o SOLO_PRUEBA=1).")
-    else:
-        post_id = publicar(nota, page_id, token)
-        print(f"Publicada en Facebook. id={post_id}")
 
-    # En modo prueba tambien se registra, para poder simular la rotacion.
-    estado["publicadas"].append({
-        "titulo": nota["titulo"], "link": nota["link"], "categoria": cat,
-        "cuando": ahora.isoformat(),
-    })
-    estado["siguiente"] = siguiente
+    hechas = 0
+    fallos = 0
+    for k, (cat, nota, siguiente) in enumerate(elegidas):
+        print(f"\n[{k + 1}/{len(elegidas)}] Categoria: {cat}\nTitulo: {nota['titulo']}\nLink: {nota['link']}")
+        if not prueba:
+            try:
+                post_id = publicar(nota, page_id, token)
+            except Exception as e:
+                print(f"ERROR al publicar: {e}")
+                fallos += 1
+                break  # lo que falta se reintenta en la proxima corrida
+            print(f"Publicada en Facebook. id={post_id}")
+        # En modo prueba tambien se registra, para poder simular la rotacion.
+        estado["publicadas"].append({
+            "titulo": nota["titulo"], "link": nota["link"], "categoria": cat,
+            "cuando": datetime.now(timezone.utc).isoformat(),
+        })
+        estado["siguiente"] = siguiente
+        guardar_estado(estado)  # se guarda nota por nota: si algo falla despues, no se repite
+        hechas += 1
+        if not prueba and k < len(elegidas) - 1:
+            time.sleep(PAUSA_SEGUNDOS)
+
     guardar_estado(estado)
-    return 0
+    print(f"\nListo: {hechas} nota(s) {'simuladas' if prueba else 'publicadas'}.")
+    # Si fallo todo, que la corrida figure en rojo para enterarse.
+    return 1 if (fallos and hechas == 0) else 0
 
 
 if __name__ == "__main__":
     sys.exit(main())
-
