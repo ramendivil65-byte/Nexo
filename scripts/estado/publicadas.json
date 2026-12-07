@@ -1,12 +1,6 @@
 {
- "siguiente": 8,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "El jueves amaneció en La Plata con una mañana de frío y terminará con sol y muy buen clima",
-   "link": "https://www.0221.com.ar/la-plata/el-jueves-amanecio-la-plata-una-manana-frio-y-terminara-sol-y-muy-buen-clima-n138463",
-   "categoria": "local",
-   "cuando": "2026-12-03T16:31:55.574368+00:00"
-  },
   {
    "titulo": "El RENAR reglamentó la regularización de armas no registradas: cómo será el trámite",
    "link": "https://www.infobae.com/politica/2026/12/04/el-renar-reglamento-la-regularizacion-de-armas-no-registradas-como-sera-el-tramite/",
@@ -282,6 +276,78 @@
    "link": "https://tn.com.ar/autos/novedades/2026/12/05/nissan-renovo-la-frontier-todos-los-cambios-que-presenta-la-nueva-pick-up/",
    "categoria": "autos",
    "cuando": "2026-12-07T16:24:58.155455+00:00"
+  },
+  {
+   "titulo": "Es de Tandil y ganó $5.791 millones en el Quini 6: hasta cuándo puede cobrarlo y qué pasa si no se presenta",
+   "link": "https://www.c5n.com/sociedad/es-tandil-y-gano-5791-millones-el-quini-6-cuando-puede-cobrarlo-y-que-pasa-si-no-se-presenta-n256379",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-07T19:48:41.906479+00:00"
+  },
+  {
+   "titulo": "Máquinas o pesas libres: cuál conviene elegir según el objetivo del entrenamiento y el nivel de experiencia",
+   "link": "https://www.infobae.com/salud/2026/12/07/maquinas-o-pesas-libres-cual-conviene-elegir-segun-el-objetivo-del-entrenamiento-y-el-nivel-de-experiencia/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-07T19:51:45.572067+00:00"
+  },
+  {
+   "titulo": "La UNLP será sede de una conferencia sobre cómo generar empleo en tiempos de crisis",
+   "link": "https://www.0221.com.ar/universidad/la-unlp-sera-sede-una-conferencia-como-generar-empleo-tiempos-crisis-n138661",
+   "categoria": "local",
+   "cuando": "2026-12-07T19:54:49.520506+00:00"
+  },
+  {
+   "titulo": "“¡Aguante Cristina!”: un video viral del acto de la juventud libertaria que reavivó el fantasma de la vieja política en LLA",
+   "link": "https://www.infobae.com/politica/2026/12/07/aguante-cristina-un-video-viral-del-acto-de-la-juventud-libertaria-que-reavivo-el-fantasma-de-la-vieja-politica-en-lla/",
+   "categoria": "politica",
+   "cuando": "2026-12-07T19:57:53.033631+00:00"
+  },
+  {
+   "titulo": "El vicepresidente costarricense Francisco Gamboa defiende endurecer las penas y estudia el modelo penitenciario de El Salvador",
+   "link": "https://www.infobae.com/costa-rica/2026/12/07/el-vicepresidente-costarricense-francisco-gamboa-defiende-endurecer-las-penas-y-estudia-el-modelo-penitenciario-de-el-salvador/",
+   "categoria": "internacional",
+   "cuando": "2026-12-07T20:00:57.442779+00:00"
+  },
+  {
+   "titulo": "Milei encabezará un acto en el Banco Central para celebrar la aprobación de la nueva Carta Orgánica de la entidad",
+   "link": "https://www.infobae.com/economia/2026/12/07/milei-encabezara-un-acto-en-el-banco-central-para-celebrar-la-aprobacion-de-la-nueva-carta-organica-de-la-entidad/",
+   "categoria": "economia",
+   "cuando": "2026-12-07T20:04:01.657948+00:00"
+  },
+  {
+   "titulo": "Conmoción en el mundo del deporte: asesinaron a una promesa del atletismo de 20 años",
+   "link": "https://www.infobae.com/deportes/2026/12/07/conmocion-en-el-mundo-del-deporte-asesinaron-a-una-promesa-del-atletismo-de-20-anos/",
+   "categoria": "deportes",
+   "cuando": "2026-12-07T20:07:05.315985+00:00"
+  },
+  {
+   "titulo": "Graciela Alfano apuntó contra Susana Giménez y relató una extraña situación que vivió con ella en Miami",
+   "link": "https://www.infobae.com/teleshow/2026/12/07/graciela-alfano-apunto-contra-susana-gimenez-y-relato-una-extrana-situacion-que-vivio-con-ella-en-miami/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-07T20:10:09.529916+00:00"
+  },
+  {
+   "titulo": "Bill Gates advierte que la IA “es diferente a cualquier herramienta que los humanos hayan inventado” como el PC",
+   "link": "https://www.infobae.com/tecno/2026/12/07/bill-gates-advierte-que-la-ia-es-diferente-a-cualquier-herramienta-que-los-humanos-hayan-inventado-como-el-pc/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-07T20:13:13.994399+00:00"
+  },
+  {
+   "titulo": "El balance de Franco Colapinto en Alpine: sus mejores carreras, los abandonos y su posición final en 2026",
+   "link": "https://parabrisas.perfil.com/noticias/formula-1/el-balance-de-franco-colapinto-en-alpine-sus-mejores-carreras-los-abandonos-y-su-posicion-final-en-2026.phtml",
+   "categoria": "autos",
+   "cuando": "2026-12-07T20:16:18.678983+00:00"
+  },
+  {
+   "titulo": "Simularon un allanamiento de Gendarmería y ARCA para robar una fábrica de sahumerios en Ciudadela: los videos",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/07/simularon-un-allanamiento-de-gendarmeria-y-arca-para-robar-una-fabrica-de-sahumerios-en-ciudadela-los-videos/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-07T20:19:23.274208+00:00"
+  },
+  {
+   "titulo": "Qué pasa en la primera sesión de psicoterapia cuando no hay palabras para empezar",
+   "link": "https://www.infobae.com/salud/2026/12/07/que-pasa-en-la-primera-sesion-de-psicoterapia-cuando-no-hay-palabras-para-empezar/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-07T20:22:28.206035+00:00"
   }
  ]
 }
