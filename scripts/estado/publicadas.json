@@ -1,5 +1,5 @@
 {
- "siguiente": 1,
+ "siguiente": 3,
  "publicadas": [
   {
    "titulo": "El jueves amaneció en La Plata con una mañana de frío y terminará con sol y muy buen clima",
@@ -126,6 +126,18 @@
    "link": "https://www.0221.com.ar/la-plata/anuncian-tormentas-la-plata-y-ya-rige-un-alerta-amarillo-la-noche-este-domingo-n138632",
    "categoria": "local",
    "cuando": "2026-12-07T03:06:23.424784+00:00"
+  },
+  {
+   "titulo": "La ANMAT prohibió el uso de un lote de fentanilo en todo el país tras una denuncia de un hospital pampeano",
+   "link": "https://www.infobae.com/politica/2026/12/07/la-anmat-prohibio-el-uso-de-un-lote-de-fentanilo-en-todo-el-pais-tras-una-denuncia-de-un-hospital-pampeano/",
+   "categoria": "politica",
+   "cuando": "2026-12-07T12:35:37.990420+00:00"
+  },
+  {
+   "titulo": "El Ejército de Estados Unidos derribó por error un F-16 propio en el estrecho de Ormuz",
+   "link": "https://www.c5n.com/mundo/el-ejercito-estados-unidos-derribo-error-un-f-16-propio-el-estrecho-ormuz-n256321",
+   "categoria": "internacional",
+   "cuando": "2026-12-07T12:55:41.895075+00:00"
   }
  ]
 }
