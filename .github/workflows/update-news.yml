@@ -2,20 +2,28 @@ name: Actualizar noticias
 
 on:
   schedule:
-    # Corre cada 30 minutos. La sintaxis es de cron, en horario UTC.
+    # Cada 15 minutos (horario UTC). GitHub suele atrasar o saltear algunas corridas.
     - cron: "*/15 * * * *"
   workflow_dispatch:
-    # Permite tocar el botón "Run workflow" en GitHub para probarlo a mano.
+    # Permite tocar el boton "Run workflow" en GitHub para probarlo a mano.
 
 permissions:
   contents: write
 
+# Una sola actualizacion a la vez: si se juntan dos, la segunda espera.
+concurrency:
+  group: nexo-noticias
+  cancel-in-progress: false
+
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Bajar el repositorio
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Instalar Python
         uses: actions/setup-python@v5
@@ -33,5 +41,10 @@ jobs:
           git config user.name "Nexo Bot"
           git config user.email "bot@users.noreply.github.com"
           git add news.json
-          git diff --staged --quiet || git commit -m "Actualización automática de noticias"
-          git push
+          git diff --staged --quiet || git commit -m "ActualizaciÃ³n automÃ¡tica de noticias"
+          # Mientras se traian las noticias, el publicador de Facebook pudo haber subido
+          # su registro: se trae lo nuevo antes de subir, si no GitHub rechaza el envio.
+          for i in 1 2 3; do
+            git pull --rebase -X theirs && git push && break
+            sleep 10
+          done
