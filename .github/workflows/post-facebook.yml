@@ -1,11 +1,15 @@
 name: Publicar en Facebook
 
 on:
+  # Arranca solo apenas termina cada actualizacion de noticias.
+  # (Se listan los dos nombres posibles; el que no exista simplemente no se usa.)
+  workflow_run:
+    workflows: ["Actualizar noticias", "Update news"]
+    types: [completed]
   schedule:
-    # Horario UTC. Argentina = UTC menos 3 horas.
-    # 09:30, 11:30, 13:30, 15:30, 17:30, 19:30, 21:30 y 23:30 UTC
-    # = 6:30, 8:30, 10:30, 12:30, 14:30, 16:30, 18:30 y 20:30 en Argentina.
-    # Todos los dias (lunes a domingo). La ultima sale a las 20:30.
+    # Respaldo. Horario UTC. Argentina = UTC menos 3 horas.
+    # GitHub suele atrasar o saltear estas corridas; por eso el disparo principal
+    # es el de arriba.
     - cron: "30 9,11,13,15,17,19,21,23 * * *"
   workflow_dispatch:
     inputs:
@@ -17,14 +21,18 @@ on:
 permissions:
   contents: write
 
-# Misma cola que la actualizacion de noticias, para que no se pisen al subir cambios.
+# Cola propia: una corrida larga del publicador NO debe frenar la actualizacion
+# de noticias. Si llega otra mientras una esta publicando, espera su turno.
 concurrency:
-  group: nexo-repo-write
+  group: nexo-publicar
   cancel-in-progress: false
 
 jobs:
   publicar:
+    # Si vino de la actualizacion de noticias, solo si esa termino bien.
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 330
     steps:
       - name: Bajar el repositorio
         uses: actions/checkout@v4
@@ -37,7 +45,7 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r scripts/requirements.txt
 
-      - name: Publicar la siguiente nota
+      - name: Publicar las notas nuevas
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
@@ -45,6 +53,7 @@ jobs:
         run: python scripts/post_facebook.py
 
       - name: Guardar lo publicado
+        if: ${{ always() }}
         run: |
           git config user.name "Nexo Bot"
           git config user.email "bot@users.noreply.github.com"
@@ -52,4 +61,3 @@ jobs:
           git diff --staged --quiet || git commit -m "Registro de notas publicadas en Facebook"
           git pull --rebase
           git push
-
