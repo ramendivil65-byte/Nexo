@@ -41,7 +41,7 @@ jobs:
           git config user.name "Nexo Bot"
           git config user.email "bot@users.noreply.github.com"
           git add news.json
-          git diff --staged --quiet || git commit -m "ActualizaciÃ³n automÃ¡tica de noticias"
+          git diff --staged --quiet || git commit -m "Actualizacion automatica de noticias"
           # Mientras se traian las noticias, el publicador de Facebook pudo haber subido
           # su registro: se trae lo nuevo antes de subir, si no GitHub rechaza el envio.
           for i in 1 2 3; do
