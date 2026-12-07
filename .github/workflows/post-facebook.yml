@@ -34,8 +34,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
-      - name: Bajar el repositorio
+      - name: Bajar el repositorio (siempre la version mas nueva)
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Instalar Python
         uses: actions/setup-python@v5
@@ -59,5 +61,5 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add scripts/estado/publicadas.json
           git diff --staged --quiet || git commit -m "Registro de notas publicadas en Facebook"
-          git pull --rebase
+          git pull --rebase -X theirs
           git push
