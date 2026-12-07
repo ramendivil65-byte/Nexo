@@ -126,14 +126,14 @@ def tiene_imagen_de_vista_previa(nota):
     return bool(nota.get("imagen"))
 
 
-def elegir_varias(news, estado, ahora, maximo):
+def elegir_varias(news, estado, ahora, maximo, extra=None):
     """Devuelve una lista de (categoria, nota, siguiente) en orden de rotacion.
     'siguiente' es la posicion de rotacion que queda despues de esa nota."""
     cats = news["categorias"]
     n = len(ORDEN)
     elegidas = []
     # copia de lo ya publicado + lo que se va eligiendo, para no repetir dentro de la misma corrida
-    vistas = {"publicadas": list(estado["publicadas"])}
+    vistas = {"publicadas": list(estado["publicadas"]) + list(extra or [])}
     descartadas = set()
     pos = estado["siguiente"]
     sin_novedad = 0
@@ -162,6 +162,31 @@ def elegir_varias(news, estado, ahora, maximo):
     return elegidas
 
 
+def recientes_de_facebook(page_id, token):
+    """Pregunta a Facebook que publico la pagina en los ultimos dias.
+    Sirve para no repetir notas aunque el registro del repositorio no este al dia.
+    Devuelve una lista de {"titulo", "link"}. Si falla, devuelve lista vacia."""
+    out = []
+    try:
+        url = f"{GRAPH}/{page_id}/posts"
+        params = {"fields": "message,link", "limit": 100, "access_token": token}
+        for _ in range(3):  # hasta 300 posts
+            r = requests.get(url, params=params, timeout=30)
+            if r.status_code != 200:
+                print(f"Aviso: no se pudo leer lo publicado en Facebook ({r.status_code}).")
+                break
+            j = r.json()
+            for p in j.get("data", []):
+                out.append({"titulo": p.get("message", "") or "", "link": p.get("link", "") or ""})
+            url = j.get("paging", {}).get("next")
+            params = None
+            if not url:
+                break
+    except Exception as e:
+        print(f"Aviso: no se pudo leer lo publicado en Facebook ({e}).")
+    return out
+
+
 def publicar(nota, page_id, token):
     r = requests.post(
         f"{GRAPH}/{page_id}/feed",
@@ -183,15 +208,21 @@ def main():
         if ahora - datetime.fromisoformat(p["cuando"]) < timedelta(days=DIAS_HISTORIAL)
     ]
 
-    elegidas = elegir_varias(news, estado, ahora, MAX_POR_CORRIDA)
+    page_id = os.environ.get("FB_PAGE_ID", "").strip()
+    token = os.environ.get("FB_PAGE_TOKEN", "").strip()
+    prueba = os.environ.get("SOLO_PRUEBA") == "1" or not (page_id and token)
+
+    extra = []
+    if page_id and token:
+        extra = recientes_de_facebook(page_id, token)
+        print(f"Publicaciones recientes leidas de Facebook: {len(extra)}")
+
+    elegidas = elegir_varias(news, estado, ahora, MAX_POR_CORRIDA, extra)
     if not elegidas:
         print("No hay notas nuevas para publicar ahora. No se publica nada.")
         guardar_estado(estado)
         return 0
 
-    page_id = os.environ.get("FB_PAGE_ID", "").strip()
-    token = os.environ.get("FB_PAGE_TOKEN", "").strip()
-    prueba = os.environ.get("SOLO_PRUEBA") == "1" or not (page_id and token)
     if prueba:
         print("MODO PRUEBA: no se publica en Facebook (faltan los datos de acceso o SOLO_PRUEBA=1).")
 
