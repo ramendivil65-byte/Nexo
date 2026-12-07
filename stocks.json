@@ -1,65 +1,74 @@
 {
-  "actualizado": "2026-12-07T05:20:09.214947+00:00",
+  "actualizado": "2026-12-07T17:57:16.037395+00:00",
   "merval": {
     "subas": [
       {
-        "simbolo": "SUPV",
-        "porcentaje": 8.73363
-      },
-      {
         "simbolo": "BMA",
-        "porcentaje": 4.20016
-      },
-      {
-        "simbolo": "GGAL",
-        "porcentaje": 3.98937
+        "porcentaje": 0.42430382
       },
       {
         "simbolo": "BBAR",
-        "porcentaje": 2.62844
+        "porcentaje": 0.05820544
+      }
+    ],
+    "bajas": [
+      {
+        "simbolo": "PAM",
+        "porcentaje": -2.2376
+      },
+      {
+        "simbolo": "SUPV",
+        "porcentaje": -1.70683
       },
       {
         "simbolo": "YPF",
-        "porcentaje": 2.37069
+        "porcentaje": -1.35338
+      },
+      {
+        "simbolo": "GGAL",
+        "porcentaje": -1.16917
+      },
+      {
+        "simbolo": "TX",
+        "porcentaje": -1.0013231
       }
-    ],
-    "bajas": []
+    ]
   },
   "dowjones": {
     "subas": [
       {
         "simbolo": "MCD",
-        "porcentaje": 1.29538
+        "porcentaje": 1.15584
       },
       {
         "simbolo": "KO",
-        "porcentaje": 0.91724065
+        "porcentaje": 0.68428622
       },
       {
-        "simbolo": "HD",
-        "porcentaje": 0.54104699
+        "simbolo": "MSFT",
+        "porcentaje": 0.21333333
+      },
+      {
+        "simbolo": "AAPL",
+        "porcentaje": 0.12432558
       }
     ],
     "bajas": [
       {
         "simbolo": "NVDA",
-        "porcentaje": -7.81033
-      },
-      {
-        "simbolo": "MSFT",
-        "porcentaje": -3.66295
+        "porcentaje": -6.64938
       },
       {
         "simbolo": "CAT",
-        "porcentaje": -1.62218
+        "porcentaje": -4.77116
       },
       {
         "simbolo": "JPM",
-        "porcentaje": -0.9535376
+        "porcentaje": -0.97845086
       },
       {
-        "simbolo": "AAPL",
-        "porcentaje": -0.28254605
+        "simbolo": "HD",
+        "porcentaje": -0.97256326
       }
     ]
   }
