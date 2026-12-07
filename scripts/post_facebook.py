@@ -48,8 +48,8 @@ EXIGIR_FOTO = True          # saltear notas sin foto
 MAX_HORAS_ANTIGUEDAD = 36   # no publicar notas mas viejas que esto
 UMBRAL_REPETIDA = 0.6       # parecido de titulos a partir del cual es "la misma noticia"
 DIAS_HISTORIAL = 4          # cuanto tiempo se acuerda de lo publicado
-MAX_POR_CORRIDA = 8         # tope de notas por corrida
-PAUSA_SEGUNDOS = 1200       # espera entre una publicacion y la siguiente (20 min)
+MAX_POR_CORRIDA = 12        # tope de notas por corrida
+PAUSA_SEGUNDOS = 180        # espera entre una publicacion y la siguiente (3 min)
 GRAPH = "https://graph.facebook.com/v21.0"
 
 STOP = set("a al ante con contra de del desde el ella ellos en entre es esta este esto la las lo los me mi muy ni no nos o para pero por que se sin su sus un una uno y ya como mas tras sobre ser fue son han ha hay le les tu".split())
