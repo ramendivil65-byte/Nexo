@@ -1,74 +1,65 @@
 {
-  "actualizado": "2026-12-07T17:57:16.037395+00:00",
+  "actualizado": "2026-12-08T05:57:18.467147+00:00",
   "merval": {
-    "subas": [
-      {
-        "simbolo": "BMA",
-        "porcentaje": 0.42430382
-      },
-      {
-        "simbolo": "BBAR",
-        "porcentaje": 0.05820544
-      }
-    ],
+    "subas": [],
     "bajas": [
       {
-        "simbolo": "PAM",
-        "porcentaje": -2.2376
-      },
-      {
         "simbolo": "SUPV",
-        "porcentaje": -1.70683
-      },
-      {
-        "simbolo": "YPF",
-        "porcentaje": -1.35338
+        "porcentaje": -2.81124
       },
       {
         "simbolo": "GGAL",
-        "porcentaje": -1.16917
+        "porcentaje": -2.44794
       },
       {
-        "simbolo": "TX",
-        "porcentaje": -1.0013231
+        "simbolo": "PAM",
+        "porcentaje": -2.14101
+      },
+      {
+        "simbolo": "YPF",
+        "porcentaje": -2.10527
+      },
+      {
+        "simbolo": "BMA",
+        "porcentaje": -1.56219
       }
     ]
   },
   "dowjones": {
     "subas": [
       {
-        "simbolo": "MCD",
-        "porcentaje": 1.15584
-      },
-      {
-        "simbolo": "KO",
-        "porcentaje": 0.68428622
-      },
-      {
         "simbolo": "MSFT",
-        "porcentaje": 0.21333333
+        "porcentaje": 1.90445
       },
       {
         "simbolo": "AAPL",
-        "porcentaje": 0.12432558
+        "porcentaje": 1.037961
+      },
+      {
+        "simbolo": "KO",
+        "porcentaje": 0.64771741
       }
     ],
     "bajas": [
       {
         "simbolo": "NVDA",
-        "porcentaje": -6.64938
+        "porcentaje": -5.72005
       },
       {
         "simbolo": "CAT",
-        "porcentaje": -4.77116
-      },
-      {
-        "simbolo": "JPM",
-        "porcentaje": -0.97845086
+        "porcentaje": -3.87934
       },
       {
         "simbolo": "HD",
-        "porcentaje": -0.97256326
+        "porcentaje": -1.28647
+      },
+      {
+        "simbolo": "JPM",
+        "porcentaje": -0.96586669
+      },
+      {
+        "simbolo": "MCD",
+        "porcentaje": -0.20025551
       }
     ]
   }
