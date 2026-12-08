@@ -1,27 +1,40 @@
 {
-  "actualizado": "2026-12-08T05:57:18.467147+00:00",
+  "actualizado": "2026-12-08T17:33:28.457588+00:00",
   "merval": {
-    "subas": [],
-    "bajas": [
+    "subas": [
       {
-        "simbolo": "SUPV",
-        "porcentaje": -2.81124
+        "simbolo": "BMA",
+        "porcentaje": 0.48981011
       },
       {
-        "simbolo": "GGAL",
-        "porcentaje": -2.44794
-      },
-      {
-        "simbolo": "PAM",
-        "porcentaje": -2.14101
+        "simbolo": "TX",
+        "porcentaje": 0.075570933
       },
       {
         "simbolo": "YPF",
-        "porcentaje": -2.10527
+        "porcentaje": 0.061446278
+      }
+    ],
+    "bajas": [
+      {
+        "simbolo": "SUPV",
+        "porcentaje": -1.6529
       },
       {
-        "simbolo": "BMA",
-        "porcentaje": -1.56219
+        "simbolo": "CRESY",
+        "porcentaje": -1.51149
+      },
+      {
+        "simbolo": "GGAL",
+        "porcentaje": -0.48689423
+      },
+      {
+        "simbolo": "PAM",
+        "porcentaje": -0.31255291
+      },
+      {
+        "simbolo": "BBAR",
+        "porcentaje": -0.11709557
       }
     ]
   },
@@ -29,37 +42,33 @@
     "subas": [
       {
         "simbolo": "MSFT",
-        "porcentaje": 1.90445
+        "porcentaje": 2.79128
       },
       {
         "simbolo": "AAPL",
-        "porcentaje": 1.037961
-      },
-      {
-        "simbolo": "KO",
-        "porcentaje": 0.64771741
+        "porcentaje": 0.65243765
       }
     ],
     "bajas": [
       {
-        "simbolo": "NVDA",
-        "porcentaje": -5.72005
+        "simbolo": "JPM",
+        "porcentaje": -1.9601
       },
       {
         "simbolo": "CAT",
-        "porcentaje": -3.87934
-      },
-      {
-        "simbolo": "HD",
-        "porcentaje": -1.28647
-      },
-      {
-        "simbolo": "JPM",
-        "porcentaje": -0.96586669
+        "porcentaje": -0.8657245
       },
       {
         "simbolo": "MCD",
-        "porcentaje": -0.20025551
+        "porcentaje": -0.77269943
+      },
+      {
+        "simbolo": "HD",
+        "porcentaje": -0.76803297
+      },
+      {
+        "simbolo": "NVDA",
+        "porcentaje": -0.63421345
       }
     ]
   }
