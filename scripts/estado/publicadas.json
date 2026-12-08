@@ -1,12 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "El RENAR reglamentó la regularización de armas no registradas: cómo será el trámite",
-   "link": "https://www.infobae.com/politica/2026/12/04/el-renar-reglamento-la-regularizacion-de-armas-no-registradas-como-sera-el-tramite/",
-   "categoria": "politica",
-   "cuando": "2026-12-04T09:16:12.675957+00:00"
-  },
   {
    "titulo": "Hallaron un cuerpo momificado con un anillo de oro tras 70 años en un glaciar suizo",
    "link": "https://www.infobae.com/america/mundo/2026/12/04/hallaron-un-cuerpo-momificado-con-un-anillo-de-oro-tras-70-anos-en-un-glaciar-suizo/",
@@ -564,6 +558,78 @@
    "link": "https://www.c5n.com/tecnologia/youtube-dejara-monetizar-la-musica-creada-ia-y-sumara-herramientas-control-n256382",
    "categoria": "tecnologia",
    "cuando": "2026-12-08T09:04:23.603397+00:00"
+  },
+  {
+   "titulo": "Hero lanzó en Argentina la nueva Hunk 250R",
+   "link": "https://parabrisas.perfil.com/noticias/novedades/hero-lanzo-en-argentina-la-nueva-hunk-250r.phtml",
+   "categoria": "autos",
+   "cuando": "2026-12-08T14:08:08.967930+00:00"
+  },
+  {
+   "titulo": "Secuestraron el auto del conductor que huyó de un control de alcoholemia en Palermo: cómo lo localizaron",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/08/secuestraron-el-auto-del-conductor-que-huyo-de-un-control-de-alcoholemia-en-palermo-como-lo-localizaron/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-08T14:11:14.931768+00:00"
+  },
+  {
+   "titulo": "Los Gen Z ante la intemperie conectada: cómo cuidar la salud mental en una sociedad distraída",
+   "link": "https://www.infobae.com/salud/2026/12/08/los-gen-z-ante-la-intemperie-conectada-como-cuidar-la-salud-mental-en-una-sociedad-distraida/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-08T14:14:21.238149+00:00"
+  },
+  {
+   "titulo": "Martes nuboso y templado en La Plata, en la víspera de un día de lluvias",
+   "link": "https://www.0221.com.ar/la-plata/martes-nuboso-y-templado-la-plata-la-vispera-un-dia-lluvias-n138676",
+   "categoria": "local",
+   "cuando": "2026-12-08T14:17:25.082407+00:00"
+  },
+  {
+   "titulo": "“No se puede jugar con la vida”: los obispos bonaerenses reclamaron la aprobación de la ley de ludopatía en medio de la interna peronista",
+   "link": "https://www.infobae.com/politica/2026/12/08/no-se-puede-jugar-con-la-vida-los-obispos-bonaerenses-reclamaron-la-aprobacion-de-la-ley-de-ludopatia-en-medio-de-la-interna-peronista/",
+   "categoria": "politica",
+   "cuando": "2026-12-08T14:20:31.395289+00:00"
+  },
+  {
+   "titulo": "Zelensky cuestionó la pasividad de la OTAN mientras Rusia escala el conflicto: “Nadie quiso reaccionar”",
+   "link": "https://www.infobae.com/america/mundo/2026/12/08/zelensky-cuestiono-la-pasividad-de-la-otan-mientras-rusia-escala-el-conflicto-nadie-quiso-reaccionar/",
+   "categoria": "internacional",
+   "cuando": "2026-12-08T14:23:35.059142+00:00"
+  },
+  {
+   "titulo": "Qué pasará con el dólar durante el verano y qué impacto tendrá la “bazuca” que ya empezó a usar el Gobierno",
+   "link": "https://www.infobae.com/economia/2026/12/08/que-pasara-con-el-dolar-durante-el-verano-y-que-impacto-tendra-la-bazuca-que-ya-empezo-a-usar-el-gobierno/",
+   "categoria": "economia",
+   "cuando": "2026-12-08T14:26:38.536745+00:00"
+  },
+  {
+   "titulo": "Cómo se arma el pesebre de Navidad y qué indica la tradición católica sobre el bebé Jesús",
+   "link": "https://www.ambito.com/lifestyle/como-se-arma-el-pesebre-navidad-y-que-indica-la-tradicion-catolica-el-bebe-jesus-n6351819",
+   "categoria": "deportes",
+   "cuando": "2026-12-08T14:29:45.074596+00:00"
+  },
+  {
+   "titulo": "Soledad Pastorutti lanzó la versión estudio de Alma Misionera y las regalías serán donadas al Cottolengo Don Orione y la Fundación Sí",
+   "link": "https://www.ambito.com/espectaculos/la-sole-lanzara-la-version-estudio-alma-misionera-y-las-regalias-seran-donadas-al-cottolengo-don-orione-y-la-fundacion-si-n6352595",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-08T14:32:49.074795+00:00"
+  },
+  {
+   "titulo": "Reino Unido pedirá pasaporte o tarjeta de crédito para usar redes sociales: la medida afectará a menores de 16 años",
+   "link": "https://www.infobae.com/tecno/2026/12/08/reino-unido-pedira-pasaporte-o-tarjeta-de-credito-para-usar-redes-sociales-la-medida-afectara-a-menores-de-16-anos/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-08T14:35:53.014046+00:00"
+  },
+  {
+   "titulo": "Chery inició la preventa del nuevo Chery Q",
+   "link": "https://parabrisas.perfil.com/noticias/novedades/chery-inicio-la-preventa-del-nuevo-chery-q.phtml",
+   "categoria": "autos",
+   "cuando": "2026-12-08T14:38:59.076869+00:00"
+  },
+  {
+   "titulo": "Un jubilado fue hallado muerto y cubierto con un colchón en el baño de su casa de Lanús",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/08/un-jubilado-fue-hallado-muerto-y-cubierto-con-un-colchon-en-el-bano-de-su-casa-de-lanus/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-08T14:42:03.523975+00:00"
   }
  ]
 }
