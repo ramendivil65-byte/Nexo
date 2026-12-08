@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "Hallaron un cuerpo momificado con un anillo de oro tras 70 años en un glaciar suizo",
-   "link": "https://www.infobae.com/america/mundo/2026/12/04/hallaron-un-cuerpo-momificado-con-un-anillo-de-oro-tras-70-anos-en-un-glaciar-suizo/",
-   "categoria": "internacional",
-   "cuando": "2026-12-04T18:18:27.695216+00:00"
-  },
   {
    "titulo": "YPF anunció que aplicará a las garrafas un “buffer de precios” similar al que ya usa en los combustibles",
    "link": "https://www.infobae.com/economia/2026/12/04/ypf-anuncio-que-aplicara-a-las-garrafas-un-buffer-de-precios-similar-al-que-ya-usa-en-los-combustibles/",
@@ -630,6 +624,78 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/08/un-jubilado-fue-hallado-muerto-y-cubierto-con-un-colchon-en-el-bano-de-su-casa-de-lanus/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-08T14:42:03.523975+00:00"
+  },
+  {
+   "titulo": "Cuál es el procedimiento que podría detectar una clase de aneurisma antes de los síntomas",
+   "link": "https://www.infobae.com/salud/2026/12/08/cual-es-el-procedimiento-que-podria-detectar-una-clase-de-aneurisma-antes-de-los-sintomas/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-08T21:31:25.670581+00:00"
+  },
+  {
+   "titulo": "Una novedosa web permite recorrer La Plata desde 1882 y descubrir cómo cambió la ciudad hasta hoy",
+   "link": "https://www.0221.com.ar/la-plata/una-novedosa-web-permite-recorrer-la-plata-1882-y-descubrir-como-cambio-la-ciudad-hoy-n138670",
+   "categoria": "local",
+   "cuando": "2026-12-08T21:34:29.509211+00:00"
+  },
+  {
+   "titulo": "Donald Trump anticipó un cambio político en Cuba antes de que termine su mandato",
+   "link": "https://www.ambito.com/mundo/donald-trump-anticipo-un-cambio-politico-cuba-antes-que-termine-su-mandato-n6353569",
+   "categoria": "politica",
+   "cuando": "2026-12-08T21:37:33.712236+00:00"
+  },
+  {
+   "titulo": "Antes de recibir el Nobel de literatura, Anne Carson reivindicó la vigencia de Homero en Estocolmo",
+   "link": "https://www.infobae.com/cultura/2026/12/08/antes-de-recibir-el-nobel-de-literatura-anne-carson-reivindico-la-vigencia-de-homero-en-estocolmo/",
+   "categoria": "internacional",
+   "cuando": "2026-12-08T21:40:38.046625+00:00"
+  },
+  {
+   "titulo": "La Argentina perdió más de 34.000 empresas desde 2023: es la mayor destrucción en 30 años, detrás de la crisis de 2001",
+   "link": "https://www.infobae.com/economia/2026/12/08/la-argentina-perdio-mas-de-34000-empresas-desde-2023-es-la-mayor-destruccion-en-30-anos-detras-de-la-crisis-de-2001/",
+   "categoria": "economia",
+   "cuando": "2026-12-08T21:43:42.163182+00:00"
+  },
+  {
+   "titulo": "Dólar hoy: a cuánto cotiza este martes 8 de diciembre",
+   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-8-diciembre-n6353518",
+   "categoria": "deportes",
+   "cuando": "2026-12-08T21:46:46.432991+00:00"
+  },
+  {
+   "titulo": "Se separó tras un escándalo mediático, fue vinculada a un famoso y ahora presentó su nuevo novio",
+   "link": "https://www.c5n.com/ratingcero/se-separo-un-escandalo-mediatico-fue-vinculada-un-famoso-y-ahora-presento-su-nuevo-novio-n256431",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-08T21:49:50.056620+00:00"
+  },
+  {
+   "titulo": "Cómo un implante experimental de Neuralink permite mover un brazo robótico con el pensamiento",
+   "link": "https://www.infobae.com/tecno/2026/12/08/como-un-implante-experimental-de-neuralink-permite-mover-un-brazo-robotico-con-el-pensamiento/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-08T21:52:53.938879+00:00"
+  },
+  {
+   "titulo": "BYD Dolphin Mini: registró menos ventas que en octubre, pero su crecimiento interanual se mantiene de forma sostenida en el país",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/08/byd-dolphin-mini-registro-menos-ventas-que-en-octubre-pero-su-crecimiento-interanual-se-mantiene-de-forma-sostenida-en-el-pais/",
+   "categoria": "autos",
+   "cuando": "2026-12-08T21:55:57.454901+00:00"
+  },
+  {
+   "titulo": "Tenía tobillera electrónica, pero salió a robar una joyería con una ametralladora",
+   "link": "https://www.clarin.com/policiales/tobillera-electronica-salio-robar-joyeria-ametralladora_0_KFzHuCyW4S.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-08T21:59:00.632138+00:00"
+  },
+  {
+   "titulo": "Los 5 suplementos que recomienda una científica para mejorar la salud y favorecer la longevidad",
+   "link": "https://www.infobae.com/salud/2026/12/08/los-5-suplementos-que-recomienda-una-cientifica-para-mejorar-la-salud-y-favorecer-la-longevidad/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-08T22:02:04.625791+00:00"
+  },
+  {
+   "titulo": "Amplían el Hospital Odontológico de la UNLP por la creciente demanda de pacientes",
+   "link": "https://www.0221.com.ar/universidad/amplian-el-hospital-odontologico-la-unlp-la-creciente-demanda-pacientes-n138648",
+   "categoria": "local",
+   "cuando": "2026-12-08T22:05:08.299665+00:00"
   }
  ]
 }
