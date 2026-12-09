@@ -1,20 +1,20 @@
 {
-  "actualizado": "2026-12-09T21:50:51.757479+00:00",
+  "actualizado": "2026-12-09T21:55:39.195996+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "Diputados definió sus representantes en el Consejo de la Magistratura: se materializó el pacto entre el PRO, Provincias Unidas y el Gobierno",
         "link": "https://www.ambito.com/politica/diputados-definio-sus-representantes-el-consejo-la-magistratura-se-materializo-el-pacto-el-pro-provincias-unidas-y-el-gobierno-n6354180",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/4e198518159c6aadd799df4bf330ca8a/adjuntos/239/imagenes/043/798/0043798918/1200x675/smart/homenaje-minuto-silencio-sesion-diputados.jpg",
         "fuente": "Ámbito",
         "fecha": "Wed, 09 Dec 2026 18:19:00 -0300"
       },
       {
-        "titulo": "Caso $LIBRA: una fiscalía anticorrupción volvió a pedir quedarse con la causa para evitar su cierre",
-        "link": "https://www.clarin.com/politica/caso-libra-fiscalia-anticorrupcion-volvio-pedir-quedarse-causa-evitar-cierre_0_IXsh5fMowc.html",
-        "imagen": "https://www.clarin.com/img/2025/02/17/OKKR-pBRN_1200x630__1.jpg",
+        "titulo": "\"De ninguna manera Toto Caputo y Sturzenegger son casta\": Adrián Ravier defendió a los ministros y redefinió el concepto de grupo social privilegiado",
+        "link": "https://www.clarin.com/politica/manera-toto-caputo-sturzenegger-casta-adrian-ravier-defendio-ministros-redefinio-concepto-grupo-social-privilegiado_0_2Nwm7f4Si4.html",
+        "imagen": "https://www.clarin.com/img/2026/04/19/s9mWQO8dG_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 09 Dec 2026 16:21:51 +0000"
+        "fecha": "Wed, 09 Dec 2026 19:49:44 +0000"
       },
       {
         "titulo": "Irán ordenó el confinamiento obligatorio ante un brote de gripe y la escasez de gas",
@@ -26,9 +26,51 @@
       {
         "titulo": "Javier Milei, en el BCRA: \"Estamos poniendo fin a una estafa de 91 años\"",
         "link": "https://www.c5n.com/politica/javier-milei-el-bcra-estamos-poniendo-fin-una-estafa-91-anos-n256585",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/4abc947add16ad15005f8dce107aa375/adjuntos/326/imagenes/000/412/0000412726/1200x675/smart/javier-milei-bcra.png",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 18:49:00 -0300"
+      },
+      {
+        "titulo": "Javier Milei quitó el cartel de entrada del Banco Central: “Era el síndrome de la corrupción”",
+        "link": "https://www.infobae.com/politica/2026/12/09/javier-milei-quito-el-cartel-de-entrada-del-banco-central-era-el-sindrome-de-la-corrupcion/",
+        "imagen": "https://www.infobae.com/resizer/v2/OGHSNQ5ECBDG7BLINRMZUCYQWA.png?auth=5df69938f7b33848570b280a8958e1b5a5ea053cef095a40d8a8197c16e203fa&smart=true&width=1920&height=1080",
+        "fuente": "Infobae",
+        "fecha": "Wed, 09 Dec 2026 21:50:34 +0000"
+      },
+      {
+        "titulo": "Vaciar y vender barato: el Gobierno privatiza la terminal de Retiro",
+        "link": "https://www.tiempoar.com.ar/ta_article/privatiza-terminal-retiro/",
+        "imagen": "",
+        "fuente": "Tiempo Argentino",
+        "fecha": "Wed, 09 Dec 2026 21:46:01 +0000"
+      },
+      {
+        "titulo": "Pablo Quirno defendió la apertura comercial y aseguró que están \"desandando 30 años de desidia comercial\"",
+        "link": "https://www.ambito.com/politica/pablo-quirno-defendio-la-apertura-comercial-y-aseguro-que-estan-desandando-30-anos-desidia-comercial-n6354181",
+        "imagen": "https://media.ambito.com/p/c6aea0d6e9996af864d0dd3984e12299/adjuntos/239/imagenes/043/824/0043824919/1200x675/smart/pablo-quirno.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Wed, 09 Dec 2026 18:02:00 -0300"
+      },
+      {
+        "titulo": "La pelea por la Magistratura: Menem completó la designación de consejeros por un acuerdo entre el PRO y los gobernadores",
+        "link": "https://www.clarin.com/politica/pelea-magistratura-menem-completo-designacion-consejeros-acuerdo-pro-gobernadores_0_yiiP7HuNFm.html",
+        "imagen": "https://www.clarin.com/img/2026/12/02/yey7HoPT3_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Wed, 09 Dec 2026 19:41:32 +0000"
+      },
+      {
+        "titulo": "Después del temporal, ¿cómo sigue el clima en Paraguay y qué efectos puede tener sobre la Argentina?",
+        "link": "https://www.ambito.com/mundo/despues-del-temporal-como-sigue-el-clima-paraguay-y-que-efectos-puede-tener-la-argentina-n6353912",
+        "imagen": "https://media.ambito.com/p/e9c3ebcca0928e36fa23d6818764f517/adjuntos/239/imagenes/043/823/0043823570/1200x675/806x380:826x400/temporal-paraguay.jpg",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Wed, 09 Dec 2026 09:49:00 -0300"
+      },
+      {
+        "titulo": "Malvinas: impulsan una ley para reconocer como veteranos a quienes participaron de operaciones en el continente",
+        "link": "https://www.c5n.com/politica/malvinas-impulsan-una-ley-reconocer-como-veteranos-quienes-participaron-operaciones-el-continente-n256594",
+        "imagen": "https://media.c5n.com/p/b6cbff6ce09d825a8152955437d24ae0/adjuntos/326/imagenes/000/255/0000255159/1200x675/smart/veteranos-malvinas-2-abriljpg.jpg",
+        "fuente": "C5N",
+        "fecha": "Wed, 09 Dec 2026 18:48:00 -0300"
       },
       {
         "titulo": "Javier Milei inicia la campaña en PBA y participará del Congreso de La Libertad Avanza bonaerense en Pilar",
@@ -43,48 +85,6 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Wed, 09 Dec 2026 19:42:17 +0000"
-      },
-      {
-        "titulo": "Pablo Quirno defendió la apertura comercial y aseguró que están \"desandando 30 años de desidia comercial\"",
-        "link": "https://www.ambito.com/politica/pablo-quirno-defendio-la-apertura-comercial-y-aseguro-que-estan-desandando-30-anos-desidia-comercial-n6354181",
-        "imagen": "",
-        "fuente": "Ámbito",
-        "fecha": "Wed, 09 Dec 2026 18:02:00 -0300"
-      },
-      {
-        "titulo": "Alejandra Monteoliva echó a un funcionario de Seguridad por un comentario racista contra los votantes del kirchnerismo",
-        "link": "https://www.clarin.com/politica/alejandra-monteoliva-echo-funcionario-seguridad-comentario-racista-votantes-kirchnerismo_0_oZLBwNeysg.html",
-        "imagen": "https://www.clarin.com/img/2026/12/09/dfJGWzepS_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Wed, 09 Dec 2026 15:38:40 +0000"
-      },
-      {
-        "titulo": "Después del temporal, ¿cómo sigue el clima en Paraguay y qué efectos puede tener sobre la Argentina?",
-        "link": "https://www.ambito.com/mundo/despues-del-temporal-como-sigue-el-clima-paraguay-y-que-efectos-puede-tener-la-argentina-n6353912",
-        "imagen": "https://media.ambito.com/p/e9c3ebcca0928e36fa23d6818764f517/adjuntos/239/imagenes/043/823/0043823570/1200x675/806x380:826x400/temporal-paraguay.jpg",
-        "fuente": "Ámbito Mundo",
-        "fecha": "Wed, 09 Dec 2026 09:49:00 -0300"
-      },
-      {
-        "titulo": "Malvinas: impulsan una ley para reconocer como veteranos a quienes participaron de operaciones en el continente",
-        "link": "https://www.c5n.com/politica/malvinas-impulsan-una-ley-reconocer-como-veteranos-quienes-participaron-operaciones-el-continente-n256594",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Wed, 09 Dec 2026 18:48:00 -0300"
-      },
-      {
-        "titulo": "El Gobierno insistió en que la naviera del buque Danstar debe pedir autorización para operar en Malvinas",
-        "link": "https://www.infobae.com/politica/2026/12/09/el-gobierno-insistio-en-que-la-naviera-del-buque-danstar-debe-pedir-autorizacion-para-operar-en-malvinas/",
-        "imagen": "https://www.infobae.com/resizer/v2/FZEWWY4RMRBWDBB5EMGVVUUJSU.png?auth=4a01cfd5b0d77a580e39da79c852ee4f509dbfa8d9442778039bef74235943b4&smart=true&width=1920&height=1068",
-        "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 21:25:48 +0000"
-      },
-      {
-        "titulo": "La lucha por la Memoria y la figura del Indio Solari, presentes y en movimiento en la Plaza de Mayo",
-        "link": "https://www.tiempoar.com.ar/ta_article/la-lucha-por-la-memoria-y-la-figura-del-indio-solari-presentes-y-en-movimiento-en-la-plaza-de-mayo/",
-        "imagen": "",
-        "fuente": "Tiempo Argentino",
-        "fecha": "Wed, 09 Dec 2026 18:26:27 +0000"
       }
     ],
     "economia": [
@@ -96,11 +96,11 @@
         "fecha": "Wed, 09 Dec 2026 18:05:00 -0300"
       },
       {
-        "titulo": "El equipo económico minimiza el impacto del riesgo país y dice que la economía \"nunca llegó tan bien a un año electoral\"",
-        "link": "https://www.clarin.com/economia/equipo-economico-minimiza-impacto-riesgo-pais-dice-economia-llego-bien-ano-electoral_0_1cvfeRrupo.html",
-        "imagen": "https://www.clarin.com/img/2026/12/09/fcTRq13ZE_1200x630__1.jpg",
+        "titulo": "La construcción cayó fuerte en octubre, pero la industria tuvo una leve mejora",
+        "link": "https://www.clarin.com/economia/construccion-cayo-fuerte-octubre-industria-leve-mejora_0_89lHMsl1Sg.html",
+        "imagen": "https://www.clarin.com/img/2026/11/10/Qxh7K7B57_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 09 Dec 2026 18:51:18 +0000"
+        "fecha": "Wed, 09 Dec 2026 19:14:49 +0000"
       },
       {
         "titulo": "La industria manufacturera cayó 2,7% interanual en octubre y la construcción se desplomó 3,2%",
@@ -114,14 +114,14 @@
         "link": "https://www.infobae.com/economia/2026/12/09/que-dice-el-cartel-que-fue-modificado-por-el-kirchnerismo-y-bajara-milei-del-hall-del-banco-central/",
         "imagen": "https://www.infobae.com/resizer/v2/DU746B2TKVGJDOYVPAPERYN2DY.jpg?auth=38b418f759a1c3c1bc38275045079af3e1fc496d1de3df9b37b590f584a7737e&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 21:45:25 +0000"
+        "fecha": "Wed, 09 Dec 2026 21:46:49 +0000"
       },
       {
-        "titulo": "Diez indicadores de la economía real que delatan el fracaso libertario en sus tres años de gobierno",
-        "link": "https://www.tiempoar.com.ar/ta_article/diez-indicadores-de-la-economia-real-que-delatan-el-fracaso-libertario-en-sus-tres-anos-de-gobierno/",
+        "titulo": "La construcción no levanta cabeza: se desplomó 4,3% en octubre",
+        "link": "https://www.tiempoar.com.ar/ta_article/construccion-desplomo-43-octubre/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Wed, 09 Dec 2026 19:53:32 +0000"
+        "fecha": "Wed, 09 Dec 2026 21:49:31 +0000"
       },
       {
         "titulo": "Plazo fijo en dólares: cuánto debés invertir para obtener u$s100",
@@ -131,11 +131,11 @@
         "fecha": "Wed, 09 Dec 2026 18:00:00 -0300"
       },
       {
-        "titulo": "La familia de Messi les cambió la vida con un pedido de churros y ahora cierran su local en plena Navidad",
-        "link": "https://www.clarin.com/economia/familia-messi-cambio-vida-pedido-churros-ahora-cierran-local-plena-navidad_0_zLnFUOyJri.html",
-        "imagen": "https://www.clarin.com/img/2026/12/09/fdL3FLOtO_1200x630__1.jpg",
+        "titulo": "El equipo económico minimiza el impacto del riesgo país y dice que la economía \"nunca llegó tan bien a un año electoral\"",
+        "link": "https://www.clarin.com/economia/equipo-economico-minimiza-impacto-riesgo-pais-dice-economia-llego-bien-ano-electoral_0_1cvfeRrupo.html",
+        "imagen": "https://www.clarin.com/img/2026/12/09/fcTRq13ZE_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 09 Dec 2026 18:03:52 +0000"
+        "fecha": "Wed, 09 Dec 2026 18:51:18 +0000"
       },
       {
         "titulo": "El Gobierno llamó a licitación para renovar la Terminal de Ómnibus de Retiro: cuáles serán los cambios",
@@ -152,11 +152,11 @@
         "fecha": "Wed, 09 Dec 2026 21:40:59 +0000"
       },
       {
-        "titulo": "El gobierno promulgó la reforma de la carta orgánica del BCRA",
-        "link": "https://www.tiempoar.com.ar/ta_article/el-gobierno-promulgo-la-reforma-de-la-carta-organica-del-bcra/",
+        "titulo": "Diez indicadores de la economía real que delatan el fracaso libertario en sus tres años de gobierno",
+        "link": "https://www.tiempoar.com.ar/ta_article/diez-indicadores-de-la-economia-real-que-delatan-el-fracaso-libertario-en-sus-tres-anos-de-gobierno/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Wed, 09 Dec 2026 14:35:07 +0000"
+        "fecha": "Wed, 09 Dec 2026 19:53:32 +0000"
       },
       {
         "titulo": "El dólar global se disparó y Wall Street cayó tras la suba de tasas de la Reserva Federal",
@@ -166,11 +166,11 @@
         "fecha": "Wed, 09 Dec 2026 17:56:00 -0300"
       },
       {
-        "titulo": "2.500 por día: hay un aluvión récord de camiones cargados con trigo a los puertos y de buques esperando para cargar 1,7 millones de toneladas",
-        "link": "https://www.clarin.com/rural/2500-dia-aluvion-record-camiones-cargados-trigo-puertos-buques-esperando-cargar-17-millones-toneladas_0_3oUx3gagcn.html",
-        "imagen": "https://www.clarin.com/img/2017/05/18/SJKt9PjgZ_1200x630.jpg",
+        "titulo": "La familia de Messi les cambió la vida con un pedido de churros y ahora cierran su local en plena Navidad",
+        "link": "https://www.clarin.com/economia/familia-messi-cambio-vida-pedido-churros-ahora-cierran-local-plena-navidad_0_zLnFUOyJri.html",
+        "imagen": "https://www.clarin.com/img/2026/12/09/fdL3FLOtO_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 09 Dec 2026 18:01:44 +0000"
+        "fecha": "Wed, 09 Dec 2026 18:03:52 +0000"
       }
     ],
     "deportes": [
@@ -191,7 +191,7 @@
       {
         "titulo": "Franco Colapinto vuelve al país antes de fin de año para jugar en La Bombonera",
         "link": "https://www.c5n.com/deportes/franco-colapinto-vuelve-al-pais-antes-fin-ano-jugar-la-bombonera-n256581",
-        "imagen": "https://media.c5n.com/p/2f7229542c226abad23c756f51c86a96/adjuntos/326/imagenes/000/412/0000412659/colapinto-boca.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 17:25:00 -0300"
       },
@@ -252,11 +252,11 @@
         "fecha": "Wed, 09 Dec 2026 15:51:00 -0300"
       },
       {
-        "titulo": "A la espera del fallo de la Corte Suprema, Osvaldo Jaldo cortó la discusión en el PJ Tucumano: \"Solo hay plan OJ\"",
-        "link": "https://www.ambito.com/ambito-nacional/a-la-espera-del-fallo-la-corte-suprema-osvaldo-jaldo-corto-la-discusion-el-pj-tucumano-solo-hay-plan-oj-n6354206",
-        "imagen": "https://media.ambito.com/p/83876d17cfd2116fc02576dec3a929fe/adjuntos/239/imagenes/043/825/0043825086/1200x675/smart/jaldo.jpeg",
+        "titulo": "Confirmado: Alpine ya conoce la fecha en la que mostrará el nuevo auto y su lujoso sponsor para 2027",
+        "link": "https://www.ambito.com/deportes/confirmado-alpine-ya-conoce-la-fecha-la-que-mostrara-el-nuevo-auto-y-su-lujoso-sponsor-2027-n6354165",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Wed, 09 Dec 2026 18:37:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 18:24:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -268,11 +268,11 @@
         "fecha": "Wed, 09 Dec 2026 18:56:56 +0000"
       },
       {
-        "titulo": "Mar del Plata: envían a juicio a dos hombres acusados de trata de personas por someter a ocho jóvenes",
-        "link": "https://www.c5n.com/sociedad/mar-del-plata-envian-juicio-dos-hombres-acusados-trata-personas-someter-ocho-jovenes-n256576",
+        "titulo": "¿Llueve? Cómo estará el clima en La Plata para la final River vs. Rosario Central por el Torneo Clausura 2026",
+        "link": "https://www.c5n.com/sociedad/llueve-como-estara-el-clima-la-plata-la-final-river-vs-rosario-central-el-torneo-clausura-2026-n256593",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 09 Dec 2026 18:18:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 18:51:00 -0300"
       },
       {
         "titulo": "Un estudiante de la UTN quedó detenido por acceder a más de 1.400 cuentas de correo: más del 90% de las víctimas son mujeres",
@@ -289,11 +289,11 @@
         "fecha": "Wed, 09 Dec 2026 17:58:24 +0000"
       },
       {
-        "titulo": "Feriados: se aprobó el Decreto 1229/2026 que activa cuatro asuetos en diciembre y dos findes largos de 5 días",
-        "link": "https://www.c5n.com/sociedad/feriados-se-aprobo-el-decreto-12292026-que-activa-cuatro-asuetos-diciembre-y-dos-findes-largos-5-dias-n256589",
+        "titulo": "Mar del Plata: envían a juicio a dos hombres acusados de trata de personas por someter a ocho jóvenes",
+        "link": "https://www.c5n.com/sociedad/mar-del-plata-envian-juicio-dos-hombres-acusados-trata-personas-someter-ocho-jovenes-n256576",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 09 Dec 2026 18:11:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 18:18:00 -0300"
       },
       {
         "titulo": "La Plata: un adolescente de 16 años le dio un botellazo en la cabeza a un hombre que lo acusaba por robo e intentó huir en colectivo",
@@ -310,11 +310,11 @@
         "fecha": "Wed, 09 Dec 2026 17:42:54 +0000"
       },
       {
-        "titulo": "La Plata: un joven le partió una botella en la cabeza a un hombre que lo acusaba de robo y huyó",
-        "link": "https://www.c5n.com/sociedad/la-plata-un-joven-le-partio-una-botella-la-cabeza-un-hombre-que-lo-acusaba-robo-y-huyo-n256587",
+        "titulo": "Feriados: se aprobó el Decreto 1229/2026 que activa cuatro asuetos en diciembre y dos findes largos de 5 días",
+        "link": "https://www.c5n.com/sociedad/feriados-se-aprobo-el-decreto-12292026-que-activa-cuatro-asuetos-diciembre-y-dos-findes-largos-5-dias-n256589",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 09 Dec 2026 18:09:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 18:11:00 -0300"
       },
       {
         "titulo": "Santa Fe: hallaron muerto a un matrimonio de ancianos e investigan un femicidio seguido de suicidio",
@@ -331,11 +331,11 @@
         "fecha": "Wed, 09 Dec 2026 17:23:31 +0000"
       },
       {
-        "titulo": "A qué hora llueve este miércoles y cuándo mejora el clima en el AMBA: los pronósticos de especialistas",
-        "link": "https://www.c5n.com/sociedad/a-que-hora-llueve-este-miercoles-y-cuando-mejora-el-clima-el-amba-los-pronosticos-especialistas-n256574",
+        "titulo": "La Plata: un joven le partió una botella en la cabeza a un hombre que lo acusaba de robo y huyó",
+        "link": "https://www.c5n.com/sociedad/la-plata-un-joven-le-partio-una-botella-la-cabeza-un-hombre-que-lo-acusaba-robo-y-huyo-n256587",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 09 Dec 2026 16:46:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 18:09:00 -0300"
       },
       {
         "titulo": "Qué revelaron los resultados preliminares de la autopsia a Romina Lescano Díaz, la turista hallada muerta en El Calafate",
@@ -361,18 +361,18 @@
         "fecha": "Wed, 09 Dec 2026 18:06:00 -0300"
       },
       {
-        "titulo": "Un impuesto propuesto en Brasil puede impactar a Mercado Libre en 260 millones de dólares",
-        "link": "https://www.clarin.com/mundo/impuesto-propuesto-brasil-puede-impactar-mercado-libre-260-millones-dolares_0_MPQkkXDw9w.html",
-        "imagen": "https://www.clarin.com/img/2026/09/09/-t1Uktfrf_1200x630__1.jpg",
+        "titulo": "Por segunda vez en el año, la Reserva Federal de Estados Unidos subió la tasa de interés un cuarto de punto y la llevó a un rango del 4 al 4,25%",
+        "link": "https://www.clarin.com/mundo/segunda-vez-ano-reserva-federal-estados-unidos-subio-tasa-interes-cuarto-punto-llevo-425_0_RahvloFI89.html",
+        "imagen": "https://www.clarin.com/img/2026/12/09/7oq7GjT3H_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 09 Dec 2026 18:16:35 +0000"
+        "fecha": "Wed, 09 Dec 2026 19:06:13 +0000"
       },
       {
-        "titulo": "Cinco policías con detención judicial por agresión sexual y otro detenido por abusos contra tres menores en Honduras",
-        "link": "https://www.infobae.com/honduras/2026/12/09/cinco-policias-con-detencion-judicial-por-agresion-sexual-y-otro-detenido-por-abusos-contra-tres-menores-en-honduras/",
-        "imagen": "https://www.infobae.com/resizer/v2/NJBPYSZGSVBPNFYMDITWJB6MJA.png?auth=a59d81cbfd41be952a0390c5ef9fc394f74d3f91cf4bfeba9f078220cb0650c2&smart=true&width=1536&height=1024",
+        "titulo": "Organizaciones judías internacionales otorgan el Galardón al Estadista Distinguido a Laura Fernández y Rodrigo Chaves",
+        "link": "https://www.infobae.com/costa-rica/2026/12/09/organizaciones-judias-internacionales-otorgan-el-galardon-al-estadista-distinguido-a-laura-fernandez-y-rodrigo-chaves/",
+        "imagen": "https://www.infobae.com/resizer/v2/WTAKNVIH5ZDATAQIWZH7OH66YQ.png?auth=95da38d60ad33f293421a6b83315780bfcdf209c891507d10c27d6ef026a5ae9&smart=true&width=2076&height=1168",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 21:45:54 +0000"
+        "fecha": "Wed, 09 Dec 2026 21:50:02 +0000"
       },
       {
         "titulo": "Después del temporal, ¿cómo sigue el clima en Paraguay y qué efectos puede tener sobre la Argentina?",
@@ -389,18 +389,18 @@
         "fecha": "Wed, 09 Dec 2026 17:09:00 -0300"
       },
       {
-        "titulo": "Ante al avance de la ultraderecha en Alemania, el Vaticano confía en que Europa resistirá: \"Esperamos que tenga la fuerza suficiente\"",
-        "link": "https://www.clarin.com/mundo/avance-ultraderecha-alemania-vaticano-confia-europa-resistira-esperamos-fuerza-suficiente_0_xHQmH4PmJP.html",
-        "imagen": "https://www.clarin.com/img/2026/12/09/KzrQvysNH_1200x630__1.jpg",
+        "titulo": "Un impuesto propuesto en Brasil puede impactar a Mercado Libre en 260 millones de dólares",
+        "link": "https://www.clarin.com/mundo/impuesto-propuesto-brasil-puede-impactar-mercado-libre-260-millones-dolares_0_MPQkkXDw9w.html",
+        "imagen": "https://www.clarin.com/img/2026/09/09/-t1Uktfrf_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 09 Dec 2026 16:29:50 +0000"
+        "fecha": "Wed, 09 Dec 2026 18:16:35 +0000"
       },
       {
-        "titulo": "Panamá enfrenta fuertes vientos y oleajes peligrosos en medio de un diciembre marcado por el calor",
-        "link": "https://www.infobae.com/panama/2026/12/09/panama-enfrenta-fuertes-vientos-y-oleajes-peligrosos-en-medio-de-un-diciembre-marcado-por-el-calor/",
-        "imagen": "https://www.infobae.com/resizer/v2/UN2XLXH2ARGE3DII2DRLTE6HIQ.png?auth=ca5dd97db0768add5783b890c38f258a7a8ed4cb84696ba40938fe2e8968aff8&smart=true&width=2752&height=1536",
+        "titulo": "Autoridades costarricenses investigan la fabricación de piezas para armas con una impresora 3D y un altar de la Santa Muerte",
+        "link": "https://www.infobae.com/costa-rica/2026/12/09/autoridades-costarricenses-investigan-la-fabricacion-de-piezas-para-armas-con-una-impresora-3d-y-un-altar-de-la-a-la-santa-muerte/",
+        "imagen": "https://www.infobae.com/resizer/v2/OLGEYSTOYZFUPJYQIPVTJMVT74.png?auth=ef8dff7de21ad8fdb6ddf11e57651f614d532c7e46189fc37e9e709864e960d4&smart=true&width=542&height=491",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 21:42:48 +0000"
+        "fecha": "Wed, 09 Dec 2026 21:49:13 +0000"
       },
       {
         "titulo": "Choque en una ruta de Chile: cuatro argentinos murieron y uno quedó herido de gravedad",
@@ -417,18 +417,18 @@
         "fecha": "Wed, 09 Dec 2026 17:06:00 -0300"
       },
       {
-        "titulo": "Los consejos de Barack Obama a los demócratas",
-        "link": "https://www.clarin.com/new-york-times-international-weekly/consejos-barack-obama-democratas_0_H2aKfUDDl4.html",
-        "imagen": "https://www.clarin.com/img/2026/10/25/zG14RrQex_1200x630__1.jpg",
+        "titulo": "Ante al avance de la ultraderecha en Alemania, el Vaticano confía en que Europa resistirá: \"Esperamos que tenga la fuerza suficiente\"",
+        "link": "https://www.clarin.com/mundo/avance-ultraderecha-alemania-vaticano-confia-europa-resistira-esperamos-fuerza-suficiente_0_xHQmH4PmJP.html",
+        "imagen": "https://www.clarin.com/img/2026/12/09/KzrQvysNH_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 09 Dec 2026 16:22:03 +0000"
+        "fecha": "Wed, 09 Dec 2026 16:29:50 +0000"
       },
       {
-        "titulo": "Firma de circular conjunta entre Finanzas y Contraloría permitirá detectar posibles irregularidades en licitaciones en Guatemala",
-        "link": "https://www.infobae.com/guatemala/2026/12/09/firma-de-circular-conjunta-entre-finanzas-y-contraloria-permitira-detectar-posibles-irregularidades-en-licitaciones-en-guatemala/",
-        "imagen": "https://www.infobae.com/resizer/v2/XBD7QMAC6NDVHHUV2DIB2XL2YU.png?auth=1116d3bf740413e502002b0e0acc18d0724d17d67b021a98b8099c7957c59019&smart=true&width=2752&height=1536",
+        "titulo": "El constitucionalista guatemalteco Mario Fuentes Destarac retirar dos fallos que redujeron al Tribunal Electoral a entidad administrativa",
+        "link": "https://www.infobae.com/guatemala/2026/12/09/el-constitucionalista-guatemalteco-mario-fuentes-destarac-retirar-dos-fallos-que-redujeron-al-tribunal-electoral-a-entidad-administrativa/",
+        "imagen": "https://www.infobae.com/resizer/v2/UDQ2TB644NHRRCIFC7ALMYBA5A.jpeg?auth=a1f7b95d210db733546391b92bc6f714130f8bcc716fadb7f1e8749d2cc8930c&smart=true&width=1244&height=848",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 21:41:53 +0000"
+        "fecha": "Wed, 09 Dec 2026 21:48:20 +0000"
       }
     ],
     "espectaculos": [
@@ -454,11 +454,11 @@
         "fecha": "Wed, 09 Dec 2026 14:43:25 +0000"
       },
       {
-        "titulo": "Julieta Prandi mostró el refugio que eligió tras su separación:“Hacía mucho que no me sentía tan feliz”",
-        "link": "https://www.infobae.com/teleshow/2026/12/09/julieta-prandi-mostro-el-refugio-que-eligio-tras-su-separacionhacia-mucho-que-no-me-sentia-tan-feliz/",
-        "imagen": "https://www.infobae.com/resizer/v2/7OZBYDLGA5AGBCQNJBERH37BJQ.png?auth=c3d2a57b0e91c056e50e1537da51733d71be8bf47a113e28cc463c5d434631d4&smart=true&width=1920&height=1080",
+        "titulo": "El emotivo mensaje de Mariana Brey por el cumpleaños de 15 de su hijo Luca: “Quisiera detener el tiempo”",
+        "link": "https://www.infobae.com/teleshow/2026/12/09/el-emotivo-mensaje-de-mariana-brey-por-el-cumpleanos-de-15-de-su-hijo-luca-quisiera-detener-el-tiempo/",
+        "imagen": "https://www.infobae.com/resizer/v2/Y2EYMXX5QVHR3OH6K4MRXVFCGU.jpg?auth=2c12f83bc68c6dfadeae320a1b82d4b8724e1bf7179506613c19cf17296d875c&smart=true&width=1290&height=726",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 21:17:06 +0000"
+        "fecha": "Wed, 09 Dec 2026 21:48:51 +0000"
       },
       {
         "titulo": "¿Cuánto gana cada año Mariah Carey con \"All I Want for Christmas Is You\"?",
@@ -482,11 +482,11 @@
         "fecha": "Wed, 09 Dec 2026 13:37:57 +0000"
       },
       {
-        "titulo": "Autógrafos, parejas, fotos y saludos: la salida de Maná del hotel antes de su show en Argentina",
-        "link": "https://www.infobae.com/teleshow/2026/12/09/autografos-parejas-fotos-y-saludos-la-salida-de-mana-del-hotel-antes-de-su-show-en-argentina/",
-        "imagen": "https://www.infobae.com/resizer/v2/PN2QBAUTWVEZ3PMYIGEGFGBL2A.jpg?auth=9ccc8fc2cc47b0b4846d13e6d76c23b59901c2261119d0a285cc8b21816df393&smart=true&width=1920&height=1080",
+        "titulo": "Julieta Prandi mostró el refugio que eligió tras su separación:“Hacía mucho que no me sentía tan feliz”",
+        "link": "https://www.infobae.com/teleshow/2026/12/09/julieta-prandi-mostro-el-refugio-que-eligio-tras-su-separacionhacia-mucho-que-no-me-sentia-tan-feliz/",
+        "imagen": "https://www.infobae.com/resizer/v2/7OZBYDLGA5AGBCQNJBERH37BJQ.png?auth=c3d2a57b0e91c056e50e1537da51733d71be8bf47a113e28cc463c5d434631d4&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 20:23:16 +0000"
+        "fecha": "Wed, 09 Dec 2026 21:17:06 +0000"
       },
       {
         "titulo": "Mariah Carey ganó el juicio por \"All I Want for Christmas Is You\" y deberán pagarle casi 600 mil dólares",
@@ -510,11 +510,11 @@
         "fecha": "Wed, 09 Dec 2026 12:09:12 +0000"
       },
       {
-        "titulo": "El cantante de Maná, a los besos y algo más en Buenos Aires antes de su show en River",
-        "link": "https://www.infobae.com/teleshow/2026/12/08/el-cantante-de-mana-a-los-besos-y-algo-mas-en-buenos-aires-antes-de-su-show-en-river/",
-        "imagen": "https://www.infobae.com/resizer/v2/IUIRGESLJBH3JJUGHQFEIXQZRI.png?auth=12d558c98d971eb8123d2b92c31dc402bfb7354dea862a97b7660761803c6905&smart=true&width=2752&height=1536",
+        "titulo": "Autógrafos, parejas, fotos y saludos: la salida de Maná del hotel antes de su show en Argentina",
+        "link": "https://www.infobae.com/teleshow/2026/12/09/autografos-parejas-fotos-y-saludos-la-salida-de-mana-del-hotel-antes-de-su-show-en-argentina/",
+        "imagen": "https://www.infobae.com/resizer/v2/PN2QBAUTWVEZ3PMYIGEGFGBL2A.jpg?auth=9ccc8fc2cc47b0b4846d13e6d76c23b59901c2261119d0a285cc8b21816df393&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 20:09:34 +0000"
+        "fecha": "Wed, 09 Dec 2026 20:23:16 +0000"
       }
     ],
     "tecnologia": [
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "Un histórico tren Toshiba de la Línea Roca volvió a circular por La Plata con sus colores originales",
-        "link": "https://www.0221.com.ar/la-plata/un-historico-tren-toshiba-la-linea-roca-volvio-circular-la-plata-sus-colores-originales-n138745",
-        "imagen": "https://media.0221.com.ar/p/ffae075ba2721a548128337f013a8f5d/adjuntos/357/imagenes/100/307/0100307780/1200x630/1037x479:1057x499/tren-toshiba.png",
+        "titulo": "Elevan a naranja el nivel de alerta por fuertes tormentas para La Plata y la región",
+        "link": "https://www.0221.com.ar/la-plata/elevan-naranja-el-nivel-alerta-fuertes-tormentas-la-plata-y-la-region-n138756",
+        "imagen": "https://media.0221.com.ar/p/42a1a83c40bcea733a717a376fe6e87a/adjuntos/357/imagenes/100/148/0100148650/1200x630/1884x863:1904x883/clima-lluvias-tormentas-2jpg.jpg",
         "fuente": "0221",
-        "fecha": "Wed, 09 Dec 2026 16:58:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 18:47:00 -0300"
       },
       {
         "titulo": "Murió un destacado docente de la facultad de Ciencias Económicas de la UNLP",
@@ -842,18 +842,18 @@
         "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "Paoloski estalló contra Arévalo: “No te hagas el maestro ciruela que ya me tenés podrido”",
-        "link": "https://www.eldia.com/espectaculos/paoloski-estallo-contra-arevalo-no-te-hagas-el-maestro-ciruela-que-ya-me-tenes-podrido-espectaculos_1796851408",
+        "titulo": "La muerte de \"Vitico\": qué se sabe sobre el último adiós al Canciller",
+        "link": "https://www.eldia.com/espectaculos/la-muerte-de-vitico-que-se-sabe-sobre-el-ultimo-adios-al-canciller-espectaculos_1796853171",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 09 Dec 2026 21:23:37 GMT"
+        "fecha": "Wed, 09 Dec 2026 21:52:55 GMT"
       },
       {
-        "titulo": "Apareció en Ensenada el hombre de La Plata que era buscado desesperadamente por su familia",
-        "link": "https://www.0221.com.ar/la-plata/aparecio-ensenada-el-hombre-la-plata-que-era-buscado-desesperadamente-su-familia-n138742",
-        "imagen": "https://media.0221.com.ar/p/e0a85ddb81f72a57f501a34d3363ec47/adjuntos/357/imagenes/100/307/0100307772/1200x630/1053x577:1073x597/portada-ricardo-navarrete-blureado.png",
+        "titulo": "Un histórico tren Toshiba de la Línea Roca volvió a circular por La Plata con sus colores originales",
+        "link": "https://www.0221.com.ar/la-plata/un-historico-tren-toshiba-la-linea-roca-volvio-circular-la-plata-sus-colores-originales-n138745",
+        "imagen": "https://media.0221.com.ar/p/ffae075ba2721a548128337f013a8f5d/adjuntos/357/imagenes/100/307/0100307780/1200x630/1037x479:1057x499/tren-toshiba.png",
         "fuente": "0221",
-        "fecha": "Wed, 09 Dec 2026 15:26:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 16:58:00 -0300"
       },
       {
         "titulo": "Las universidades preparan una contrapropuesta tras considerar insuficientes los fondos que ofrece el Gobierno",
@@ -870,18 +870,18 @@
         "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
       },
       {
-        "titulo": "Buscan a Timoteo, un joven de Los Hornos, desaparecido desde ayer",
-        "link": "https://www.eldia.com/la-ciudad/buscan-a-timoteo-un-joven-de-los-hornos-desaparecido-desde-ayer-la-ciudad_1796849344",
+        "titulo": "Paoloski estalló contra Arévalo: “No te hagas el maestro ciruela que ya me tenés podrido”",
+        "link": "https://www.eldia.com/espectaculos/paoloski-estallo-contra-arevalo-no-te-hagas-el-maestro-ciruela-que-ya-me-tenes-podrido-espectaculos_1796851408",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 09 Dec 2026 20:49:12 GMT"
+        "fecha": "Wed, 09 Dec 2026 21:23:37 GMT"
       },
       {
-        "titulo": "¿Quiénes son los mejores promedios de las escuelas primarias de La Plata?",
-        "link": "https://www.0221.com.ar/la-plata/quienes-son-los-mejores-promedios-las-escuelas-primarias-la-plata-n138741",
-        "imagen": "https://media.0221.com.ar/p/bf8b162b9d22c7ed0a20d247567cad99/adjuntos/357/imagenes/100/307/0100307770/1200x630/smart/mejores-promedios-2026-9.jpeg",
+        "titulo": "Apareció en Ensenada el hombre de La Plata que era buscado desesperadamente por su familia",
+        "link": "https://www.0221.com.ar/la-plata/aparecio-ensenada-el-hombre-la-plata-que-era-buscado-desesperadamente-su-familia-n138742",
+        "imagen": "https://media.0221.com.ar/p/e0a85ddb81f72a57f501a34d3363ec47/adjuntos/357/imagenes/100/307/0100307772/1200x630/1053x577:1073x597/portada-ricardo-navarrete-blureado.png",
         "fuente": "0221",
-        "fecha": "Wed, 09 Dec 2026 14:56:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 15:26:00 -0300"
       },
       {
         "titulo": "Denuncia penal a la Franja Morada de Derecho por una presunta agresión al presidente de la Juventud Radical",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 04 Dec 2026 07:31:00 -0300"
       },
       {
-        "titulo": "La Plata ya tiene su tradicional árbol de Navidad y pesebre en el Palacio Municipal",
-        "link": "https://www.eldia.com/la-ciudad/la-plata-ya-tiene-su-tradicional-arbol-de-navidad-y-pesebre-en-el-palacio-municipal-la-ciudad_1796848212",
+        "titulo": "Buscan a Timoteo, un joven de Los Hornos, desaparecido desde ayer",
+        "link": "https://www.eldia.com/la-ciudad/buscan-a-timoteo-un-joven-de-los-hornos-desaparecido-desde-ayer-la-ciudad_1796849344",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 09 Dec 2026 20:30:33 GMT"
+        "fecha": "Wed, 09 Dec 2026 20:49:12 GMT"
       }
     ]
   }
