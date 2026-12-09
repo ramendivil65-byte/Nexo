@@ -1,40 +1,40 @@
 {
-  "actualizado": "2026-12-08T17:33:28.457588+00:00",
+  "actualizado": "2026-12-09T03:05:23.248913+00:00",
   "merval": {
     "subas": [
       {
         "simbolo": "BMA",
-        "porcentaje": 0.48981011
+        "porcentaje": 1.76332
       },
       {
-        "simbolo": "TX",
-        "porcentaje": 0.075570933
+        "simbolo": "BBAR",
+        "porcentaje": 0.58548233
+      },
+      {
+        "simbolo": "GGAL",
+        "porcentaje": 0.33707921
       },
       {
         "simbolo": "YPF",
-        "porcentaje": 0.061446278
+        "porcentaje": 0.03072853
       }
     ],
     "bajas": [
       {
-        "simbolo": "SUPV",
-        "porcentaje": -1.6529
-      },
-      {
         "simbolo": "CRESY",
-        "porcentaje": -1.51149
+        "porcentaje": -1.93471
       },
       {
-        "simbolo": "GGAL",
-        "porcentaje": -0.48689423
+        "simbolo": "SUPV",
+        "porcentaje": -0.61983903
+      },
+      {
+        "simbolo": "TX",
+        "porcentaje": -0.47232193
       },
       {
         "simbolo": "PAM",
-        "porcentaje": -0.31255291
-      },
-      {
-        "simbolo": "BBAR",
-        "porcentaje": -0.11709557
+        "porcentaje": -0.1974054
       }
     ]
   },
@@ -42,33 +42,37 @@
     "subas": [
       {
         "simbolo": "MSFT",
-        "porcentaje": 2.79128
+        "porcentaje": 3.99285
       },
       {
         "simbolo": "AAPL",
-        "porcentaje": 0.65243765
+        "porcentaje": 1.31345
+      },
+      {
+        "simbolo": "KO",
+        "porcentaje": 0.73698022
       }
     ],
     "bajas": [
       {
-        "simbolo": "JPM",
-        "porcentaje": -1.9601
-      },
-      {
-        "simbolo": "CAT",
-        "porcentaje": -0.8657245
-      },
-      {
-        "simbolo": "MCD",
-        "porcentaje": -0.77269943
-      },
-      {
         "simbolo": "HD",
-        "porcentaje": -0.76803297
+        "porcentaje": -1.07042
+      },
+      {
+        "simbolo": "JPM",
+        "porcentaje": -1.032467
       },
       {
         "simbolo": "NVDA",
-        "porcentaje": -0.63421345
+        "porcentaje": -0.77175406
+      },
+      {
+        "simbolo": "MCD",
+        "porcentaje": -0.25345908
+      },
+      {
+        "simbolo": "CAT",
+        "porcentaje": -0.051442819
       }
     ]
   }
