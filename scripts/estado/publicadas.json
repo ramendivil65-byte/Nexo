@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "YPF anunció que aplicará a las garrafas un “buffer de precios” similar al que ya usa en los combustibles",
-   "link": "https://www.infobae.com/economia/2026/12/04/ypf-anuncio-que-aplicara-a-las-garrafas-un-buffer-de-precios-similar-al-que-ya-usa-en-los-combustibles/",
-   "categoria": "economia",
-   "cuando": "2026-12-05T02:00:28.362809+00:00"
-  },
   {
    "titulo": "River, a todo o nada ante Independiente: los antecedentes en semis que preocupan y entusiasman",
    "link": "https://www.ole.com.ar/river-plate/river-semifinales-independiente-monumental_0_Sbo1XXDRIv.html",
@@ -768,6 +762,78 @@
    "link": "https://www.infobae.com/el-salvador/2026/12/08/el-salvador-hospital-zacamil-cubre-cerca-del-20-de-su-consumo-electrico-con-los-137-paneles-solares-donados-por-estados-unidos/",
    "categoria": "internacional",
    "cuando": "2026-12-09T01:20:20.104140+00:00"
+  },
+  {
+   "titulo": "Qué es una recompra de deuda, cuántos dólares necesitaría y cómo es que puede bajar al riesgo país",
+   "link": "https://www.infobae.com/economia/2026/12/08/que-es-una-recompra-de-deuda-cuantos-dolares-necesitaria-y-como-es-que-puede-bajar-al-riesgo-pais/",
+   "categoria": "economia",
+   "cuando": "2026-12-09T07:52:53.300817+00:00"
+  },
+  {
+   "titulo": "Una estrella del fútbol mundial reveló que estuvo muy cerca de jugar en Boca: “Tengo hasta una foto con la remera y todo”",
+   "link": "https://www.infobae.com/deportes/2026/12/09/una-estrella-del-futbol-mundial-revelo-que-estuvo-muy-cerca-de-jugar-en-boca-tengo-hasta-una-foto-con-la-remera-y-todo/",
+   "categoria": "deportes",
+   "cuando": "2026-12-09T07:55:56.204822+00:00"
+  },
+  {
+   "titulo": "Se viene el repechaje de MasterChef Celebrity: una figura inesperada, un humorista y una diosa de los 80 confirmados",
+   "link": "https://www.infobae.com/teleshow/2026/12/08/se-viene-el-repechaje-de-masterchef-celebrity-una-figura-inesperada-un-humorista-y-una-diosa-de-los-80-confirmados/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-09T07:59:00.155992+00:00"
+  },
+  {
+   "titulo": "Anthropic bloquea funciones de Claude para prevenir ataques contra sistemas de cifrado",
+   "link": "https://www.infobae.com/tecno/2026/12/08/anthropic-bloquea-funciones-de-claude-para-prevenir-ataques-contra-sistemas-de-cifrado/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-09T08:02:04.194919+00:00"
+  },
+  {
+   "titulo": "Cuánto cuesta reponer la chapa patente en diciembre de 2026: los aranceles oficiales para autos y motos",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/08/cuanto-cuesta-reponer-la-chapa-patente-en-diciembre-de-2026-los-aranceles-oficiales-para-autos-y-motos/",
+   "categoria": "autos",
+   "cuando": "2026-12-09T08:05:08.401638+00:00"
+  },
+  {
+   "titulo": "Tensión en un instituto de menores de Lomas de Zamora: dos jóvenes intentaron fugarse y hubo horas de negociación con el Grupo Halcón",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/08/tension-por-la-toma-de-modulos-en-un-instituto-de-menores-de-lomas-de-zamora/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-09T08:08:12.886051+00:00"
+  },
+  {
+   "titulo": "El error común al limpiar la tabla de cortar que puede pasar bacterias a otros alimentos",
+   "link": "https://www.infobae.com/tendencias/2026/12/08/el-error-comun-al-limpiar-la-tabla-de-cortar-que-puede-pasar-bacterias-a-otros-alimentos/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-09T08:11:17.213718+00:00"
+  },
+  {
+   "titulo": "Video: atacaron una plaza de La Plata, prendieron fuego bancos nuevos e irrumpieron en una vivienda",
+   "link": "https://www.0221.com.ar/la-plata/video-atacaron-una-plaza-la-plata-prendieron-fuego-bancos-nuevos-e-irrumpieron-una-vivienda-n138704",
+   "categoria": "local",
+   "cuando": "2026-12-09T08:14:21.406478+00:00"
+  },
+  {
+   "titulo": "Cristina Kirchner saludó a la militancia desde el balcón de San José 1111 y mostró su tobillera electrónica",
+   "link": "https://www.infobae.com/politica/2026/12/08/cristina-kirchner-saludo-a-la-militancia-desde-el-balcon-de-san-jose-1111-y-mostro-su-tobillera-electronica/",
+   "categoria": "politica",
+   "cuando": "2026-12-09T08:17:24.808164+00:00"
+  },
+  {
+   "titulo": "Guatemala cierra el año con 901,392 familias afectadas por la sequía: así avanza la entrega de alimentos",
+   "link": "https://www.infobae.com/guatemala/2026/12/08/guatemala-cierra-el-ano-con-901392-familias-afectadas-por-la-sequia-asi-avanza-la-entrega-de-alimentos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-09T08:20:29.029281+00:00"
+  },
+  {
+   "titulo": "Cuándo cobro ANSES: jubilaciones y pensiones, AUH y Asignaciones Familiares de PNC, este miércoles 9 de diciembre",
+   "link": "https://www.c5n.com/economia/cuando-cobro-anses-jubilaciones-y-pensiones-auh-y-asignaciones-familiares-pnc-este-miercoles-9-diciembre-n256482",
+   "categoria": "economia",
+   "cuando": "2026-12-09T08:23:33.138296+00:00"
+  },
+  {
+   "titulo": "Mansiones y millones: cómo Ellen DeGeneres multiplicó su patrimonio comprando y vendiendo casas",
+   "link": "https://www.ambito.com/negocios/mansiones-y-millones-como-ellen-degeneres-multiplico-su-patrimonio-comprando-y-vendiendo-casas-n6352530",
+   "categoria": "deportes",
+   "cuando": "2026-12-09T08:26:37.812551+00:00"
   }
  ]
 }
