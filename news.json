@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T19:35:37.347181+00:00",
+  "actualizado": "2026-12-09T19:40:54.974055+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Golpe a la gestión en Santa Cruz: Claudio Vidal sufrió la mayor caída de imagen entre todos los gobernadores",
         "link": "https://www.c5n.com/politica/golpe-la-gestion-santa-cruz-claudio-vidal-sufrio-la-mayor-caida-imagen-todos-los-gobernadores-n256569",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/18ddf0fe49ea90881a1ae1424294dcdc/adjuntos/326/imagenes/000/407/0000407557/1200x675/smart/claudio-vidal-santa-cruz.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 16:04:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "El Gobierno volvió a cargar contra el informe de pobreza de la UCA y lo definió como \"un mamarracho y un papelón\"",
         "link": "https://www.c5n.com/politica/adrian-ravier-conferencia-prensa-gobierno-9-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c5ce68557d676d8e1ac1ac4047488673/adjuntos/326/imagenes/000/392/0000392301/1200x675/smart/ravier.jpeg",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 15:24:00 -0300"
       },
@@ -191,16 +191,16 @@
       {
         "titulo": "\"Agradezco que me pongan ahí, pero yo arranco detrás\": Leandro Paredes confesó quien es para él el mejor jugador del fútbol argentino",
         "link": "https://www.c5n.com/deportes/agradezco-que-me-pongan-ahi-pero-yo-arranco-detras-leandro-paredes-confeso-quien-es-el-el-mejor-jugador-del-futbol-argentino-n256572",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/1b3cb1a41efdf9bc3de74b78283d5582/adjuntos/326/imagenes/000/382/0000382302/1200x675/smart/paredes-leandro-boca.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 16:32:03 -0300"
       },
       {
-        "titulo": "Christian Eriksen anunció su retiro del fútbol a los 34 años tras sufrir dos episodios cardíacos",
-        "link": "https://www.infobae.com/deportes/2026/12/09/christian-eriksen-anuncio-su-retiro-del-futbol-a-los-34-anos-tras-sufrir-dos-episodios-cardiacos/",
-        "imagen": "https://www.infobae.com/resizer/v2/25QVJ4S3LZAWBOOEFTSEWTXH4M.JPG?auth=8f10c08a48d4a83fb1ca13161889ac08073fc6f07bf78f25232a583927f762a9&smart=true&width=1676&height=943",
+        "titulo": "El misterioso sonido que frenó la conferencia de prensa de Tyson Fury y Anthony Joshua: “No hay manera de apagarlo”",
+        "link": "https://www.infobae.com/deportes/2026/12/09/el-misterioso-sonido-que-freno-la-conferencia-de-prensa-de-tyson-fury-y-anthony-joshua-no-hay-manera-de-apagarlo/",
+        "imagen": "https://www.infobae.com/resizer/v2/KEXEE6RQXFDJZBWYVUQMB3ZIOU.png?auth=b5d61c935158b7e4da68c01c40dd73923d2aeaf78ae3f7e020c8fbeb35ab01c4&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 19:26:09 +0000"
+        "fecha": "Wed, 09 Dec 2026 19:35:07 +0000"
       },
       {
         "titulo": "Cambio de postura de River con la AFA: participará de la conferencia previa a la final del Clausura",
@@ -231,6 +231,13 @@
         "fecha": "Wed, 09 Dec 2026 17:29:47 GMT"
       },
       {
+        "titulo": "Gimnasia y Estudiantes jugarán un clásico de leyendas con figuras históricas en Estancia Chica",
+        "link": "https://www.0221.com.ar/deportes/gimnasia-y-estudiantes-jugaran-un-clasico-leyendas-figuras-historicas-estancia-chica-n138738",
+        "imagen": "https://media.0221.com.ar/p/c545dbfa60549550fc843ae0a670c58d/adjuntos/357/imagenes/100/307/0100307779/1200x630/smart/portada.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Wed, 09 Dec 2026 16:37:00 -0300"
+      },
+      {
         "titulo": "El pedido de Boca que podría cambiar los planes de Estudiantes para la Recopa de Campeones",
         "link": "https://www.0221.com.ar/estudiantes/el-inesperado-pedido-que-boca-hizo-afa-y-podria-alterar-los-planes-estudiantes-n138739",
         "imagen": "https://media.0221.com.ar/p/6d2990c74247c3eb6c8ba805bccca774/adjuntos/357/imagenes/100/290/0100290012/1200x630/1071x975:1091x995/estudiantes-boca-benedetti.jpg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/f905a46ebc288c2535f892f66532feb8/adjuntos/357/imagenes/100/259/0100259223/1200x630/smart/colecta-sangre-gimnasia.jpeg",
         "fuente": "0221 Deportes",
         "fecha": "Wed, 09 Dec 2026 14:03:00 -0300"
-      },
-      {
-        "titulo": "Martín Palermo llenó de elogios a Guido Carrillo y habló de Estudiantes",
-        "link": "https://www.0221.com.ar/estudiantes/martin-palermo-lleno-elogios-guido-carrillo-y-hablo-estudiantes-n138727",
-        "imagen": "https://media.0221.com.ar/p/5e2c504ab749cd3b40be333cd876a9b4/adjuntos/357/imagenes/100/297/0100297623/1200x630/2156x809:2176x829/estudiantes-rosario-central-supercopa-carrillo-festejo.jpeg",
-        "fuente": "0221 Deportes",
-        "fecha": "Wed, 09 Dec 2026 11:59:00 -0300"
       },
       {
         "titulo": "Escándalo en Chelsea: Cole Palmer y Morgan Rogers fueron desalojados junto a 12 mujeres de un hotel de lujo en medio de un escándalo policial",
@@ -454,11 +454,11 @@
         "fecha": "Wed, 09 Dec 2026 14:43:25 +0000"
       },
       {
-        "titulo": "Uma Fabbiani, a corazón abierto: cómo está hoy la relación con su padre y el “momento duro” que ya quedó atrás",
-        "link": "https://www.infobae.com/teleshow/2026/12/09/uma-fabbiani-a-corazon-abierto-como-esta-hoy-la-relacion-con-su-padre-y-el-momento-duro-que-ya-quedo-atras/",
-        "imagen": "https://www.infobae.com/resizer/v2/3ZPVOT4575AWVMF5BLSMCGTRXI.jpg?auth=e2f7bd67d547569a8f7da2d945788991bc406ae341dab549850dd74e92f6455a&smart=true&width=1920&height=1080",
+        "titulo": "El último adiós a Vitico: dónde y cuándo será la despedida del histórico bajista de Riff",
+        "link": "https://www.infobae.com/teleshow/2026/12/09/el-ultimo-adios-a-vitico-donde-y-cuando-sera-la-despedida-del-historico-bajista-de-riff/",
+        "imagen": "https://www.infobae.com/resizer/v2/COH5CTVZ4NBC7LEGYCJ6XNYM2A.jpg?auth=96d4b5cc1b4ae16f1121ba29fd79190e097ef769465237c2286d759cc0031e08&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 19:00:01 +0000"
+        "fecha": "Wed, 09 Dec 2026 19:32:29 +0000"
       },
       {
         "titulo": "¿Cuánto gana cada año Mariah Carey con \"All I Want for Christmas Is You\"?",
@@ -482,11 +482,11 @@
         "fecha": "Wed, 09 Dec 2026 13:37:57 +0000"
       },
       {
-        "titulo": "“Estuve casi inválido”: entre lágrimas, Flavio Mendoza reveló que padece una enfermedad similar a la de Céline Dion",
-        "link": "https://www.infobae.com/teleshow/2026/12/09/estuve-casi-invalido-entre-lagrimas-flavio-mendoza-revelo-que-padece-una-enfermedad-similar-a-la-de-celine-dion/",
-        "imagen": "https://www.infobae.com/resizer/v2/XRVVT46RU5BNTKSCAOSGXCKKW4.jpg?auth=49c3da28002d4ca8cb6b5e93596939fe8e67a0df70dd88ee67b26aa4bb09e38d&smart=true&width=1920&height=1052",
+        "titulo": "Uma Fabbiani, a corazón abierto: cómo está hoy la relación con su padre y el “momento duro” que ya quedó atrás",
+        "link": "https://www.infobae.com/teleshow/2026/12/09/uma-fabbiani-a-corazon-abierto-como-esta-hoy-la-relacion-con-su-padre-y-el-momento-duro-que-ya-quedo-atras/",
+        "imagen": "https://www.infobae.com/resizer/v2/3ZPVOT4575AWVMF5BLSMCGTRXI.jpg?auth=e2f7bd67d547569a8f7da2d945788991bc406ae341dab549850dd74e92f6455a&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 18:36:13 +0000"
+        "fecha": "Wed, 09 Dec 2026 19:00:01 +0000"
       },
       {
         "titulo": "Mariah Carey ganó el juicio por \"All I Want for Christmas Is You\" y deberán pagarle casi 600 mil dólares",
@@ -510,11 +510,11 @@
         "fecha": "Wed, 09 Dec 2026 12:09:12 +0000"
       },
       {
-        "titulo": "Nora Colosimo publicó un video de sus clases de danza y encendió los rumores de su inclusión en Bailando con las Estrellas",
-        "link": "https://www.infobae.com/teleshow/2026/12/09/nora-colosimo-publico-un-video-de-sus-clases-de-danza-y-encendio-los-rumores-de-su-inclusion-en-bailando-con-las-estrellas/",
-        "imagen": "https://www.infobae.com/resizer/v2/IDJDWWJ2EBCPNEWX2R5XRM5ZOY.png?auth=87fbdc6c0aa1d37b740374db37b8937b571a051f5e082e35fefc3313cf7d450f&smart=true&width=2752&height=1536",
+        "titulo": "“Estuve casi inválido”: entre lágrimas, Flavio Mendoza reveló que padece una enfermedad similar a la de Céline Dion",
+        "link": "https://www.infobae.com/teleshow/2026/12/09/estuve-casi-invalido-entre-lagrimas-flavio-mendoza-revelo-que-padece-una-enfermedad-similar-a-la-de-celine-dion/",
+        "imagen": "https://www.infobae.com/resizer/v2/XRVVT46RU5BNTKSCAOSGXCKKW4.jpg?auth=49c3da28002d4ca8cb6b5e93596939fe8e67a0df70dd88ee67b26aa4bb09e38d&smart=true&width=1920&height=1052",
         "fuente": "Infobae",
-        "fecha": "Wed, 09 Dec 2026 18:11:10 +0000"
+        "fecha": "Wed, 09 Dec 2026 18:36:13 +0000"
       }
     ],
     "tecnologia": [
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Conrado Estol advirtió sobre los riesgos de seguir en redes sociales consejos de salud sin aval científico",
+        "link": "https://www.infobae.com/salud/ciencia/2026/12/09/conrado-estol-advirtio-sobre-los-riesgos-de-seguir-en-redes-sociales-consejos-de-salud-sin-aval-cientifico/",
+        "imagen": "https://www.infobae.com/resizer/v2/AJZT5O6K6VBQPHVXI2DLHZGOOU.jpg?auth=4d54079b29d842bd5ae7bb209e664b1bf08e85f42718ffd98c8d5f0fb096038d&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Salud",
+        "fecha": "Wed, 09 Dec 2026 19:35:10 +0000"
+      },
+      {
         "titulo": "Los médicos recomiendan adelantar la vacunación contra el sarampión en más bebés: ¿quiénes son aptos?",
         "link": "https://www.infobae.com/salud/2026/12/09/los-medicos-recomiendan-adelantar-la-vacunacion-contra-el-sarampion-en-mas-bebes-quienes-son-aptos/",
         "imagen": "https://www.infobae.com/resizer/v2/BVVIQZQ3MZBQFNZVLN3AXKAWTY.jpg?auth=bac02e780205e92d4a2928efaea1d4acd91669556bd972c43cd1bc4f0b8bf47f&smart=true&width=1200&height=800",
@@ -810,13 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/C6OXZKZH5RHPHPUIW3KNM62LME.jpg?auth=2e6162fb4c45ade18c232323eb97a45157089dc77ad2faf1ad663b449694555c&smart=true&width=1200&height=800",
         "fuente": "Infobae Salud",
         "fecha": "Wed, 09 Dec 2026 16:30:16 +0000"
-      },
-      {
-        "titulo": "Vapear se asocia a cambios en la estructura del ojo que aumentan el riesgo de pérdida de visión",
-        "link": "https://www.infobae.com/salud/2026/12/09/vapear-se-asocia-a-cambios-en-la-estructura-del-ojo-que-aumentan-el-riesgo-de-perdida-de-vision/",
-        "imagen": "https://www.infobae.com/resizer/v2/GGIU7VE7CZATPM5R2GLG4HFWQI.jpg?auth=66f217c5d79618ca1393d6f2b9febddb3c0c646e53bc9e43577bc64cacf60b1c&smart=true&width=1200&height=800",
-        "fuente": "Infobae Salud",
-        "fecha": "Wed, 09 Dec 2026 16:15:16 +0000"
       }
     ],
     "local": [
