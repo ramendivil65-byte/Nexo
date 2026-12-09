@@ -48,8 +48,8 @@ EXIGIR_FOTO = True          # saltear notas sin foto
 MAX_HORAS_ANTIGUEDAD = 36   # no publicar notas mas viejas que esto
 UMBRAL_REPETIDA = 0.6       # parecido de titulos a partir del cual es "la misma noticia"
 DIAS_HISTORIAL = 4          # cuanto tiempo se acuerda de lo publicado
-MAX_POR_CORRIDA = 12        # tope de notas por corrida
-PAUSA_SEGUNDOS = 180        # espera entre una publicacion y la siguiente (3 min)
+MAX_POR_CORRIDA = 25        # tope de notas por corrida
+PAUSA_SEGUNDOS = 120        # espera entre una publicacion y la siguiente (2 min)
 GRAPH = "https://graph.facebook.com/v21.0"
 
 STOP = set("a al ante con contra de del desde el ella ellos en entre es esta este esto la las lo los me mi muy ni no nos o para pero por que se sin su sus un una uno y ya como mas tras sobre ser fue son han ha hay le les tu".split())
@@ -165,26 +165,40 @@ def elegir_varias(news, estado, ahora, maximo, extra=None):
 def recientes_de_facebook(page_id, token):
     """Pregunta a Facebook que publico la pagina en los ultimos dias.
     Sirve para no repetir notas aunque el registro del repositorio no este al dia.
-    Devuelve una lista de {"titulo", "link"}. Si falla, devuelve lista vacia."""
-    out = []
-    try:
-        url = f"{GRAPH}/{page_id}/posts"
-        params = {"fields": "message,link", "limit": 100, "access_token": token}
-        for _ in range(3):  # hasta 300 posts
-            r = requests.get(url, params=params, timeout=30)
-            if r.status_code != 200:
-                print(f"Aviso: no se pudo leer lo publicado en Facebook ({r.status_code}).")
-                break
-            j = r.json()
-            for p in j.get("data", []):
-                out.append({"titulo": p.get("message", "") or "", "link": p.get("link", "") or ""})
-            url = j.get("paging", {}).get("next")
-            params = None
-            if not url:
-                break
-    except Exception as e:
-        print(f"Aviso: no se pudo leer lo publicado en Facebook ({e}).")
-    return out
+    Prueba varias formas de pedirlo (Facebook rechaza algunas segun los permisos).
+    Devuelve una lista de {"titulo", "link"}. Si ninguna funciona, devuelve lista vacia."""
+    intentos = [
+        ("posts", "message,link"), ("posts", "message"),
+        ("published_posts", "message,link"), ("published_posts", "message"),
+        ("feed", "message,link"), ("feed", "message"),
+    ]
+    for edge, campos in intentos:
+        out = []
+        try:
+            url = f"{GRAPH}/{page_id}/{edge}"
+            params = {"fields": campos, "limit": 100, "access_token": token}
+            ok = True
+            for _ in range(3):  # hasta 300 posts
+                r = requests.get(url, params=params, timeout=30)
+                if r.status_code != 200:
+                    # solo el motivo que informa Facebook; nunca el token
+                    print(f"Aviso: {edge} ({campos}) -> {r.status_code}: {r.text[:250]}")
+                    ok = False
+                    break
+                j = r.json()
+                for p in j.get("data", []):
+                    out.append({"titulo": p.get("message", "") or "", "link": p.get("link", "") or ""})
+                url = j.get("paging", {}).get("next")
+                params = None
+                if not url:
+                    break
+            if ok:
+                print(f"Lectura de lo publicado: OK usando {edge} ({campos}).")
+                return out
+        except Exception as e:
+            print(f"Aviso: {edge} ({campos}) fallo: {e}")
+    print("Aviso: no se pudo leer lo publicado en Facebook; se usa solo el registro del repositorio.")
+    return []
 
 
 def publicar(nota, page_id, token):
