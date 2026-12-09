@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T19:45:55.275850+00:00",
+  "actualizado": "2026-12-09T19:50:55.184026+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Golpe a la gestión en Santa Cruz: Claudio Vidal sufrió la mayor caída de imagen entre todos los gobernadores",
         "link": "https://www.c5n.com/politica/golpe-la-gestion-santa-cruz-claudio-vidal-sufrio-la-mayor-caida-imagen-todos-los-gobernadores-n256569",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/18ddf0fe49ea90881a1ae1424294dcdc/adjuntos/326/imagenes/000/407/0000407557/1200x675/smart/claudio-vidal-santa-cruz.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 16:04:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "El Gobierno volvió a cargar contra el informe de pobreza de la UCA y lo definió como \"un mamarracho y un papelón\"",
         "link": "https://www.c5n.com/politica/adrian-ravier-conferencia-prensa-gobierno-9-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c5ce68557d676d8e1ac1ac4047488673/adjuntos/326/imagenes/000/392/0000392301/1200x675/smart/ravier.jpeg",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 15:24:00 -0300"
       },
@@ -89,11 +89,11 @@
     ],
     "economia": [
       {
-        "titulo": "La industria acumuló su cuarta caída interanual consecutiva en octubre y acumula una pérdida del 2,6% en 2026",
-        "link": "https://www.ambito.com/la-industria-acumulo-su-cuarta-caida-interanual-consecutiva-octubre-y-acumula-una-perdida-del-26-2026-n6354149",
-        "imagen": "https://media.ambito.com/p/d1970fb31987cb4b8192ad1a938843ae/adjuntos/239/imagenes/043/618/0043618116/1200x675/828x304:848x324/dia-la-industria1.jpeg",
+        "titulo": "La construcción se hundió 4,3% mensual en octubre y los empresarios no prevén una recuperación en el corto plazo",
+        "link": "https://www.ambito.com/economia/la-construccion-se-hundio-43-mensual-octubre-y-los-empresarios-no-preven-una-recuperacion-el-corto-plazo-n6354164",
+        "imagen": "https://media.ambito.com/p/2d7faae9656d5027be6508c5ead94412/adjuntos/239/imagenes/043/738/0043738095/1200x675/524x274:544x294/construccion-propiedades.jpeg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 09 Dec 2026 16:21:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 16:47:00 -0300"
       },
       {
         "titulo": "Repunta el dólar y el riesgo país y las acciones argentinas saltan hasta 4% a la espera de una definición de la FED sobre las tasas",
@@ -124,11 +124,11 @@
         "fecha": "Wed, 09 Dec 2026 14:35:07 +0000"
       },
       {
-        "titulo": "¿Más ajuste para el próximo año? Sostener el superávit en 2027 exigiría recortar 7,5% el gasto discrecional",
-        "link": "https://www.ambito.com/economia/mas-ajuste-el-proximo-ano-sostener-el-superavit-2027-exigiria-recortar-75-el-gasto-discrecional-n6354107",
-        "imagen": "https://media.ambito.com/p/ef9ce5a811aa177118d0dc8f2e192917/adjuntos/239/imagenes/042/275/0042275435/milei-motosierra-ajuste.jpg",
+        "titulo": "La industria acumuló su cuarta caída interanual consecutiva en octubre y acumula una pérdida del 2,6% en 2026",
+        "link": "https://www.ambito.com/la-industria-acumulo-su-cuarta-caida-interanual-consecutiva-octubre-y-acumula-una-perdida-del-26-2026-n6354149",
+        "imagen": "https://media.ambito.com/p/d1970fb31987cb4b8192ad1a938843ae/adjuntos/239/imagenes/043/618/0043618116/1200x675/828x304:848x324/dia-la-industria1.jpeg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 09 Dec 2026 15:41:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 16:21:00 -0300"
       },
       {
         "titulo": "En medio del conflicto judicial, la UATRE apeló la resolución y ratificó la candidatura de Voytenco",
@@ -159,11 +159,11 @@
         "fecha": "Tue, 08 Dec 2026 18:15:05 +0000"
       },
       {
-        "titulo": "Carlos Melconian cuestionó la medición de la pobreza y reclamó incorporar otros indicadores más allá de los ingresos",
-        "link": "https://www.ambito.com/economia/carlos-melconian-cuestiono-la-medicion-la-pobreza-y-reclamo-incorporar-otros-indicadores-mas-alla-los-ingresos-n6354051",
-        "imagen": "https://media.ambito.com/p/02c2ba4e003199312221c2dd4a178f32/adjuntos/239/imagenes/043/322/0043322205/carlos-melconian.jpg",
+        "titulo": "¿Más ajuste para el próximo año? Sostener el superávit en 2027 exigiría recortar 7,5% el gasto discrecional",
+        "link": "https://www.ambito.com/economia/mas-ajuste-el-proximo-ano-sostener-el-superavit-2027-exigiria-recortar-75-el-gasto-discrecional-n6354107",
+        "imagen": "https://media.ambito.com/p/ef9ce5a811aa177118d0dc8f2e192917/adjuntos/239/imagenes/042/275/0042275435/milei-motosierra-ajuste.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 09 Dec 2026 13:19:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 15:41:00 -0300"
       },
       {
         "titulo": "El dilema que enfrenta Luis Caputo en su último test del año en el mercado de deuda: quitar presión al dólar o bajar tasas",
@@ -175,11 +175,11 @@
     ],
     "deportes": [
       {
-        "titulo": "Intendentes y ministros bonaerenses aceleran sus movimientos con la sucesión de Axel Kicillof en la mira",
-        "link": "https://www.ambito.com/ambito-nacional/intendentes-y-ministros-bonaerenses-aceleran-sus-movimientos-la-sucesion-axel-kicillof-la-mira-n6353838",
-        "imagen": "https://media.ambito.com/p/3767cf054791ccd4ef868647a3024557/adjuntos/239/imagenes/043/739/0043739442/1200x675/smart/kicillof-ministros-e-intendentes.jpg",
+        "titulo": "La construcción se hundió 4,3% mensual en octubre y los empresarios no prevén una recuperación en el corto plazo",
+        "link": "https://www.ambito.com/economia/la-construccion-se-hundio-43-mensual-octubre-y-los-empresarios-no-preven-una-recuperacion-el-corto-plazo-n6354164",
+        "imagen": "https://media.ambito.com/p/2d7faae9656d5027be6508c5ead94412/adjuntos/239/imagenes/043/738/0043738095/1200x675/524x274:544x294/construccion-propiedades.jpeg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 09 Dec 2026 16:43:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 16:47:00 -0300"
       },
       {
         "titulo": "\"Me faltaron el respeto\" y \"tengo amigos muy mecha corta\": Leandro Paredes contó cómo se generó el escándalo en la panchería",
@@ -191,7 +191,7 @@
       {
         "titulo": "\"Agradezco que me pongan ahí, pero yo arranco detrás\": Leandro Paredes confesó quien es para él el mejor jugador del fútbol argentino",
         "link": "https://www.c5n.com/deportes/agradezco-que-me-pongan-ahi-pero-yo-arranco-detras-leandro-paredes-confeso-quien-es-el-el-mejor-jugador-del-futbol-argentino-n256572",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/1b3cb1a41efdf9bc3de74b78283d5582/adjuntos/326/imagenes/000/382/0000382302/1200x675/smart/paredes-leandro-boca.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 16:32:03 -0300"
       },
@@ -252,11 +252,11 @@
         "fecha": "Wed, 09 Dec 2026 14:03:00 -0300"
       },
       {
-        "titulo": "La Reserva Federal de EEUU subió la tasa de interés, en línea con lo proyectado por el mercado",
-        "link": "https://www.ambito.com/la-reserva-federal-eeuu-subio-la-tasa-interes-linea-lo-proyectado-el-mercado-n6354163",
-        "imagen": "https://media.ambito.com/p/7fc3860f6f8b62edbdabed8beea555ac/adjuntos/239/imagenes/043/663/0043663773/1200x675/smart/inflacion-fed.png",
+        "titulo": "Intendentes y ministros bonaerenses aceleran sus movimientos con la sucesión de Axel Kicillof en la mira",
+        "link": "https://www.ambito.com/ambito-nacional/intendentes-y-ministros-bonaerenses-aceleran-sus-movimientos-la-sucesion-axel-kicillof-la-mira-n6353838",
+        "imagen": "https://media.ambito.com/p/3767cf054791ccd4ef868647a3024557/adjuntos/239/imagenes/043/739/0043739442/1200x675/smart/kicillof-ministros-e-intendentes.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 09 Dec 2026 16:31:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 16:43:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -270,7 +270,7 @@
       {
         "titulo": "Muerte de Romina Lescano Díaz: el dato que prendió las señales de alarma entre los investigadores",
         "link": "https://www.c5n.com/sociedad/muerte-romina-lescano-diaz-el-dato-que-prendio-las-senales-alarma-los-investigadores-n256571",
-        "imagen": "https://media.c5n.com/p/45df2a48213c2cdaf3fd812bca2a274b/adjuntos/326/imagenes/000/412/0000412376/romina-lescano-diaz.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 16:14:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Dictaron prisión preventiva para el hacker de la UNC: más del 90% de sus víctimas son mujeres",
         "link": "https://www.c5n.com/sociedad/dictaron-prision-preventiva-el-hacker-la-unc-mas-del-90-sus-victimas-son-mujeres-n256561",
-        "imagen": "https://media.c5n.com/p/73c46963fc61df7d7a42c6ff17d0d36d/adjuntos/326/imagenes/000/412/0000412613/1200x675/smart/martin-hevia.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 15:57:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Pesadilla en la noche de egresados: le explotó pirotecnia en la cara a una estudiante y podría perder un ojo",
         "link": "https://www.c5n.com/sociedad/pesadilla-la-noche-egresados-le-exploto-pirotecnia-la-cara-una-estudiante-y-podria-perder-un-ojo-n256562",
-        "imagen": "https://media.c5n.com/p/320fa4a0555f488a2afdc0cc15491cf4/adjuntos/326/imagenes/000/412/0000412608/1200x675/smart/fiesta-egresados.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 15:44:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Los detalles de la autopsia realizada sobre el cuerpo de Romina Lescano Díaz",
         "link": "https://www.c5n.com/sociedad/los-detalles-la-autopsia-realizada-el-cuerpo-romina-lescano-diaz-n256560",
-        "imagen": "https://media.c5n.com/p/696f1f66a6ee467c07b4c58611cc8cef/adjuntos/326/imagenes/000/412/0000412340/1200x675/smart/romina-lescano-diaz-turista-argentina-calafate.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 15:16:00 -0300"
       },
@@ -442,7 +442,7 @@
       {
         "titulo": "Presentaron el nuevo tráiler de Sonic 4: cuándo llega a los cines de Argentina",
         "link": "https://www.c5n.com/ratingcero/presentaron-el-nuevo-trailer-sonic-4-cuando-llega-los-cines-argentina-n256566",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/12bfda19436aabb0f37ab35c28078a71/adjuntos/326/imagenes/000/412/0000412614/1200x675/smart/sonic-4.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 16:43:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "En medio de su escandalosa separación, Facundo Arana protagonizó un papelón en Israel: el video",
         "link": "https://www.c5n.com/ratingcero/en-medio-su-escandalosa-separacion-facundo-arana-protagonizo-un-papelon-israel-el-video-n256570",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b72d676323dda64b8e221e710aa35e0a/adjuntos/326/imagenes/000/369/0000369808/1200x675/smart/facundo-arana.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 16:42:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "La compra millonaria de Mauro Icardi que desató la furia de su hija: \"Rompiste nuestra familia\"",
         "link": "https://www.c5n.com/ratingcero/la-compra-millonaria-mauro-icardi-que-desato-la-furia-su-hija-rompiste-nuestra-familia-n256563",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c6281dfa85d792a0d9ae1155e7826ea3/adjuntos/326/imagenes/000/409/0000409994/1200x675/smart/china-suarez-mauro-icardi-san-valentin-2026.png",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 15:56:00 -0300"
       },
@@ -828,11 +828,11 @@
         "fecha": "Wed, 09 Dec 2026 15:26:00 -0300"
       },
       {
-        "titulo": "Denuncia penal a la Franja Morada de Derecho por una presunta agresión al presidente de la Juventud Radical",
-        "link": "https://www.0221.com.ar/universidad/denuncia-penal-la-franja-morada-derecho-una-presunta-agresion-al-presidente-la-juventud-radical-n138684",
-        "imagen": "https://media.0221.com.ar/p/7c59039c95e0ca16879eeec6525ef548/adjuntos/357/imagenes/100/127/0100127013/1200x630/smart/elecciones-unlp-festejos-franja-morada-derecho-6jpeg.jpeg",
+        "titulo": "Las universidades preparan una contrapropuesta tras considerar insuficientes los fondos que ofrece el Gobierno",
+        "link": "https://www.0221.com.ar/universidad/las-universidades-preparan-una-contrapropuesta-considerar-insuficientes-los-fondos-que-ofrece-el-gobierno-n138743",
+        "imagen": "https://media.0221.com.ar/p/25c4a6aa73f744e373b50a3bc60989b8/adjuntos/357/imagenes/100/189/0100189044/1200x630/1566x957:1586x977/segunda-marcha-federal-universitaria-2jpg.jpg",
         "fuente": "0221 Universidad",
-        "fecha": "Tue, 08 Dec 2026 13:09:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 16:48:00 -0300"
       },
       {
         "titulo": "Edita, Isla Mujeres, Juan Sola y La Margarita en la agenda cultural para este fin de semana en La Plata",
@@ -856,11 +856,11 @@
         "fecha": "Wed, 09 Dec 2026 14:56:00 -0300"
       },
       {
-        "titulo": "El Gobierno prepara una oferta para acordar con las universidades antes de votar el Presupuesto 2027",
-        "link": "https://www.0221.com.ar/universidad/el-gobierno-prepara-una-oferta-acordar-las-universidades-antes-votar-el-presupuesto-2027-n138660",
-        "imagen": "https://media.0221.com.ar/p/6a461004c60391d4cb1589dee5f10cf5/adjuntos/357/imagenes/100/188/0100188972/1200x630/2512x1312:2532x1332/segunda-marcha-federal-universitaria-2jpeg.jpeg",
+        "titulo": "Denuncia penal a la Franja Morada de Derecho por una presunta agresión al presidente de la Juventud Radical",
+        "link": "https://www.0221.com.ar/universidad/denuncia-penal-la-franja-morada-derecho-una-presunta-agresion-al-presidente-la-juventud-radical-n138684",
+        "imagen": "https://media.0221.com.ar/p/7c59039c95e0ca16879eeec6525ef548/adjuntos/357/imagenes/100/127/0100127013/1200x630/smart/elecciones-unlp-festejos-franja-morada-derecho-6jpeg.jpeg",
         "fuente": "0221 Universidad",
-        "fecha": "Mon, 07 Dec 2026 16:53:00 -0300"
+        "fecha": "Tue, 08 Dec 2026 13:09:00 -0300"
       },
       {
         "titulo": "El músico de La Plata Agustín Parodi presentó \"Bienhechor\", su primer disco como Colocha",
@@ -884,11 +884,11 @@
         "fecha": "Wed, 09 Dec 2026 13:02:00 -0300"
       },
       {
-        "titulo": "La UNLP será sede de una conferencia sobre cómo generar empleo en tiempos de crisis",
-        "link": "https://www.0221.com.ar/universidad/la-unlp-sera-sede-una-conferencia-como-generar-empleo-tiempos-crisis-n138661",
-        "imagen": "https://media.0221.com.ar/p/3ba22cc1aeb479f65eb28dfc99e4f81b/adjuntos/357/imagenes/100/245/0100245006/1200x630/smart/edificio-karakachof.jpg",
+        "titulo": "El Gobierno prepara una oferta para acordar con las universidades antes de votar el Presupuesto 2027",
+        "link": "https://www.0221.com.ar/universidad/el-gobierno-prepara-una-oferta-acordar-las-universidades-antes-votar-el-presupuesto-2027-n138660",
+        "imagen": "https://media.0221.com.ar/p/6a461004c60391d4cb1589dee5f10cf5/adjuntos/357/imagenes/100/188/0100188972/1200x630/2512x1312:2532x1332/segunda-marcha-federal-universitaria-2jpeg.jpeg",
         "fuente": "0221 Universidad",
-        "fecha": "Mon, 07 Dec 2026 16:04:00 -0300"
+        "fecha": "Mon, 07 Dec 2026 16:53:00 -0300"
       },
       {
         "titulo": "La agenda cultural explota de opciones de la mano del Chango Spasiuk, Luz Gaggi, Mora y los Metegoles y más",
