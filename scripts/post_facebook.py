@@ -27,6 +27,7 @@ import re
 import sys
 import time
 import unicodedata
+from urllib.parse import urlparse
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -126,6 +127,20 @@ def tiene_imagen_de_vista_previa(nota):
     return bool(nota.get("imagen"))
 
 
+def dominio(link):
+    try:
+        d = urlparse(link).netloc.lower()
+        return d[4:] if d.startswith("www.") else d
+    except Exception:
+        return ""
+
+
+def uso_dominio(publicadas, link, ultimas=30):
+    """Cuantas de las ultimas publicaciones son del mismo medio que 'link'."""
+    d = dominio(link)
+    return sum(1 for p in publicadas[-ultimas:] if dominio(p.get("link", "")) == d)
+
+
 def elegir_varias(news, estado, ahora, maximo, extra=None):
     """Devuelve una lista de (categoria, nota, siguiente) en orden de rotacion.
     'siguiente' es la posicion de rotacion que queda despues de esa nota."""
@@ -146,6 +161,9 @@ def elegir_varias(news, estado, ahora, maximo, extra=None):
             if x.get("link") not in descartadas and es_candidata(x, vistas, ahora)
         ]
         candidatas.sort(key=lambda x: fecha_nota(x) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
+        # Variedad de medios: se prefieren los medios menos usados en las ultimas publicaciones
+        # (la sort es estable: dentro de cada medio queda primero la mas reciente).
+        candidatas.sort(key=lambda x: uso_dominio(vistas["publicadas"], x.get("link", "")))
         nota = None
         for c in candidatas[:6]:
             if not EXIGIR_FOTO or tiene_imagen_de_vista_previa(c):
