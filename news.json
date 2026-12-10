@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T11:01:25.134232+00:00",
+  "actualizado": "2026-12-10T11:05:38.953501+00:00",
   "categorias": {
     "politica": [
       {
@@ -289,11 +289,11 @@
         "fecha": "Wed, 09 Dec 2026 21:22:23 +0000"
       },
       {
-        "titulo": "Se mantienen las alertas por lluvias y ráfagas de viento en Buenos Aires: hasta cuándo siguen las tormentas",
-        "link": "https://www.c5n.com/sociedad/se-mantienen-las-alertas-lluvias-y-rafagas-viento-buenos-aires-cuando-siguen-las-tormentas-n256636",
+        "titulo": "Feroz temporal en AMBA provocó destrozos: qué zonas se encuentran en alerta y qué calles están cortadas",
+        "link": "https://www.c5n.com/sociedad/tormenta-destrozos-temporal-amba-jueves-10-diciembre-2026",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 07:19:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 07:46:00 -0300"
       },
       {
         "titulo": "Quién es el jefe narco uruguayo detenido en Cañuelas acusado de ordenar dos crímenes en Pilar y en Recoleta",
@@ -310,11 +310,11 @@
         "fecha": "Wed, 09 Dec 2026 18:56:56 +0000"
       },
       {
-        "titulo": "Loto Plus: resultado del sorteo 3942 del miércoles 9 de diciembre de 2026",
-        "link": "https://www.c5n.com/sociedad/loto-plus-resultado-del-sorteo-3942-del-miercoles-9-diciembre-2026-n256629",
+        "titulo": "Se mantienen las alertas por lluvias y ráfagas de viento en Buenos Aires: hasta cuándo siguen las tormentas",
+        "link": "https://www.c5n.com/sociedad/se-mantienen-las-alertas-lluvias-y-rafagas-viento-buenos-aires-cuando-siguen-las-tormentas-n256636",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 09 Dec 2026 22:59:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 07:19:00 -0300"
       },
       {
         "titulo": "Una niña y una monja fueron arrastradas por un río en Córdoba: desplegaron un operativo para encontrarlas",
@@ -331,11 +331,11 @@
         "fecha": "Wed, 09 Dec 2026 17:58:24 +0000"
       },
       {
-        "titulo": "Córdoba: desesperada búsqueda de una monja y una niña arrastradas por la crecida del río Anisacate",
-        "link": "https://www.c5n.com/sociedad/buscan-una-monja-y-una-nina-arrastradas-rio-anisacate-crecida-cordoba",
+        "titulo": "Loto Plus: resultado del sorteo 3942 del miércoles 9 de diciembre de 2026",
+        "link": "https://www.c5n.com/sociedad/loto-plus-resultado-del-sorteo-3942-del-miercoles-9-diciembre-2026-n256629",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 09 Dec 2026 22:46:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 22:59:00 -0300"
       },
       {
         "titulo": "Robó una ambulancia tras salir de una fiesta, manejó borracho y chocó contra un árbol",
@@ -356,7 +356,7 @@
       {
         "titulo": "El violento temporal en Paraguay finalmente dejó 12 muertos: el Gobierno declaró la emergencia por 30 días",
         "link": "https://www.c5n.com/mundo/el-violento-temporal-paraguay-finalmente-dejo-12-muertos-el-gobierno-declaro-la-emergencia-30-dias-n256642",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/3ef76f1ed4ffce1ce151b66834c64e24/adjuntos/326/imagenes/000/412/0000412723/1200x675/smart/paraguay-temporal.png",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 07:58:44 -0300"
       },
@@ -384,7 +384,7 @@
       {
         "titulo": "Estados Unidos prepara nuevas restricciones para exportar chips de IA a China tras el escándalo de Nvidia",
         "link": "https://www.c5n.com/mundo/estados-unidos-prepara-nuevas-restricciones-exportar-chips-ia-china-el-escandalo-nvidia-n256634",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/8ec01527e5703993e7662cdd1d05f570/adjuntos/326/imagenes/000/412/0000412824/1200x675/smart/nvidia-1-1.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 23:42:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Conmoción en Brasil: un joven mató a su madre y vivió días con el cadáver",
         "link": "https://www.c5n.com/mundo/conmocion-brasil-un-joven-mato-su-madre-y-vivio-dias-el-cadaver-n256591",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c0e75bd82ef2dc93840967478404564f/adjuntos/326/imagenes/000/412/0000412743/1200x675/smart/matricidio.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 19:38:00 -0300"
       },
@@ -424,20 +424,20 @@
         "fecha": "Wed, 09 Dec 2026 22:47:35 +0000"
       },
       {
-        "titulo": "Fue el Senado Romano, un incendio lo redujo a escombros, pero la Iglesia lo rescató: la Curia Julia y sus 2 mil años de historia",
-        "link": "https://www.infobae.com/historias/2026/12/10/fue-el-senado-romano-un-incendio-lo-redujo-a-escombros-pero-la-iglesia-lo-rescato-la-curia-julia-y-sus-2-mil-anos-de-historia/",
-        "imagen": "https://www.infobae.com/resizer/v2/GGEF53ZIVJEC7AJCGK62AVXZU4.jpg?auth=3d2d284a64ea65dcb3a9d6ab3dc548ee39ad1615983e4788124a1b52c8a766d9&smart=true&width=1200&height=600",
+        "titulo": "Los gases de efecto invernadero podrían triplicar los días de calor húmedo en India hacia 2100",
+        "link": "https://www.infobae.com/america/mundo/2026/12/10/los-gases-de-efecto-invernadero-podrian-triplicar-los-dias-de-calor-humedo-en-india-hacia-2100/",
+        "imagen": "https://www.infobae.com/resizer/v2/33OSIGTBV5EGBG72UVUW3NSTIE.png?auth=cdde3deb12eb38b18df774c603ba44b25c4d3dea35b89453afb1b33ac0be0947&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
         "fecha": "Thu, 10 Dec 2026 09:00:01 +0000"
       }
     ],
     "espectaculos": [
       {
-        "titulo": "Qué películas y series de Marvel tenés que ver antes del estreno de \"Avengers: Doomsday\"",
-        "link": "https://www.ambito.com/espectaculos/que-peliculas-y-series-marvel-tenes-que-ver-antes-del-estreno-avengers-doomsday-n6354127",
-        "imagen": "",
+        "titulo": "Manu por Ginóbili: cuándo estrena y de qué trata la docuserie en Disney+",
+        "link": "https://www.ambito.com/espectaculos/manu-ginobili-cuando-estrena-y-que-trata-la-docuserie-disney-n6353639",
+        "imagen": "https://media.ambito.com/p/4c919507c50a40b6d4752fff97f40de2/adjuntos/239/imagenes/042/649/0042649047/1200x675/smart/ginobili-2.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 09 Dec 2026 15:46:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 08:00:00 -0300"
       },
       {
         "titulo": "Subastaron la icónica chaqueta de cuero rojo que Michael Jackson lució en el videoclip de Thriller: cuánto pagaron",
@@ -454,18 +454,18 @@
         "fecha": "Wed, 09 Dec 2026 14:43:25 +0000"
       },
       {
-        "titulo": "Los capítulos más explosivos de la vida amorosa de Wanda Nara: del video íntimo al Wandagate",
-        "link": "https://www.infobae.com/teleshow/2026/12/10/de-un-video-intimo-al-wandagate-uno-a-uno-los-capitulos-mas-explosivos-de-la-vida-amorosa-de-wanda-nara/",
-        "imagen": "https://www.infobae.com/resizer/v2/5DLY733NJNEO3BFLN3OQ2PKFFY.png?auth=fd8fb2d92408f28c41b3481295c1735f6f28841db1f8f49c7299d20d25401824&smart=true&width=1536&height=1024",
+        "titulo": "De intentar vender una muñeca en el jardín a conquistar el prime time: la historia detrás de los 40 años de Wanda Nara",
+        "link": "https://www.infobae.com/teleshow/2026/12/10/de-intentar-vender-una-muneca-en-el-jardin-a-conquistar-el-prime-time-la-historia-detras-de-los-40-anos-de-wanda-nara/",
+        "imagen": "https://www.infobae.com/resizer/v2/7H64HDYB5ZB6ZGIIKG35TKDBLE.jpg?auth=73ae3d297aaf998e318ace9dcc0e8784cca8b63bf4f2349c6e37f5da7517afd8&smart=true&width=1583&height=890",
         "fuente": "Infobae",
         "fecha": "Thu, 10 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "¿Cuánto gana cada año Mariah Carey con \"All I Want for Christmas Is You\"?",
-        "link": "https://www.ambito.com/espectaculos/cuanto-gana-cada-ano-mariah-carey-all-i-want-for-christmas-is-you-n6220334",
-        "imagen": "",
+        "titulo": "Qué películas y series de Marvel tenés que ver antes del estreno de \"Avengers: Doomsday\"",
+        "link": "https://www.ambito.com/espectaculos/que-peliculas-y-series-marvel-tenes-que-ver-antes-del-estreno-avengers-doomsday-n6354127",
+        "imagen": "https://media.ambito.com/p/07e45312d5baaaef467b4437f73f75d2/adjuntos/239/imagenes/043/824/0043824731/avengers-doomsday.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 09 Dec 2026 15:38:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 15:46:00 -0300"
       },
       {
         "titulo": "La romántica declaración de amor de La China Suárez a Mauro Icardi en medio de su viaje a México",
@@ -482,18 +482,18 @@
         "fecha": "Wed, 09 Dec 2026 13:37:57 +0000"
       },
       {
-        "titulo": "De intentar vender una muñeca en el jardín a conquistar el prime time: la historia detrás de los 40 años de Wanda Nara",
-        "link": "https://www.infobae.com/teleshow/2026/12/10/de-intentar-vender-una-muneca-en-el-jardin-a-conquistar-el-prime-time-la-historia-detras-de-los-40-anos-de-wanda-nara/",
-        "imagen": "https://www.infobae.com/resizer/v2/7H64HDYB5ZB6ZGIIKG35TKDBLE.jpg?auth=73ae3d297aaf998e318ace9dcc0e8784cca8b63bf4f2349c6e37f5da7517afd8&smart=true&width=1583&height=890",
+        "titulo": "Los capítulos más explosivos de la vida amorosa de Wanda Nara: del video íntimo al Wandagate",
+        "link": "https://www.infobae.com/teleshow/2026/12/10/de-un-video-intimo-al-wandagate-uno-a-uno-los-capitulos-mas-explosivos-de-la-vida-amorosa-de-wanda-nara/",
+        "imagen": "https://www.infobae.com/resizer/v2/5DLY733NJNEO3BFLN3OQ2PKFFY.png?auth=fd8fb2d92408f28c41b3481295c1735f6f28841db1f8f49c7299d20d25401824&smart=true&width=1536&height=1024",
         "fuente": "Infobae",
         "fecha": "Thu, 10 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "Mariah Carey ganó el juicio por \"All I Want for Christmas Is You\" y deberán pagarle casi 600 mil dólares",
-        "link": "https://www.ambito.com/espectaculos/mariah-carey-gano-el-juicio-all-i-want-for-christmas-is-you-y-deberan-pagarle-casi-600-mil-dolares-n6354104",
-        "imagen": "",
+        "titulo": "¿Cuánto gana cada año Mariah Carey con \"All I Want for Christmas Is You\"?",
+        "link": "https://www.ambito.com/espectaculos/cuanto-gana-cada-ano-mariah-carey-all-i-want-for-christmas-is-you-n6220334",
+        "imagen": "https://media.ambito.com/p/98880f17249eb19de6d85c565e6ab539/adjuntos/239/imagenes/040/375/0040375210/mariah-careyjpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 09 Dec 2026 14:57:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 15:38:00 -0300"
       },
       {
         "titulo": "Escándalo en la familia Fort: la pelea por dinero detrás del faltazo de Marta y Felipe al cumpleaños del hijo de Rocío Marengo",
@@ -533,11 +533,11 @@
         "fecha": "Wed, 09 Dec 2026 21:50:00 -0300"
       },
       {
-        "titulo": "Los dos orbitadores de BepiColombo se separaron en Mercurio tras ocho años de viaje juntos",
-        "link": "https://www.infobae.com/tecno/2026/12/10/los-dos-orbitadores-de-bepicolombo-se-separaron-en-mercurio-tras-ocho-anos-de-viaje-juntos/",
-        "imagen": "https://www.infobae.com/resizer/v2/DFBE7JD7GBES3CDIVJPBTZJAQY.jpg?auth=d2ae628c5d6f73c27aa0df8cce2d53e38cd74c16b51270700b73cdce70828810&smart=true&width=1660&height=932",
+        "titulo": "Ataques con inteligencia artificial tumban portales de desempleo en al menos 17 estados de EEUU",
+        "link": "https://www.infobae.com/estados-unidos/2026/12/10/ataques-con-inteligencia-artificial-tumban-portales-de-desempleo-en-al-menos-17-estados-de-eeuu/",
+        "imagen": "https://www.infobae.com/resizer/v2/AGPTI5PNMJHARE5GQHOB3X22Z4?auth=d5acd847ae08af1b809162c67ab93622cf96971e22034089b8d11e2d47c98202&smart=true&width=1998&height=1124",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 10 Dec 2026 10:56:45 +0000"
+        "fecha": "Thu, 10 Dec 2026 11:01:23 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -561,11 +561,11 @@
         "fecha": "Wed, 09 Dec 2026 13:49:00 -0300"
       },
       {
-        "titulo": "Nvidia presenta con retraso su informe ante la SEC y confirma que el DOJ y el Departamento de Comercio la investigan por su vínculo con Megaspeed",
-        "link": "https://www.infobae.com/estados-unidos/2026/12/10/nvidia-presenta-con-retraso-su-informe-ante-la-sec-y-confirma-que-el-doj-y-el-departamento-de-comercio-la-investigan-por-su-vinculo-con-megaspeed/",
-        "imagen": "https://www.infobae.com/resizer/v2/OKY7IL65MZHUVB56I6MJFM4QMA.jpg?auth=cd939dc0d52a23f70751dda767ddf7f74e4f3e6003dbe6c3da43d3893342ba5c&smart=true&width=7328&height=4122",
+        "titulo": "Los dos orbitadores de BepiColombo se separaron en Mercurio tras ocho años de viaje juntos",
+        "link": "https://www.infobae.com/tecno/2026/12/10/los-dos-orbitadores-de-bepicolombo-se-separaron-en-mercurio-tras-ocho-anos-de-viaje-juntos/",
+        "imagen": "https://www.infobae.com/resizer/v2/DFBE7JD7GBES3CDIVJPBTZJAQY.jpg?auth=d2ae628c5d6f73c27aa0df8cce2d53e38cd74c16b51270700b73cdce70828810&smart=true&width=1660&height=932",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 10 Dec 2026 10:35:31 +0000"
+        "fecha": "Thu, 10 Dec 2026 10:56:45 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -589,11 +589,11 @@
         "fecha": "Wed, 09 Dec 2026 12:07:00 -0300"
       },
       {
-        "titulo": "Mattel dijo que no desarrolla juguetes con IA para niños, a un año y medio de su alianza con OpenAI",
-        "link": "https://www.infobae.com/tecno/2026/12/10/mattel-dijo-que-no-desarrolla-juguetes-con-ia-para-ninos-a-un-ano-y-medio-de-su-alianza-con-openai/",
-        "imagen": "https://www.infobae.com/resizer/v2/GTOQAKM7FVH7PF7QQJTHHSWUWE.png?auth=3b0787e292e1736e17e9fcbf4fd1e8e5d34e6668f5e8e175a04a5408f582084f&smart=true&width=2752&height=1536",
+        "titulo": "Nvidia presenta con retraso su informe ante la SEC y confirma que el DOJ y el Departamento de Comercio la investigan por su vínculo con Megaspeed",
+        "link": "https://www.infobae.com/estados-unidos/2026/12/10/nvidia-presenta-con-retraso-su-informe-ante-la-sec-y-confirma-que-el-doj-y-el-departamento-de-comercio-la-investigan-por-su-vinculo-con-megaspeed/",
+        "imagen": "https://www.infobae.com/resizer/v2/OKY7IL65MZHUVB56I6MJFM4QMA.jpg?auth=cd939dc0d52a23f70751dda767ddf7f74e4f3e6003dbe6c3da43d3893342ba5c&smart=true&width=7328&height=4122",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 10 Dec 2026 10:32:50 +0000"
+        "fecha": "Thu, 10 Dec 2026 10:35:31 +0000"
       },
       {
         "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
@@ -777,9 +777,9 @@
     ],
     "vida_sana": [
       {
-        "titulo": "“Los suplementos no reemplazan a una dieta y un estilo de vida saludables”, advierte un especialista en salud",
-        "link": "https://www.infobae.com/salud/2026/12/10/los-suplementos-no-reemplazan-a-una-dieta-y-un-estilo-de-vida-saludables-advierte-un-especialista-en-salud/",
-        "imagen": "https://www.infobae.com/resizer/v2/6OCX62TP5NDSNHHBIX3UE4FUJY.png?auth=d1a7bccf07f69ea27fc26742d98a87534441e95a80757afff91a807b08ae35da&smart=true&width=2118&height=1191",
+        "titulo": "Cuáles son los 8 hábitos poco conocidos que pueden influir en la edad biológica, según expertos",
+        "link": "https://www.infobae.com/salud/2026/12/10/cuales-son-los-8-habitos-poco-conocidos-que-pueden-influir-en-la-edad-biologica-segun-expertos/",
+        "imagen": "https://www.infobae.com/resizer/v2/JHWU5RYGFFCKDP67C6TBA3KXAU.png?auth=11d23c0c4c047f01d2bb1ae674cd8e48d6980d4c0c7cdb451d9f975ce431a934&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 10 Dec 2026 09:00:01 +0000"
       },
@@ -798,23 +798,23 @@
         "fecha": "Thu, 10 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Cuáles son los 8 hábitos poco conocidos que pueden influir en la edad biológica, según expertos",
-        "link": "https://www.infobae.com/salud/2026/12/10/cuales-son-los-8-habitos-poco-conocidos-que-pueden-influir-en-la-edad-biologica-segun-expertos/",
-        "imagen": "https://www.infobae.com/resizer/v2/JHWU5RYGFFCKDP67C6TBA3KXAU.png?auth=11d23c0c4c047f01d2bb1ae674cd8e48d6980d4c0c7cdb451d9f975ce431a934&smart=true&width=2752&height=1536",
+        "titulo": "“Los suplementos no reemplazan a una dieta y un estilo de vida saludables”, advierte un especialista en salud",
+        "link": "https://www.infobae.com/salud/2026/12/10/los-suplementos-no-reemplazan-a-una-dieta-y-un-estilo-de-vida-saludables-advierte-un-especialista-en-salud/",
+        "imagen": "https://www.infobae.com/resizer/v2/6OCX62TP5NDSNHHBIX3UE4FUJY.png?auth=d1a7bccf07f69ea27fc26742d98a87534441e95a80757afff91a807b08ae35da&smart=true&width=2118&height=1191",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 10 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "¿Es mejor comer frutos secos enteros o como mantequilla? Qué dice la ciencia",
-        "link": "https://www.infobae.com/salud/2026/12/10/es-mejor-comer-frutos-secos-enteros-o-como-mantequilla-que-dice-la-ciencia/",
-        "imagen": "https://www.infobae.com/resizer/v2/4COKFQEXHJECFLFGLC74ULK74Q.png?auth=2a2871757263050fdaff05165130ba1fcb6e7425b8ca0464c0470a20ed32236f&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Thu, 10 Dec 2026 09:00:00 +0000"
       },
       {
         "titulo": "Qué relación hay entre la sed que persiste después de beber agua y la necesidad real de electrolitos",
         "link": "https://www.infobae.com/salud/2026/12/10/que-relacion-hay-entre-la-sed-que-persiste-despues-de-beber-agua-y-la-necesidad-real-de-electrolitos/",
         "imagen": "https://www.infobae.com/resizer/v2/K66QNQG3OJHSLA25P4HAGV7BRU.png?auth=dd9520ed3d4a19f631235113cdab97191bb8d2e55dd110c3b8cef4ea41032e4e&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Thu, 10 Dec 2026 09:00:00 +0000"
+      },
+      {
+        "titulo": "Qué le pasa al cuerpo al dejar de tomar magnesio para dormir, según la ciencia",
+        "link": "https://www.infobae.com/salud/2026/12/10/que-le-pasa-al-cuerpo-al-dejar-de-tomar-magnesio-para-dormir-segun-la-ciencia/",
+        "imagen": "https://www.infobae.com/resizer/v2/SLJYUXAH7JA45PZJTFHMGT7MGI.png?auth=c223157fb7bbe643fd9d14716a12c386c4348a6281871ad786da6de13b064acc&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 10 Dec 2026 09:00:00 +0000"
       }
@@ -835,18 +835,18 @@
         "fecha": "Wed, 09 Dec 2026 20:22:00 -0300"
       },
       {
-        "titulo": "Edita, Isla Mujeres, Juan Sola y La Margarita en la agenda cultural para este fin de semana en La Plata",
-        "link": "https://www.0221.com.ar/que-hago/edita-isla-mujeres-juan-sola-y-la-margarita-la-agenda-cultural-este-fin-semana-la-plata-n138529",
-        "imagen": "",
+        "titulo": "La Plata Muerde, Usted Señálemelo, Chaza Peña y más en la agenda cultural de La Plata",
+        "link": "https://www.0221.com.ar/que-hago/la-plata-muerde-usted-senalemelo-chaza-pena-y-mas-la-agenda-cultural-la-plata-n138724",
+        "imagen": "https://media.0221.com.ar/p/13a5fa7cf6e1d50472b038567c67cb39/adjuntos/357/imagenes/100/303/0100303225/1200x630/smart/la-plata-muerde-2026-15.jpeg",
         "fuente": "0221 ¿Qué Hago?",
-        "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 07:56:00 -0300"
       },
       {
-        "titulo": "Cuenta DNI del Banco Provincia: los descuentos de este jueves 10 de diciembre 2026",
-        "link": "https://www.eldia.com/la-ciudad/cuenta-dni-del-banco-provincia-los-descuentos-de-este-jueves-10-de-diciembre-2026-la-ciudad_1796900049",
+        "titulo": "Tras las lluvias seguirá nublado",
+        "link": "https://www.eldia.com/quilmes/tras-las-lluvias-seguira-nublado-quilmes_1796899140",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 10:54:09 GMT"
+        "fecha": "Thu, 10 Dec 2026 10:57:49 GMT"
       },
       {
         "titulo": "Así nació el mapa interactivo de La Plata que muestra el progreso de la ciudad desde 1882 hasta hoy en 3D",
@@ -863,18 +863,18 @@
         "fecha": "Wed, 09 Dec 2026 18:29:00 -0300"
       },
       {
-        "titulo": "El músico de La Plata Agustín Parodi presentó \"Bienhechor\", su primer disco como Colocha",
-        "link": "https://www.0221.com.ar/que-hago/el-musico-la-plata-agustin-parodi-presento-bienhechor-su-primer-disco-como-colocha-n138560",
-        "imagen": "https://media.0221.com.ar/p/45627ac856652ff00e9d84cf62f45698/adjuntos/357/imagenes/100/307/0100307280/1200x630/2893x2729:2913x2749/colocha-17.jpg",
+        "titulo": "Edita, Isla Mujeres, Juan Sola y La Margarita en la agenda cultural para este fin de semana en La Plata",
+        "link": "https://www.0221.com.ar/que-hago/edita-isla-mujeres-juan-sola-y-la-margarita-la-agenda-cultural-este-fin-semana-la-plata-n138529",
+        "imagen": "",
         "fuente": "0221 ¿Qué Hago?",
-        "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
+        "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "Los cortes de luz de Edelap castigaban a los vecinos este jueves tras la tormenta",
-        "link": "https://www.eldia.com/la-ciudad/los-cortes-de-luz-de-edelap-castigaban-a-los-vecinos-este-jueves-tras-la-tormenta-la-ciudad_1796898600",
+        "titulo": "Tras la tormenta, cómo seguirá el tiempo este jueves en La Plata y cuánto llovió en cada barrio",
+        "link": "https://www.eldia.com/la-ciudad/tras-la-tormenta-como-seguira-el-tiempo-este-jueves-en-la-plata-y-cuanto-llovio-en-cada-barrio-la-ciudad_1796898900",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 10:45:06 GMT"
+        "fecha": "Thu, 10 Dec 2026 10:40:56 GMT"
       },
       {
         "titulo": "La Provincia licitó una obra para ampliar la red de agua potable y mejorar la presión en La Plata",
@@ -891,18 +891,18 @@
         "fecha": "Wed, 09 Dec 2026 16:48:00 -0300"
       },
       {
-        "titulo": "La agenda cultural explota de opciones de la mano del Chango Spasiuk, Luz Gaggi, Mora y los Metegoles y más",
-        "link": "https://www.0221.com.ar/que-hago/la-agenda-cultural-explota-opciones-la-mano-del-chango-spasiuk-luz-gaggi-mora-y-los-metegoles-y-mas-n138481",
-        "imagen": "https://media.0221.com.ar/p/e8f34d30e17f44f3b2c155105ee30103/adjuntos/357/imagenes/100/154/0100154154/1200x630/smart/foto-chango-spasiuk-11jpg.jpg",
+        "titulo": "El músico de La Plata Agustín Parodi presentó \"Bienhechor\", su primer disco como Colocha",
+        "link": "https://www.0221.com.ar/que-hago/el-musico-la-plata-agustin-parodi-presento-bienhechor-su-primer-disco-como-colocha-n138560",
+        "imagen": "https://media.0221.com.ar/p/45627ac856652ff00e9d84cf62f45698/adjuntos/357/imagenes/100/307/0100307280/1200x630/2893x2729:2913x2749/colocha-17.jpg",
         "fuente": "0221 ¿Qué Hago?",
-        "fecha": "Fri, 04 Dec 2026 07:31:00 -0300"
+        "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
       },
       {
-        "titulo": "Pérez queda libre pero no suena en el Pincha",
-        "link": "https://www.eldia.com/deportes/perez-queda-libre-pero-no-suena-en-el-pincha-deportes_1796886438",
+        "titulo": "Palacios, uno de los jugadores a vender",
+        "link": "https://www.eldia.com/deportes/palacios-uno-de-los-jugadores-a-vender-deportes_1796886498",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 08:47:10 GMT"
+        "fecha": "Thu, 10 Dec 2026 08:47:19 GMT"
       }
     ]
   }
