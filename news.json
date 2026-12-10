@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T18:15:50.258391+00:00",
+  "actualizado": "2026-12-10T18:21:09.776895+00:00",
   "categorias": {
     "politica": [
       {
@@ -24,18 +24,11 @@
         "fecha": "Thu, 10 Dec 2026 14:10:00 -0300"
       },
       {
-        "titulo": "Seguí en vivo el debate en comisiones del Senado sobre el Presupuesto 2027",
-        "link": "https://www.c5n.com/politica/senado-debate-comisiones-presupuesto-2027-10-diciembre-2026",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 15:14:00 -0300"
-      },
-      {
         "titulo": "Hallaron muerto a un alto funcionario del PAMI de Santa Cruz denunciado por coimas en el organismo",
         "link": "https://www.infobae.com/politica/2026/12/10/hallaron-muerto-a-un-alto-funcionario-del-pami-de-santa-cruz-denunciado-por-coimas-en-el-organismo/",
         "imagen": "https://www.infobae.com/resizer/v2/RRTASRA7TBEQZFOYIKQZVXB5DE.png?auth=5dcc2fe46b5318042a77c518be0df161f46f72390268285a4002007f381c0ad9&smart=true&width=542&height=305",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 17:44:44 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:12:20 +0000"
       },
       {
         "titulo": "Macri enfría el acuerdo electoral con La Libertad Avanza: “está en stand by”",
@@ -66,13 +59,6 @@
         "fecha": "Thu, 10 Dec 2026 11:52:00 -0300"
       },
       {
-        "titulo": "Causa Andis: Miguel Ángel Calvete se negó a declarar y a responder preguntas",
-        "link": "https://www.c5n.com/politica/causa-andis-miguel-angel-calvete-se-nego-declarar-y-responder-preguntas-n256681",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 14:32:00 -0300"
-      },
-      {
         "titulo": "Reelecciones indefinidas: Kicillof pide tratar el tema sin importar la autoría del proyecto",
         "link": "https://www.infobae.com/politica/2026/12/10/reelecciones-indefinidas-kicillof-pide-tratar-el-tema-sin-importar-la-autoria-del-proyecto/",
         "imagen": "https://www.infobae.com/resizer/v2/42WUZTMVPVET5A5OOT5ZGQQSGU.jpg?auth=6c75e3db12f780becd57ed45a6840aabb39b16eeb15de1cb0c2364dcacdff57b&smart=true&width=4912&height=3275",
@@ -85,6 +71,20 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Thu, 10 Dec 2026 15:03:18 +0000"
+      },
+      {
+        "titulo": "Causa ANDIS: Miguel Ángel Calvete se negó a declarar y rechazó responder preguntas",
+        "link": "https://www.ambito.com/politica/causa-andis-miguel-angel-calvete-se-nego-declarar-y-rechazo-responder-preguntas-n6354505",
+        "imagen": "https://media.ambito.com/p/15be47cc23a0362fa5d9a2a5dfa52469/adjuntos/239/imagenes/043/826/0043826537/1200x675/658x221:678x241/gemini_generated_image_5qlrm35qlrm35qlr.jpeg",
+        "fuente": "Ámbito",
+        "fecha": "Thu, 10 Dec 2026 14:31:00 -0300"
+      },
+      {
+        "titulo": "Con la Ley de Ludopatía, La Cámpora gana una caja de $20.000 millones por mes para el 2027",
+        "link": "https://www.clarin.com/politica/campora-hace-caja-2027-manotea-juego-20000-millones-mes-apoyo-kicillof_0_h1eKkstsNX.html",
+        "imagen": "https://www.clarin.com/img/2026/12/10/1xA9SsIuW_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Thu, 10 Dec 2026 15:41:55 +0000"
       }
     ],
     "economia": [
@@ -117,6 +117,13 @@
         "fecha": "Thu, 10 Dec 2026 17:57:58 +0000"
       },
       {
+        "titulo": "En CABA, la inflación fue del 1,6% en noviembre",
+        "link": "https://www.tiempoar.com.ar/ta_article/caba-la-inflacion-fue-del-16-en-noviembre/",
+        "imagen": "",
+        "fuente": "Tiempo Argentino",
+        "fecha": "Thu, 10 Dec 2026 17:37:45 +0000"
+      },
+      {
         "titulo": "El dólar mayorista sube por cuarta jornada al hilo y renueva máximos nominales",
         "link": "https://www.ambito.com/economia/el-dolar-volvio-subir-y-alcanzo-un-nuevo-record-nominal-que-espera-el-mercado-n6354286",
         "imagen": "https://media.ambito.com/p/5fda132dccdfd338f329f9f52d470c5b/adjuntos/351/imagenes/041/469/0041469386/1200x675/smart/dolar-tipo-cambio-divisa.jpg",
@@ -145,6 +152,13 @@
         "fecha": "Thu, 10 Dec 2026 17:57:22 +0000"
       },
       {
+        "titulo": "La construcción no levanta cabeza: se desplomó 4,3% en octubre",
+        "link": "https://www.tiempoar.com.ar/ta_article/construccion-desplomo-43-octubre/",
+        "imagen": "",
+        "fuente": "Tiempo Argentino",
+        "fecha": "Wed, 09 Dec 2026 21:49:31 +0000"
+      },
+      {
         "titulo": "Las compras de Kevin de \"Mi Pobre Angelito\" costaron en 1990 u$s19.83: cuánto sale hoy",
         "link": "https://www.ambito.com/economia/las-compras-kevin-mi-pobre-angelito-costaron-1990-us1983-cuanto-sale-hoy-n6354446",
         "imagen": "https://media.ambito.com/p/96228c25c4064c05a112450583f81fd5/adjuntos/239/imagenes/043/826/0043826142/1200x675/672x285:692x305/kevin-mcallister-compras.png",
@@ -157,20 +171,6 @@
         "imagen": "https://www.clarin.com/img/2026/12/10/seCfzUVmy_1200x630__1.jpg",
         "fuente": "Clarín",
         "fecha": "Thu, 10 Dec 2026 16:20:41 +0000"
-      },
-      {
-        "titulo": "La inflación en la Ciudad de Buenos Aires fue de 1,6% en noviembre y acumula 28,1% en lo que va del año",
-        "link": "https://www.c5n.com/economia/la-inflacion-la-ciudad-buenos-aires-fue-16-noviembre-y-acumula-281-lo-que-va-del-ano-n256662",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 11:05:00 -0300"
-      },
-      {
-        "titulo": "La debacle de Plus Ultra, la aerolínea que dejó de volar a Buenos Aires 6 meses después de su lanzamiento: 25.000 pasajeros afectados",
-        "link": "https://www.infobae.com/economia/2026/12/10/la-debacle-de-plus-ultra-la-aerolinea-que-dejo-de-volar-a-buenos-aires-6-meses-despues-de-su-lanzamiento-25000-pasajeros-afectados/",
-        "imagen": "https://www.infobae.com/resizer/v2/IUPHSBYWQFGY3PW73EBDU3CT34.jpg?auth=9bcef0d471dd3e8cba9259b265abd960a0a6f629e3ca05a6c02a68615a394c46&smart=true&width=1248&height=690",
-        "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 17:56:39 +0000"
       }
     ],
     "deportes": [
@@ -191,7 +191,7 @@
       {
         "titulo": "En menos de una hora, River y Central agotaron las entradas para la final del Torneo Clausura",
         "link": "https://www.c5n.com/deportes/river-central-venta-entradas-final-torneo-clausura-jueves-10-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b5a17ac2de6a4e4a747ee4b276a3effe/adjuntos/326/imagenes/000/412/0000412180/1200x675/smart/river-vs-rosario-central.png",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 15:05:00 -0300"
       },
@@ -279,7 +279,7 @@
         "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/condenaron-a-12-anos-de-prision-al-hombre-que-apunalo-a-dos-bailarinas-en-un-estudio-de-danza/",
         "imagen": "https://www.infobae.com/resizer/v2/BP4GGUQSVZFQFLCI6GZAZ32ZIM.jpg?auth=b31c258e8ebfbe1aa9764f79f820e232fbc7a7385ff0234ee2e079e696c67f97&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:10:46 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:19:42 +0000"
       },
       {
         "titulo": "Apuñaló a una bailarina de Showmatch y a la dueña de una escuela de danza en Palermo: hoy dan a conocer el veredicto",
@@ -300,7 +300,7 @@
         "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/detuvieron-a-seis-policias-por-presuntas-irregularidades-en-el-pago-de-horas-extras-durante-operativos-en-recitales/",
         "imagen": "https://www.infobae.com/resizer/v2/3EEH3KKKTBAF7EFENQWX5GRLLY.png?auth=89e23bc11bea1c62c898a896f08b5d1505ee95a8161d71837237de3bf67878ee&smart=true&width=1128&height=528",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:10:04 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:13:47 +0000"
       },
       {
         "titulo": "Dos crímenes por encargo y una promesa: \"Quedáte tranquila que a las mujeres y a los niños no les vamos a hacer nada\"",
@@ -368,11 +368,11 @@
         "fecha": "Thu, 10 Dec 2026 16:08:47 +0000"
       },
       {
-        "titulo": "Corte de Uruguay confirmó la condena a chofer que chocó en Punta del Este y causó la muerte de dos modelos argentinas",
-        "link": "https://www.infobae.com/america/america-latina/2026/12/10/corte-de-uruguay-confirmo-la-condena-a-chofer-que-choco-en-punta-del-este-y-causo-la-muerte-de-dos-modelos-argentinas/",
-        "imagen": "https://www.infobae.com/resizer/v2/SS7CP5OCNJBVZBGCTLSKYAYILI.jpg?auth=26a0224e10fcc9ef94b01a594b4eb387c2083e28f09f3c6ba5bb41bf9b94c3bc&smart=true&width=1920&height=1080",
+        "titulo": "El tabaquero cubano que batió cinco récords Guinness con puros de dimensiones monumentales murió a los 82 años en La Habana",
+        "link": "https://www.infobae.com/cuba/2026/12/10/el-tabaquero-cubano-que-batio-cinco-records-guinness-con-puros-de-dimensiones-monumentales-murio-a-los-82-anos-en-la-habana/",
+        "imagen": "https://www.infobae.com/resizer/v2/Q4PQN4KCRFDDHDARVU7ORWFQ2U.jpg?auth=397885312f656d96e766ea0e56b210723cce99adbd4841414b15122ffaec0818&smart=true&width=1920&height=1079",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:04:10 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:15:42 +0000"
       },
       {
         "titulo": "La oficina meteorológica del Reino Unido advirtió que el 2027 será el año más caluroso jamás registrado en la Tierra",
@@ -396,11 +396,11 @@
         "fecha": "Thu, 10 Dec 2026 15:51:03 +0000"
       },
       {
-        "titulo": "Parlamento uruguayo homenajeó al ‘Maestro’ Óscar Tabárez, ex entrenador de la selección nacional",
-        "link": "https://www.infobae.com/america/america-latina/2026/12/10/parlamento-uruguayo-homenajeo-al-maestro-oscar-tabarez-ex-entrenador-de-la-seleccion-nacional/",
-        "imagen": "https://www.infobae.com/resizer/v2/OOZFGRQINRB2FKJOMB2WFFDBZY.jpeg?auth=afe7ef4ca3fe9954c7baf407450710014789b9da9321bd48d8976d865f2937d9&smart=true&width=2000&height=1331",
+        "titulo": "Corte de Uruguay confirmó la condena a chofer que chocó en Punta del Este y causó la muerte de dos modelos argentinas",
+        "link": "https://www.infobae.com/america/america-latina/2026/12/10/corte-de-uruguay-confirmo-la-condena-a-chofer-que-choco-en-punta-del-este-y-causo-la-muerte-de-dos-modelos-argentinas/",
+        "imagen": "https://www.infobae.com/resizer/v2/SS7CP5OCNJBVZBGCTLSKYAYILI.jpg?auth=26a0224e10fcc9ef94b01a594b4eb387c2083e28f09f3c6ba5bb41bf9b94c3bc&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:03:04 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:04:10 +0000"
       },
       {
         "titulo": "Conmoción en Brasil: mataron a un intendente de Río de Janeiro a plena luz del día y quedó filmado el momento del ataque",
@@ -424,11 +424,11 @@
         "fecha": "Thu, 10 Dec 2026 15:38:25 +0000"
       },
       {
-        "titulo": "Nueva York presentó un plan de USD 162 millones para personas sin hogar: qué cambios contempla",
-        "link": "https://www.infobae.com/estados-unidos/2026/12/10/nueva-york-presento-un-plan-de-usd-162-millones-para-personas-sin-hogar-que-cambios-contempla/",
-        "imagen": "https://www.infobae.com/resizer/v2/K6ZNSFXRISGQCI34U6LW35OX2E.jpg?auth=a766e8b22f333c4c9e12595198154be434c50b28dbc5656505020df846582f3d&smart=true&width=5326&height=3551",
+        "titulo": "Parlamento uruguayo homenajeó al ‘Maestro’ Óscar Tabárez, ex entrenador de la selección nacional",
+        "link": "https://www.infobae.com/america/america-latina/2026/12/10/parlamento-uruguayo-homenajeo-al-maestro-oscar-tabarez-ex-entrenador-de-la-seleccion-nacional/",
+        "imagen": "https://www.infobae.com/resizer/v2/OOZFGRQINRB2FKJOMB2WFFDBZY.jpeg?auth=afe7ef4ca3fe9954c7baf407450710014789b9da9321bd48d8976d865f2937d9&smart=true&width=2000&height=1331",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 17:57:48 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:03:04 +0000"
       }
     ],
     "espectaculos": [
@@ -454,11 +454,11 @@
         "fecha": "Thu, 10 Dec 2026 16:32:09 +0000"
       },
       {
-        "titulo": "La señal que recibió Lizy Tagliani para recordar un momento clave de su infancia con su mamá: “De repente volví a mi casa”",
-        "link": "https://www.infobae.com/teleshow/2026/12/10/la-senal-que-recibio-lizy-tagliani-para-recordar-un-momento-clave-de-su-infancia-con-su-mama-de-repente-volvi-a-mi-casa/",
-        "imagen": "https://www.infobae.com/resizer/v2/WCO3WKLS4NGA5GSOK4NZPB4DFI.png?auth=31774258cadb0b5f0fc56e6c2db0f0fd1992fa215b09361c584bc87c93bbfce7&smart=true&width=2752&height=1536",
+        "titulo": "Se casó la mejor amiga de Tini Stoessel y una foto despertó sospechas: la misteriosa aparición de la cantante",
+        "link": "https://www.infobae.com/teleshow/2026/12/10/se-caso-la-mejor-amiga-de-tini-stoessel-y-una-foto-desperto-sospechas-la-misteriosa-aparicion-de-la-cantante/",
+        "imagen": "https://www.infobae.com/resizer/v2/LHGIOY7GENCJLIYUQLR5OZJRYQ.png?auth=327367272e69a7faf4a5cf6406b729012e4426b12f150900d78e861eeda67887&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:05:35 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:13:08 +0000"
       },
       {
         "titulo": "\"Las gratitudes\" y la gramática de lo oculto",
@@ -482,11 +482,11 @@
         "fecha": "Thu, 10 Dec 2026 14:33:31 +0000"
       },
       {
-        "titulo": "Se casó la mejor amiga de Tini Stoessel y una foto despertó sospechas: la misteriosa aparición de la cantante",
-        "link": "https://www.infobae.com/teleshow/2026/12/10/se-caso-la-mejor-amiga-de-tini-stoessel-y-una-foto-desperto-sospechas-la-misteriosa-aparicion-de-la-cantante/",
-        "imagen": "https://www.infobae.com/resizer/v2/LHGIOY7GENCJLIYUQLR5OZJRYQ.png?auth=327367272e69a7faf4a5cf6406b729012e4426b12f150900d78e861eeda67887&smart=true&width=1920&height=1080",
+        "titulo": "La señal que recibió Lizy Tagliani para recordar un momento clave de su infancia con su mamá: “De repente volví a mi casa”",
+        "link": "https://www.infobae.com/teleshow/2026/12/10/la-senal-que-recibio-lizy-tagliani-para-recordar-un-momento-clave-de-su-infancia-con-su-mama-de-repente-volvi-a-mi-casa/",
+        "imagen": "https://www.infobae.com/resizer/v2/WCO3WKLS4NGA5GSOK4NZPB4DFI.png?auth=31774258cadb0b5f0fc56e6c2db0f0fd1992fa215b09361c584bc87c93bbfce7&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 17:56:02 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:05:35 +0000"
       },
       {
         "titulo": "Cate Blanchett vuelve a interpretar a Valka en el primer tráiler de la película \"Cómo entrenar a tu dragón 2\"",
