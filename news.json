@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T06:20:47.079737+00:00",
+  "actualizado": "2026-12-10T06:25:37.014299+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Anthropic reveló que su IA encontró un nuevo método para resolver problemas matemáticos que protegen internet",
         "link": "https://www.ambito.com/tecnologia/anthropic-revelo-que-su-ia-encontro-un-nuevo-metodo-resolver-problemas-matematicos-que-protegen-internet-n6351144",
         "imagen": "https://media.ambito.com/p/46b29f0e7020f56f1432528d21646b6a/adjuntos/239/imagenes/043/147/0043147035/1200x675/745x583:765x603/anthropic.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Nvidia cambia su política de exportación para evitar el desvío de chips a China",
         "link": "https://www.ambito.com/tecnologia/nvidia-cambia-su-politica-exportacion-evitar-el-desvio-chips-china-n6351025",
         "imagen": "https://media.ambito.com/p/477efc690e423db85f67362cc7ebf362/adjuntos/239/imagenes/043/019/0043019396/chips-inteligente-nvidia.jpg",
@@ -587,20 +601,6 @@
         "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 12:07:00 -0300"
-      },
-      {
-        "titulo": "Criptografía poscuántica: qué es y cómo se debe preparar cualquier empresa",
-        "link": "https://www.infobae.com/tecno/2026/12/10/criptografia-poscuantica-que-es-y-como-se-debe-preparar-cualquier-empresa/",
-        "imagen": "https://www.infobae.com/resizer/v2/4BZEH4A3KNEFLMWTCHK554X7GE.JPG?auth=d425cbc3baa4ef74565058fe606e1bd8c7d81e6474cf6a399f3cd149b782ede6&smart=true&width=4000&height=2668",
-        "fuente": "Infobae Tecno",
-        "fecha": "Thu, 10 Dec 2026 02:08:45 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "Reconocimiento a los mejores promedios de escuelas primarias",
-        "link": "https://www.eldia.com/la-ciudad/reconocimiento-a-los-mejores-promedios-de-escuelas-primarias-la-ciudad_1796882123",
+        "titulo": "Regreso en los cines: por qué seguimos amando “Realmente amor”",
+        "link": "https://www.eldia.com/espectaculos/regreso-en-los-cines-por-que-seguimos-amando-realmente-amor-espectaculos_1796883832",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 05:55:23 GMT"
+        "fecha": "Thu, 10 Dec 2026 06:23:52 GMT"
       },
       {
         "titulo": "Un incendio destruyó una casa en City Bell y una mujer con cuatro hijos necesita ayuda para empezar de nuevo",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
       },
       {
-        "titulo": "Mascotas: agua, sombra y hasta peluquería para aliviar el verano",
-        "link": "https://www.eldia.com/la-ciudad/mascotas-agua-sombra-y-hasta-peluqueria-para-aliviar-el-verano-la-ciudad_1796882003",
+        "titulo": "María Susini se suma a “MasterChef” y genera revuelo",
+        "link": "https://www.eldia.com/espectaculos/maria-susini-se-suma-a-masterchef-y-genera-revuelo-espectaculos_1796883592",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 05:53:23 GMT"
+        "fecha": "Thu, 10 Dec 2026 06:19:52 GMT"
       },
       {
         "titulo": "Elevan a naranja el nivel de alerta por fuertes tormentas para La Plata y la región",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 04 Dec 2026 07:31:00 -0300"
       },
       {
-        "titulo": "La lluvia anegó calles y lo de siempre: apagón",
-        "link": "https://www.eldia.com/la-ciudad/la-lluvia-anego-calles-y-lo-de-siempre-apagon-la-ciudad_1796881883",
+        "titulo": "La boda de Tini y De Paul: se supo quién los va a casar",
+        "link": "https://www.eldia.com/espectaculos/la-boda-de-tini-y-de-paul-se-supo-quien-los-va-a-casar-espectaculos_1796883472",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 05:51:23 GMT"
+        "fecha": "Thu, 10 Dec 2026 06:17:52 GMT"
       }
     ]
   }
