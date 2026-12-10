@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-10T23:35:51.933287+00:00",
+  "actualizado": "2026-12-10T23:40:48.816376+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "La UCA respaldó institucionalmente a Agustín Salvia en medio de la polémica por el informe de pobreza",
         "link": "https://www.ambito.com/politica/la-uca-respaldo-institucionalmente-agustin-salvia-medio-la-polemica-el-informe-pobreza-n6354668",
-        "imagen": "https://media.ambito.com/p/f857294a826ec0773d9624b8902bb7f2/adjuntos/239/imagenes/043/817/0043817364/1200x675/753x290:773x310/agustin-salvia-uca.jpg",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Thu, 10 Dec 2026 20:30:00 -0300"
       },
@@ -47,7 +47,7 @@
       {
         "titulo": "Dirigentes de distintos espacios homenajearon a Raúl Alfonsín en Chascomús",
         "link": "https://www.ambito.com/politica/dirigentes-distintos-espacios-homenajearon-raul-alfonsin-chascomus-n6354659",
-        "imagen": "https://media.ambito.com/p/501cd70c8c92a2b7b47782e274954f36/adjuntos/239/imagenes/043/827/0043827335/1200x675/smart/homenaje-alfonsin.jpg",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Thu, 10 Dec 2026 20:18:00 -0300"
       },
@@ -210,6 +210,13 @@
         "fecha": "Thu, 10 Dec 2026 22:55:36 +0000"
       },
       {
+        "titulo": "Histórico: con 13 años, Faustino Oro se consagró campeón argentino de ajedrez en La Plata",
+        "link": "https://www.eldia.com/deportes/faustino-oro-acaricia-el-titulo-argentino-deportes_1796885658",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Thu, 10 Dec 2026 23:39:22 GMT"
+      },
+      {
         "titulo": "González Pirez lamentó la derrota en la final de la Libertadores y pidió por la continuidad de Medina",
         "link": "https://www.eldia.com/deportes/gonzalez-pirez-lamento-la-derrota-en-la-final-de-la-libertadores-y-pidio-por-la-continuidad-de-medina-deportes_1796938185",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Thu, 10 Dec 2026 21:26:56 GMT"
-      },
-      {
-        "titulo": "La Fórmula 1 confirmó el regreso de los motores V8 a partir de la temporada 2030",
-        "link": "https://www.eldia.com/deportes/la-formula-1-confirmo-el-regreso-de-los-motores-v8-a-partir-de-la-temporada-2030-deportes_1796936276",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Thu, 10 Dec 2026 20:57:56 GMT"
       },
       {
         "titulo": "La Liga Profesional de Fútbol confirmó el calendario 2027: ¿cuándo se jugarán el Apertura y el Clausura?",
@@ -440,11 +440,11 @@
         "fecha": "Thu, 10 Dec 2026 18:11:00 -0300"
       },
       {
-        "titulo": "Julieta Prandi tuvo un accidente de tránsito en Núñez: qué pasó y cómo está su salud",
-        "link": "https://www.c5n.com/ratingcero/julieta-prandi-tuvo-un-accidente-transito-nunez-que-paso-y-como-esta-su-salud-n256722",
+        "titulo": "Rusherking ventiló qué hizo la China Suárez con el lujoso auto que le regaló antes de su separación",
+        "link": "https://www.c5n.com/ratingcero/rusherking-ventilo-que-hizo-la-china-suarez-el-lujoso-auto-que-le-regalo-antes-su-separacion-n256728",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 19:55:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 20:35:00 -0300"
       },
       {
         "titulo": "Ney Matogrosso en el Gran Rex: la amazónica sensualidad de un artista sin tiempo",
@@ -468,11 +468,11 @@
         "fecha": "Thu, 10 Dec 2026 16:41:00 -0300"
       },
       {
-        "titulo": "¿Se agranda la familia? El llamativo detalle en el árbol de Navidad de Alexis Mac Allister y Ailén Cova que despertó sospechas",
-        "link": "https://www.c5n.com/ratingcero/se-agranda-la-familia-el-llamativo-detalle-el-arbol-navidad-alexis-mac-allister-y-ailen-cova-que-desperto-sospechas-n256712",
+        "titulo": "Julieta Prandi tuvo un accidente de tránsito en Núñez: qué pasó y cómo está su salud",
+        "link": "https://www.c5n.com/ratingcero/julieta-prandi-tuvo-un-accidente-transito-nunez-que-paso-y-como-esta-su-salud-n256722",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 19:28:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 19:55:00 -0300"
       },
       {
         "titulo": "La temporada 2 de \"El caballero de los Siete Reinos\" tiene fecha de estreno confirmada: Dunk y Egg enfrentan a \"la Viuda Roja\" el 21 de febrero de 2027",
@@ -496,11 +496,11 @@
         "fecha": "Thu, 10 Dec 2026 14:56:00 -0300"
       },
       {
-        "titulo": "Dos tortas de Hello Kitty y una cartera: así sorprendieron a Wanda Nara por su cumpleaños en MasterChef Celebrity",
-        "link": "https://www.c5n.com/ratingcero/dos-tortas-hello-kitty-y-una-cartera-asi-sorprendieron-wanda-nara-su-cumpleanos-masterchef-celebrity-n256708",
+        "titulo": "¿Se agranda la familia? El llamativo detalle en el árbol de Navidad de Alexis Mac Allister y Ailén Cova que despertó sospechas",
+        "link": "https://www.c5n.com/ratingcero/se-agranda-la-familia-el-llamativo-detalle-el-arbol-navidad-alexis-mac-allister-y-ailen-cova-que-desperto-sospechas-n256712",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 18:59:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 19:28:00 -0300"
       },
       {
         "titulo": "Subastan por una cifra millonaria la chaqueta de “Thriller” que Michael Jackson regaló a un músico",
@@ -842,11 +842,11 @@
         "fecha": "Thu, 10 Dec 2026 19:55:00 -0300"
       },
       {
-        "titulo": "El Museo de La Plata se ubicó dentro del ranking de los 100 mejores del mundo",
-        "link": "https://www.eldia.com/la-ciudad/el-museo-de-la-plata-se-ubico-dentro-del-ranking-de-los-100-mejores-del-mundo-la-ciudad_1796944183",
+        "titulo": "A cargar combustible antes del brindis",
+        "link": "https://www.eldia.com/la-ciudad/a-cargar-combustible-antes-del-brindis-la-ciudad_1796945061",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 23:09:43 GMT"
+        "fecha": "Thu, 10 Dec 2026 23:24:24 GMT"
       },
       {
         "titulo": "PROFED cierra en diciembre su curso de gobierno local en La Plata con la presentación de planes 2027–2031",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 10 Dec 2026 07:56:00 -0300"
       },
       {
-        "titulo": "Javier Milei cargó contra la Provincia por la inseguridad y defendió su plan económico",
-        "link": "https://www.eldia.com/politica-y-economia/javier-milei-cargo-contra-la-provincia-por-la-inseguridad-y-defendio-su-plan-economico-politica-y-economia_1796943431",
+        "titulo": "Bullrich y el financiamiento a universidades: \"Lo resolvimos sentándonos a una mesa\"",
+        "link": "https://www.eldia.com/politica-y-economia/las-universidades-dicen-que-no-hubo-propuesta-pero-ratifican-voluntad-de-seguir-dialogando-politica-y-economia_1796908455",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 23:03:24 GMT"
+        "fecha": "Thu, 10 Dec 2026 23:08:49 GMT"
       },
       {
         "titulo": "Distinguirán a Rocambole como Patrimonio Cultural Viviente de La Plata",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "Un temblor en Venezuela reavivó el miedo tras los terremotos de junio",
-        "link": "https://www.eldia.com/el-mundo/un-temblor-en-venezuela-reavivo-el-miedo-tras-los-terremotos-de-junio-el-mundo_1796942989",
+        "titulo": "Derrumbe en Wall Street por la suba de tasas y las dudas sobre IA",
+        "link": "https://www.eldia.com/politica-y-economia/derrumbe-en-wall-street-por-la-suba-de-tasas-y-las-dudas-sobre-ia-politica-y-economia_1796943352",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 22:50:03 GMT"
+        "fecha": "Thu, 10 Dec 2026 22:55:59 GMT"
       }
     ]
   }
