@@ -127,6 +127,21 @@ def tiene_imagen_de_vista_previa(nota):
     return bool(nota.get("imagen"))
 
 
+# Temas que NO se publican solos: Facebook elimina contenido que promociona o explica
+# como acceder a senales/servicios no autorizados (piraterias, IPTV, etc.).
+TEMAS_BLOQUEADOS = [
+    "xuper", "iptv", "magis tv", "flujo tv", "pirata", "pirateria", "piratear",
+    "tv gratis", "television gratis", "ver gratis", "gratis las peliculas",
+    "no autorizad", "streaming ilegal", "senal ilegal", "descargar peliculas",
+    "torrent", "crackead", "cuenta premium", "cuentas premium",
+]
+
+
+def tema_bloqueado(nota):
+    texto = " ".join(normalizar((nota.get("titulo") or "") + " " + (nota.get("link") or "")))
+    return any(t in texto for t in TEMAS_BLOQUEADOS)
+
+
 def dominio(link):
     try:
         d = urlparse(link).netloc.lower()
@@ -158,7 +173,7 @@ def elegir_varias(news, estado, ahora, maximo, extra=None):
         pos += 1
         candidatas = [
             x for x in cats.get(cat, [])
-            if x.get("link") not in descartadas and es_candidata(x, vistas, ahora)
+            if x.get("link") not in descartadas and not tema_bloqueado(x) and es_candidata(x, vistas, ahora)
         ]
         candidatas.sort(key=lambda x: fecha_nota(x) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
         # Variedad de medios: se prefieren los medios menos usados en las ultimas publicaciones
