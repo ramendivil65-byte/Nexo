@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T18:10:51.297608+00:00",
+  "actualizado": "2026-12-10T18:15:50.258391+00:00",
   "categorias": {
     "politica": [
       {
@@ -24,11 +24,11 @@
         "fecha": "Thu, 10 Dec 2026 14:10:00 -0300"
       },
       {
-        "titulo": "Causa Andis: Miguel Ángel Calvete se negó a declarar y a responder preguntas",
-        "link": "https://www.c5n.com/politica/causa-andis-miguel-angel-calvete-se-nego-declarar-y-responder-preguntas-n256681",
-        "imagen": "https://media.c5n.com/p/413164943eb900d92f2dd2b56ab3c161/adjuntos/326/imagenes/000/409/0000409156/1200x675/smart/miguel-angel-calvete.jpg",
+        "titulo": "Seguí en vivo el debate en comisiones del Senado sobre el Presupuesto 2027",
+        "link": "https://www.c5n.com/politica/senado-debate-comisiones-presupuesto-2027-10-diciembre-2026",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 14:32:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 15:14:00 -0300"
       },
       {
         "titulo": "Hallaron muerto a un alto funcionario del PAMI de Santa Cruz denunciado por coimas en el organismo",
@@ -66,11 +66,11 @@
         "fecha": "Thu, 10 Dec 2026 11:52:00 -0300"
       },
       {
-        "titulo": "Javier Milei participará de un congreso de La Libertad Avanza: lanzan un plan para gobernar la provincia de Buenos Aires",
-        "link": "https://www.c5n.com/politica/javier-milei-participara-un-congreso-la-libertad-avanza-lanzan-un-plan-gobernar-la-provincia-buenos-aires-n256656",
-        "imagen": "https://media.c5n.com/p/4571721601176616563ec29d49a25d4e/adjuntos/326/imagenes/000/411/0000411578/1200x675/smart/javier-milei.jpg",
+        "titulo": "Causa Andis: Miguel Ángel Calvete se negó a declarar y a responder preguntas",
+        "link": "https://www.c5n.com/politica/causa-andis-miguel-angel-calvete-se-nego-declarar-y-responder-preguntas-n256681",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 10:57:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 14:32:00 -0300"
       },
       {
         "titulo": "Reelecciones indefinidas: Kicillof pide tratar el tema sin importar la autoría del proyecto",
@@ -117,13 +117,6 @@
         "fecha": "Thu, 10 Dec 2026 17:57:58 +0000"
       },
       {
-        "titulo": "En CABA, la inflación fue del 1,6% en noviembre",
-        "link": "https://www.tiempoar.com.ar/ta_article/caba-la-inflacion-fue-del-16-en-noviembre/",
-        "imagen": "",
-        "fuente": "Tiempo Argentino",
-        "fecha": "Thu, 10 Dec 2026 17:37:45 +0000"
-      },
-      {
         "titulo": "El dólar mayorista sube por cuarta jornada al hilo y renueva máximos nominales",
         "link": "https://www.ambito.com/economia/el-dolar-volvio-subir-y-alcanzo-un-nuevo-record-nominal-que-espera-el-mercado-n6354286",
         "imagen": "https://media.ambito.com/p/5fda132dccdfd338f329f9f52d470c5b/adjuntos/351/imagenes/041/469/0041469386/1200x675/smart/dolar-tipo-cambio-divisa.jpg",
@@ -152,13 +145,6 @@
         "fecha": "Thu, 10 Dec 2026 17:57:22 +0000"
       },
       {
-        "titulo": "La construcción no levanta cabeza: se desplomó 4,3% en octubre",
-        "link": "https://www.tiempoar.com.ar/ta_article/construccion-desplomo-43-octubre/",
-        "imagen": "",
-        "fuente": "Tiempo Argentino",
-        "fecha": "Wed, 09 Dec 2026 21:49:31 +0000"
-      },
-      {
         "titulo": "Las compras de Kevin de \"Mi Pobre Angelito\" costaron en 1990 u$s19.83: cuánto sale hoy",
         "link": "https://www.ambito.com/economia/las-compras-kevin-mi-pobre-angelito-costaron-1990-us1983-cuanto-sale-hoy-n6354446",
         "imagen": "https://media.ambito.com/p/96228c25c4064c05a112450583f81fd5/adjuntos/239/imagenes/043/826/0043826142/1200x675/672x285:692x305/kevin-mcallister-compras.png",
@@ -171,6 +157,20 @@
         "imagen": "https://www.clarin.com/img/2026/12/10/seCfzUVmy_1200x630__1.jpg",
         "fuente": "Clarín",
         "fecha": "Thu, 10 Dec 2026 16:20:41 +0000"
+      },
+      {
+        "titulo": "La inflación en la Ciudad de Buenos Aires fue de 1,6% en noviembre y acumula 28,1% en lo que va del año",
+        "link": "https://www.c5n.com/economia/la-inflacion-la-ciudad-buenos-aires-fue-16-noviembre-y-acumula-281-lo-que-va-del-ano-n256662",
+        "imagen": "",
+        "fuente": "C5N",
+        "fecha": "Thu, 10 Dec 2026 11:05:00 -0300"
+      },
+      {
+        "titulo": "La debacle de Plus Ultra, la aerolínea que dejó de volar a Buenos Aires 6 meses después de su lanzamiento: 25.000 pasajeros afectados",
+        "link": "https://www.infobae.com/economia/2026/12/10/la-debacle-de-plus-ultra-la-aerolinea-que-dejo-de-volar-a-buenos-aires-6-meses-despues-de-su-lanzamiento-25000-pasajeros-afectados/",
+        "imagen": "https://www.infobae.com/resizer/v2/IUPHSBYWQFGY3PW73EBDU3CT34.jpg?auth=9bcef0d471dd3e8cba9259b265abd960a0a6f629e3ca05a6c02a68615a394c46&smart=true&width=1248&height=690",
+        "fuente": "Infobae",
+        "fecha": "Thu, 10 Dec 2026 17:56:39 +0000"
       }
     ],
     "deportes": [
@@ -275,11 +275,11 @@
         "fecha": "Thu, 10 Dec 2026 12:44:00 -0300"
       },
       {
-        "titulo": "Detuvieron a seis policías por presuntas irregularidades en el pago de horas extras durante operativos en recitales: dos son jefes",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/detuvieron-a-seis-policias-por-presuntas-irregularidades-en-el-pago-de-horas-extras-durante-operativos-en-recitales/",
-        "imagen": "https://www.infobae.com/resizer/v2/3EEH3KKKTBAF7EFENQWX5GRLLY.png?auth=89e23bc11bea1c62c898a896f08b5d1505ee95a8161d71837237de3bf67878ee&smart=true&width=1128&height=528",
+        "titulo": "Condenaron a 12 años de prisión al hombre que apuñaló a dos bailarinas en un estudio de danza",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/condenaron-a-12-anos-de-prision-al-hombre-que-apunalo-a-dos-bailarinas-en-un-estudio-de-danza/",
+        "imagen": "https://www.infobae.com/resizer/v2/BP4GGUQSVZFQFLCI6GZAZ32ZIM.jpg?auth=b31c258e8ebfbe1aa9764f79f820e232fbc7a7385ff0234ee2e079e696c67f97&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:05:03 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:10:46 +0000"
       },
       {
         "titulo": "Apuñaló a una bailarina de Showmatch y a la dueña de una escuela de danza en Palermo: hoy dan a conocer el veredicto",
@@ -296,11 +296,11 @@
         "fecha": "Thu, 10 Dec 2026 11:17:00 -0300"
       },
       {
-        "titulo": "Condenaron a 12 años de prisión al hombre que apuñaló a dos bailarinas en un estudio de danza",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/condenaron-a-12-anos-de-prision-al-hombre-que-apunalo-a-dos-bailarinas-en-un-estudio-de-danza/",
-        "imagen": "https://www.infobae.com/resizer/v2/BP4GGUQSVZFQFLCI6GZAZ32ZIM.jpg?auth=b31c258e8ebfbe1aa9764f79f820e232fbc7a7385ff0234ee2e079e696c67f97&smart=true&width=1920&height=1080",
+        "titulo": "Detuvieron a seis policías por presuntas irregularidades en el pago de horas extras durante operativos en recitales: dos son jefes",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/detuvieron-a-seis-policias-por-presuntas-irregularidades-en-el-pago-de-horas-extras-durante-operativos-en-recitales/",
+        "imagen": "https://www.infobae.com/resizer/v2/3EEH3KKKTBAF7EFENQWX5GRLLY.png?auth=89e23bc11bea1c62c898a896f08b5d1505ee95a8161d71837237de3bf67878ee&smart=true&width=1128&height=528",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:04:30 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:10:04 +0000"
       },
       {
         "titulo": "Dos crímenes por encargo y una promesa: \"Quedáte tranquila que a las mujeres y a los niños no les vamos a hacer nada\"",
@@ -533,11 +533,11 @@
         "fecha": "Thu, 10 Dec 2026 14:12:00 -0300"
       },
       {
-        "titulo": "Una vendedora de Wallapop perdió todo el saldo de su cuenta tras ingresar a una página falsa",
-        "link": "https://www.infobae.com/tecno/2026/12/10/una-vendedora-de-wallapop-perdio-todo-el-saldo-de-su-cuenta-tras-ingresar-a-una-pagina-falsa/",
-        "imagen": "https://www.infobae.com/resizer/v2/GS2G5OJQCNHDZMTQTL6EYXZG4A.jpg?auth=99d3a07016f873d5a69d4cfcee73d17058918a8064b3cbfe20a948c5c792fa92&smart=true&width=1920&height=1080",
+        "titulo": "Pagos agénticos en Navidad: el ABC para delegar tus compras a la inteligencia artificial sin riesgos",
+        "link": "https://www.infobae.com/tecno/2026/12/10/pagos-agenticos-en-navidad-el-abc-para-delegar-tus-compras-a-la-inteligencia-artificial-sin-riesgos/",
+        "imagen": "https://www.infobae.com/resizer/v2/4WABWVQZZREAHCX2HR6U6EFHUQ.png?auth=55943141eca622590bcefa4b7151290a7fdf001514c382007c7035e0350e522a&smart=true&width=2752&height=1536",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 10 Dec 2026 17:53:31 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:05:31 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -568,11 +568,11 @@
         "fecha": "Thu, 10 Dec 2026 13:40:00 -0300"
       },
       {
-        "titulo": "Hackers atacan una falla crítica de Windows pocas horas después de que Microsoft publicara un parche de seguridad",
-        "link": "https://www.infobae.com/tecno/2026/12/10/hackers-atacan-una-falla-critica-de-windows-pocas-horas-despues-de-que-microsoft-publicara-un-parche-de-seguridad/",
-        "imagen": "https://www.infobae.com/resizer/v2/7MFFH7QN7JFU3GWPVGWSQM5WT4.png?auth=dae6456b3e926d2589285eff15901941814da515ad65b0651fd4b92c3a65cb8a&smart=true&width=1920&height=1080",
+        "titulo": "Una vendedora de Wallapop perdió todo el saldo de su cuenta tras ingresar a una página falsa",
+        "link": "https://www.infobae.com/tecno/2026/12/10/una-vendedora-de-wallapop-perdio-todo-el-saldo-de-su-cuenta-tras-ingresar-a-una-pagina-falsa/",
+        "imagen": "https://www.infobae.com/resizer/v2/GS2G5OJQCNHDZMTQTL6EYXZG4A.jpg?auth=99d3a07016f873d5a69d4cfcee73d17058918a8064b3cbfe20a948c5c792fa92&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 10 Dec 2026 17:42:04 +0000"
+        "fecha": "Thu, 10 Dec 2026 17:53:31 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -842,11 +842,11 @@
         "fecha": "Thu, 10 Dec 2026 07:56:00 -0300"
       },
       {
-        "titulo": "Macri habló del posible acuerdo electoral con el Gobierno: \"Los teléfonos andan\"",
-        "link": "https://www.eldia.com/politica-y-economia/macri-hablo-del-posible-acuerdo-electoral-con-el-gobierno-los-telefonos-andan-politica-y-economia_1796921057",
+        "titulo": "Intendentes bonaerenses y un ministro protestaron por la falta de obra pública",
+        "link": "https://www.eldia.com/politica-y-economia/intendentes-bonaerenses-y-un-ministro-protestaron-por-la-falta-de-obra-publica-politica-y-economia_1796926095",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 16:44:17 GMT"
+        "fecha": "Thu, 10 Dec 2026 18:09:27 GMT"
       },
       {
         "titulo": "Preparan quince jornadas solidarias en barrios de La Plata para enseñar a hacer pan dulce",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "Se postergó la Recopa de Campeones y Estudiantes no la jugará en enero",
-        "link": "https://www.eldia.com/deportes/se-postergo-la-recopa-de-campeones-estudiantes-no-jugara-en-enero-deportes_1796919532",
+        "titulo": "Denuncian que la calle 17 entre 46 y 47 está a oscuras por árboles sin podar que tapan las luminarias",
+        "link": "https://www.eldia.com/la-ciudad/denuncian-que-la-calle-17-entre-46-y-47-esta-a-oscuras-por-arboles-sin-podar-que-tapan-las-luminarias-la-ciudad_1796921285",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 16:33:30 GMT"
+        "fecha": "Thu, 10 Dec 2026 16:51:04 GMT"
       },
       {
         "titulo": "Encontraron a salvo al adolescente de 14 años que era buscado en Tolosa",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
       },
       {
-        "titulo": "Atentado a la AMIA: la Corte Suprema rechazó revisar sobreseimientos en la causa por encubrimiento",
-        "link": "https://www.eldia.com/politica-y-economia/atentado-a-la-amia-la-corte-suprema-rechazo-revisar-sobreseimientos-en-la-causa-por-encubrimiento-politica-y-economia_1796918340",
+        "titulo": "Investigan la muerte de un jefe del PAMI en Santa Cruz",
+        "link": "https://www.eldia.com/policiales/investigan-la-muerte-de-un-jefe-del-pami-en-santa-cruz-policiales_1796920860",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 16:03:14 GMT"
+        "fecha": "Thu, 10 Dec 2026 16:43:54 GMT"
       }
     ]
   }
