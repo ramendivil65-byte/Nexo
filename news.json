@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-10T19:55:36.670377+00:00",
+  "actualizado": "2026-12-10T20:01:22.226674+00:00",
   "categorias": {
     "politica": [
       {
-        "titulo": "Denunciaron a Santiago Caputo por una campaña de odio",
-        "link": "https://www.ambito.com/politica/denunciaron-santiago-caputo-una-campana-odio-n6354583",
-        "imagen": "",
+        "titulo": "La Corte ratificó que Leonardo Bertulazzi, el terrorista italiano prófugo, no es un refugiado",
+        "link": "https://www.ambito.com/politica/la-corte-ratifico-que-leonardo-bertulazzi-el-terrorista-italiano-profugo-no-es-un-refugiado-n6354576",
+        "imagen": "https://media.ambito.com/p/60416fa343d92df99dfa2f0747107235/adjuntos/239/imagenes/042/602/0042602002/bertulazzi.jpg",
         "fuente": "Ámbito",
-        "fecha": "Thu, 10 Dec 2026 16:45:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 16:55:00 -0300"
       },
       {
         "titulo": "Corrupción en la AFA: investigado por lavado de dinero, Federico Beligoy se presentó en la Justicia y se puso a disposición",
@@ -19,7 +19,7 @@
       {
         "titulo": "China desafía a EEUU con su nueva generación de armas: robots soldados, drones kamikaze y cazas furtivos",
         "link": "https://www.ambito.com/mundo/china-desafia-eeuu-su-nueva-generacion-armas-robots-soldados-drones-kamikaze-y-cazas-furtivos-n6354498",
-        "imagen": "https://media.ambito.com/p/949855ed70875714fcc7167500a1f3a3/adjuntos/239/imagenes/043/826/0043826677/aviones-china.jpeg",
+        "imagen": "",
         "fuente": "Ámbito Mundo",
         "fecha": "Thu, 10 Dec 2026 16:50:00 -0300"
       },
@@ -45,11 +45,11 @@
         "fecha": "Thu, 10 Dec 2026 18:44:08 +0000"
       },
       {
-        "titulo": "Ámbito Financiero fue reconocido como \"mejor medio gráfico\" por su cobertura en el Congreso",
-        "link": "https://www.ambito.com/politica/ambito-financiero-fue-reconocido-como-mejor-medio-grafico-su-cobertura-el-congreso-n6354497",
-        "imagen": "",
+        "titulo": "Denunciaron a Santiago Caputo por una campaña de odio",
+        "link": "https://www.ambito.com/politica/denunciaron-santiago-caputo-una-campana-odio-n6354583",
+        "imagen": "https://media.ambito.com/p/2607e6985df0883fc7f6dc20738ce45c/adjuntos/239/imagenes/042/383/0042383405/1200x675/smart/santiago-caputo-fundacion-libertadjpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Thu, 10 Dec 2026 16:36:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 16:45:00 -0300"
       },
       {
         "titulo": "Mauricio Macri le puso paños fríos al acuerdo PRO-LLA para las elecciones 2027: \"Está en stand by\"",
@@ -61,7 +61,7 @@
       {
         "titulo": "Vladimir Putin dio su conferencia anual con foco en seguir la guerra con Ucrania y defendió la capacidad militar rusa",
         "link": "https://www.ambito.com/mundo/vladimir-putin-dio-su-conferencia-anual-foco-seguir-la-guerra-ucrania-y-defendio-la-capacidad-militar-rusa-n6354458",
-        "imagen": "https://media.ambito.com/p/788302ef74116e8f02239ef8363fede7/adjuntos/239/imagenes/042/970/0042970555/1200x675/623x210:643x230/vladimir-putin-rusia-2025.jpg",
+        "imagen": "",
         "fuente": "Ámbito Mundo",
         "fecha": "Thu, 10 Dec 2026 14:10:00 -0300"
       },
@@ -110,6 +110,13 @@
         "fecha": "Thu, 10 Dec 2026 15:21:00 -0300"
       },
       {
+        "titulo": "Cuánto hay que ganar para ser de clase media en la Ciudad de Buenos Aires",
+        "link": "https://www.infobae.com/economia/2026/12/10/cuanto-hay-que-ganar-para-ser-de-clase-media-en-la-ciudad-de-buenos-aires/",
+        "imagen": "https://www.infobae.com/resizer/v2/IADU3FNPLRG6VKE6FUNU5XNDUY.jpg?auth=42f7637c763e7700a12c61dc179258641b6e8bc7b2f25535e1c76c2ba7e87702&smart=true&width=4058&height=2282",
+        "fuente": "Infobae",
+        "fecha": "Thu, 10 Dec 2026 19:21:45 +0000"
+      },
+      {
         "titulo": "En CABA, la inflación fue del 1,6% en noviembre",
         "link": "https://www.tiempoar.com.ar/ta_article/caba-la-inflacion-fue-del-16-en-noviembre/",
         "imagen": "",
@@ -138,6 +145,13 @@
         "fecha": "Thu, 10 Dec 2026 13:00:00 -0300"
       },
       {
+        "titulo": "El dólar subió por cuarto día consecutivo: qué espera el mercado para los primeros meses de 2027",
+        "link": "https://www.infobae.com/economia/2026/12/10/el-dolar-subio-por-cuarto-dia-consecutivo-que-espera-el-mercado-para-los-primeros-meses-de-2027/",
+        "imagen": "https://www.infobae.com/resizer/v2/2P2JJ7KDTZFRVGANHHUNRSMIX4.JPG?auth=4e9560973dcb8666562005f0f7eb043957566064d9b0bf4f9e870db23912bbd4&smart=true&width=4000&height=2668",
+        "fuente": "Infobae",
+        "fecha": "Thu, 10 Dec 2026 18:41:50 +0000"
+      },
+      {
         "titulo": "La construcción no levanta cabeza: se desplomó 4,3% en octubre",
         "link": "https://www.tiempoar.com.ar/ta_article/construccion-desplomo-43-octubre/",
         "imagen": "",
@@ -157,20 +171,6 @@
         "imagen": "https://www.clarin.com/img/2026/12/10/seCfzUVmy_1200x630__1.jpg",
         "fuente": "Clarín",
         "fecha": "Thu, 10 Dec 2026 16:20:41 +0000"
-      },
-      {
-        "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 10 de diciembre",
-        "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-10-diciembre-n256643",
-        "imagen": "https://media.c5n.com/p/781c30df01c144a764be5424f8b6ac03/adjuntos/326/imagenes/000/375/0000375705/1200x675/smart/dolar-blue-billetes-divisas-dolares.jpg",
-        "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 12:56:00 -0300"
-      },
-      {
-        "titulo": "Diez indicadores de la economía real que delatan el fracaso libertario en sus tres años de gobierno",
-        "link": "https://www.tiempoar.com.ar/ta_article/diez-indicadores-de-la-economia-real-que-delatan-el-fracaso-libertario-en-sus-tres-anos-de-gobierno/",
-        "imagen": "",
-        "fuente": "Tiempo Argentino",
-        "fecha": "Wed, 09 Dec 2026 19:53:32 +0000"
       }
     ],
     "deportes": [
@@ -203,11 +203,11 @@
         "fecha": "Thu, 10 Dec 2026 19:40:59 +0000"
       },
       {
-        "titulo": "Liga Profesional 2027: el sorteo de las 30 fechas y el nuevo formato",
-        "link": "https://www.ole.com.ar/futbol-primera/liga-profesional-2027-sorteo-30-fechas-formato-apertura-clausura-anual_0_PznDGQocux.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/10/j-BKdI4Xv_1200x630__1.jpg",
+        "titulo": "La gloria de Vélez que se postuló para remplazar a Guillermo Barros Schelotto: \"Hice todo para tener esta chance\"",
+        "link": "https://www.ole.com.ar/velez/gloria-velez-postulo-remplazar-guillermo-barros-schelotto-hice-tener-chance-omar-turco-asad_0_UFODLAAcKm.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/10/wa6KiRnZ4_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Thu, 10 Dec 2026 17:40:36 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:12:57 +0000"
       },
       {
         "titulo": "Entradas agotadas: River y Rosario Central jugarán la final a estadio lleno en La Plata",
@@ -270,7 +270,7 @@
       {
         "titulo": "Cortes de luz: por el temporal, hay más de 20.000 usuarios sin suministro eléctrico",
         "link": "https://www.c5n.com/sociedad/cortes-luz-el-temporal-hay-mas-15000-usuarios-suministro-electrico-n256645",
-        "imagen": "https://media.c5n.com/p/8e585faf43106be359ad07df2eccadd1/adjuntos/326/imagenes/000/412/0000412839/1200x675/smart/postes-caidos.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 16:29:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Qué dice la gente en la calle sobre los tres años de gestión de Javier Milei: \"Lo voté y estoy arrepentidísima\"",
         "link": "https://www.c5n.com/sociedad/que-dice-la-gente-la-calle-los-tres-anos-gestion-javier-milei-lo-vote-y-estoy-arrepentidisima-n256679",
-        "imagen": "https://media.c5n.com/p/729b55fa7f6183816812b23fb8d16df9/adjuntos/326/imagenes/000/412/0000412918/1200x675/smart/javier-milei-casa-rosada-asuncion-2023.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 15:45:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Confirman un nuevo feriado para el viernes 11 de diciembre: quiénes tienen fin de semana largo",
         "link": "https://www.c5n.com/sociedad/confirman-un-nuevo-feriado-el-viernes-11-diciembre-quienes-tienen-fin-semana-largo-n256654",
-        "imagen": "https://media.c5n.com/p/2174cc7b39a3a7e61f1132800c2f5cb6/adjuntos/326/imagenes/000/324/0000324539/1200x675/smart/feriado.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 12:44:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Tragedia en Córdoba: quién era la monja que murió tras ser arrastrada por el río Anisacate",
         "link": "https://www.c5n.com/sociedad/tragedia-cordoba-quien-era-la-monja-que-murio-ser-arrastrada-el-rio-anisacate-n256664",
-        "imagen": "https://media.c5n.com/p/f63801ad1a6fa1cae234a2eaa903ac2c/adjuntos/326/videos/000/412/0000412898/1200x675/smart/maria-jenibet-monja-cordoba-rio-anisacate.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 11:17:00 -0300"
       },
@@ -349,7 +349,7 @@
       {
         "titulo": "China desafía a EEUU con su nueva generación de armas: robots soldados, drones kamikaze y cazas furtivos",
         "link": "https://www.ambito.com/mundo/china-desafia-eeuu-su-nueva-generacion-armas-robots-soldados-drones-kamikaze-y-cazas-furtivos-n6354498",
-        "imagen": "https://media.ambito.com/p/949855ed70875714fcc7167500a1f3a3/adjuntos/239/imagenes/043/826/0043826677/aviones-china.jpeg",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Thu, 10 Dec 2026 16:50:00 -0300"
       },
@@ -368,16 +368,16 @@
         "fecha": "Thu, 10 Dec 2026 16:08:47 +0000"
       },
       {
-        "titulo": "Panamá regula el registro sanitario de productos de cannabis medicinal y refuerza los controles para su venta",
-        "link": "https://www.infobae.com/panama/2026/12/10/panama-regula-el-registro-sanitario-de-productos-de-cannabis-medicinal-y-refuerza-los-controles-para-su-venta/",
-        "imagen": "https://www.infobae.com/resizer/v2/YG4OXLCENJGHXK26MVV6ENEFGY.jpeg?auth=b85b3ba7e8041f9daa357374bc90be4adcaef59de4ec2f6ee0311ebe4e549cc5&smart=true&width=1536&height=1024",
+        "titulo": "El 93% de los costarricenses consulta internet antes de realizar sus compras de Navidad y fin de año",
+        "link": "https://www.infobae.com/costa-rica/2026/12/10/el-93-de-los-costarricenses-consulta-internet-antes-de-realizar-sus-compras-de-navidad-y-fin-de-ano/",
+        "imagen": "https://www.infobae.com/resizer/v2/H5O42P7NUJC4PMA2ZZXNQEW4OE.png?auth=425cdd1e8fb257f7b3c68a184b24906ebc3f3f3d52402daef51e83a1ec19cff0&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 19:53:33 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:56:42 +0000"
       },
       {
         "titulo": "Vladimir Putin dio su conferencia anual con foco en seguir la guerra con Ucrania y defendió la capacidad militar rusa",
         "link": "https://www.ambito.com/mundo/vladimir-putin-dio-su-conferencia-anual-foco-seguir-la-guerra-ucrania-y-defendio-la-capacidad-militar-rusa-n6354458",
-        "imagen": "https://media.ambito.com/p/788302ef74116e8f02239ef8363fede7/adjuntos/239/imagenes/042/970/0042970555/1200x675/623x210:643x230/vladimir-putin-rusia-2025.jpg",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Thu, 10 Dec 2026 14:10:00 -0300"
       },
@@ -396,16 +396,16 @@
         "fecha": "Thu, 10 Dec 2026 15:51:03 +0000"
       },
       {
-        "titulo": "Expresidente de Guatemala Otto Pérez Molina pierde la rebaja de penas por incumplir pago de reparaciones en Cooptación del Estado",
-        "link": "https://www.infobae.com/guatemala/2026/12/10/expresidente-de-guatemala-otto-perez-molina-pierde-la-rebaja-de-penas-por-incumplir-pago-de-reparaciones-en-cooptacion-del-estado/",
-        "imagen": "https://www.infobae.com/resizer/v2/QNQ4RTMZ7BB7TKFJZH3BXC7TYE.jpg?auth=3141daf10e7a5942826e7a44b7bcc78d12e39a4370a6525aeacf418fbef6cd91&smart=true&width=5909&height=3768",
+        "titulo": "Panamá regula el registro sanitario de productos de cannabis medicinal y refuerza los controles para su venta",
+        "link": "https://www.infobae.com/panama/2026/12/10/panama-regula-el-registro-sanitario-de-productos-de-cannabis-medicinal-y-refuerza-los-controles-para-su-venta/",
+        "imagen": "https://www.infobae.com/resizer/v2/YG4OXLCENJGHXK26MVV6ENEFGY.jpeg?auth=b85b3ba7e8041f9daa357374bc90be4adcaef59de4ec2f6ee0311ebe4e549cc5&smart=true&width=1536&height=1024",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 19:51:39 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:53:33 +0000"
       },
       {
         "titulo": "La oficina meteorológica del Reino Unido advirtió que el 2027 será el año más caluroso jamás registrado en la Tierra",
         "link": "https://www.ambito.com/mundo/la-oficina-meteorologica-del-reino-unido-advirtio-que-el-2027-sera-el-ano-mas-caluroso-jamas-registrado-la-tierra-n6354384",
-        "imagen": "https://media.ambito.com/p/cf80ecd7847b632e94a8afb51e195d09/adjuntos/239/imagenes/043/795/0043795458/1200x675/smart/el-nino-1.jpg",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Thu, 10 Dec 2026 11:52:00 -0300"
       },
@@ -424,11 +424,11 @@
         "fecha": "Thu, 10 Dec 2026 15:38:25 +0000"
       },
       {
-        "titulo": "La OPS alerta sobre “productos milagrosos” contra el dengue en redes sociales mientras El Salvador registra un aumento de casos",
-        "link": "https://www.infobae.com/el-salvador/2026/12/10/la-ops-alerta-sobre-productos-milagrosos-contra-el-dengue-en-redes-sociales-mientras-el-salvador-registra-un-aumento-de-casos/",
-        "imagen": "https://www.infobae.com/resizer/v2/NMP7STYI3RAKTHLHGNQBXP6ERQ.png?auth=419cf3c0b0140813919b674c085cd73973d245ad06ca7a9d4dc3ad037f2bccbc&smart=true&width=1536&height=1024",
+        "titulo": "Expresidente de Guatemala Otto Pérez Molina pierde la rebaja de penas por incumplir pago de reparaciones en Cooptación del Estado",
+        "link": "https://www.infobae.com/guatemala/2026/12/10/expresidente-de-guatemala-otto-perez-molina-pierde-la-rebaja-de-penas-por-incumplir-pago-de-reparaciones-en-cooptacion-del-estado/",
+        "imagen": "https://www.infobae.com/resizer/v2/QNQ4RTMZ7BB7TKFJZH3BXC7TYE.jpg?auth=3141daf10e7a5942826e7a44b7bcc78d12e39a4370a6525aeacf418fbef6cd91&smart=true&width=5909&height=3768",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 19:50:46 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:51:39 +0000"
       }
     ],
     "espectaculos": [
@@ -454,11 +454,11 @@
         "fecha": "Thu, 10 Dec 2026 16:32:09 +0000"
       },
       {
-        "titulo": "El descargo de Sofía Calvo tras sus dichos sobre la maternidad que generaron repudio en las redes: “Dañé a muchas mujeres”",
-        "link": "https://www.infobae.com/teleshow/2026/12/10/el-descargo-de-sofia-calvo-tras-sus-dichos-sobre-la-maternidad-que-generaron-repudio-en-las-redes-dane-a-muchas-mujeres/",
-        "imagen": "https://www.infobae.com/resizer/v2/NVBQUWNG7JC5XBXT3WWS2JYZRE.png?auth=992f40723ce88bf470ed9810b310d9f98c6dc2fec40759d27423144ee26ef5c5&smart=true&width=1920&height=1080",
+        "titulo": "Las fotos de las vacaciones de Yami Safdie en Venezuela: tortugas marinas, relax y playas paradisíacas",
+        "link": "https://www.infobae.com/teleshow/2026/12/10/las-fotos-de-las-vacaciones-de-yami-safdie-en-venezuela-tortugas-marinas-relax-y-playas-paradisiacas/",
+        "imagen": "https://www.infobae.com/resizer/v2/RPUOUAJ4FNE4BGU7VBVOV7T3ZI.png?auth=5a8eccdc24e684fa345917ff0b626c17915b9d5f46f63b1a757aef9d58162a56&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 19:46:38 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:56:30 +0000"
       },
       {
         "titulo": "La serie \"Twin Peaks\" tendrá un videojuego retro oficial con la aprobación de los herederos de David Lynch",
@@ -482,11 +482,11 @@
         "fecha": "Thu, 10 Dec 2026 14:33:31 +0000"
       },
       {
-        "titulo": "Sanguchitos de pan francés y torta de Hello Kitty: así celebró Wanda Nara los 40 años en su camarín de MasterChef",
-        "link": "https://www.infobae.com/teleshow/2026/12/10/sanguchitos-de-pan-frances-y-torta-de-hello-kitty-asi-celebro-wanda-nara-los-40-anos-en-su-camarin-de-masterchef/",
-        "imagen": "https://www.infobae.com/resizer/v2/EGYQPT4ZGFDDDGCMHO63KIHQII.jpg?auth=aa953fdce23b60cb5f0a7fce79c8199d1444fa5356cb8f9e9fe69f245a56ec7b&smart=true&width=1920&height=1080",
+        "titulo": "El descargo de Sofía Calvo tras sus dichos sobre la maternidad que generaron repudio en las redes: “Dañé a muchas mujeres”",
+        "link": "https://www.infobae.com/teleshow/2026/12/10/el-descargo-de-sofia-calvo-tras-sus-dichos-sobre-la-maternidad-que-generaron-repudio-en-las-redes-dane-a-muchas-mujeres/",
+        "imagen": "https://www.infobae.com/resizer/v2/NVBQUWNG7JC5XBXT3WWS2JYZRE.png?auth=992f40723ce88bf470ed9810b310d9f98c6dc2fec40759d27423144ee26ef5c5&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 19:14:18 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:46:38 +0000"
       },
       {
         "titulo": "\"Las gratitudes\" y la gramática de lo oculto",
@@ -510,11 +510,11 @@
         "fecha": "Thu, 10 Dec 2026 12:01:30 +0000"
       },
       {
-        "titulo": "\"Que sea rock\": el último adiós a Vitico con sus familiares y amigos cantando un himno de Riff",
-        "link": "https://www.infobae.com/teleshow/2026/12/10/que-sea-rock-el-ultimo-adios-a-vitico-con-sus-familiares-y-amigos-cantando-un-himno-de-riff/",
-        "imagen": "https://www.infobae.com/resizer/v2/NWWDEK5QWZFKXFXEWTZVAQZCWU.jpg?auth=40bcafa4bb7ee4e279eb229b57891ef271e6018b396c834d4a9493852473b231&smart=true&width=5472&height=3648",
+        "titulo": "Sanguchitos de pan francés y torta de Hello Kitty: así celebró Wanda Nara los 40 años en su camarín de MasterChef",
+        "link": "https://www.infobae.com/teleshow/2026/12/10/sanguchitos-de-pan-frances-y-torta-de-hello-kitty-asi-celebro-wanda-nara-los-40-anos-en-su-camarin-de-masterchef/",
+        "imagen": "https://www.infobae.com/resizer/v2/EGYQPT4ZGFDDDGCMHO63KIHQII.jpg?auth=aa953fdce23b60cb5f0a7fce79c8199d1444fa5356cb8f9e9fe69f245a56ec7b&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:39:21 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:14:18 +0000"
       }
     ],
     "tecnologia": [
@@ -526,11 +526,11 @@
         "fecha": "Tue, 01 Dec 2026 10:03:00 -0300"
       },
       {
-        "titulo": "Adiós al reinado de TikTok en iPhone: ChatGPT fue la app gratuita más descargada de 2026",
-        "link": "https://www.c5n.com/tecnologia/adios-al-reinado-tiktok-iphone-chatgpt-fue-la-app-gratuita-mas-descargada-2026-n256678",
-        "imagen": "",
+        "titulo": "Time eligió Persona del Año a una de las figuras que advirtió sobre \"apocalípsis\" de la inteligencia artificial",
+        "link": "https://www.c5n.com/tecnologia/time-eligio-persona-del-ano-una-las-figuras-que-advirtio-apocalipsis-la-inteligencia-artificial-n256693",
+        "imagen": "https://media.c5n.com/p/cd5f8e0e75e7a78ad94a08d2c11979f0/adjuntos/326/imagenes/000/400/0000400273/1200x675/smart/dario-amodei-anthropic.png",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 14:12:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 16:52:00 -0300"
       },
       {
         "titulo": "Mark Zuckerberg espera su cuarto hijo: “Priscilla embarazada es la más tierna”",
@@ -561,11 +561,11 @@
         "fecha": "Tue, 01 Dec 2026 10:18:00 -0300"
       },
       {
-        "titulo": "La nueva función de WhatsApp para frenar estafas y alertarte por chats sospechosos",
-        "link": "https://www.c5n.com/tecnologia/la-nueva-funcion-whatsapp-frenar-estafas-y-alertarte-chats-sospechosos-n256676",
-        "imagen": "",
+        "titulo": "Adiós al reinado de TikTok en iPhone: ChatGPT fue la app gratuita más descargada de 2026",
+        "link": "https://www.c5n.com/tecnologia/adios-al-reinado-tiktok-iphone-chatgpt-fue-la-app-gratuita-mas-descargada-2026-n256678",
+        "imagen": "https://media.c5n.com/p/53a7bf13f8e5b3e62417ee552a2b5929/adjuntos/326/imagenes/000/397/0000397297/1200x675/smart/chatgpt.png",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 13:40:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 14:12:00 -0300"
       },
       {
         "titulo": "Cuánto ganaba Jensen Huang, CEO de Nvidia, antes de pasar a cobrar un dólar al año",
@@ -596,11 +596,11 @@
         "fecha": "Mon, 30 Nov 2026 21:21:28 -0300"
       },
       {
-        "titulo": "OpenAI midió cuánta agua y electricidad demanda ChatGPT en cada consulta",
-        "link": "https://www.c5n.com/tecnologia/openai-midio-cuanta-agua-y-electricidad-demanda-chatgpt-cada-consulta-n256621",
-        "imagen": "",
+        "titulo": "La nueva función de WhatsApp para frenar estafas y alertarte por chats sospechosos",
+        "link": "https://www.c5n.com/tecnologia/la-nueva-funcion-whatsapp-frenar-estafas-y-alertarte-chats-sospechosos-n256676",
+        "imagen": "https://media.c5n.com/p/010bdd6b3ada90c562229a7c63794938/adjuntos/326/imagenes/000/395/0000395966/1200x675/smart/whatsapp1.jpg",
         "fuente": "C5N",
-        "fecha": "Wed, 09 Dec 2026 21:50:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 13:40:00 -0300"
       }
     ],
     "autos": [
