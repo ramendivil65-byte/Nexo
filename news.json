@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T20:55:38.092679+00:00",
+  "actualizado": "2026-12-10T21:01:22.494138+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Cuáles fueron los tres insultos qué más repitió Javier Milei en sus tres años de gobierno: \"kuka\" es uno",
         "link": "https://www.c5n.com/politica/cuales-fueron-los-tres-insultos-que-mas-repitio-javier-milei-sus-tres-anos-gobierno-kuka-es-uno-n256701",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ebc00e5c1814c1847fce02974b80f6a2/adjuntos/326/imagenes/000/412/0000412939/1200x675/smart/milei-enojado.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 17:53:52 -0300"
       },
@@ -35,7 +35,7 @@
         "link": "https://www.infobae.com/politica/2026/12/10/se-dictamino-el-presupuesto-2027-en-el-senado-y-se-aproxima-un-acuerdo-con-las-universidades/",
         "imagen": "https://www.infobae.com/resizer/v2/MSRLMGW7CVFYJMZSZC4LYAYTHM.jpeg?auth=51a2f091865f5d3aab09ac447b3f27ead03e7c1cea0b27448d96d1f3a7baa8be&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 20:50:59 +0000"
+        "fecha": "Thu, 10 Dec 2026 20:56:07 +0000"
       },
       {
         "titulo": "Ludopatía: el Senado bonaerense aprobó la ley que establece reconocimiento facial y restringe publicidades",
@@ -89,11 +89,11 @@
     ],
     "economia": [
       {
-        "titulo": "Exportadores podrán usar la devolución del IVA para pagar impuestos de importación",
-        "link": "https://www.ambito.com/economia/exportadores-podran-usar-la-devolucion-del-iva-pagar-impuestos-importacion-n6353836",
-        "imagen": "https://media.ambito.com/p/daea94cc5f724a3b1b0f72dfb71e20b5/adjuntos/239/imagenes/042/319/0042319779/1200x675/smart/carnejpg.jpg",
+        "titulo": "El retrato de una economía partida: los tres años de Milei, entre la macro ordenada, la recesión técnica y los desafíos",
+        "link": "https://www.ambito.com/economia/el-retrato-una-partida-los-tres-anos-milei-la-macro-ordenada-la-recesion-tecnica-y-los-desafios-n6354517",
+        "imagen": "https://media.ambito.com/p/e94487df98cd9ec64ec32c4aea951c20/adjuntos/239/imagenes/043/826/0043826510/1200x675/629x351:649x371/milei.png",
         "fuente": "Ámbito",
-        "fecha": "Thu, 10 Dec 2026 17:47:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 18:00:00 -0300"
       },
       {
         "titulo": "US$ 10.000 millones a la IA: Mindlin y Kaszek construirán un data center en la Patagonia con financiamiento de EE.UU.",
@@ -114,7 +114,7 @@
         "link": "https://www.infobae.com/economia/2026/12/10/el-gobierno-acelero-la-licitacion-de-fondos-de-anses-para-impulsar-el-credito-hipotecario-quienes-pueden-acceder/",
         "imagen": "https://www.infobae.com/resizer/v2/4TZIMQ3BTBD7RHULEVCJ3LUXZA.jpg?auth=aeea57a5bec65cca7b0830ddbe929f85c13ed0ad26aa0ed3dfcb221e91f2208f&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 20:51:10 +0000"
+        "fecha": "Thu, 10 Dec 2026 20:56:59 +0000"
       },
       {
         "titulo": "En CABA, la inflación fue del 1,6% en noviembre",
@@ -124,11 +124,11 @@
         "fecha": "Thu, 10 Dec 2026 17:37:45 +0000"
       },
       {
-        "titulo": "Inteligencia artificial: estiman que en Argentina puede cubrir el 44% de las tareas y elevar un 18% el PBI por trabajador a 2036",
-        "link": "https://www.ambito.com/economia/inteligencia-artificial-estiman-que-argentina-puede-cubrir-el-44-las-tareas-y-elevar-un-18-el-pbi-trabajador-2036-n6354454",
-        "imagen": "https://media.ambito.com/p/042b32c7da5bae8a448bf2e156207a8b/adjuntos/239/imagenes/043/131/0043131907/1200x675/smart/hidrocarburos-petroleo-gas-inteligencia-artificial.png",
+        "titulo": "Exportadores podrán usar la devolución del IVA para pagar impuestos de importación",
+        "link": "https://www.ambito.com/economia/exportadores-podran-usar-la-devolucion-del-iva-pagar-impuestos-importacion-n6353836",
+        "imagen": "https://media.ambito.com/p/daea94cc5f724a3b1b0f72dfb71e20b5/adjuntos/239/imagenes/042/319/0042319779/1200x675/smart/carnejpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Thu, 10 Dec 2026 16:08:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 17:47:00 -0300"
       },
       {
         "titulo": "Menos administrativos y más albañiles: qué trabajadores podrían sobrar y cuáles faltar en la Argentina con el avance de la inteligencia artificial",
@@ -159,11 +159,11 @@
         "fecha": "Wed, 09 Dec 2026 21:49:31 +0000"
       },
       {
-        "titulo": "Luis Caputo define si posterga parte del gasto de diciembre para enero y cuál será el monto",
-        "link": "https://www.ambito.com/economia/luis-caputo-define-si-posterga-parte-del-gasto-diciembre-enero-y-cual-sera-el-monto-n6354534",
-        "imagen": "https://media.ambito.com/p/61ec75b945a8fc50fb4cc6b0d6f04fb3/adjuntos/239/imagenes/043/745/0043745151/1200x675/1978x785:1998x805/luis-caputo-uia-2026-12.jpeg",
+        "titulo": "Inteligencia artificial: estiman que en Argentina puede cubrir el 44% de las tareas y elevar un 18% el PBI por trabajador a 2036",
+        "link": "https://www.ambito.com/economia/inteligencia-artificial-estiman-que-argentina-puede-cubrir-el-44-las-tareas-y-elevar-un-18-el-pbi-trabajador-2036-n6354454",
+        "imagen": "https://media.ambito.com/p/042b32c7da5bae8a448bf2e156207a8b/adjuntos/239/imagenes/043/131/0043131907/1200x675/smart/hidrocarburos-petroleo-gas-inteligencia-artificial.png",
         "fuente": "Ámbito",
-        "fecha": "Thu, 10 Dec 2026 16:01:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 16:08:00 -0300"
       },
       {
         "titulo": "El dólar toma calor al final del año: sube por tercer día consecutivo y el riesgo país sigue con altibajos",
@@ -196,11 +196,11 @@
         "fecha": "Thu, 10 Dec 2026 17:46:00 -0300"
       },
       {
-        "titulo": "Se agotaron las entradas de River Plate-Rosario Central por la final del Torneo Clausura",
-        "link": "https://www.infobae.com/deportes/2026/12/10/se-agotaron-las-entradas-de-river-plate-rosario-central-por-la-final-del-torneo-clausura/",
-        "imagen": "https://www.infobae.com/resizer/v2/WM3BURBGUBHNZJ3NCEA6SKXOK4.JPG?auth=b0acfe59dfded2bfdac1d0440f90ed622ba3a6996760e0900b2b7844713b4d2e&smart=true&width=2703&height=1520",
+        "titulo": "El áspero ida y vuelta entre Toti Pasman y el conductor de El Chiringuito tras el triunfo de España ante Argentina en el Mundial Sub 17",
+        "link": "https://www.infobae.com/deportes/2026/12/10/el-aspero-ida-y-vuelta-entre-toti-pasman-y-el-conductor-de-el-chiringuito-tras-el-triunfo-de-espana-ante-argentina-en-el-mundial-sub-17/",
+        "imagen": "https://www.infobae.com/resizer/v2/7C7WOPKMDBC43AKUWA4GQ5ONSI.jpg?auth=125d568a370c8baa76be89cade9bd0dd5a9e2c0ce53b4dbdddba1b5c0a4d1368&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 20:07:35 +0000"
+        "fecha": "Thu, 10 Dec 2026 20:52:46 +0000"
       },
       {
         "titulo": "Scalise, el de la camiseta de Central en Newell's, ahora se ilusiona con \"la mentalidad ganadora\"",
@@ -368,11 +368,11 @@
         "fecha": "Thu, 10 Dec 2026 20:37:46 +0000"
       },
       {
-        "titulo": "Eisenkot presentó su gobierno en el Parlamento israelí: “Abrimos un nuevo capítulo”",
-        "link": "https://www.infobae.com/america/mundo/2026/12/10/eisenkot-presento-su-gobierno-en-el-parlamento-israeli-abrimos-un-nuevo-capitulo/",
-        "imagen": "https://www.infobae.com/resizer/v2/UTFVZ5LRRJDTTMQFSK4F6742RY.JPG?auth=b87f747ae9e56307a70750ef0b947688037fe73922ce95d59db2228eb93e3817&smart=true&width=4364&height=2909",
+        "titulo": "La expansión china en las telecomunicaciones centroamericanas refuerza la dependencia tecnológica de proveedores",
+        "link": "https://www.infobae.com/america/america-latina/2026/12/10/la-expansion-china-en-las-telecomunicaciones-centroamericanas-refuerza-la-dependencia-tecnologica-de-proveedores/",
+        "imagen": "https://www.infobae.com/resizer/v2/CROTINDEVZELHHBE3E3AMTQPMM.png?auth=32326a554c8dc3a1c0661799255faf2286d7f24b4300f3dbe8b2ba038f9ec9bb&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 20:20:50 +0000"
+        "fecha": "Thu, 10 Dec 2026 20:57:42 +0000"
       },
       {
         "titulo": "China desafía a EEUU con su nueva generación de armas: robots soldados, drones kamikaze y cazas furtivos",
@@ -396,11 +396,11 @@
         "fecha": "Thu, 10 Dec 2026 20:24:43 +0000"
       },
       {
-        "titulo": "Gadi Eisenkot presentó su gobierno ante el Parlamento de Israel: prometió unión y una investigación sobre los ataques del 7 de octubre",
-        "link": "https://www.infobae.com/america/mundo/2026/12/10/expectativa-e-incertidumbre-en-israel-eisenkot-busca-asegurarse-los-ultimos-votos-clave-para-ser-elegido-primer-ministro/",
-        "imagen": "https://www.infobae.com/resizer/v2/N462NOIT3NDS5F23EKWYXJAATA.jpg?auth=f8bc0d2665bb9239ba3c64d2edbdcffe486a2f8b19ce9bbe5df719dbd74cd64f&smart=true&width=3436&height=2291",
+        "titulo": "Niño de nueve años termina con fracturas en ambos brazos en un caso de acoso escolar en Panamá",
+        "link": "https://www.infobae.com/panama/2026/12/10/nino-de-nueve-anos-termina-con-fracturas-en-ambos-brazos-en-un-caso-de-acoso-escolar-en-panama/",
+        "imagen": "https://www.infobae.com/resizer/v2/B5RHWB7U7RGYNEL4Z62QTYZP6Q.jpeg?auth=93cb747da7209b19ba93b837901f81cc45e81aa01a98fe8043504f89e721ef37&smart=true&width=766&height=537",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 20:18:25 +0000"
+        "fecha": "Thu, 10 Dec 2026 20:55:34 +0000"
       },
       {
         "titulo": "Vladimir Putin dio su conferencia anual con foco en seguir la guerra con Ucrania y defendió la capacidad militar rusa",
@@ -424,11 +424,11 @@
         "fecha": "Thu, 10 Dec 2026 18:17:41 +0000"
       },
       {
-        "titulo": "El 93% de los costarricenses consulta internet antes de realizar sus compras de Navidad y fin de año",
-        "link": "https://www.infobae.com/costa-rica/2026/12/10/el-93-de-los-costarricenses-consulta-internet-antes-de-realizar-sus-compras-de-navidad-y-fin-de-ano/",
-        "imagen": "https://www.infobae.com/resizer/v2/H5O42P7NUJC4PMA2ZZXNQEW4OE.png?auth=425cdd1e8fb257f7b3c68a184b24906ebc3f3f3d52402daef51e83a1ec19cff0&smart=true&width=2752&height=1536",
+        "titulo": "Eisenkot presentó su gobierno en el Parlamento israelí: “Abrimos un nuevo capítulo”",
+        "link": "https://www.infobae.com/america/mundo/2026/12/10/eisenkot-presento-su-gobierno-en-el-parlamento-israeli-abrimos-un-nuevo-capitulo/",
+        "imagen": "https://www.infobae.com/resizer/v2/UTFVZ5LRRJDTTMQFSK4F6742RY.JPG?auth=b87f747ae9e56307a70750ef0b947688037fe73922ce95d59db2228eb93e3817&smart=true&width=4364&height=2909",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 19:56:42 +0000"
+        "fecha": "Thu, 10 Dec 2026 20:20:50 +0000"
       }
     ],
     "espectaculos": [
@@ -440,11 +440,11 @@
         "fecha": "Thu, 10 Dec 2026 16:41:00 -0300"
       },
       {
-        "titulo": "Martín Migueles celebró los 40 años de Wanda Nara con fotos de su intimidad y un detalle que llamó la atención",
-        "link": "https://www.c5n.com/ratingcero/martin-migueles-celebro-los-40-anos-wanda-nara-fotos-su-intimidad-y-un-detalle-que-llamo-la-atencion-n256686",
+        "titulo": "La sospechosa actitud de Tini Stoessel en el casamiento de su mejor amiga que reavivó los rumores de una pelea",
+        "link": "https://www.c5n.com/ratingcero/la-sospechosa-actitud-tini-stoessel-el-casamiento-su-mejor-amiga-que-reavivo-los-rumores-una-pelea-n256698",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 17:24:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 17:56:00 -0300"
       },
       {
         "titulo": "Ney Matogrosso en el Gran Rex: la amazónica sensualidad de un artista sin tiempo",
@@ -468,11 +468,11 @@
         "fecha": "Thu, 10 Dec 2026 14:56:00 -0300"
       },
       {
-        "titulo": "Callejero Fino irá a juicio por portación ilegal de arma de guerra",
-        "link": "https://www.c5n.com/ratingcero/callejero-fino-ira-juicio-portacion-ilegal-arma-guerra-n256694",
+        "titulo": "Martín Migueles celebró los 40 años de Wanda Nara con fotos de su intimidad y un detalle que llamó la atención",
+        "link": "https://www.c5n.com/ratingcero/martin-migueles-celebro-los-40-anos-wanda-nara-fotos-su-intimidad-y-un-detalle-que-llamo-la-atencion-n256686",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 17:18:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 17:24:00 -0300"
       },
       {
         "titulo": "La temporada 2 de \"El caballero de los Siete Reinos\" tiene fecha de estreno confirmada: Dunk y Egg enfrentan a \"la Viuda Roja\" el 21 de febrero de 2027",
@@ -496,11 +496,11 @@
         "fecha": "Thu, 10 Dec 2026 14:20:00 -0300"
       },
       {
-        "titulo": "\"Hace mucho que...\": Julieta Prandi, separada de Emanuel Ortega, reveló qué hizo para recuperar la felicidad",
-        "link": "https://www.c5n.com/ratingcero/hace-mucho-que-julieta-prandi-separada-emanuel-ortega-revelo-que-hizo-recuperar-la-felicidad-n256682",
+        "titulo": "Callejero Fino irá a juicio por portación ilegal de arma de guerra",
+        "link": "https://www.c5n.com/ratingcero/callejero-fino-ira-juicio-portacion-ilegal-arma-guerra-n256694",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 15:48:19 -0300"
+        "fecha": "Thu, 10 Dec 2026 17:18:00 -0300"
       },
       {
         "titulo": "Subastan por una cifra millonaria la chaqueta de “Thriller” que Michael Jackson regaló a un músico",
@@ -842,11 +842,11 @@
         "fecha": "Thu, 10 Dec 2026 07:56:00 -0300"
       },
       {
-        "titulo": "Volcó un camión lleno de gaseosas en la Ruta 6",
-        "link": "https://www.eldia.com/policiales/volco-un-camion-lleno-de-gaseosas-en-la-ruta-6-policiales_1796935376",
+        "titulo": "La Fórmula 1 confirmó el regreso de los motores V8 a partir de la temporada 2030",
+        "link": "https://www.eldia.com/deportes/la-formula-1-confirmo-el-regreso-de-los-motores-v8-a-partir-de-la-temporada-2030-deportes_1796936276",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 20:44:59 GMT"
+        "fecha": "Thu, 10 Dec 2026 20:57:56 GMT"
       },
       {
         "titulo": "Entregaron legajos reparados de trabajadores municipales de La Plata víctimas del terrorismo de Estado",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "El profesor de inglés acusado de abusos en La Plata, cada vez más complicado",
-        "link": "https://www.eldia.com/policiales/el-profesor-de-ingles-acusado-de-abusos-en-la-plata-cada-vez-mas-complicado-policiales_1796934440",
+        "titulo": "Volcó un camión lleno de gaseosas en la Ruta 6",
+        "link": "https://www.eldia.com/policiales/volco-un-camion-lleno-de-gaseosas-en-la-ruta-6-policiales_1796935376",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 20:27:20 GMT"
+        "fecha": "Thu, 10 Dec 2026 20:44:59 GMT"
       },
       {
         "titulo": "Empresas de micros de La Plata advierten no estar en condiciones de ofertar y ponen en riesgo la licitación",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
       },
       {
-        "titulo": "Dos heridos en City Bell tras el choque entre una moto y una camioneta",
-        "link": "https://www.eldia.com/policiales/dos-heridos-en-city-bell-tras-el-choque-entre-una-moto-y-una-camioneta-policiales_1796932481",
+        "titulo": "El profesor de inglés acusado de abusos en La Plata, cada vez más complicado",
+        "link": "https://www.eldia.com/policiales/el-profesor-de-ingles-acusado-de-abusos-en-la-plata-cada-vez-mas-complicado-policiales_1796934440",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 19:54:41 GMT"
+        "fecha": "Thu, 10 Dec 2026 20:27:20 GMT"
       }
     ]
   }
