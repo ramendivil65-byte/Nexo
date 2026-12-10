@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T19:10:47.311495+00:00",
+  "actualizado": "2026-12-10T19:15:54.764681+00:00",
   "categorias": {
     "politica": [
       {
@@ -35,7 +35,7 @@
         "link": "https://www.infobae.com/politica/2026/12/10/hallaron-muerto-a-un-alto-funcionario-del-pami-de-santa-cruz-denunciado-por-coimas-en-el-organismo/",
         "imagen": "https://www.infobae.com/resizer/v2/RRTASRA7TBEQZFOYIKQZVXB5DE.png?auth=5dcc2fe46b5318042a77c518be0df161f46f72390268285a4002007f381c0ad9&smart=true&width=542&height=305",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 19:04:42 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:09:14 +0000"
       },
       {
         "titulo": "Ludopatía: el Senado bonaerense aprobó la ley que establece reconocimiento facial y restringe publicidades",
@@ -91,7 +91,7 @@
       {
         "titulo": "Inteligencia artificial: estiman que en Argentina puede cubrir el 44% de las tareas y elevar un 18% el PBI por trabajador a 2036",
         "link": "https://www.ambito.com/economia/inteligencia-artificial-estiman-que-argentina-puede-cubrir-el-44-las-tareas-y-elevar-un-18-el-pbi-trabajador-2036-n6354454",
-        "imagen": "https://media.ambito.com/p/042b32c7da5bae8a448bf2e156207a8b/adjuntos/239/imagenes/043/131/0043131907/1200x675/smart/hidrocarburos-petroleo-gas-inteligencia-artificial.png",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Thu, 10 Dec 2026 16:08:00 -0300"
       },
@@ -126,7 +126,7 @@
       {
         "titulo": "Luis Caputo define si posterga parte del gasto de diciembre para enero y cuál será el monto",
         "link": "https://www.ambito.com/economia/luis-caputo-define-si-posterga-parte-del-gasto-diciembre-enero-y-cual-sera-el-monto-n6354534",
-        "imagen": "https://media.ambito.com/p/61ec75b945a8fc50fb4cc6b0d6f04fb3/adjuntos/239/imagenes/043/745/0043745151/1200x675/1978x785:1998x805/luis-caputo-uia-2026-12.jpeg",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Thu, 10 Dec 2026 16:01:00 -0300"
       },
@@ -161,7 +161,7 @@
       {
         "titulo": "El dólar mayorista encadenó su cuarta suba al hilo y quedó a un paso de los $1.630",
         "link": "https://www.ambito.com/economia/el-dolar-volvio-subir-y-alcanzo-un-nuevo-record-nominal-que-espera-el-mercado-n6354286",
-        "imagen": "https://media.ambito.com/p/eeb63b88c753a9cdc131283322c0f99c/adjuntos/351/imagenes/042/116/0042116150/1200x675/smart/dolar-tipo-cambio-divisa.jpg",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Thu, 10 Dec 2026 15:30:00 -0300"
       },
@@ -203,11 +203,18 @@
         "fecha": "Thu, 10 Dec 2026 18:52:58 +0000"
       },
       {
-        "titulo": "En menos de una hora, River agotó las entradas para la final ante Rosario Central",
-        "link": "https://www.ole.com.ar/river-plate/river-clausura-final-entradas-comprar-socios-habilitados-filtro_0_BH7GFPHUys.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/10/5SeREWN9X_1200x630__1.jpg",
+        "titulo": "River - Central: rutas, ingresos y operativo de seguridad",
+        "link": "https://www.ole.com.ar/futbol-primera/riverplate-rosariocentral-aprevide-estadiounicodelaplata-ministeriodeseguridad-clausura_0_kCN9pKGccd.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/10/FfR9oNrnt_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Thu, 10 Dec 2026 18:30:00 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:02:25 +0000"
+      },
+      {
+        "titulo": "Entradas agotadas: River y Rosario Central jugarán la final a estadio lleno en La Plata",
+        "link": "https://www.eldia.com/deportes/entradas-agotadas-river-y-rosario-central-jugaran-la-final-a-estadio-lleno-en-la-plata-deportes_1796929973",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Thu, 10 Dec 2026 19:14:51 GMT"
       },
       {
         "titulo": "Se postergó la Recopa de Campeones y Estudiantes no la jugará en enero",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Thu, 10 Dec 2026 13:32:41 GMT"
-      },
-      {
-        "titulo": "Palacios, uno de los jugadores a vender",
-        "link": "https://www.eldia.com/deportes/palacios-uno-de-los-jugadores-a-vender-deportes_1796886498",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Thu, 10 Dec 2026 08:47:19 GMT"
       },
       {
         "titulo": "El cuerpo técnico de Nelson Vivas con pasado en Estudiantes: los exjugadores que lo acompañarán en Tigre",
@@ -842,11 +842,11 @@
         "fecha": "Thu, 10 Dec 2026 07:56:00 -0300"
       },
       {
-        "titulo": "Chery Q: el eléctrico que revive al histórico QQ y llega en enero",
-        "link": "https://www.eldia.com/informacion-general/chery-q-el-electrico-que-revive-al-historico-qq-y-llega-en-enero-informacion-general_1796928929",
+        "titulo": "La pista que dejó Rubio en la carrera por la ONU y que apunta hacia Grossi",
+        "link": "https://www.eldia.com/el-mundo/la-pista-que-dejo-rubio-en-la-carrera-por-la-onu-y-que-apunta-hacia-grossi-el-mundo_1796929825",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 18:55:42 GMT"
+        "fecha": "Thu, 10 Dec 2026 19:10:40 GMT"
       },
       {
         "titulo": "Preparan quince jornadas solidarias en barrios de La Plata para enseñar a hacer pan dulce",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "Premian a investigadores de la UNQ por un avance contra el cáncer cerebral",
-        "link": "https://www.eldia.com/quilmes/premian-a-investigadores-de-la-unq-por-un-avance-contra-el-cancer-cerebral-quilmes_1796926380",
+        "titulo": "Chery Q: el eléctrico que revive al histórico QQ y llega en enero",
+        "link": "https://www.eldia.com/informacion-general/chery-q-el-electrico-que-revive-al-historico-qq-y-llega-en-enero-informacion-general_1796928929",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 18:20:35 GMT"
+        "fecha": "Thu, 10 Dec 2026 18:55:42 GMT"
       },
       {
         "titulo": "Encontraron a salvo al adolescente de 14 años que era buscado en Tolosa",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
       },
       {
-        "titulo": "Vecinos de Quilmes denuncian corte eléctrico sin solución desde hace 72 horas",
-        "link": "https://www.eldia.com/quilmes/vecinos-de-quilmes-denuncian-corte-electrico-sin-solucion-desde-hace-72-horas-quilmes_1796926020",
+        "titulo": "Premian a investigadores de la UNQ por un avance contra el cáncer cerebral",
+        "link": "https://www.eldia.com/quilmes/premian-a-investigadores-de-la-unq-por-un-avance-contra-el-cancer-cerebral-quilmes_1796926380",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 18:12:45 GMT"
+        "fecha": "Thu, 10 Dec 2026 18:20:35 GMT"
       }
     ]
   }
