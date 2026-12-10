@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T19:35:42.092892+00:00",
+  "actualizado": "2026-12-10T19:40:48.998138+00:00",
   "categorias": {
     "politica": [
       {
@@ -31,11 +31,11 @@
         "fecha": "Thu, 10 Dec 2026 16:04:00 -0300"
       },
       {
-        "titulo": "Presupuesto 2027: la puja por fondos a universidades viró hacia un problema de campaña en el Congreso",
-        "link": "https://www.infobae.com/politica/2026/12/10/presupuesto-2027-la-puja-por-fondos-a-universidades-viro-hacia-un-problema-de-campana-en-el-congreso/",
-        "imagen": "https://www.infobae.com/resizer/v2/K2BVQDCKPVGEXA7VQ62GL74DKA.JPG?auth=1ae051a9a24bdf0e97597225abd2bb95a0f1784877299e26dfefb442edd3cd85&smart=true&width=3000&height=2000",
+        "titulo": "Hallaron muerto a un alto funcionario del PAMI de Santa Cruz denunciado por coimas en el organismo",
+        "link": "https://www.infobae.com/politica/2026/12/10/hallaron-muerto-a-un-alto-funcionario-del-pami-de-santa-cruz-denunciado-por-coimas-en-el-organismo/",
+        "imagen": "https://www.infobae.com/resizer/v2/RRTASRA7TBEQZFOYIKQZVXB5DE.png?auth=5dcc2fe46b5318042a77c518be0df161f46f72390268285a4002007f381c0ad9&smart=true&width=542&height=305",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 19:22:35 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:35:34 +0000"
       },
       {
         "titulo": "Ludopatía: el Senado bonaerense aprobó la ley que establece reconocimiento facial y restringe publicidades",
@@ -73,11 +73,11 @@
         "fecha": "Thu, 10 Dec 2026 14:32:00 -0300"
       },
       {
-        "titulo": "Javier Milei encabeza en Pilar el congreso libertario que inicia la campaña bonaerense para el 2027",
-        "link": "https://www.infobae.com/politica/2026/12/10/javier-milei-encabeza-en-pilar-el-congreso-libertario-que-inicia-la-campana-bonaerense-para-el-2027/",
-        "imagen": "https://www.infobae.com/resizer/v2/M5F3NC4CJZBCBFSO4PCEHWGDNQ.jpg?auth=9c31741eb82b6d2fef9daa5b290bf7855e270a0f2b87fb14c0c798723ed41a82&smart=true&width=4160&height=2773",
+        "titulo": "Presupuesto 2027: la puja por fondos a universidades viró hacia un problema de campaña en el Congreso",
+        "link": "https://www.infobae.com/politica/2026/12/10/presupuesto-2027-la-puja-por-fondos-a-universidades-viro-hacia-un-problema-de-campana-en-el-congreso/",
+        "imagen": "https://www.infobae.com/resizer/v2/K2BVQDCKPVGEXA7VQ62GL74DKA.JPG?auth=1ae051a9a24bdf0e97597225abd2bb95a0f1784877299e26dfefb442edd3cd85&smart=true&width=3000&height=2000",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 19:19:19 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:22:35 +0000"
       },
       {
         "titulo": "La Cámara Federal respaldó a Servini en la causa por la huída de Bertulazzi y rechazó liberar a detenidos",
@@ -175,6 +175,13 @@
     ],
     "deportes": [
       {
+        "titulo": "Se postergó la Recopa de Campeones 2027: cuándo podrían jugar Boca, Estudiantes y Rosario Central",
+        "link": "https://www.ambito.com/deportes/se-postergo-la-recopa-campeones-2027-cuando-podrian-jugar-boca-estudiantes-y-rosario-central-n6354506",
+        "imagen": "https://media.ambito.com/p/3b9fe0d3181ae71384417077ee76933a/adjuntos/239/imagenes/043/826/0043826493/1200x675/731x388:751x408/recopa-campeones-1500-x-1000.png",
+        "fuente": "Ámbito",
+        "fecha": "Thu, 10 Dec 2026 14:59:00 -0300"
+      },
+      {
         "titulo": "Sigue la sangría en Racing pero ya tiene fecha el \"Día G\": Milito limpia a otro histórico y Guillermo será el regalo de Navidad",
         "link": "https://www.clarin.com/deportes/sigue-sangria-racing-fecha-dia-g-milito-limpia-historico-guillermo-regalo-navidad_0_LJhCiufuNi.html",
         "imagen": "https://www.clarin.com/img/2025/09/24/l66_mP2M1e_1200x630__1.jpg",
@@ -245,18 +252,11 @@
         "fecha": "Thu, 10 Dec 2026 15:28:00 -0300"
       },
       {
-        "titulo": "Fuerte ajuste en el fútbol brasileño: la CBF reduce un 25% de sus árbitros y los reorganiza para bajar gastos",
-        "link": "https://www.clarin.com/deportes/fuerte-ajuste-futbol-brasileno-cbf-reduce-25-arbitros-reorganiza-bajar-gastos_0_2jl2mEaIwA.html",
-        "imagen": "https://www.clarin.com/img/2026/12/10/aip_V_zPq_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Thu, 10 Dec 2026 16:27:32 +0000"
-      },
-      {
-        "titulo": "En menos de una hora, River y Central agotaron las entradas para la final del Torneo Clausura",
-        "link": "https://www.c5n.com/deportes/river-central-venta-entradas-final-torneo-clausura-jueves-10-diciembre-2026",
+        "titulo": "La presidenta del COI pidió terminar con los boicots deportivos: \"Los atletas deberían competir incluso si su país está en guerra\"",
+        "link": "https://www.ambito.com/deportes/la-presidenta-del-coi-pidio-terminar-los-boicots-deportivos-los-atletas-deberian-competir-incluso-si-su-pais-esta-guerra-n6354389",
         "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 15:05:00 -0300"
+        "fuente": "Ámbito",
+        "fecha": "Thu, 10 Dec 2026 11:54:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -270,16 +270,16 @@
       {
         "titulo": "Cortes de luz: por el temporal, hay más de 20.000 usuarios sin suministro eléctrico",
         "link": "https://www.c5n.com/sociedad/cortes-luz-el-temporal-hay-mas-15000-usuarios-suministro-electrico-n256645",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/8e585faf43106be359ad07df2eccadd1/adjuntos/326/imagenes/000/412/0000412839/1200x675/smart/postes-caidos.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 16:29:00 -0300"
       },
       {
-        "titulo": "El negocio detrás de las apuestas ilegales: cajeros, cuentas alquiladas y redes que operan en la Provincia",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/el-negocio-detras-de-las-apuestas-ilegales-cajeros-cuentas-alquiladas-y-redes-que-operan-en-la-provincia/",
-        "imagen": "https://www.infobae.com/resizer/v2/EJYTC5WTFFEKJFGOVPH3S7ODYA.png?auth=f399b3ce9f6964832960cf17648a284b95492bdaa6133387b11eeeafab41cba0&smart=true&width=2112&height=1186",
+        "titulo": "Se disfrazaban de operarios de telefonía y robaban cables subterráneos: los atraparon in fraganti en Martínez y hay 4 detenidos",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/se-disfrazaban-de-operarios-de-telefonia-y-robaban-cables-subterraneos-los-atraparon-in-fraganti-en-martinez-y-hay-4-detenidos/",
+        "imagen": "https://www.infobae.com/resizer/v2/PZGFRKWLA5CVLKIF5C2N5OIWRQ.jpg?auth=7ca2c5fcbcfb1319c971342aef746fae3c6849bd424d9376f5ccbfdea874aa85&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 19:01:37 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:32:11 +0000"
       },
       {
         "titulo": "Apuñaló a una bailarina de Showmatch y a la dueña de una escuela de danza en Palermo: hoy dan a conocer el veredicto",
@@ -291,16 +291,16 @@
       {
         "titulo": "Qué dice la gente en la calle sobre los tres años de gestión de Javier Milei: \"Lo voté y estoy arrepentidísima\"",
         "link": "https://www.c5n.com/sociedad/que-dice-la-gente-la-calle-los-tres-anos-gestion-javier-milei-lo-vote-y-estoy-arrepentidisima-n256679",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/729b55fa7f6183816812b23fb8d16df9/adjuntos/326/imagenes/000/412/0000412918/1200x675/smart/javier-milei-casa-rosada-asuncion-2023.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 15:45:00 -0300"
       },
       {
-        "titulo": "Escándalo en la Policía Bonaerense: cómo funcionaba la presunta red de recaudación ilegal que investiga la Justicia",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/escandalo-en-la-policia-bonaerense-como-funcionaba-la-presunta-red-de-recaudacion-ilegal-que-investiga-la-justicia/",
-        "imagen": "https://www.infobae.com/resizer/v2/6WD2Q5LB4JDSTEIC6BKYS3DQ2U.png?auth=135b083121e824a930d70a5fe7890f77e15e562a01b9571698ef482c6000b324&smart=true&width=2752&height=1536",
+        "titulo": "El negocio detrás de las apuestas ilegales: cajeros, cuentas alquiladas y redes que operan en la Provincia",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/el-negocio-detras-de-las-apuestas-ilegales-cajeros-cuentas-alquiladas-y-redes-que-operan-en-la-provincia/",
+        "imagen": "https://www.infobae.com/resizer/v2/EJYTC5WTFFEKJFGOVPH3S7ODYA.png?auth=f399b3ce9f6964832960cf17648a284b95492bdaa6133387b11eeeafab41cba0&smart=true&width=2112&height=1186",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:56:19 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:01:37 +0000"
       },
       {
         "titulo": "Dos crímenes por encargo y una promesa: \"Quedáte tranquila que a las mujeres y a los niños no les vamos a hacer nada\"",
@@ -312,16 +312,16 @@
       {
         "titulo": "Confirman un nuevo feriado para el viernes 11 de diciembre: quiénes tienen fin de semana largo",
         "link": "https://www.c5n.com/sociedad/confirman-un-nuevo-feriado-el-viernes-11-diciembre-quienes-tienen-fin-semana-largo-n256654",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2174cc7b39a3a7e61f1132800c2f5cb6/adjuntos/326/imagenes/000/324/0000324539/1200x675/smart/feriado.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 12:44:00 -0300"
       },
       {
-        "titulo": "Mató a su pareja, ocultó el cuerpo debajo de un armario y confesó el femicidio tres semanas después: le dieron perpetua",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/mato-a-su-pareja-oculto-el-cuerpo-debajo-de-un-armario-y-confeso-el-femicidio-tres-semanas-despues-le-dieron-perpetua/",
-        "imagen": "https://www.infobae.com/resizer/v2/XWV2PJOL75E6HOLZKZFCJJZKZM.jpg?auth=a615956c169b362e14c15ecc115aa01575443f9309a7a921f3671ea7bf8068df&smart=true&width=1920&height=1080",
+        "titulo": "Escándalo en la Policía Bonaerense: cómo funcionaba la presunta red de recaudación ilegal que investiga la Justicia",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/escandalo-en-la-policia-bonaerense-como-funcionaba-la-presunta-red-de-recaudacion-ilegal-que-investiga-la-justicia/",
+        "imagen": "https://www.infobae.com/resizer/v2/6WD2Q5LB4JDSTEIC6BKYS3DQ2U.png?auth=135b083121e824a930d70a5fe7890f77e15e562a01b9571698ef482c6000b324&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:41:38 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:56:19 +0000"
       },
       {
         "titulo": "Habla la hija de Leonardo Bertulazzi: \"Mi padre no se fugó por motivos ideológicos sino prácticos\"",
@@ -333,16 +333,16 @@
       {
         "titulo": "Tragedia en Córdoba: quién era la monja que murió tras ser arrastrada por el río Anisacate",
         "link": "https://www.c5n.com/sociedad/tragedia-cordoba-quien-era-la-monja-que-murio-ser-arrastrada-el-rio-anisacate-n256664",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/f63801ad1a6fa1cae234a2eaa903ac2c/adjuntos/326/videos/000/412/0000412898/1200x675/smart/maria-jenibet-monja-cordoba-rio-anisacate.jpeg",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 11:17:00 -0300"
       },
       {
-        "titulo": "Condenaron a 12 años de prisión al hombre que apuñaló a dos bailarinas en un estudio de danza",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/condenaron-a-12-anos-de-prision-al-hombre-que-apunalo-a-dos-bailarinas-en-un-estudio-de-danza/",
-        "imagen": "https://www.infobae.com/resizer/v2/BP4GGUQSVZFQFLCI6GZAZ32ZIM.jpg?auth=b31c258e8ebfbe1aa9764f79f820e232fbc7a7385ff0234ee2e079e696c67f97&smart=true&width=1920&height=1080",
+        "titulo": "Mató a su pareja, ocultó el cuerpo debajo de un armario y confesó el femicidio tres semanas después: le dieron perpetua",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/mato-a-su-pareja-oculto-el-cuerpo-debajo-de-un-armario-y-confeso-el-femicidio-tres-semanas-despues-le-dieron-perpetua/",
+        "imagen": "https://www.infobae.com/resizer/v2/XWV2PJOL75E6HOLZKZFCJJZKZM.jpg?auth=a615956c169b362e14c15ecc115aa01575443f9309a7a921f3671ea7bf8068df&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:30:50 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:41:38 +0000"
       }
     ],
     "internacional": [
@@ -368,11 +368,11 @@
         "fecha": "Thu, 10 Dec 2026 16:08:47 +0000"
       },
       {
-        "titulo": "De refugio de fauna silvestre a cazador de traficantes: así atraparon a un vendedor de tortugas en Johannesburgo",
-        "link": "https://www.infobae.com/america/mundo/2026/12/10/de-refugio-de-fauna-silvestre-a-cazador-de-traficantes-asi-atraparon-a-un-vendedor-de-tortugas-en-johannesburgo/",
-        "imagen": "https://www.infobae.com/resizer/v2/QBPXDOYP5JFFPDX7YGZZVOV3QE.png?auth=7bc05c760caca41afc396545896b62ee6e8284c9d5bdf16808b8892dde9cf242&smart=true&width=2752&height=1536",
+        "titulo": "Inés Fernández-Ordóñez es elegida como directora de la RAE y hace historia: ninguna mujer había estado al mando de la institución antes",
+        "link": "https://www.infobae.com/espana/cultura/2026/12/10/ines-fernandez-ordonez-es-elegida-como-directora-de-la-rae-y-hace-historia-ninguna-mujer-habia-estado-al-mando-de-la-institucion-antes/",
+        "imagen": "https://www.infobae.com/resizer/v2/BHODSREICNEPPIQTAEC265XXOY.jpg?auth=c2a438b5225ec3ce7ce80bd0555133e031ccd3cef149b6c70f4e16e2ee83aed9&smart=true&width=1691&height=1107",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:58:43 +0000"
+        "fecha": "Thu, 10 Dec 2026 19:36:01 +0000"
       },
       {
         "titulo": "La oficina meteorológica del Reino Unido advirtió que el 2027 será el año más caluroso jamás registrado en la Tierra",
@@ -396,11 +396,11 @@
         "fecha": "Thu, 10 Dec 2026 15:51:03 +0000"
       },
       {
-        "titulo": "Gobierno hondureño descarta eliminar las secretarías de Turismo, Mujer y Niñez",
-        "link": "https://www.infobae.com/honduras/2026/12/10/gobierno-hondureno-descarta-eliminar-las-secretarias-de-turismo-mujer-y-ninez/",
-        "imagen": "https://www.infobae.com/resizer/v2/CKMR7EUBHNHENKPS632DZ7OVRM.jpeg?auth=8fe584770099e2407ac5a063239fe8f89c12b6c391e8c61c95d8629614e8a92d&smart=true&width=1448&height=1086",
+        "titulo": "De refugio de fauna silvestre a cazador de traficantes: así atraparon a un vendedor de tortugas en Johannesburgo",
+        "link": "https://www.infobae.com/america/mundo/2026/12/10/de-refugio-de-fauna-silvestre-a-cazador-de-traficantes-asi-atraparon-a-un-vendedor-de-tortugas-en-johannesburgo/",
+        "imagen": "https://www.infobae.com/resizer/v2/QBPXDOYP5JFFPDX7YGZZVOV3QE.png?auth=7bc05c760caca41afc396545896b62ee6e8284c9d5bdf16808b8892dde9cf242&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:37:45 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:58:43 +0000"
       },
       {
         "titulo": "Conmoción en Brasil: mataron a un intendente de Río de Janeiro a plena luz del día y quedó filmado el momento del ataque",
@@ -424,11 +424,11 @@
         "fecha": "Thu, 10 Dec 2026 15:38:25 +0000"
       },
       {
-        "titulo": "Guatemala admite que no puede fiscalizar el trabajo infantil en dos municipios productores de pirotecnia",
-        "link": "https://www.infobae.com/guatemala/2026/12/10/guatemala-admite-que-no-puede-fiscalizar-el-trabajo-infantil-en-dos-municipios-productores-de-pirotecnia/",
-        "imagen": "https://www.infobae.com/resizer/v2/VWLIQEX6RJDH7KLEKEYN43IACE.jpg?auth=c83b855751256d18368108672bb3b7a38a0df4cf4571dbc3cf4f90671d907385&smart=true&width=678&height=452",
+        "titulo": "Gobierno hondureño descarta eliminar las secretarías de Turismo, Mujer y Niñez",
+        "link": "https://www.infobae.com/honduras/2026/12/10/gobierno-hondureno-descarta-eliminar-las-secretarias-de-turismo-mujer-y-ninez/",
+        "imagen": "https://www.infobae.com/resizer/v2/CKMR7EUBHNHENKPS632DZ7OVRM.jpeg?auth=8fe584770099e2407ac5a063239fe8f89c12b6c391e8c61c95d8629614e8a92d&smart=true&width=1448&height=1086",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:37:28 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:37:45 +0000"
       }
     ],
     "espectaculos": [
@@ -528,7 +528,7 @@
       {
         "titulo": "Adiós al reinado de TikTok en iPhone: ChatGPT fue la app gratuita más descargada de 2026",
         "link": "https://www.c5n.com/tecnologia/adios-al-reinado-tiktok-iphone-chatgpt-fue-la-app-gratuita-mas-descargada-2026-n256678",
-        "imagen": "https://media.c5n.com/p/53a7bf13f8e5b3e62417ee552a2b5929/adjuntos/326/imagenes/000/397/0000397297/1200x675/smart/chatgpt.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 14:12:00 -0300"
       },
@@ -556,7 +556,7 @@
       {
         "titulo": "La nueva función de WhatsApp para frenar estafas y alertarte por chats sospechosos",
         "link": "https://www.c5n.com/tecnologia/la-nueva-funcion-whatsapp-frenar-estafas-y-alertarte-chats-sospechosos-n256676",
-        "imagen": "https://media.c5n.com/p/010bdd6b3ada90c562229a7c63794938/adjuntos/326/imagenes/000/395/0000395966/1200x675/smart/whatsapp1.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 13:40:00 -0300"
       },
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "Faustino Oro busca hacer historia en La Plata y convertirse en el campeón argentino de ajedrez más joven",
-        "link": "https://www.0221.com.ar/deportes/faustino-oro-busca-hacer-historia-la-plata-y-convertirse-el-campeon-argentino-ajedrez-mas-joven-n138774",
-        "imagen": "https://media.0221.com.ar/p/8d330137f99ca624197fe189c81e258c/adjuntos/357/imagenes/100/307/0100307205/1200x630/2213x2700:2233x2720/campeonato-argentino-ajedrez-faustino-oro-1.jpg",
+        "titulo": "Empresas de micros de La Plata advierten no estar en condiciones de ofertar y ponen en riesgo la licitación",
+        "link": "https://www.0221.com.ar/la-plata/empresas-micros-la-plata-advierten-no-estar-condiciones-ofertar-y-ponen-riesgo-la-licitacion-n138784",
+        "imagen": "https://media.0221.com.ar/p/fab5bd1e71a1a95bee4bc37e688ae1a7/adjuntos/357/imagenes/100/276/0100276893/1200x630/1981x1200:2001x1220/micros-colectivos-5.jpeg",
         "fuente": "0221",
-        "fecha": "Thu, 10 Dec 2026 12:04:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 16:40:00 -0300"
       },
       {
         "titulo": "Polémica en la facultad de Medicina de la UNLP por un proyecto para eliminar una fecha de examen parcial",
@@ -842,18 +842,18 @@
         "fecha": "Thu, 10 Dec 2026 07:56:00 -0300"
       },
       {
-        "titulo": "Calles intransitables y malezas sin control: drama vecinal en Los Hornos",
-        "link": "https://www.eldia.com/la-ciudad/calles-intransitables-y-malezas-sin-control-drama-vecinal-en-los-hornos-la-ciudad_1796930806",
+        "titulo": "Miles de pasajeros argentinos en problemas por la suspensión de vuelos de Plus Ultra",
+        "link": "https://www.eldia.com/informacion-general/miles-de-pasajeros-argentinos-en-problemas-por-la-suspension-de-vuelos-de-plus-ultra-informacion-general_1796930358",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 19:27:20 GMT"
+        "fecha": "Thu, 10 Dec 2026 19:19:18 GMT"
       },
       {
-        "titulo": "Preparan quince jornadas solidarias en barrios de La Plata para enseñar a hacer pan dulce",
-        "link": "https://www.0221.com.ar/la-plata/preparan-quince-jornadas-solidarias-barrios-la-plata-ensenar-hacer-pan-dulce-n138772",
-        "imagen": "https://media.0221.com.ar/p/a1e48fbb6fa05291f7c8b3eff2930c21/adjuntos/357/imagenes/100/202/0100202698/1200x630/smart/pan-dulce-3jpg.jpg",
+        "titulo": "Distinguieron en La Plata a los mejores promedios de las escuelas primarias privadas: todos los nombres",
+        "link": "https://www.0221.com.ar/la-plata/distinguieron-la-plata-los-mejores-promedios-las-escuelas-primarias-privadas-todos-los-nombres-n138797",
+        "imagen": "https://media.0221.com.ar/p/bed3220436d97417b1aaf14e494102bf/adjuntos/357/imagenes/100/307/0100307933/1200x630/708x647:728x667/mejores-promedio-colegios-privados-2.jpeg",
         "fuente": "0221",
-        "fecha": "Thu, 10 Dec 2026 11:33:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 16:30:00 -0300"
       },
       {
         "titulo": "Murió un destacado docente de la facultad de Ciencias Económicas de la UNLP",
@@ -870,18 +870,18 @@
         "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "Entradas agotadas: River y Rosario Central jugarán la final a estadio lleno en La Plata",
-        "link": "https://www.eldia.com/deportes/entradas-agotadas-river-y-rosario-central-jugaran-la-final-a-estadio-lleno-en-la-plata-deportes_1796929973",
+        "titulo": "La pista que dejó Rubio en la carrera por la ONU y que apunta hacia Grossi",
+        "link": "https://www.eldia.com/el-mundo/la-pista-que-dejo-rubio-en-la-carrera-por-la-onu-y-que-apunta-hacia-grossi-el-mundo_1796929825",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 19:15:14 GMT"
+        "fecha": "Thu, 10 Dec 2026 19:10:40 GMT"
       },
       {
-        "titulo": "Encontraron a salvo al adolescente de 14 años que era buscado en Tolosa",
-        "link": "https://www.0221.com.ar/la-plata/encontraron-al-adolescente-14-anos-que-era-buscado-tolosa-n138778",
-        "imagen": "https://media.0221.com.ar/p/2b46a9f4ebfefb540e166615e1f6655f/adjuntos/357/imagenes/100/307/0100307852/1200x630/smart/portada-6.png",
+        "titulo": "Faustino Oro busca hacer historia en La Plata y convertirse en el campeón argentino de ajedrez más joven",
+        "link": "https://www.0221.com.ar/deportes/faustino-oro-busca-hacer-historia-la-plata-y-convertirse-el-campeon-argentino-ajedrez-mas-joven-n138774",
+        "imagen": "https://media.0221.com.ar/p/8d330137f99ca624197fe189c81e258c/adjuntos/357/imagenes/100/307/0100307205/1200x630/2213x2700:2233x2720/campeonato-argentino-ajedrez-faustino-oro-1.jpg",
         "fuente": "0221",
-        "fecha": "Thu, 10 Dec 2026 11:13:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 12:04:00 -0300"
       },
       {
         "titulo": "Las universidades preparan una contrapropuesta tras considerar insuficientes los fondos que ofrece el Gobierno",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
       },
       {
-        "titulo": "Confirmaron la eximición de prisión para la mujer investigada por ejercer como psicóloga sin título en La Plata",
-        "link": "https://www.eldia.com/policiales/confirmaron-la-eximicion-de-prision-para-la-mujer-investigada-por-ejercer-como-psicologa-sin-titulo-en-la-plata-policiales_1796929258",
+        "titulo": "Chery Q: el eléctrico que revive al histórico QQ y llega en enero",
+        "link": "https://www.eldia.com/informacion-general/chery-q-el-electrico-que-revive-al-historico-qq-y-llega-en-enero-informacion-general_1796928929",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 19:01:10 GMT"
+        "fecha": "Thu, 10 Dec 2026 18:55:42 GMT"
       }
     ]
   }
