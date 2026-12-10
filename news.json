@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T18:21:09.776895+00:00",
+  "actualizado": "2026-12-10T18:25:41.054899+00:00",
   "categorias": {
     "politica": [
       {
@@ -22,6 +22,13 @@
         "imagen": "https://media.ambito.com/p/788302ef74116e8f02239ef8363fede7/adjuntos/239/imagenes/042/970/0042970555/1200x675/623x210:643x230/vladimir-putin-rusia-2025.jpg",
         "fuente": "Ámbito Mundo",
         "fecha": "Thu, 10 Dec 2026 14:10:00 -0300"
+      },
+      {
+        "titulo": "Seguí en vivo el debate en comisiones del Senado sobre el Presupuesto 2027",
+        "link": "https://www.c5n.com/politica/senado-debate-comisiones-presupuesto-2027-10-diciembre-2026",
+        "imagen": "",
+        "fuente": "C5N",
+        "fecha": "Thu, 10 Dec 2026 15:14:00 -0300"
       },
       {
         "titulo": "Hallaron muerto a un alto funcionario del PAMI de Santa Cruz denunciado por coimas en el organismo",
@@ -59,6 +66,13 @@
         "fecha": "Thu, 10 Dec 2026 11:52:00 -0300"
       },
       {
+        "titulo": "Causa Andis: Miguel Ángel Calvete se negó a declarar y a responder preguntas",
+        "link": "https://www.c5n.com/politica/causa-andis-miguel-angel-calvete-se-nego-declarar-y-responder-preguntas-n256681",
+        "imagen": "https://media.c5n.com/p/413164943eb900d92f2dd2b56ab3c161/adjuntos/326/imagenes/000/409/0000409156/1200x675/smart/miguel-angel-calvete.jpg",
+        "fuente": "C5N",
+        "fecha": "Thu, 10 Dec 2026 14:32:00 -0300"
+      },
+      {
         "titulo": "Reelecciones indefinidas: Kicillof pide tratar el tema sin importar la autoría del proyecto",
         "link": "https://www.infobae.com/politica/2026/12/10/reelecciones-indefinidas-kicillof-pide-tratar-el-tema-sin-importar-la-autoria-del-proyecto/",
         "imagen": "https://www.infobae.com/resizer/v2/42WUZTMVPVET5A5OOT5ZGQQSGU.jpg?auth=6c75e3db12f780becd57ed45a6840aabb39b16eeb15de1cb0c2364dcacdff57b&smart=true&width=4912&height=3275",
@@ -71,20 +85,6 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Thu, 10 Dec 2026 15:03:18 +0000"
-      },
-      {
-        "titulo": "Causa ANDIS: Miguel Ángel Calvete se negó a declarar y rechazó responder preguntas",
-        "link": "https://www.ambito.com/politica/causa-andis-miguel-angel-calvete-se-nego-declarar-y-rechazo-responder-preguntas-n6354505",
-        "imagen": "https://media.ambito.com/p/15be47cc23a0362fa5d9a2a5dfa52469/adjuntos/239/imagenes/043/826/0043826537/1200x675/658x221:678x241/gemini_generated_image_5qlrm35qlrm35qlr.jpeg",
-        "fuente": "Ámbito",
-        "fecha": "Thu, 10 Dec 2026 14:31:00 -0300"
-      },
-      {
-        "titulo": "Con la Ley de Ludopatía, La Cámpora gana una caja de $20.000 millones por mes para el 2027",
-        "link": "https://www.clarin.com/politica/campora-hace-caja-2027-manotea-juego-20000-millones-mes-apoyo-kicillof_0_h1eKkstsNX.html",
-        "imagen": "https://www.clarin.com/img/2026/12/10/1xA9SsIuW_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Thu, 10 Dec 2026 15:41:55 +0000"
       }
     ],
     "economia": [
@@ -103,11 +103,11 @@
         "fecha": "Thu, 10 Dec 2026 16:45:42 +0000"
       },
       {
-        "titulo": "El FMI volvió a elogiar la estabilidad pero advirtió por el \"debilitamiento\" de la actividad económica",
-        "link": "https://www.c5n.com/economia/el-fmi-volvio-elogiar-la-estabilidad-pero-advirtio-el-debilitamiento-la-actividad-economica-n256667",
+        "titulo": "La crisis de la industria textil a tres años de Javier Milei: el llanto de una comerciante por el cierre de su local",
+        "link": "https://www.c5n.com/economia/la-crisis-la-industria-textil-tres-anos-javier-milei-el-llanto-una-comerciante-el-cierre-su-local-n256683",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 13:00:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 15:21:00 -0300"
       },
       {
         "titulo": "El mercado inmobiliario muestra un cambio de tendencia: crecen las búsquedas para comprar y cae el interés por alquilar",
@@ -138,11 +138,11 @@
         "fecha": "Thu, 10 Dec 2026 16:24:44 +0000"
       },
       {
-        "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 10 de diciembre",
-        "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-10-diciembre-n256643",
+        "titulo": "El FMI volvió a elogiar la estabilidad pero advirtió por el \"debilitamiento\" de la actividad económica",
+        "link": "https://www.c5n.com/economia/el-fmi-volvio-elogiar-la-estabilidad-pero-advirtio-el-debilitamiento-la-actividad-economica-n256667",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 10 Dec 2026 12:56:00 -0300"
+        "fecha": "Thu, 10 Dec 2026 13:00:00 -0300"
       },
       {
         "titulo": "Sube la Bolsa porteña pese a la fuerte caída de Wall Street y el riesgo país se mantiene estable",
@@ -368,11 +368,11 @@
         "fecha": "Thu, 10 Dec 2026 16:08:47 +0000"
       },
       {
-        "titulo": "El tabaquero cubano que batió cinco récords Guinness con puros de dimensiones monumentales murió a los 82 años en La Habana",
-        "link": "https://www.infobae.com/cuba/2026/12/10/el-tabaquero-cubano-que-batio-cinco-records-guinness-con-puros-de-dimensiones-monumentales-murio-a-los-82-anos-en-la-habana/",
-        "imagen": "https://www.infobae.com/resizer/v2/Q4PQN4KCRFDDHDARVU7ORWFQ2U.jpg?auth=397885312f656d96e766ea0e56b210723cce99adbd4841414b15122ffaec0818&smart=true&width=1920&height=1079",
+        "titulo": "Panamá sigue recurriendo al endeudamiento y autoriza otros $392 millones en préstamos",
+        "link": "https://www.infobae.com/panama/2026/12/10/panama-sigue-recurriendo-al-endeudamiento-y-autoriza-otros-392-millones-en-prestamos/",
+        "imagen": "https://www.infobae.com/resizer/v2/K2G6HNL2PFGHDFYTHU6CPOP4AY.png?auth=9d866bf04595aeee9eb229bf9e3e6a0769614cce8fea2d49745840a680f56b02&smart=true&width=1536&height=1024",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:15:42 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:20:25 +0000"
       },
       {
         "titulo": "La oficina meteorológica del Reino Unido advirtió que el 2027 será el año más caluroso jamás registrado en la Tierra",
@@ -396,11 +396,11 @@
         "fecha": "Thu, 10 Dec 2026 15:51:03 +0000"
       },
       {
-        "titulo": "Corte de Uruguay confirmó la condena a chofer que chocó en Punta del Este y causó la muerte de dos modelos argentinas",
-        "link": "https://www.infobae.com/america/america-latina/2026/12/10/corte-de-uruguay-confirmo-la-condena-a-chofer-que-choco-en-punta-del-este-y-causo-la-muerte-de-dos-modelos-argentinas/",
-        "imagen": "https://www.infobae.com/resizer/v2/SS7CP5OCNJBVZBGCTLSKYAYILI.jpg?auth=26a0224e10fcc9ef94b01a594b4eb387c2083e28f09f3c6ba5bb41bf9b94c3bc&smart=true&width=1920&height=1080",
+        "titulo": "Powerball entregó un premio de USD 128 millones: estos fueron los números ganadores",
+        "link": "https://www.infobae.com/estados-unidos/2026/12/10/powerball-entrego-un-premio-de-usd-128-millones-estos-fueron-los-numeros-ganadores/",
+        "imagen": "https://www.infobae.com/resizer/v2/AKLRUYVZYZHFZNKKR5ELYQK2MI.JPG?auth=600934059f4ac16031c8150594c139a95f3d66c28bd52a1a67551084637136cd&smart=true&width=6000&height=4000",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:04:10 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:17:38 +0000"
       },
       {
         "titulo": "Conmoción en Brasil: mataron a un intendente de Río de Janeiro a plena luz del día y quedó filmado el momento del ataque",
@@ -424,11 +424,11 @@
         "fecha": "Thu, 10 Dec 2026 15:38:25 +0000"
       },
       {
-        "titulo": "Parlamento uruguayo homenajeó al ‘Maestro’ Óscar Tabárez, ex entrenador de la selección nacional",
-        "link": "https://www.infobae.com/america/america-latina/2026/12/10/parlamento-uruguayo-homenajeo-al-maestro-oscar-tabarez-ex-entrenador-de-la-seleccion-nacional/",
-        "imagen": "https://www.infobae.com/resizer/v2/OOZFGRQINRB2FKJOMB2WFFDBZY.jpeg?auth=afe7ef4ca3fe9954c7baf407450710014789b9da9321bd48d8976d865f2937d9&smart=true&width=2000&height=1331",
+        "titulo": "El tabaquero cubano que batió cinco récords Guinness con puros de dimensiones monumentales murió a los 82 años en La Habana",
+        "link": "https://www.infobae.com/cuba/2026/12/10/el-tabaquero-cubano-que-batio-cinco-records-guinness-con-puros-de-dimensiones-monumentales-murio-a-los-82-anos-en-la-habana/",
+        "imagen": "https://www.infobae.com/resizer/v2/Q4PQN4KCRFDDHDARVU7ORWFQ2U.jpg?auth=397885312f656d96e766ea0e56b210723cce99adbd4841414b15122ffaec0818&smart=true&width=1920&height=1079",
         "fuente": "Infobae",
-        "fecha": "Thu, 10 Dec 2026 18:03:04 +0000"
+        "fecha": "Thu, 10 Dec 2026 18:15:42 +0000"
       }
     ],
     "espectaculos": [
@@ -842,11 +842,11 @@
         "fecha": "Thu, 10 Dec 2026 07:56:00 -0300"
       },
       {
-        "titulo": "Intendentes bonaerenses y un ministro protestaron por la falta de obra pública",
-        "link": "https://www.eldia.com/politica-y-economia/intendentes-bonaerenses-y-un-ministro-protestaron-por-la-falta-de-obra-publica-politica-y-economia_1796926095",
+        "titulo": "Premian a investigadores de la UNQ por un avance contra el cáncer cerebral",
+        "link": "https://www.eldia.com/quilmes/premian-a-investigadores-de-la-unq-por-un-avance-contra-el-cancer-cerebral-quilmes_1796926380",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 18:09:27 GMT"
+        "fecha": "Thu, 10 Dec 2026 18:20:35 GMT"
       },
       {
         "titulo": "Preparan quince jornadas solidarias en barrios de La Plata para enseñar a hacer pan dulce",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "Denuncian que la calle 17 entre 46 y 47 está a oscuras por árboles sin podar que tapan las luminarias",
-        "link": "https://www.eldia.com/la-ciudad/denuncian-que-la-calle-17-entre-46-y-47-esta-a-oscuras-por-arboles-sin-podar-que-tapan-las-luminarias-la-ciudad_1796921285",
+        "titulo": "Vecinos de Quilmes denuncian corte eléctrico sin solución desde hace 72 horas",
+        "link": "https://www.eldia.com/quilmes/vecinos-de-quilmes-denuncian-corte-electrico-sin-solucion-desde-hace-72-horas-quilmes_1796926020",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 16:51:04 GMT"
+        "fecha": "Thu, 10 Dec 2026 18:12:45 GMT"
       },
       {
         "titulo": "Encontraron a salvo al adolescente de 14 años que era buscado en Tolosa",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 04 Dec 2026 17:29:00 -0300"
       },
       {
-        "titulo": "Investigan la muerte de un jefe del PAMI en Santa Cruz",
-        "link": "https://www.eldia.com/policiales/investigan-la-muerte-de-un-jefe-del-pami-en-santa-cruz-policiales_1796920860",
+        "titulo": "Macri habló del posible acuerdo electoral con el Gobierno: \"Los teléfonos andan\"",
+        "link": "https://www.eldia.com/politica-y-economia/macri-hablo-del-posible-acuerdo-electoral-con-el-gobierno-los-telefonos-andan-politica-y-economia_1796921057",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 10 Dec 2026 16:43:54 GMT"
+        "fecha": "Thu, 10 Dec 2026 16:44:17 GMT"
       }
     ]
   }
