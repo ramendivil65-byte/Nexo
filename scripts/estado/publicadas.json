@@ -1,5 +1,5 @@
 {
- "siguiente": 4,
+ "siguiente": 7,
  "publicadas": [
   {
    "titulo": "Estafas y demandas: quién es el esposo de Alice Huang, la supuesta espía relacionada con Jensen Huang",
@@ -4650,6 +4650,12 @@
    "link": "https://www.clarin.com/economia/cae-inflacion-portena-noviembre-16-precios-bajos-verduras-ropa-turismo_0_q1UwAT110k.html",
    "categoria": "economia",
    "cuando": "2026-12-10T15:11:02.855389+00:00"
+  },
+  {
+   "titulo": "OpenAI reveló que 30 millones de consultas a ChatGPT consumen el agua equivalente a una ducha",
+   "link": "https://www.infobae.com/tecno/2026/12/10/openai-revelo-que-30-millones-de-consultas-a-chatgpt-consumen-el-agua-equivalente-a-una-ducha/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-10T15:11:37.269146+00:00"
   }
  ]
 }
