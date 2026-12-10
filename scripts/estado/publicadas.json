@@ -1,5 +1,5 @@
 {
- "siguiente": 3,
+ "siguiente": 7,
  "publicadas": [
   {
    "titulo": "Estafas y demandas: quién es el esposo de Alice Huang, la supuesta espía relacionada con Jensen Huang",
@@ -4908,6 +4908,30 @@
    "link": "https://www.infobae.com/estados-unidos/2026/12/10/eeuu-actualiza-los-tramites-para-obtener-permisos-de-viaje-estos-son-los-cambios-que-anuncia-uscis/",
    "categoria": "internacional",
    "cuando": "2026-12-10T16:17:32.397569+00:00"
+  },
+  {
+   "titulo": "Empiezan rumores de un reemplazo de Sam Altman como CEO de OpenAI: quién sería su sucesor",
+   "link": "https://www.infobae.com/tecno/2026/12/10/empiezan-rumores-de-un-reemplazo-de-sam-altman-como-ceo-de-openai-quien-seria-su-sucesor/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-10T16:21:52.468003+00:00"
+  },
+  {
+   "titulo": "La trama detrás de la última toma en el instituto de menores de Lomas de Zamora: denuncias por maltrato y un grupo de celadores en la mira",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/la-trama-detras-de-la-ultima-toma-en-el-instituto-de-menores-de-lomas-de-zamora-denuncias-por-maltrato-y-un-grupo-de-celadores-en-la-mira/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-10T16:22:16.629632+00:00"
+  },
+  {
+   "titulo": "La esperanza de vida de las personas y los perros podría depender en parte del lugar donde viven, según un estudio",
+   "link": "https://www.infobae.com/salud/2026/12/10/la-esperanza-de-vida-de-las-personas-y-los-perros-podria-depender-en-parte-del-lugar-donde-viven-segun-un-estudio/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-10T16:22:42.400086+00:00"
+  },
+  {
+   "titulo": "Cómo evitar que Grok use tus conversaciones para entrenar su IA y borrar tu historial",
+   "link": "https://www.infobae.com/tecno/2026/12/10/como-evitar-que-grok-use-tus-conversaciones-para-entrenar-su-ia-y-borrar-tu-historial/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-10T16:23:06.995549+00:00"
   }
  ]
 }
