@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T10:25:42.206814+00:00",
+  "actualizado": "2026-12-10T10:31:15.875728+00:00",
   "categorias": {
     "politica": [
       {
@@ -454,9 +454,9 @@
         "fecha": "Wed, 09 Dec 2026 14:43:25 +0000"
       },
       {
-        "titulo": "Los capítulos más explosivos de la vida amorosa de Wanda Nara: del video íntimo al Wandagate",
-        "link": "https://www.infobae.com/teleshow/2026/12/10/de-un-video-intimo-al-wandagate-uno-a-uno-los-capitulos-mas-explosivos-de-la-vida-amorosa-de-wanda-nara/",
-        "imagen": "https://www.infobae.com/resizer/v2/5DLY733NJNEO3BFLN3OQ2PKFFY.png?auth=fd8fb2d92408f28c41b3481295c1735f6f28841db1f8f49c7299d20d25401824&smart=true&width=1536&height=1024",
+        "titulo": "De intentar vender una muñeca en el jardín a conquistar el prime time: la historia detrás de los 40 años de Wanda Nara",
+        "link": "https://www.infobae.com/teleshow/2026/12/10/de-intentar-vender-una-muneca-en-el-jardin-a-conquistar-el-prime-time-la-historia-detras-de-los-40-anos-de-wanda-nara/",
+        "imagen": "https://www.infobae.com/resizer/v2/7H64HDYB5ZB6ZGIIKG35TKDBLE.jpg?auth=73ae3d297aaf998e318ace9dcc0e8784cca8b63bf4f2349c6e37f5da7517afd8&smart=true&width=1583&height=890",
         "fuente": "Infobae",
         "fecha": "Thu, 10 Dec 2026 05:00:00 +0000"
       },
@@ -482,9 +482,9 @@
         "fecha": "Wed, 09 Dec 2026 13:37:57 +0000"
       },
       {
-        "titulo": "De intentar vender una muñeca en el jardín a conquistar el prime time: la historia detrás de los 40 años de Wanda Nara",
-        "link": "https://www.infobae.com/teleshow/2026/12/10/de-intentar-vender-una-muneca-en-el-jardin-a-conquistar-el-prime-time-la-historia-detras-de-los-40-anos-de-wanda-nara/",
-        "imagen": "https://www.infobae.com/resizer/v2/7H64HDYB5ZB6ZGIIKG35TKDBLE.jpg?auth=73ae3d297aaf998e318ace9dcc0e8784cca8b63bf4f2349c6e37f5da7517afd8&smart=true&width=1583&height=890",
+        "titulo": "Los capítulos más explosivos de la vida amorosa de Wanda Nara: del video íntimo al Wandagate",
+        "link": "https://www.infobae.com/teleshow/2026/12/10/de-un-video-intimo-al-wandagate-uno-a-uno-los-capitulos-mas-explosivos-de-la-vida-amorosa-de-wanda-nara/",
+        "imagen": "https://www.infobae.com/resizer/v2/5DLY733NJNEO3BFLN3OQ2PKFFY.png?auth=fd8fb2d92408f28c41b3481295c1735f6f28841db1f8f49c7299d20d25401824&smart=true&width=1536&height=1024",
         "fuente": "Infobae",
         "fecha": "Thu, 10 Dec 2026 05:00:00 +0000"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Anthropic reveló que su IA encontró un nuevo método para resolver problemas matemáticos que protegen internet",
         "link": "https://www.ambito.com/tecnologia/anthropic-revelo-que-su-ia-encontro-un-nuevo-metodo-resolver-problemas-matematicos-que-protegen-internet-n6351144",
         "imagen": "https://media.ambito.com/p/46b29f0e7020f56f1432528d21646b6a/adjuntos/239/imagenes/043/147/0043147035/1200x675/745x583:765x603/anthropic.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Nvidia cambia su política de exportación para evitar el desvío de chips a China",
         "link": "https://www.ambito.com/tecnologia/nvidia-cambia-su-politica-exportacion-evitar-el-desvio-chips-china-n6351025",
         "imagen": "https://media.ambito.com/p/477efc690e423db85f67362cc7ebf362/adjuntos/239/imagenes/043/019/0043019396/chips-inteligente-nvidia.jpg",
@@ -587,29 +601,15 @@
         "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 09 Dec 2026 12:07:00 -0300"
-      },
-      {
-        "titulo": "Dengue, Zika o chikungunya: desarrollan un sensor en 3D que puede diferenciarlos con una sola muestra y en 15 minutos",
-        "link": "https://www.infobae.com/salud/ciencia/2026/12/10/dengue-zika-o-chikungunya-desarrollan-un-sensor-en-3d-que-puede-diferenciarlos-con-una-sola-muestra-y-en-15-minutos/",
-        "imagen": "https://www.infobae.com/resizer/v2/PNJJ3LW3BZCU5P4QFUK3I2FQIM.png?auth=61424a09e4f54eaf3e88ec3b947d4134329b81f471008ba334de6abe49f0dfa8&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Tecno",
-        "fecha": "Thu, 10 Dec 2026 09:40:36 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
       {
-        "titulo": "Kia Tasman: la pick-up bajó casi U$S 11.000 en la Argentina y ahora se puede comprar con financiación a tasa 0%",
-        "link": "https://parabrisas.perfil.com/noticias/autos/kia-tasman-la-pick-up-bajo-casi-us-11000-en-la-argentina-y-ahora-se-puede-comprar-con-financiacion-a-tasa-0.phtml",
-        "imagen": "https://fotos.perfil.com/2026/07/24/trim/540/304/kia-tasman-2290044.jpg",
+        "titulo": "Stellantis defendió la seguridad del Fiat Fastback luego de la calificación de cero estrellas en Latin NCAP",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/stellantis-defendio-la-seguridad-del-fiat-fastback-luego-de-la-calificacion-de-cero-estrellas-en-latin-ncap.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/03/trim/540/304/latin-ncap-califico-con-cero-estrellas-al-fiat-fastback-2371891.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Thu, 10 Dec 2026 03:01:00 GMT"
+        "fecha": "Thu, 10 Dec 2026 10:26:15 GMT"
       },
       {
         "titulo": "Un mecánico lo asegura: “Si te entra agua al auto cuando llueve o al usar el aire acondicionado, esta puede ser la falla”",
@@ -619,11 +619,11 @@
         "fecha": "2026-12-09T21:02:38-03:00"
       },
       {
-        "titulo": "Toyota Corolla 2027: la nueva generación tendrá motores nafteros, híbridos y buscará mantener sus precios",
-        "link": "https://parabrisas.perfil.com/noticias/autos/toyota-corolla-2027-nueva-generacion-tendra-motores-nafteros-hibridos-buscara-mantener-precios.phtml",
-        "imagen": "https://fotos.perfil.com/2026/10/14/trim/540/304/toyota-corolla-2347800.jpg",
+        "titulo": "Audi aprobó los planes para construir una planta de producción propia en Estados Unidos",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/audi-aprobo-los-planes-para-construir-una-planta-de-produccion-propia-en-estados-unidos.phtml",
+        "imagen": "https://fotos.perfil.com/2026/09/11/trim/540/304/audi-q3-14-tfsi-advanced-plus-2324380.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Thu, 10 Dec 2026 03:01:00 GMT"
+        "fecha": "Thu, 10 Dec 2026 10:19:29 GMT"
       },
       {
         "titulo": "Cuánto cuesta la multa por andar en moto sin casco en CABA y en la provincia de Buenos Aires",
@@ -633,11 +633,11 @@
         "fecha": "2026-12-09T14:26:13-03:00"
       },
       {
-        "titulo": "Volkswagen anunció los precios y versiones del nuevo Atlas Cross Sport",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/volkswagen-anuncio-los-precios-y-versiones-del-nuevo-atlas-cross-sport.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/09/trim/540/304/volkswagen-anuncio-los-precios-y-versiones-del-nuevo-atlas-cross-sport-2373914.jpg",
+        "titulo": "Kia Tasman: la pick-up bajó casi U$S 11.000 en la Argentina y ahora se puede comprar con financiación a tasa 0%",
+        "link": "https://parabrisas.perfil.com/noticias/autos/kia-tasman-la-pick-up-bajo-casi-us-11000-en-la-argentina-y-ahora-se-puede-comprar-con-financiacion-a-tasa-0.phtml",
+        "imagen": "https://fotos.perfil.com/2026/07/24/trim/540/304/kia-tasman-2290044.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Wed, 09 Dec 2026 13:34:36 GMT"
+        "fecha": "Thu, 10 Dec 2026 03:01:00 GMT"
       },
       {
         "titulo": "Nitrógeno en los neumáticos: para qué sirve, qué ventajas tiene y si se puede mezclar con aire",
@@ -647,11 +647,11 @@
         "fecha": "2026-12-09T13:40:28-03:00"
       },
       {
-        "titulo": "Farizon desembarcó en Argentina con tres utilitarios 100% eléctricos: modelos y precios",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/farizon-desembarco-en-argentina-con-tres-utilitarios-100-electricos-modelos-y-precios.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/09/trim/540/304/farizon-desembarco-en-argentina-con-tres-utilitarios-100-electricos-modelos-y-precios-2373901.jpg",
+        "titulo": "Toyota Corolla 2027: la nueva generación tendrá motores nafteros, híbridos y buscará mantener sus precios",
+        "link": "https://parabrisas.perfil.com/noticias/autos/toyota-corolla-2027-nueva-generacion-tendra-motores-nafteros-hibridos-buscara-mantener-precios.phtml",
+        "imagen": "https://fotos.perfil.com/2026/10/14/trim/540/304/toyota-corolla-2347800.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Wed, 09 Dec 2026 13:13:42 GMT"
+        "fecha": "Thu, 10 Dec 2026 03:01:00 GMT"
       },
       {
         "titulo": "Los autos eléctricos chinos que están conquistando Europa",
@@ -661,11 +661,11 @@
         "fecha": "2026-12-09T13:17:36-03:00"
       },
       {
-        "titulo": "Fiat Argo X: el nuevo hatch ya se vende y crece la expectativa por su llegada a la Argentina",
-        "link": "https://parabrisas.perfil.com/noticias/autos/fiat-argo-x-el-nuevo-hatch-ya-se-vende-y-crece-la-expectativa-por-su-llegada-a-la-argentina.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/09/trim/540/304/fiat-argo-x-2373814.jpg",
+        "titulo": "Volkswagen anunció los precios y versiones del nuevo Atlas Cross Sport",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/volkswagen-anuncio-los-precios-y-versiones-del-nuevo-atlas-cross-sport.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/09/trim/540/304/volkswagen-anuncio-los-precios-y-versiones-del-nuevo-atlas-cross-sport-2373914.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Wed, 09 Dec 2026 03:01:00 GMT"
+        "fecha": "Wed, 09 Dec 2026 13:34:36 GMT"
       },
       {
         "titulo": "Cordón rojo vs. cordón amarillo: qué maniobras están prohibidas en cada caso según la Ley Nacional de Tránsito",
@@ -675,11 +675,11 @@
         "fecha": "2026-12-09T09:13:48-03:00"
       },
       {
-        "titulo": "Ford Explorer ST: el SUV deportivo de 400 CV que llegará a la Argentina en 2027 y marcará su regreso",
-        "link": "https://parabrisas.perfil.com/noticias/autos/ford-explorer-st-el-suv-deportivo-de-400-cv-que-llegara-a-la-argentina-en-2027-y-marcara-su-regreso.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/09/trim/540/304/ford-explorer-st-2373817.jpg",
+        "titulo": "Farizon desembarcó en Argentina con tres utilitarios 100% eléctricos: modelos y precios",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/farizon-desembarco-en-argentina-con-tres-utilitarios-100-electricos-modelos-y-precios.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/09/trim/540/304/farizon-desembarco-en-argentina-con-tres-utilitarios-100-electricos-modelos-y-precios-2373901.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Wed, 09 Dec 2026 03:01:00 GMT"
+        "fecha": "Wed, 09 Dec 2026 13:13:42 GMT"
       },
       {
         "titulo": "JAC Motors ofrece descuentos de hasta US$ 3.000 en diciembre",
@@ -777,9 +777,9 @@
     ],
     "vida_sana": [
       {
-        "titulo": "“Los suplementos no reemplazan a una dieta y un estilo de vida saludables”, advierte un especialista en salud",
-        "link": "https://www.infobae.com/salud/2026/12/10/los-suplementos-no-reemplazan-a-una-dieta-y-un-estilo-de-vida-saludables-advierte-un-especialista-en-salud/",
-        "imagen": "https://www.infobae.com/resizer/v2/6OCX62TP5NDSNHHBIX3UE4FUJY.png?auth=d1a7bccf07f69ea27fc26742d98a87534441e95a80757afff91a807b08ae35da&smart=true&width=2118&height=1191",
+        "titulo": "Cuáles son los 8 hábitos poco conocidos que pueden influir en la edad biológica, según expertos",
+        "link": "https://www.infobae.com/salud/2026/12/10/cuales-son-los-8-habitos-poco-conocidos-que-pueden-influir-en-la-edad-biologica-segun-expertos/",
+        "imagen": "https://www.infobae.com/resizer/v2/JHWU5RYGFFCKDP67C6TBA3KXAU.png?auth=11d23c0c4c047f01d2bb1ae674cd8e48d6980d4c0c7cdb451d9f975ce431a934&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 10 Dec 2026 09:00:01 +0000"
       },
@@ -798,23 +798,23 @@
         "fecha": "Thu, 10 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Cuáles son los 8 hábitos poco conocidos que pueden influir en la edad biológica, según expertos",
-        "link": "https://www.infobae.com/salud/2026/12/10/cuales-son-los-8-habitos-poco-conocidos-que-pueden-influir-en-la-edad-biologica-segun-expertos/",
-        "imagen": "https://www.infobae.com/resizer/v2/JHWU5RYGFFCKDP67C6TBA3KXAU.png?auth=11d23c0c4c047f01d2bb1ae674cd8e48d6980d4c0c7cdb451d9f975ce431a934&smart=true&width=2752&height=1536",
+        "titulo": "“Los suplementos no reemplazan a una dieta y un estilo de vida saludables”, advierte un especialista en salud",
+        "link": "https://www.infobae.com/salud/2026/12/10/los-suplementos-no-reemplazan-a-una-dieta-y-un-estilo-de-vida-saludables-advierte-un-especialista-en-salud/",
+        "imagen": "https://www.infobae.com/resizer/v2/6OCX62TP5NDSNHHBIX3UE4FUJY.png?auth=d1a7bccf07f69ea27fc26742d98a87534441e95a80757afff91a807b08ae35da&smart=true&width=2118&height=1191",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 10 Dec 2026 09:00:01 +0000"
+      },
+      {
+        "titulo": "Qué le pasa al cuerpo al dejar de tomar magnesio para dormir, según la ciencia",
+        "link": "https://www.infobae.com/salud/2026/12/10/que-le-pasa-al-cuerpo-al-dejar-de-tomar-magnesio-para-dormir-segun-la-ciencia/",
+        "imagen": "https://www.infobae.com/resizer/v2/SLJYUXAH7JA45PZJTFHMGT7MGI.png?auth=c223157fb7bbe643fd9d14716a12c386c4348a6281871ad786da6de13b064acc&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Thu, 10 Dec 2026 09:00:00 +0000"
       },
       {
         "titulo": "¿Es mejor comer frutos secos enteros o como mantequilla? Qué dice la ciencia",
         "link": "https://www.infobae.com/salud/2026/12/10/es-mejor-comer-frutos-secos-enteros-o-como-mantequilla-que-dice-la-ciencia/",
         "imagen": "https://www.infobae.com/resizer/v2/4COKFQEXHJECFLFGLC74ULK74Q.png?auth=2a2871757263050fdaff05165130ba1fcb6e7425b8ca0464c0470a20ed32236f&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Thu, 10 Dec 2026 09:00:00 +0000"
-      },
-      {
-        "titulo": "Qué relación hay entre la sed que persiste después de beber agua y la necesidad real de electrolitos",
-        "link": "https://www.infobae.com/salud/2026/12/10/que-relacion-hay-entre-la-sed-que-persiste-despues-de-beber-agua-y-la-necesidad-real-de-electrolitos/",
-        "imagen": "https://www.infobae.com/resizer/v2/K66QNQG3OJHSLA25P4HAGV7BRU.png?auth=dd9520ed3d4a19f631235113cdab97191bb8d2e55dd110c3b8cef4ea41032e4e&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 10 Dec 2026 09:00:00 +0000"
       }
