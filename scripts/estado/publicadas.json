@@ -1,5 +1,5 @@
 {
- "siguiente": 0,
+ "siguiente": 7,
  "publicadas": [
   {
    "titulo": "La ANMAT prohibió el uso de un lote de fentanilo en todo el país tras una denuncia de un hospital pampeano",
@@ -7284,6 +7284,18 @@
    "link": "https://www.infobae.com/salud/2026/12/11/6-frutos-secos-y-semillas-que-suman-proteina-fibra-y-minerales-en-una-sola-porcion/",
    "categoria": "vida_sana",
    "cuando": "2026-12-11T09:09:57.807258+00:00"
+  },
+  {
+   "titulo": "Así es el modelo de IA desarrollado por el MIT que puede identificar moléculas desconocidas con un 92% de precisión",
+   "link": "https://www.infobae.com/tecno/2026/12/11/asi-es-el-modelo-de-ia-desarrollado-por-el-mit-que-puede-identificar-moleculas-desconocidas-con-un-92-de-precision/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-11T09:11:38.046841+00:00"
+  },
+  {
+   "titulo": "Inteligencia artificial y salud: cuándo puede ser útil y cuáles son sus límites, según expertos",
+   "link": "https://www.infobae.com/tecno/2026/12/11/inteligencia-artificial-y-salud-cuando-puede-ser-util-y-cuales-son-sus-limites-segun-expertos/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-11T09:12:01.562454+00:00"
   }
  ]
 }
