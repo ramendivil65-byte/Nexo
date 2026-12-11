@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T14:35:38.142907+00:00",
+  "actualizado": "2026-12-11T14:40:50.094992+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Jubilados, organizaciones sociales y gremios se manifiestan por la presencia de Javier Milei en Mar del Plata",
         "link": "https://www.c5n.com/politica/protesta-movilizacion-gremios-jubilados-javier-milei-mar-del-plata-11-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/61bedbc556a05220deaeca2817e290da/adjuntos/326/imagenes/000/413/0000413140/1200x675/smart/protestas-gremiales-milei-mar-del-plata.jpeg",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 10:28:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Javier Milei inaugura en Mar del Plata un centro de formación de Capital Humano",
         "link": "https://www.c5n.com/politica/javier-milei-mar-del-plata-centro-formacion-capital-humano-11-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/aedae6cf0a17164df0f32a9740dbdadd/adjuntos/326/videos/000/413/0000413135/1200x675/smart/javier-milei.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 09:39:00 -0300"
       },
@@ -442,7 +442,7 @@
       {
         "titulo": "Lali Espósito reveló cómo fue el pedido de casamiento de Pedro Rosemblat: \"Se me atragantó la milanesa\"",
         "link": "https://www.c5n.com/ratingcero/lali-esposito-revelo-como-fue-el-pedido-casamiento-pedro-rosemblat-se-me-atraganto-la-milanesa-n256767",
-        "imagen": "https://media.c5n.com/p/4de6db5c879e971f6504b4b78a0921fe/adjuntos/326/imagenes/000/405/0000405780/1200x675/smart/lali-esposito-y-pedro-rosemblat-publicaron-fotos-de-su-casamiento-aguante-el-amor-foto-instagram-lali-a3hlskullffxrckdk7lqv2rt7m.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 08:21:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "\"Me levanto como Javier Milei\", la inesperada comparación de Lali Espósito con el Presidente",
         "link": "https://www.c5n.com/ratingcero/me-levanto-como-javier-milei-la-inesperada-comparacion-lali-esposito-el-presidente-n256765",
-        "imagen": "https://media.c5n.com/p/69d48ed0fb55ba8431c2cab8b95e62aa/adjuntos/326/imagenes/000/413/0000413126/1200x675/smart/lali-milei-peinado.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 07:35:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "El exfutbolista que fue novio de una famosa conductora y ahora conquistó a una movilera 20 años menor: el detalle que lo delató",
         "link": "https://www.c5n.com/ratingcero/el-exfutbolista-que-fue-novio-una-famosa-conductora-y-ahora-conquisto-una-movilera-20-anos-menor-el-detalle-que-lo-delato-n256747",
-        "imagen": "https://media.c5n.com/p/1a6faf6f88a95a6c3618f1db5ef0d4f5/adjuntos/326/imagenes/000/413/0000413061/1200x675/smart/de-quien-se-trat.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 22:15:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Fri, 11 Dec 2026 10:43:00 -0300"
       },
       {
-        "titulo": "Criptomonedas: el costo de ethereum para este viernes",
-        "link": "https://www.infobae.com/tecno/2026/12/11/criptomonedas-el-costo-de-ethereum-para-este-viernes/",
-        "imagen": "https://www.infobae.com/resizer/v2/6MQ7MBR2V5FWJJE2EY2XFDF5AQ.jpg?auth=795e836d41aadf34549bc814bab05c1b0626a6b6e4945dab8ff1eff18f9036e9&smart=true&width=1920&height=1080",
+        "titulo": "El precio de la criptomoneda Bitcoin este 11 de diciembre",
+        "link": "https://www.infobae.com/tecno/2026/12/11/el-precio-de-la-criptomoneda-bitcoin-este-11-de-diciembre/",
+        "imagen": "https://www.infobae.com/resizer/v2/632SZ3DAYBDG7EXG7ZVDZK44X4.jpg?auth=c8ac4d6e01854f77d7945ecac582699cbf523e06a0afff91ce01e733e2c3b06d&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Fri, 11 Dec 2026 14:17:13 +0000"
+        "fecha": "Fri, 11 Dec 2026 14:31:09 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,13 +545,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
-      },
-      {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "Anthropic reveló que su IA encontró un nuevo método para resolver problemas matemáticos que protegen internet",
@@ -568,11 +561,11 @@
         "fecha": "Fri, 11 Dec 2026 08:28:00 -0300"
       },
       {
-        "titulo": "La Fuerza Aérea de Estados Unidos restringió una plataforma de software tras hallar código chino",
-        "link": "https://www.infobae.com/tecno/2026/12/11/la-fuerza-aerea-de-estados-unidos-restringio-una-plataforma-de-software-tras-hallar-codigo-chino/",
-        "imagen": "https://www.infobae.com/resizer/v2/CJU6ZIBQGZHFDMSBKJMTLUIFBE.JPG?auth=0362e51ddfa9e8b6e715f518592e84e257824d9e8b1cc311f934cfbd0c54f1a7&smart=true&width=8192&height=4608",
+        "titulo": "Criptomonedas: el costo de ethereum para este viernes",
+        "link": "https://www.infobae.com/tecno/2026/12/11/criptomonedas-el-costo-de-ethereum-para-este-viernes/",
+        "imagen": "https://www.infobae.com/resizer/v2/6MQ7MBR2V5FWJJE2EY2XFDF5AQ.jpg?auth=795e836d41aadf34549bc814bab05c1b0626a6b6e4945dab8ff1eff18f9036e9&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Fri, 11 Dec 2026 14:16:31 +0000"
+        "fecha": "Fri, 11 Dec 2026 14:17:13 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -580,13 +573,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
-      },
-      {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Nvidia cambia su política de exportación para evitar el desvío de chips a China",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/f073aab7af65a73152f850c375290a10/adjuntos/326/imagenes/000/413/0000413072/1200x675/smart/reparacion-aire-acondicionado.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 22:44:00 -0300"
+      },
+      {
+        "titulo": "La Fuerza Aérea de Estados Unidos restringió una plataforma de software tras hallar código chino",
+        "link": "https://www.infobae.com/tecno/2026/12/11/la-fuerza-aerea-de-estados-unidos-restringio-una-plataforma-de-software-tras-hallar-codigo-chino/",
+        "imagen": "https://www.infobae.com/resizer/v2/CJU6ZIBQGZHFDMSBKJMTLUIFBE.JPG?auth=0362e51ddfa9e8b6e715f518592e84e257824d9e8b1cc311f934cfbd0c54f1a7&smart=true&width=8192&height=4608",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 11 Dec 2026 14:16:31 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -798,16 +798,16 @@
         "fecha": "Fri, 11 Dec 2026 12:45:25 +0000"
       },
       {
-        "titulo": "De artrosis a hipertensión: 15 causas posibles detrás de la hinchazón de los dedos",
-        "link": "https://www.infobae.com/salud/2026/12/11/de-artrosis-a-hipertension-15-causas-posibles-detras-de-la-hinchazon-de-los-dedos/",
-        "imagen": "https://www.infobae.com/resizer/v2/AHL2EZW2GZBARH3RA7P43AWDIE.jpg?auth=670161e5ea806b4b7d6e39812045de6326516274e4e895c3ab2563450a299c9f&smart=true&width=1456&height=816",
+        "titulo": "Dormir con el televisor encendido altera el sueño y puede aumentar el riesgo de obesidad",
+        "link": "https://www.infobae.com/salud/ciencia/2026/12/11/dormir-con-el-televisor-encendido-altera-el-sueno-y-puede-aumentar-el-riesgo-de-obesidad/",
+        "imagen": "https://www.infobae.com/resizer/v2/OSCVNPEJ5BH4BPGDCMVM3OCW3U.png?auth=8e539a007ff9258125a0440d9abc3931f3b1e56f7d18636ce0c1268857cf0c82&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 11 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Dormir con el televisor encendido altera el sueño y puede aumentar el riesgo de obesidad",
-        "link": "https://www.infobae.com/salud/ciencia/2026/12/11/dormir-con-el-televisor-encendido-altera-el-sueno-y-puede-aumentar-el-riesgo-de-obesidad/",
-        "imagen": "https://www.infobae.com/resizer/v2/OSCVNPEJ5BH4BPGDCMVM3OCW3U.png?auth=8e539a007ff9258125a0440d9abc3931f3b1e56f7d18636ce0c1268857cf0c82&smart=true&width=2752&height=1536",
+        "titulo": "De artrosis a hipertensión: 15 causas posibles detrás de la hinchazón de los dedos",
+        "link": "https://www.infobae.com/salud/2026/12/11/de-artrosis-a-hipertension-15-causas-posibles-detras-de-la-hinchazon-de-los-dedos/",
+        "imagen": "https://www.infobae.com/resizer/v2/AHL2EZW2GZBARH3RA7P43AWDIE.jpg?auth=670161e5ea806b4b7d6e39812045de6326516274e4e895c3ab2563450a299c9f&smart=true&width=1456&height=816",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 11 Dec 2026 09:00:01 +0000"
       },
@@ -874,7 +874,7 @@
         "link": "https://www.eldia.com/politica-y-economia/londres-evalua-embargar-activos-argentinos-radicados-en-gran-bretana-politica-y-economia_1796998864",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 14:21:08 GMT"
+        "fecha": "Fri, 11 Dec 2026 14:38:13 GMT"
       },
       {
         "titulo": "El Concejo Deliberante de La Plata trata el Presupuesto 2027 y el pliego de licitación de los micros",
