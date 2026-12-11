@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-11T15:01:31.010213+00:00",
+  "actualizado": "2026-12-11T15:05:42.259318+00:00",
   "categorias": {
     "politica": [
       {
-        "titulo": "Con la disolución del FISU frenada por la Justicia, el Gobierno volvió a integrar su comité ejecutivo",
-        "link": "https://www.ambito.com/politica/con-la-disolucion-del-fisu-frenada-la-justicia-el-gobierno-volvio-integrar-su-comite-ejecutivo-n6354725",
-        "imagen": "https://media.ambito.com/p/fb9e445934d74fb2270ff3d8c39cccfc/adjuntos/239/imagenes/043/717/0043717088/casa-rosada-gobierno.jpg",
+        "titulo": "Javier Milei inauguró un Centro de Formación de Capital Humano en Mar del Plata y anunció vouchers de oficios para el todo el país",
+        "link": "https://www.ambito.com/politica/javier-milei-inauguro-un-centro-formacion-capital-humano-mar-del-plata-y-anuncio-vouchers-oficios-el-todo-el-pais-n6354883",
+        "imagen": "https://media.ambito.com/p/9a47c9ea4f678be236ba07c8c0973ad4/adjuntos/239/imagenes/043/828/0043828525/javier-milei-centro-formacion-captura.jpeg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 11 Dec 2026 07:44:00 -0300"
+        "fecha": "Fri, 11 Dec 2026 11:59:00 -0300"
       },
       {
         "titulo": "Condenaron al abogado argentino Germán Giuliani en Venezuela a 30 años de prisión",
@@ -26,7 +26,7 @@
       {
         "titulo": "Javier Milei anunció un acuerdo con el Banco Mundial para lanzar vouchers de formación en oficios",
         "link": "https://www.c5n.com/politica/javier-milei-mar-del-plata-centro-formacion-capital-humano-11-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/aedae6cf0a17164df0f32a9740dbdadd/adjuntos/326/videos/000/413/0000413135/1200x675/smart/javier-milei.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 11:39:00 -0300"
       },
@@ -45,11 +45,11 @@
         "fecha": "Fri, 11 Dec 2026 13:32:49 +0000"
       },
       {
-        "titulo": "Congreso: la insistencia de aliados consolidó un paquete de promoción de inversiones en las sesiones extraordinarias",
-        "link": "https://www.ambito.com/politica/congreso-la-insistencia-aliados-consolido-un-paquete-promocion-inversiones-las-sesiones-extraordinarias-n6354596",
-        "imagen": "https://media.ambito.com/p/a47a9e0d417862abcd8a8d4ab0576030/adjuntos/239/imagenes/041/623/0041623033/1200x675/smart/javier-milei-gobernadores-congreso.jpg",
+        "titulo": "Con la disolución del FISU frenada por la Justicia, el Gobierno volvió a integrar su comité ejecutivo",
+        "link": "https://www.ambito.com/politica/con-la-disolucion-del-fisu-frenada-la-justicia-el-gobierno-volvio-integrar-su-comite-ejecutivo-n6354725",
+        "imagen": "https://media.ambito.com/p/fb9e445934d74fb2270ff3d8c39cccfc/adjuntos/239/imagenes/043/717/0043717088/casa-rosada-gobierno.jpg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 11 Dec 2026 00:00:00 -0300"
+        "fecha": "Fri, 11 Dec 2026 07:44:00 -0300"
       },
       {
         "titulo": "El gobierno de Milei le negó el ingreso al país al líder del Partido Comunista español: el diputado viajaba a La Rioja para una reunión del Grupo de Puebla",
@@ -68,7 +68,7 @@
       {
         "titulo": "Jubilados, organizaciones sociales y gremios se manifiestan por la presencia de Javier Milei en Mar del Plata",
         "link": "https://www.c5n.com/politica/protesta-movilizacion-gremios-jubilados-javier-milei-mar-del-plata-11-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/61bedbc556a05220deaeca2817e290da/adjuntos/326/imagenes/000/413/0000413140/1200x675/smart/protestas-gremiales-milei-mar-del-plata.jpeg",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 10:28:00 -0300"
       },
@@ -270,7 +270,7 @@
       {
         "titulo": "Se habilitó el tránsito en la autopista Illia tras el vuelco de un camión: el chofer fue rescatado por los bomberos",
         "link": "https://www.c5n.com/sociedad/corte-total-la-autopista-illia-volco-un-camion-y-el-chofer-tuvo-que-ser-rescatado-bomberos-n256769",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/88f0595251f76098223e00148d5b8da8/adjuntos/326/imagenes/000/413/0000413167/1200x675/smart/autopista-illia.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 11:58:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Le anularon un préstamo fraudulento por $17 millones a un jubilado tras una estafa virtual en San Isidro",
         "link": "https://www.c5n.com/sociedad/le-anularon-un-prestamo-fraudulento-17-millones-un-jubilado-una-estafa-virtual-san-isidro-n256781",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/352575e01ca2d9303a73498a620dc87a/adjuntos/326/imagenes/000/413/0000413154/defensa-al-consumidor-san-isidro.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 11:26:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Qué productos traen las cajas navideñas gratis que reparte una provincia para 150.000 familias y jubilados",
         "link": "https://www.c5n.com/sociedad/que-productos-traen-las-cajas-navidenas-gratis-que-reparte-una-provincia-150000-familias-y-jubilados-n256760",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/24c7880d9a4eb3a9d33477b3bae9aa2f/adjuntos/326/imagenes/000/413/0000413112/cajas-navidad-portada-2.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 11:10:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Mar del Plata: un libertario quiso prender una motosierra en medio de una manifestación y fue detenido",
         "link": "https://www.c5n.com/sociedad/mar-del-plata-un-libertario-quiso-prender-una-motosierra-medio-una-manifestacion-y-fue-detenido-n256780",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/adjuntos/326/imagenes/000/413/0000413166.gif",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 11:09:00 -0300"
       },
@@ -842,11 +842,11 @@
         "fecha": "Fri, 11 Dec 2026 09:16:00 -0300"
       },
       {
-        "titulo": "Los Hornos alertan por el deterioro generalizado del asfalto en el barrio",
-        "link": "https://www.eldia.com/la-ciudad/los-hornos-alertan-por-el-deterioro-generalizado-del-asfalto-en-el-barrio-la-ciudad_1796999178",
+        "titulo": "Lali Espósito reveló el insólito lugar donde Pedro Rosemblat le pidió casamiento: \"Se le ocurrió ahí\"",
+        "link": "https://www.eldia.com/espectaculos/lali-esposito-revelo-el-insolito-lugar-donde-pedro-rosemblat-le-pidio-casamiento-se-le-ocurrio-ahi-espectaculos_1796999220",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 14:26:32 GMT"
+        "fecha": "Fri, 11 Dec 2026 14:30:39 GMT"
       },
       {
         "titulo": "La Plata termina la semana con un viernes húmedo y con probabilidad de chaparrones",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 11 Dec 2026 08:33:00 -0300"
       },
       {
-        "titulo": "Londres evalúa embargar activos argentinos radicados en Gran Bretaña",
-        "link": "https://www.eldia.com/politica-y-economia/londres-evalua-embargar-activos-argentinos-radicados-en-gran-bretana-politica-y-economia_1796998864",
+        "titulo": "Apostador de Berazategui ganó más de 511 millones en el Quini 6",
+        "link": "https://www.eldia.com/quilmes/apostador-de-berazategui-gano-mas-de-511-millones-en-el-quini-6-quilmes_1796992800",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 14:38:13 GMT"
+        "fecha": "Fri, 11 Dec 2026 14:24:43 GMT"
       },
       {
         "titulo": "El Concejo Deliberante de La Plata trata el Presupuesto 2027 y el pliego de licitación de los micros",
@@ -898,11 +898,11 @@
         "fecha": "Thu, 10 Dec 2026 19:55:00 -0300"
       },
       {
-        "titulo": "Cómo mantener el césped verde: 6 trucos caseros para cuidar el pasto, evitar que se seque y recuperar un jardín saludable durante todo el año",
-        "link": "https://www.eldia.com/informacion-general/como-mantener-el-cesped-verde-6-trucos-caseros-para-cuidar-el-pasto-evitar-que-se-seque-y-recuperar-un-jardin-saludable-durante-todo-el-ano-informacion-general_1796998694",
+        "titulo": "Atropelló a una mujer que bajaba del micro en La Plata y escapó corriendo",
+        "link": "https://www.eldia.com/policiales/atropello-a-una-mujer-que-bajaba-del-micro-en-la-plata-y-escapo-corriendo-policiales_1796998620",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 14:18:29 GMT"
+        "fecha": "Fri, 11 Dec 2026 14:22:30 GMT"
       }
     ]
   }
