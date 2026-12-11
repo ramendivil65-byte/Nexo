@@ -1,5 +1,5 @@
 {
- "siguiente": 10,
+ "siguiente": 3,
  "publicadas": [
   {
    "titulo": "La ANMAT prohibió el uso de un lote de fentanilo en todo el país tras una denuncia de un hospital pampeano",
@@ -7170,6 +7170,18 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/11/detuvieron-a-un-hombre-por-grooming-en-chaco-amenazaba-y-le-pedia-fotos-intimas-a-una-adolescente/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-11T06:02:10.056351+00:00"
+  },
+  {
+   "titulo": "Río Atuel: la Corte Suprema convocó a La Pampa y Mendoza a una audiencia por un conflicto que lleva más de un siglo",
+   "link": "https://www.clarin.com/politica/rio-atuel-corte-suprema-convoco-pampa-mendoza-audiencia-conflicto-lleva-siglo_0_YfW6P12u33.html",
+   "categoria": "politica",
+   "cuando": "2026-12-11T06:06:24.650010+00:00"
+  },
+  {
+   "titulo": "El FMI advirtió que el bloqueo de Estados Unidos paralizó las exportaciones marítimas de Irán, que enfrenta una inflación del 80%",
+   "link": "https://www.infobae.com/america/mundo/2026/12/11/el-fmi-advirtio-que-el-bloqueo-de-estados-unidos-paralizo-las-exportaciones-maritimas-de-iran-que-enfrenta-una-inflacion-del-80/",
+   "categoria": "internacional",
+   "cuando": "2026-12-11T06:06:48.977768+00:00"
   }
  ]
 }
