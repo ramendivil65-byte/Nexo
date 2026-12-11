@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T03:50:52.213173+00:00",
+  "actualizado": "2026-12-11T03:55:40.400179+00:00",
   "categorias": {
     "politica": [
       {
@@ -537,7 +537,7 @@
         "link": "https://www.infobae.com/tecno/2026/12/11/anthropic-elimina-la-lista-de-espera-de-claude-duet-y-lo-abre-a-suscriptores-de-pago-en-mas-de-150-paises/",
         "imagen": "https://www.infobae.com/resizer/v2/3ZGVBAHVAFALRG2INXWAI2BHCM.JPG?auth=dbad3e2ed57329fd8b80062de921a50945c36f746b10ca6a988c71e76c186350&smart=true&width=4000&height=2668",
         "fuente": "Infobae Tecno",
-        "fecha": "Fri, 11 Dec 2026 03:39:35 +0000"
+        "fecha": "Fri, 11 Dec 2026 03:51:56 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,13 +545,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
-      },
-      {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "Anthropic reveló que su IA encontró un nuevo método para resolver problemas matemáticos que protegen internet",
@@ -582,13 +575,6 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia cambia su política de exportación para evitar el desvío de chips a China",
         "link": "https://www.ambito.com/tecnologia/nvidia-cambia-su-politica-exportacion-evitar-el-desvio-chips-china-n6351025",
         "imagen": "https://media.ambito.com/p/477efc690e423db85f67362cc7ebf362/adjuntos/239/imagenes/043/019/0043019396/chips-inteligente-nvidia.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/53a7bf13f8e5b3e62417ee552a2b5929/adjuntos/326/imagenes/000/397/0000397297/1200x675/smart/chatgpt.png",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 14:12:00 -0300"
+      },
+      {
+        "titulo": "Cómo proteger WhatsApp de las falsas citaciones judiciales que buscan robar cuentas y dinero",
+        "link": "https://www.infobae.com/tecno/2026/12/11/como-proteger-whatsapp-de-las-falsas-citaciones-judiciales-que-buscan-robar-cuentas-y-dinero/",
+        "imagen": "https://www.infobae.com/resizer/v2/QWTZDQCSAVDLBH5CWQJEE54VQA.JPG?auth=fa514cf0aaaf15d4e287d8e7bf8eb274befcd8566cbc4ca242550076b973149f&smart=true&width=3500&height=2334",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 11 Dec 2026 03:07:53 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
