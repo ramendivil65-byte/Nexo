@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-11T17:45:50.795167+00:00",
+  "actualizado": "2026-12-11T17:50:56.325960+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "Denuncian a Javier Milei por impedir el ingreso de un diputado español: lo acusan de usar Migraciones como \"filtro ideológico\"",
         "link": "https://www.ambito.com/politica/denuncian-javier-milei-impedir-el-ingreso-un-diputado-espanol-lo-acusan-usar-migraciones-como-filtro-ideologico-n6354942",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/08c9d4696cbbeb5cde90f8c8d2cdbb4a/adjuntos/239/imagenes/043/829/0043829166/1200x675/716x260:736x280/milei-diputado-espanol.png",
         "fuente": "Ámbito",
         "fecha": "Fri, 11 Dec 2026 13:56:20 -0300"
       },
@@ -47,7 +47,7 @@
       {
         "titulo": "Malvinas: aseguran que el Reino Unido prepara represalias contra la Argentina por las sanciones a petroleras",
         "link": "https://www.ambito.com/politica/malvinas-aseguran-que-el-reino-unido-prepara-represalias-contra-la-argentina-las-sanciones-petroleras-n6354913",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/7ac7f6a191bc62c5fc371903d5c9d12a/adjuntos/239/imagenes/043/643/0043643507/1200x675/993x615:1013x635/andy-burnham-primer-ministro-reino-unido.jpg",
         "fuente": "Ámbito",
         "fecha": "Fri, 11 Dec 2026 12:59:00 -0300"
       },
@@ -105,7 +105,7 @@
       {
         "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 11 de diciembre",
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-11-diciembre-n256774",
-        "imagen": "https://media.c5n.com/p/186b6a127670868d110b40f39aee48b9/adjuntos/326/imagenes/000/375/0000375699/1200x675/smart/dolar-blue-billetes-divisas-dolares.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 10:12:00 -0300"
       },
@@ -210,6 +210,13 @@
         "fecha": "Fri, 11 Dec 2026 17:16:48 +0000"
       },
       {
+        "titulo": "Uno por uno: los nombres que maneja Estudiantes para reforzar su delantera en 2027",
+        "link": "https://www.eldia.com/deportes/uno-por-uno-los-nombres-que-maneja-estudiantes-para-reforzar-su-delantera-en-2027-deportes_1797011046",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Fri, 11 Dec 2026 17:47:09 GMT"
+      },
+      {
         "titulo": "Histórico: a 20 años del Perseguidor infatigable",
         "link": "https://www.eldia.com/deportes/historico-a-20-anos-del-perseguidor-infatigable-deportes_1796971942",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Fri, 11 Dec 2026 09:18:11 GMT"
-      },
-      {
-        "titulo": "Boca y Central postergaron la Recopa del próximo mes",
-        "link": "https://www.eldia.com/deportes/boca-y-central-postergaron-la-recopa-del-proximo-mes-deportes_1796971822",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Fri, 11 Dec 2026 09:18:24 GMT"
       },
       {
         "titulo": "Gimnasia se mueve en el mercado de pases y tiene varias renovaciones al caer",
@@ -454,11 +454,11 @@
         "fecha": "Fri, 11 Dec 2026 15:30:37 +0000"
       },
       {
-        "titulo": "Norberto Marcos recibió el alta tras 25 días internado por una infección pulmonar: “Realmente la pasé muy mal”",
-        "link": "https://www.infobae.com/teleshow/2026/12/11/norberto-marcos-recibio-el-alta-tras-25-dias-internado-por-una-infeccion-pulmonar-realmente-la-pase-muy-mal/",
-        "imagen": "https://www.infobae.com/resizer/v2/6SP6MZTU2NAXZFRVIJRCPUTW6U.jpg?auth=9339efd6f07c3b21af2f9b13a7a883233ce1df2b4db4386bfd03a2dade98d48c&smart=true&width=1920&height=1080",
+        "titulo": "Alex Caniggia y Melody Luz anunciaron que esperan su segundo hijo: \"Se agranda la familia\"",
+        "link": "https://www.infobae.com/teleshow/2026/12/11/alex-caniggia-y-melody-luz-anunciaron-que-esperan-su-segundo-hijo-se-agranda-la-familia/",
+        "imagen": "https://www.infobae.com/resizer/v2/MNK2GSD4NBCUNNQKK2TAMJMYCA.png?auth=3de1ecb4cacc9ee5f25da1b29ba35065fac1606a68b3b72cbecfad42bb53af64&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Fri, 11 Dec 2026 17:18:51 +0000"
+        "fecha": "Fri, 11 Dec 2026 17:42:56 +0000"
       },
       {
         "titulo": "El elenco de la serie \"The Office\" se reunió por primera vez en 13 años",
@@ -482,11 +482,11 @@
         "fecha": "Fri, 11 Dec 2026 14:38:22 +0000"
       },
       {
-        "titulo": "Artista plástica, deportista y amante de la aventura: quién es María Soledad, la mamá de La Joaqui",
-        "link": "https://www.infobae.com/teleshow/2026/12/11/artista-plastica-deportista-y-amante-de-la-aventura-quien-es-maria-soledad-la-mama-de-la-joaqui/",
-        "imagen": "https://www.infobae.com/resizer/v2/S7OXG4O5WFBTBHMZJVAJ3SR5K4.jpg?auth=26092f9b2a4ce2262a4762b51e2b24aa6499a7dacd9584a583f3bb1caf7c5c8b&smart=true&width=3264&height=1836",
+        "titulo": "Norberto Marcos recibió el alta tras 25 días internado por una infección pulmonar: “Realmente la pasé muy mal”",
+        "link": "https://www.infobae.com/teleshow/2026/12/11/norberto-marcos-recibio-el-alta-tras-25-dias-internado-por-una-infeccion-pulmonar-realmente-la-pase-muy-mal/",
+        "imagen": "https://www.infobae.com/resizer/v2/6SP6MZTU2NAXZFRVIJRCPUTW6U.jpg?auth=9339efd6f07c3b21af2f9b13a7a883233ce1df2b4db4386bfd03a2dade98d48c&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Fri, 11 Dec 2026 17:00:09 +0000"
+        "fecha": "Fri, 11 Dec 2026 17:18:51 +0000"
       },
       {
         "titulo": "\"La galerista\": cuando la realidad supera a su parodia",
@@ -510,11 +510,11 @@
         "fecha": "Fri, 11 Dec 2026 14:13:12 +0000"
       },
       {
-        "titulo": "Dolor por la muerte de Carlos Márquez, el último sobreviviente de los árbitros malvados de Titanes en el Ring",
-        "link": "https://www.infobae.com/teleshow/2026/12/11/dolor-por-la-muerte-de-carlos-marquez-el-ultimo-sobreviviente-de-los-arbitros-malvados-de-titanes-en-el-ring/",
-        "imagen": "https://www.infobae.com/resizer/v2/Y5H6FZV3T5BKJEEBPAELU4BW4E.jpg?auth=51b0ad619654d61d9c852114870057a213b528411ccb797ee0c6a8a9855be81c&smart=true&width=1920&height=1080",
+        "titulo": "Artista plástica, deportista y amante de la aventura: quién es María Soledad, la mamá de La Joaqui",
+        "link": "https://www.infobae.com/teleshow/2026/12/11/artista-plastica-deportista-y-amante-de-la-aventura-quien-es-maria-soledad-la-mama-de-la-joaqui/",
+        "imagen": "https://www.infobae.com/resizer/v2/S7OXG4O5WFBTBHMZJVAJ3SR5K4.jpg?auth=26092f9b2a4ce2262a4762b51e2b24aa6499a7dacd9584a583f3bb1caf7c5c8b&smart=true&width=3264&height=1836",
         "fuente": "Infobae",
-        "fecha": "Fri, 11 Dec 2026 15:47:19 +0000"
+        "fecha": "Fri, 11 Dec 2026 17:00:09 +0000"
       }
     ],
     "tecnologia": [
@@ -547,13 +547,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Anthropic reveló que su IA encontró un nuevo método para resolver problemas matemáticos que protegen internet",
         "link": "https://www.ambito.com/tecnologia/anthropic-revelo-que-su-ia-encontro-un-nuevo-metodo-resolver-problemas-matematicos-que-protegen-internet-n6351144",
         "imagen": "https://media.ambito.com/p/46b29f0e7020f56f1432528d21646b6a/adjuntos/239/imagenes/043/147/0043147035/1200x675/745x583:765x603/anthropic.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia cambia su política de exportación para evitar el desvío de chips a China",
         "link": "https://www.ambito.com/tecnologia/nvidia-cambia-su-politica-exportacion-evitar-el-desvio-chips-china-n6351025",
         "imagen": "https://media.ambito.com/p/477efc690e423db85f67362cc7ebf362/adjuntos/239/imagenes/043/019/0043019396/chips-inteligente-nvidia.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/f073aab7af65a73152f850c375290a10/adjuntos/326/imagenes/000/413/0000413072/1200x675/smart/reparacion-aire-acondicionado.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 22:44:00 -0300"
+      },
+      {
+        "titulo": "Después de cinco años, NVIDIA volvería a fabricar la GeForce RTX 3070 Ti por la escasez de tarjetas RTX 50",
+        "link": "https://www.infobae.com/tecno/2026/12/11/despues-de-cinco-anos-nvidia-volveria-a-fabricar-la-geforce-rtx-3070-ti-por-la-escasez-de-tarjetas-rtx-50/",
+        "imagen": "https://www.infobae.com/resizer/v2/FMOZKAQ4LJHDNF6GEUBKG6HNXU.png?auth=e59937beb5a33900ed1d9130d420b66888cd4cd58baee5f7423c47e200f61dce&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 11 Dec 2026 16:10:56 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -777,6 +777,20 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Cómo hablar con un ser querido sobre el consumo de drogas: apoyar en lugar de juzgar",
+        "link": "https://www.infobae.com/salud/2026/12/11/como-hablar-con-un-ser-querido-sobre-el-consumo-de-drogas-apoyar-en-lugar-de-juzgar/",
+        "imagen": "https://www.infobae.com/resizer/v2/VKKZRK57YBEC7NZH6NTWJEIT6Y.jpg?auth=057f860cc7a0f9d18fa8e7388fa3a6352628f4f975701e3eda4020e084e7e8fb&smart=true&width=1460&height=1080",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 11 Dec 2026 17:45:41 +0000"
+      },
+      {
+        "titulo": "Las bombas cardíacas podrían ayudar al corazón a recuperarse y evitar trasplantes",
+        "link": "https://www.infobae.com/salud/2026/12/11/las-bombas-cardiacas-podrian-ayudar-al-corazon-a-recuperarse-y-evitar-trasplantes/",
+        "imagen": "https://www.infobae.com/resizer/v2/Q2RXJ24PIBGNRHDU6ORSHSINJU.jpg?auth=d2bbca06096f4799a20d3b6778557d41e8a51a2e25d565c36c2655b77e0442ba&smart=true&width=1200&height=801",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 11 Dec 2026 17:45:23 +0000"
+      },
+      {
         "titulo": "Las nuevas guías recomiendan prevenir las enfermedades cardíacas desde las primeras etapas de la vida",
         "link": "https://www.infobae.com/salud/2026/12/11/las-nuevas-guias-recomiendan-prevenir-las-enfermedades-cardiacas-desde-las-primeras-etapas-de-la-vida/",
         "imagen": "https://www.infobae.com/resizer/v2/SOMJEX4LTBDGRK2UQA22C45ZCM.jpg?auth=7ca9ed94f3438b354a509f781c4701a61e04222c3a8214c90ff763782dc2fa55&smart=true&width=1200&height=675",
@@ -803,20 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/BRKYG4VCMTPMMK2LBTJ5JFTUBM.jpg?auth=bfeddfa23347cfc1b6dbef7c42f053fd97a356ada745e1f89c9e80de7bf48785&smart=true&width=1920&height=1080",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 11 Dec 2026 16:18:36 +0000"
-      },
-      {
-        "titulo": "Un mayor consumo de pescado podría reducir el riesgo de depresión",
-        "link": "https://www.infobae.com/salud/2026/12/11/un-mayor-consumo-de-pescado-podria-reducir-el-riesgo-de-depresion/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZMEDYJTUQVCI7NFPW5VD6HOLQY.jpg?auth=63f5f83cbad8ed315e7ac0eb59fd93b546fe8171cbda61d6be3c6e840159a471&smart=true&width=1067&height=800",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 11 Dec 2026 14:45:16 +0000"
-      },
-      {
-        "titulo": "Unos implantes devuelven la movilidad de las piernas a 47 pacientes con parálisis medular",
-        "link": "https://www.infobae.com/salud/2026/12/11/unos-implantes-devuelven-la-movilidad-de-las-piernas-a-47-pacientes-con-paralisis-medular/",
-        "imagen": "https://www.infobae.com/resizer/v2/KZEEFKKWDJDYHM55H5MJUMPEIM.jpg?auth=f28b4637d6bec9fb20b8e54a65acec4385957bad0c3ec52c5962acc6b56da7af&smart=true&width=1200&height=800",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 11 Dec 2026 14:30:17 +0000"
       }
     ],
     "local": [
@@ -842,11 +842,11 @@
         "fecha": "Fri, 11 Dec 2026 14:30:00 -0300"
       },
       {
-        "titulo": "El juego, una necesidad fundamental para la salud y el bienestar de perros y gatos",
-        "link": "https://www.eldia.com/informacion-general/el-juego-una-necesidad-fundamental-para-la-salud-y-el-bienestar-de-perros-y-gatos-informacion-general_1797006782",
+        "titulo": "Uno por uno: los nombres que maneja Estudiantes para reforzar su delantera en 2027",
+        "link": "https://www.eldia.com/deportes/uno-por-uno-los-nombres-que-maneja-estudiantes-para-reforzar-su-delantera-en-2027-deportes_1797011046",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 16:33:06 GMT"
+        "fecha": "Fri, 11 Dec 2026 17:47:09 GMT"
       },
       {
         "titulo": "Así funciona la startup platense que busca transformar la odontología en Latinoamérica",
@@ -870,18 +870,11 @@
         "fecha": "Fri, 11 Dec 2026 09:16:00 -0300"
       },
       {
-        "titulo": "Prorrogan inscripciones a posgrados en la UNQ con becas y cursada a distancia",
-        "link": "https://www.eldia.com/quilmes/prorrogan-inscripciones-a-posgrados-en-la-unq-con-becas-y-cursada-a-distancia-quilmes_1797003900",
+        "titulo": "El juego, una necesidad fundamental para la salud y el bienestar de perros y gatos",
+        "link": "https://www.eldia.com/informacion-general/el-juego-una-necesidad-fundamental-para-la-salud-y-el-bienestar-de-perros-y-gatos-informacion-general_1797006782",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 15:56:08 GMT"
-      },
-      {
-        "titulo": "La Plata termina la semana con un viernes húmedo y con probabilidad de chaparrones",
-        "link": "https://www.0221.com.ar/la-plata/la-plata-termina-la-semana-un-viernes-humedo-y-probabilidad-chaparrones-n138822",
-        "imagen": "https://media.0221.com.ar/p/d97316b05d557c4a560ee4ca623481c9/adjuntos/357/imagenes/100/219/0100219881/1200x630/1564x904:1584x924/nubes-nublado-clima-2jpeg.jpeg",
-        "fuente": "0221",
-        "fecha": "Fri, 11 Dec 2026 08:12:00 -0300"
+        "fecha": "Fri, 11 Dec 2026 16:33:06 GMT"
       },
       {
         "titulo": "Murió un destacado docente de la facultad de Ciencias Económicas de la UNLP",
@@ -898,11 +891,18 @@
         "fecha": "Fri, 11 Dec 2026 08:33:00 -0300"
       },
       {
-        "titulo": "Barrio Parque Bernal lleva 48 horas sin luz",
-        "link": "https://www.eldia.com/quilmes/barrio-parque-bernal-lleva-48-horas-sin-luz-quilmes_1797002880",
+        "titulo": "Prorrogan inscripciones a posgrados en la UNQ con becas y cursada a distancia",
+        "link": "https://www.eldia.com/quilmes/prorrogan-inscripciones-a-posgrados-en-la-unq-con-becas-y-cursada-a-distancia-quilmes_1797003900",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 15:30:23 GMT"
+        "fecha": "Fri, 11 Dec 2026 15:56:08 GMT"
+      },
+      {
+        "titulo": "Las universidades preparan una contrapropuesta tras considerar insuficientes los fondos que ofrece el Gobierno",
+        "link": "https://www.0221.com.ar/universidad/las-universidades-preparan-una-contrapropuesta-considerar-insuficientes-los-fondos-que-ofrece-el-gobierno-n138743",
+        "imagen": "https://media.0221.com.ar/p/25c4a6aa73f744e373b50a3bc60989b8/adjuntos/357/imagenes/100/189/0100189044/1200x630/1566x957:1586x977/segunda-marcha-federal-universitaria-2jpg.jpg",
+        "fuente": "0221 Universidad",
+        "fecha": "Wed, 09 Dec 2026 16:48:00 -0300"
       }
     ]
   }
