@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T03:31:07.245835+00:00",
+  "actualizado": "2026-12-11T03:35:38.015006+00:00",
   "categorias": {
     "politica": [
       {
@@ -196,11 +196,11 @@
         "fecha": "Thu, 10 Dec 2026 23:24:00 -0300"
       },
       {
-        "titulo": "La historia detrás del video de Franco Colapinto como copiloto de avión que causó furor: “Cuidado”",
-        "link": "https://www.infobae.com/deportes/2026/12/11/la-historia-detras-del-video-de-franco-colapinto-como-copiloto-de-avion-cuidado/",
-        "imagen": "https://www.infobae.com/resizer/v2/V4GUCWKGKFF55FLVZCATTOF62U.jpg?auth=97f7f7b22450a26e7200b5344cfffa060fc0f87ae5960750946b6adf013037ff&smart=true&width=1920&height=1080",
+        "titulo": "Los secretos de la categoría con motores V10 y otros vestigios de una época única de la Fórmula 1",
+        "link": "https://www.infobae.com/deportes/2026/12/11/los-secretos-de-la-categoria-con-motores-v10-y-otros-vestigios-de-una-epoca-unica-de-la-formula-1/",
+        "imagen": "https://www.infobae.com/resizer/v2/OCNALFJUKJI5P2MQN3LEIPGSRQ.jpg?auth=f44cc3ecb25483aa0f2b34b7744709e3d1aff060b3166739ba49a142bc678dfe&smart=true&width=2200&height=1304",
         "fuente": "Infobae",
-        "fecha": "Fri, 11 Dec 2026 02:24:04 +0000"
+        "fecha": "Fri, 11 Dec 2026 03:31:48 +0000"
       },
       {
         "titulo": "Juan Sebastián Verón apuntó contra la postergación de la Recopa de Campeones: \"A Estudiantes no le consultan nada\"",
@@ -458,7 +458,7 @@
         "link": "https://www.infobae.com/teleshow/2026/12/11/lali-esposito-conto-por-primera-vez-que-pedro-rosemblat-le-pidio-casamiento-en-un-recital-de-divididos-se-le-ocurrio-ahi/",
         "imagen": "https://www.infobae.com/resizer/v2/R5DZ6DDVL5FQDOAL7OHFH26ILY.png?auth=903571ff56ffd56da0684305ea6d06edef8c2707734702ac569b34c52f4eeaf4&smart=true&width=1280&height=720",
         "fuente": "Infobae",
-        "fecha": "Fri, 11 Dec 2026 03:23:57 +0000"
+        "fecha": "Fri, 11 Dec 2026 03:27:33 +0000"
       },
       {
         "titulo": "El cine argentino renueva su cartelera con una comedia dramática, una historia de superación y un documental",
@@ -547,13 +547,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Anthropic reveló que su IA encontró un nuevo método para resolver problemas matemáticos que protegen internet",
         "link": "https://www.ambito.com/tecnologia/anthropic-revelo-que-su-ia-encontro-un-nuevo-metodo-resolver-problemas-matematicos-que-protegen-internet-n6351144",
         "imagen": "https://media.ambito.com/p/46b29f0e7020f56f1432528d21646b6a/adjuntos/239/imagenes/043/147/0043147035/1200x675/745x583:765x603/anthropic.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia cambia su política de exportación para evitar el desvío de chips a China",
         "link": "https://www.ambito.com/tecnologia/nvidia-cambia-su-politica-exportacion-evitar-el-desvio-chips-china-n6351025",
         "imagen": "https://media.ambito.com/p/477efc690e423db85f67362cc7ebf362/adjuntos/239/imagenes/043/019/0043019396/chips-inteligente-nvidia.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/53a7bf13f8e5b3e62417ee552a2b5929/adjuntos/326/imagenes/000/397/0000397297/1200x675/smart/chatgpt.png",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 14:12:00 -0300"
+      },
+      {
+        "titulo": "Microsoft confirma problemas con Bluetooth en Windows 11 tras última actualización",
+        "link": "https://www.infobae.com/tecno/2026/12/11/microsoft-confirma-problemas-con-bluetooth-en-windows-11-tras-ultima-actualizacion/",
+        "imagen": "https://www.infobae.com/resizer/v2/G2WF6WGJ7ZD4BK7HQ7NP7I63LQ.jpg?auth=04fb352d0ea03d8ebc114a9b93b8f846a078ae111b717d2df87421938a7684e2&smart=true&width=1920&height=1344",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 11 Dec 2026 02:30:03 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
