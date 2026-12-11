@@ -1,12 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Anuncian tormentas para La Plata y ya rige un alerta amarillo para la noche de este domingo",
-   "link": "https://www.0221.com.ar/la-plata/anuncian-tormentas-la-plata-y-ya-rige-un-alerta-amarillo-la-noche-este-domingo-n138632",
-   "categoria": "local",
-   "cuando": "2026-12-07T03:06:23.424784+00:00"
-  },
   {
    "titulo": "La ANMAT prohibió el uso de un lote de fentanilo en todo el país tras una denuncia de un hospital pampeano",
    "link": "https://www.infobae.com/politica/2026/12/07/la-anmat-prohibio-el-uso-de-un-lote-de-fentanilo-en-todo-el-pais-tras-una-denuncia-de-un-hospital-pampeano/",
@@ -6882,6 +6876,18 @@
    "link": "https://www.infobae.com/tecno/2026/12/11/como-proteger-whatsapp-de-las-falsas-citaciones-judiciales-que-buscan-robar-cuentas-y-dinero/",
    "categoria": "tecnologia",
    "cuando": "2026-12-11T03:02:20.119587+00:00"
+  },
+  {
+   "titulo": "Congreso: la insistencia de aliados consolidó un paquete de promoción de inversiones en las sesiones extraordinarias",
+   "link": "https://www.ambito.com/politica/congreso-la-insistencia-aliados-consolido-un-paquete-promocion-inversiones-las-sesiones-extraordinarias-n6354596",
+   "categoria": "politica",
+   "cuando": "2026-12-11T03:06:41.049824+00:00"
+  },
+  {
+   "titulo": "Lo que se dice en las mesas: Javier Milei agitó la varita mágica, pero la city no cree en hechizos y mira a Washington",
+   "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-javier-milei-agito-la-varita-magica-pero-la-city-no-cree-hechizos-y-mira-washington-n6354686",
+   "categoria": "economia",
+   "cuando": "2026-12-11T03:07:03.676120+00:00"
   }
  ]
 }
