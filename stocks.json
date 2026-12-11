@@ -1,78 +1,66 @@
 {
-  "actualizado": "2026-12-09T03:05:23.248913+00:00",
+  "actualizado": "2026-12-11T05:00:49.910814+00:00",
   "merval": {
     "subas": [
       {
-        "simbolo": "BMA",
-        "porcentaje": 1.76332
+        "simbolo": "BBAR",
+        "porcentaje": 2.77778
       },
       {
-        "simbolo": "BBAR",
-        "porcentaje": 0.58548233
+        "simbolo": "BMA",
+        "porcentaje": 2.080966
       },
       {
         "simbolo": "GGAL",
-        "porcentaje": 0.33707921
+        "porcentaje": 1.7975
       },
       {
-        "simbolo": "YPF",
-        "porcentaje": 0.03072853
+        "simbolo": "PAM",
+        "porcentaje": 1.39535
+      },
+      {
+        "simbolo": "SUPV",
+        "porcentaje": 0.20367066
       }
     ],
     "bajas": [
       {
-        "simbolo": "CRESY",
-        "porcentaje": -1.93471
-      },
-      {
-        "simbolo": "SUPV",
-        "porcentaje": -0.61983903
-      },
-      {
         "simbolo": "TX",
-        "porcentaje": -0.47232193
+        "porcentaje": -4.28975
       },
       {
-        "simbolo": "PAM",
-        "porcentaje": -0.1974054
+        "simbolo": "CRESY",
+        "porcentaje": -1.81159
       }
     ]
   },
   "dowjones": {
     "subas": [
       {
-        "simbolo": "MSFT",
-        "porcentaje": 3.99285
-      },
-      {
-        "simbolo": "AAPL",
-        "porcentaje": 1.31345
-      },
-      {
-        "simbolo": "KO",
-        "porcentaje": 0.73698022
+        "simbolo": "MCD",
+        "porcentaje": 0.36132468
       }
     ],
     "bajas": [
       {
-        "simbolo": "HD",
-        "porcentaje": -1.07042
-      },
-      {
-        "simbolo": "JPM",
-        "porcentaje": -1.032467
+        "simbolo": "CAT",
+        "porcentaje": -7.77045
       },
       {
         "simbolo": "NVDA",
-        "porcentaje": -0.77175406
+        "porcentaje": -5.45852
       },
       {
-        "simbolo": "MCD",
-        "porcentaje": -0.25345908
+        "simbolo": "MSFT",
+        "porcentaje": -3.55762
       },
       {
-        "simbolo": "CAT",
-        "porcentaje": -0.051442819
+        "simbolo": "AAPL",
+        "porcentaje": -3.077184
+      },
+      {
+        "simbolo": "JPM",
+        "porcentaje": -3.041354
       }
     ]
   }
