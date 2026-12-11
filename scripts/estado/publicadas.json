@@ -1,12 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Los mecánicos coinciden: el error con el líquido refrigerante que hay que evitar sí o sí para no romper la junta de tapa de cilindros",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/06/los-mecanicos-coinciden-el-error-con-el-liquido-refrigerante-que-hay-que-evitar-para-no-romper-la-junta-de-tapa-de-cilindros/",
-   "categoria": "autos",
-   "cuando": "2026-12-07T02:06:09.625326+00:00"
-  },
   {
    "titulo": "Dos jóvenes de 20 años murieron tras el vuelco de una camioneta robada en Chaco",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/06/dos-jovenes-de-20-anos-murieron-tras-el-vuelco-de-una-camioneta-robada-en-chaco/",
@@ -6828,6 +6822,18 @@
    "link": "https://www.infobae.com/tecno/2026/12/11/playstation-wrap-up-2026-como-ver-tu-resumen-anual-de-ps5-y-ps4/",
    "categoria": "tecnologia",
    "cuando": "2026-12-11T02:02:41.945984+00:00"
+  },
+  {
+   "titulo": "Javier Milei encabezó el congreso de LLA bonaerense en Pilar y prometió: \"Vamos a pintar la provincia de violeta\"",
+   "link": "https://www.clarin.com/politica/javier-milei-encabezo-congreso-lla-bonaerense-pilar-prometio-vamos-pintar-provincia-violeta_0_IK8jYmLw9r.html",
+   "categoria": "politica",
+   "cuando": "2026-12-11T02:06:29.286409+00:00"
+  },
+  {
+   "titulo": "En un trámite exprés, el Gobierno avanzó en el Senado con un acuerdo clave con Estados Unidos",
+   "link": "https://www.clarin.com/politica/tramite-expres-gobierno-avanzo-senado-acuerdo-clave-estados-unidos_0_Z0qMmeU9QC.html",
+   "categoria": "politica",
+   "cuando": "2026-12-11T02:06:53.420609+00:00"
   }
  ]
 }
