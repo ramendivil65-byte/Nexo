@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Parricidio en Garín: detuvieron a una mujer de 27 años acusada de asesinar a su padre de una puñalada",
-   "link": "https://www.c5n.com/sociedad/parricidio-garin-detuvieron-una-mujer-27-anos-acusada-asesinar-su-padre-una-punalada-n256374",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-07T23:33:46.723648+00:00"
-  },
   {
    "titulo": "Qué es el amaranto, el superalimento que suma proteína vegetal a las comidas diarias",
    "link": "https://www.infobae.com/salud/2026/12/07/que-es-el-amaranto-el-superalimento-que-suma-proteina-vegetal-a-las-comidas-diarias/",
@@ -9150,6 +9144,12 @@
    "link": "https://www.infobae.com/teleshow/2026/12/11/el-orgullo-de-karina-mazzocco-por-el-logro-de-su-hijo-malek-su-exito-deportivo-me-llena-de-emocion/",
    "categoria": "espectaculos",
    "cuando": "2026-12-11T23:31:50.847256+00:00"
+  },
+  {
+   "titulo": "El ministro de Defensa relevó al Jefe de la Fuerza Aérea: lo reemplazará el Brigadier Ricardo Cappabianca",
+   "link": "https://www.infobae.com/politica/2026/12/11/el-ministro-de-defensa-relevo-al-jefe-de-la-fuerza-aerea-lo-reemplazara-el-brigadier-ricardo-cappabianca/",
+   "categoria": "politica",
+   "cuando": "2026-12-11T23:36:24.820263+00:00"
   }
  ]
 }
