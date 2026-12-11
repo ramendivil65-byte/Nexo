@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T03:35:38.015006+00:00",
+  "actualizado": "2026-12-11T03:40:51.637881+00:00",
   "categorias": {
     "politica": [
       {
@@ -270,7 +270,7 @@
       {
         "titulo": "Feriados: qué dice el Decreto 614/25 que sostiene Javier Milei y cómo queda el doble fin de semana largo",
         "link": "https://www.c5n.com/sociedad/feriados-que-dice-el-decreto-61425-que-sostiene-javier-milei-y-como-queda-el-doble-fin-semana-largo-n256754",
-        "imagen": "https://media.c5n.com/p/4154a1a3b20a7edb9c1643d7095adc2d/adjuntos/326/imagenes/000/409/0000409978/javier-milei-feriado.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 22:41:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Denuncias y vínculos políticos con el mundo libertario de los pastores Márquez en el informe de C5N",
         "link": "https://www.c5n.com/sociedad/denuncias-y-vinculos-politicos-el-mundo-libertario-los-pastores-marquez-el-informe-c5n-n256752",
-        "imagen": "https://media.c5n.com/p/4fc841ad919be6f6e38483e4405bc1b5/adjuntos/326/imagenes/000/405/0000405880/1200x675/smart/templo-iglesia-bautista-jesus-es-rey.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 22:21:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Caso Marianela Rago: la Justicia confirmó la condena a prisión perpetua contra el exnovio",
         "link": "https://www.c5n.com/sociedad/caso-marianela-rago-la-justicia-confirmo-la-condena-prision-perpetua-contra-el-exnovio-n256748",
-        "imagen": "https://media.c5n.com/p/77926a7e13a974368be16724cc62c191/adjuntos/326/imagenes/000/413/0000413037/1200x675/smart/marianela-rago-zapata.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 21:42:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Cómo acceder a las 2.000 cajas navideñas gratis para jubilados: requisitos, día, horario y dirección de retiro",
         "link": "https://www.c5n.com/sociedad/como-acceder-las-2000-cajas-navidenas-gratis-jubilados-requisitos-dia-horario-y-direccion-retiro-n256745",
-        "imagen": "https://media.c5n.com/p/b968535f4425df24640ada37c2d62080/adjuntos/326/imagenes/000/413/0000413047/cajas-navidenas.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 21:31:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Anthropic reveló que su IA encontró un nuevo método para resolver problemas matemáticos que protegen internet",
         "link": "https://www.ambito.com/tecnologia/anthropic-revelo-que-su-ia-encontro-un-nuevo-metodo-resolver-problemas-matematicos-que-protegen-internet-n6351144",
         "imagen": "https://media.ambito.com/p/46b29f0e7020f56f1432528d21646b6a/adjuntos/239/imagenes/043/147/0043147035/1200x675/745x583:765x603/anthropic.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Nvidia cambia su política de exportación para evitar el desvío de chips a China",
         "link": "https://www.ambito.com/tecnologia/nvidia-cambia-su-politica-exportacion-evitar-el-desvio-chips-china-n6351025",
         "imagen": "https://media.ambito.com/p/477efc690e423db85f67362cc7ebf362/adjuntos/239/imagenes/043/019/0043019396/chips-inteligente-nvidia.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/53a7bf13f8e5b3e62417ee552a2b5929/adjuntos/326/imagenes/000/397/0000397297/1200x675/smart/chatgpt.png",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 14:12:00 -0300"
-      },
-      {
-        "titulo": "Microsoft confirma problemas con Bluetooth en Windows 11 tras última actualización",
-        "link": "https://www.infobae.com/tecno/2026/12/11/microsoft-confirma-problemas-con-bluetooth-en-windows-11-tras-ultima-actualizacion/",
-        "imagen": "https://www.infobae.com/resizer/v2/G2WF6WGJ7ZD4BK7HQ7NP7I63LQ.jpg?auth=04fb352d0ea03d8ebc114a9b93b8f846a078ae111b717d2df87421938a7684e2&smart=true&width=1920&height=1344",
-        "fuente": "Infobae Tecno",
-        "fecha": "Fri, 11 Dec 2026 02:30:03 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -691,11 +691,11 @@
     ],
     "turismo": [
       {
-        "titulo": "Un recorrido de 21 días por el Sudeste Asiático: Filipinas, Singapur y Bali en un solo viaje",
-        "link": "https://argentina.viajando.travel/destinos/un-recorrido-21-dias-el-sudeste-asiatico-filipinas-singapur-y-bali-un-solo-viaje-n110254",
+        "titulo": "Brasil: este es el destino del Nordeste que enciende la magia de la Navidad",
+        "link": "https://argentina.viajando.travel/sol-y-playa/brasil-este-es-el-destino-del-nordeste-que-enciende-la-magia-la-navidad-n110340",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Wed, 09 Dec 2026 17:02:58 -0300"
+        "fecha": "Fri, 11 Dec 2026 00:35:00 -0300"
       },
       {
         "titulo": "Vacaciones en Europa: España y Portugal entre capitales, pueblos medievales y paisajes costeros",
@@ -712,11 +712,11 @@
         "fecha": "Thu, 15 Jan 2026 18:38:00 -0300"
       },
       {
-        "titulo": "Navidad y Año Nuevo en Universal Orlando Resort: ¿qué no puedes perderte?",
-        "link": "https://argentina.viajando.travel/tips/navidad-y-ano-nuevo-universal-orlando-resort-que-no-puedes-perderte-n110232",
+        "titulo": "Un recorrido de 21 días por el Sudeste Asiático: Filipinas, Singapur y Bali en un solo viaje",
+        "link": "https://argentina.viajando.travel/destinos/un-recorrido-21-dias-el-sudeste-asiatico-filipinas-singapur-y-bali-un-solo-viaje-n110254",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Wed, 09 Dec 2026 16:19:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 17:02:58 -0300"
       },
       {
         "titulo": "De Seúl a Tokio: el paquete perfecto para conectar con Corea y Japón, por € 4.359",
@@ -733,11 +733,11 @@
         "fecha": "Fri, 02 Jan 2026 14:31:00 -0300"
       },
       {
-        "titulo": "SeaWorld Orlando confirma a Nicky Jam y Justin Quiles en el Seven Seas Food Festival 2027",
-        "link": "https://argentina.viajando.travel/experiencias/seaworld-orlando-confirma-nicky-jam-y-justin-quiles-el-seven-seas-food-festival-2027-n110242",
+        "titulo": "Navidad y Año Nuevo en Universal Orlando Resort: ¿qué no puedes perderte?",
+        "link": "https://argentina.viajando.travel/tips/navidad-y-ano-nuevo-universal-orlando-resort-que-no-puedes-perderte-n110232",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Wed, 09 Dec 2026 15:04:14 -0300"
+        "fecha": "Wed, 09 Dec 2026 16:19:00 -0300"
       },
       {
         "titulo": "China clásica: un viaje por Asia que es el nuevo elegido de los turistas argentinos",
@@ -754,11 +754,11 @@
         "fecha": "Tue, 30 Dec 2025 14:11:00 -0300"
       },
       {
-        "titulo": "Verano 2027 en Brasil: dos resorts ofrecerán clases de fútbol gratis",
-        "link": "https://argentina.viajando.travel/tips/verano-2027-brasil-dos-resorts-ofreceran-clases-futbol-gratis-n110225",
+        "titulo": "SeaWorld Orlando confirma a Nicky Jam y Justin Quiles en el Seven Seas Food Festival 2027",
+        "link": "https://argentina.viajando.travel/experiencias/seaworld-orlando-confirma-nicky-jam-y-justin-quiles-el-seven-seas-food-festival-2027-n110242",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Wed, 09 Dec 2026 13:26:00 -0300"
+        "fecha": "Wed, 09 Dec 2026 15:04:14 -0300"
       },
       {
         "titulo": "Vacaciones: Corea al completo, un paquete turístico para descubrir un mundo",
