@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T22:45:49.629289+00:00",
+  "actualizado": "2026-12-11T22:50:58.182171+00:00",
   "categorias": {
     "politica": [
       {
@@ -105,7 +105,7 @@
       {
         "titulo": "Confirman bono de fin de año de hasta $360.000 y los trabajadores estatales cobrarán hasta $2.760.000",
         "link": "https://www.c5n.com/economia/confirman-bono-fin-ano-360000-y-los-trabajadores-estatales-cobraran-2760000-n256822",
-        "imagen": "https://media.c5n.com/p/1aeda0a71e3dca3bf7b49811eb7f82b0/adjuntos/326/imagenes/000/408/0000408530/1200x675/smart/bono-fin-ano.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 18:51:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 11 de diciembre",
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-11-diciembre-n256774",
-        "imagen": "https://media.c5n.com/p/186b6a127670868d110b40f39aee48b9/adjuntos/326/imagenes/000/375/0000375699/1200x675/smart/dolar-blue-billetes-divisas-dolares.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 17:19:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Fri, 11 Dec 2026 10:43:00 -0300"
       },
       {
-        "titulo": "ChatGPT cerrará chats y pausará cuentas por 24 horas: violencia y más temas prohibidos",
-        "link": "https://www.infobae.com/tecno/2026/12/11/chatgpt-cerrara-chats-y-pausara-cuentas-por-24-horas-violencia-y-mas-temas-prohibidos/",
-        "imagen": "https://www.infobae.com/resizer/v2/GK4ZFLLWZFEEVNAJUBJ4OKTVP4.JPG?auth=f0670655710965005dee0e6bc61d7779d564f93d87ca13e0da0b77cd5dc1206b&smart=true&width=3000&height=2000",
+        "titulo": "Meta creó una IA que reconstruye lo que alguien ve y oye a partir de su resonancia cerebral",
+        "link": "https://www.infobae.com/tecno/2026/12/11/meta-creo-una-ia-que-reconstruye-lo-que-alguien-ve-y-oye-a-partir-de-su-resonancia-cerebral/",
+        "imagen": "https://www.infobae.com/resizer/v2/QCG765VJXJDGDHQDKUMWJYJKWI.JPG?auth=996ec20344740aef387e33bff7475b7be862bf1b3e37a19da3e1e453576cf637&smart=true&width=4000&height=2667",
         "fuente": "Infobae Tecno",
-        "fecha": "Fri, 11 Dec 2026 22:39:03 +0000"
+        "fecha": "Fri, 11 Dec 2026 22:42:37 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -561,11 +568,11 @@
         "fecha": "Fri, 11 Dec 2026 08:28:00 -0300"
       },
       {
-        "titulo": "¿Puede la inteligencia artificial ser clave durante el embarazo? Un estudio analizó su posible rol",
-        "link": "https://www.infobae.com/tecno/2026/12/11/puede-la-inteligencia-artificial-ser-clave-durante-el-embarazo-un-estudio-analizo-su-posible-rol/",
-        "imagen": "https://www.infobae.com/resizer/v2/L5B3QV3SA5CJ5L2FMRPZTKYE6M.png?auth=d828ae8d40b8cd551ed453d7623feffb4e8994ec51ad0dfb70fd4c27c734ea6a&smart=true&width=2752&height=1536",
+        "titulo": "ChatGPT cerrará chats y pausará cuentas por 24 horas: violencia y más temas prohibidos",
+        "link": "https://www.infobae.com/tecno/2026/12/11/chatgpt-cerrara-chats-y-pausara-cuentas-por-24-horas-violencia-y-mas-temas-prohibidos/",
+        "imagen": "https://www.infobae.com/resizer/v2/GK4ZFLLWZFEEVNAJUBJ4OKTVP4.JPG?auth=f0670655710965005dee0e6bc61d7779d564f93d87ca13e0da0b77cd5dc1206b&smart=true&width=3000&height=2000",
         "fuente": "Infobae Tecno",
-        "fecha": "Fri, 11 Dec 2026 22:19:02 +0000"
+        "fecha": "Fri, 11 Dec 2026 22:39:03 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -573,6 +580,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
+      },
+      {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/f073aab7af65a73152f850c375290a10/adjuntos/326/imagenes/000/413/0000413072/1200x675/smart/reparacion-aire-acondicionado.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 22:44:00 -0300"
-      },
-      {
-        "titulo": "Apple pagará hasta USD 95 por iPhone a quienes no recibieron funciones IA de Siri prometidas",
-        "link": "https://www.infobae.com/tecno/2026/12/11/apple-pagara-hasta-usd-95-por-iphone-a-quienes-no-recibieron-funciones-ia-de-siri-prometidas/",
-        "imagen": "https://www.infobae.com/resizer/v2/3LDPE3AL4FCAXIUTB57HUC4YK4.jpg?auth=78e6f44e69922c9dcb91fb73ac5dd9f739e3c9a6d8979f76f27d4bcedb295ca8&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Fri, 11 Dec 2026 21:56:51 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "De la crisis global a las oportunidades locales: el plan que une La Plata con Italia para generar trabajo",
-        "link": "https://www.0221.com.ar/la-plata/de-la-crisis-global-las-oportunidades-locales-el-plan-que-une-la-plata-italia-generar-trabajo-n138866",
-        "imagen": "",
+        "titulo": "La Justicia de La Plata condenó a un banco a pagarle $10 millones a un jubilado estafado por WhatsApp",
+        "link": "https://www.0221.com.ar/la-plata/la-justicia-la-plata-condeno-un-banco-pagarle-10-millones-un-jubilado-estafado-whatsapp-n138860",
+        "imagen": "https://media.0221.com.ar/p/c2455056fd483fad0fb5b1027f493d72/adjuntos/357/imagenes/100/283/0100283958/1200x630/1116x700:1136x720/jubilado-celular-estafa-ciberestafa-jubilada.png",
         "fuente": "0221",
-        "fecha": "Fri, 11 Dec 2026 19:19:00 -0300"
+        "fecha": "Fri, 11 Dec 2026 19:49:00 -0300"
       },
       {
         "titulo": "Distinguieron a los egresados con mejores promedios de cuatro universidades de La Plata",
@@ -849,11 +849,11 @@
         "fecha": "Fri, 11 Dec 2026 19:57:05 GMT"
       },
       {
-        "titulo": "Personal renovó su tienda en La Plata con espacios para probar productos tecnológicos",
-        "link": "https://www.0221.com.ar/la-plata/personal-renovo-su-tienda-la-plata-espacios-probar-productos-tecnologicos-n138862",
-        "imagen": "https://media.0221.com.ar/p/e25b9d0768b6583c029eb2c69aa969de/adjuntos/357/imagenes/100/308/0100308118/1200x630/smart/tienda-personal-la-plata-6.jpg",
+        "titulo": "De la crisis global a las oportunidades locales: el plan que une La Plata con Italia para generar trabajo",
+        "link": "https://www.0221.com.ar/la-plata/de-la-crisis-global-las-oportunidades-locales-el-plan-que-une-la-plata-italia-generar-trabajo-n138866",
+        "imagen": "",
         "fuente": "0221",
-        "fecha": "Fri, 11 Dec 2026 19:11:00 -0300"
+        "fecha": "Fri, 11 Dec 2026 19:19:00 -0300"
       },
       {
         "titulo": "Polémica en la facultad de Medicina de la UNLP por un proyecto para eliminar una fecha de examen parcial",
@@ -870,18 +870,18 @@
         "fecha": "Fri, 11 Dec 2026 14:30:00 -0300"
       },
       {
-        "titulo": "Estudiantes oficializó la salida de Schunke de la Reserva y un histórico asoma para reemplazarlo",
-        "link": "https://www.eldia.com/deportes/estudiantes-oficializo-la-salida-de-schunke-de-la-reserva-y-un-historico-asoma-para-reemplazarlo-deportes_1797027847",
+        "titulo": "Anunciaron el relanzamiento de la escuela municipal de Ajedrez en La Plata",
+        "link": "https://www.eldia.com/la-ciudad/anunciaron-el-relanzamiento-de-la-escuela-municipal-de-ajedrez-en-la-plata-la-ciudad_1797029181",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 22:25:25 GMT"
+        "fecha": "Fri, 11 Dec 2026 22:46:24 GMT"
       },
       {
-        "titulo": "Buscan a Belén Tagliaferro, una joven de La Plata que desapareció hace 5 días",
-        "link": "https://www.0221.com.ar/la-plata/buscan-belen-tagliaferro-una-joven-la-plata-que-desaparecio-hace-5-dias-n138861",
-        "imagen": "https://media.0221.com.ar/p/e449e9289d074b73a594f6b006d3f765/adjuntos/357/imagenes/100/308/0100308115/1200x630/smart/portada.jpg",
+        "titulo": "Personal renovó su tienda en La Plata con espacios para probar productos tecnológicos",
+        "link": "https://www.0221.com.ar/la-plata/personal-renovo-su-tienda-la-plata-espacios-probar-productos-tecnologicos-n138862",
+        "imagen": "https://media.0221.com.ar/p/e25b9d0768b6583c029eb2c69aa969de/adjuntos/357/imagenes/100/308/0100308118/1200x630/smart/tienda-personal-la-plata-6.jpg",
         "fuente": "0221",
-        "fecha": "Fri, 11 Dec 2026 18:31:00 -0300"
+        "fecha": "Fri, 11 Dec 2026 19:11:00 -0300"
       },
       {
         "titulo": "Murió un destacado docente de la facultad de Ciencias Económicas de la UNLP",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 11 Dec 2026 09:16:00 -0300"
       },
       {
-        "titulo": "Wanda Nara denunció penalmente a Mauro Icardi e involucró a la China Suárez: los motivos",
-        "link": "https://www.eldia.com/espectaculos/wanda-nara-denuncio-penalmente-a-mauro-icardi-e-involucro-a-la-china-suarez-los-motivos-espectaculos_1797026313",
+        "titulo": "Estudiantes oficializó la salida de Schunke de la Reserva y un histórico asoma para reemplazarlo",
+        "link": "https://www.eldia.com/deportes/estudiantes-oficializo-la-salida-de-schunke-de-la-reserva-y-un-historico-asoma-para-reemplazarlo-deportes_1797027847",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 21:59:31 GMT"
+        "fecha": "Fri, 11 Dec 2026 22:25:25 GMT"
       }
     ]
   }
