@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Pelea por un negocio multimillonario: Mercado Pago vs. los bancos por las cuentas sueldo",
-   "link": "https://www.clarin.com/economia/pelea-negocio-multimillonario-mercado-pago-vs-bancos-cuentas-sueldo_0_9QpV9xdQgH.html",
-   "categoria": "economia",
-   "cuando": "2026-12-07T00:45:56.292179+00:00"
-  },
   {
    "titulo": "El emotivo abrazo entre los hermanos Meza que terminó con lágrimas tras la goleada de River",
    "link": "https://www.ole.com.ar/futbol-primera/river-plate-independiente-semifinal-goleada-hermanos-meza-maximiliano-juan-cruz-abrazo-video_0_r4TpVeGxzW.html",
@@ -6714,6 +6708,30 @@
    "link": "https://www.c5n.com/sociedad/como-acceder-las-2000-cajas-navidenas-gratis-jubilados-requisitos-dia-horario-y-direccion-retiro-n256745",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-11T00:42:35.671060+00:00"
+  },
+  {
+   "titulo": "Patricia Bullrich celebró el acuerdo con las universidades: \"La madurez política es sentarse a resolver\"",
+   "link": "https://www.c5n.com/politica/patricia-bullrich-celebro-el-acuerdo-las-universidades-la-madurez-politica-es-sentarse-resolver-n256746",
+   "categoria": "politica",
+   "cuando": "2026-12-11T00:46:38.483910+00:00"
+  },
+  {
+   "titulo": "Guatemala firma acuerdo entre INSIVUMEH y Plan Trifinio para enfrentar la sequía con el programa Clínicas del Clima",
+   "link": "https://www.infobae.com/guatemala/2026/12/11/guatemala-firma-acuerdo-entre-insivumeh-y-plan-trifinio-para-enfrentar-la-sequia-con-el-programa-clinicas-del-clima/",
+   "categoria": "internacional",
+   "cuando": "2026-12-11T00:47:02.053575+00:00"
+  },
+  {
+   "titulo": "Pedro Rosemblat habló sobre cómo lo transformó el casamiento con Lali Espósito: “Cambia la intimidad”",
+   "link": "https://www.infobae.com/teleshow/2026/12/11/pedro-rosemblat-hablo-sobre-como-lo-transformo-el-casamiento-con-lali-esposito-cambia-la-intimidad/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-11T00:47:25.500670+00:00"
+  },
+  {
+   "titulo": "Flexibilizan el uso de fondos de descentralización en Panamá para acelerar la reconstrucción tras el terremoto",
+   "link": "https://www.infobae.com/panama/2026/12/11/flexibilizan-el-uso-de-fondos-de-descentralizacion-en-panama-para-acelerar-la-reconstruccion-tras-el-terremoto/",
+   "categoria": "internacional",
+   "cuando": "2026-12-11T00:47:48.931215+00:00"
   }
  ]
 }
