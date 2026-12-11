@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T10:50:52.002968+00:00",
+  "actualizado": "2026-12-11T10:55:38.009576+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "¿Miguel Merentiel se va de Boca? Las fuertes declaraciones de su representante contra el club",
         "link": "https://www.c5n.com/deportes/miguel-merentiel-se-va-boca-las-fuertes-declaraciones-su-representante-contra-el-club-n256762",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/8c71a7fe0b86219f40a12a047fbd8e6a/adjuntos/326/imagenes/000/413/0000413125/1200x675/786x422:806x442/merentiel.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 07:46:00 -0300"
       },
@@ -368,9 +368,9 @@
         "fecha": "Fri, 11 Dec 2026 01:26:48 +0000"
       },
       {
-        "titulo": "Encuentran 10 cocodrilos en una vivienda de una banda terrorista en Ecuador: analizan posibles vínculos con la desaparición de personas",
-        "link": "https://www.infobae.com/america/mundo/2026/12/11/encuentran-10-cocodrilos-en-una-vivienda-de-una-banda-terrorista-en-ecuador-analizan-posibles-vinculos-con-la-desaparicion-de-personas/",
-        "imagen": "https://www.infobae.com/resizer/v2/7OMLDBDBXFER7LLWMAVXQ2ZNLM.png?auth=b80eb34c73ed14b33a6dfe1062bfd835c6f6f864c90ce6fce73e466222828661&smart=true&width=993&height=559",
+        "titulo": "Dientes rotos, huesos fracturados y narices torcidas: un estudio reveló la vida oculta de las jirafas",
+        "link": "https://www.infobae.com/america/ciencia-america/2026/12/11/dientes-rotos-huesos-fracturados-y-narices-torcidas-un-estudio-revelo-la-vida-oculta-de-las-jirafas/",
+        "imagen": "https://www.infobae.com/resizer/v2/3QAASTLZCBCLBEOM6F6SN6SMXQ.png?auth=24a63a6359bca75451d9f366536f1762143815eea647a5a8f706f072e17500d6&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
         "fecha": "Fri, 11 Dec 2026 09:00:01 +0000"
       },
@@ -396,9 +396,9 @@
         "fecha": "Thu, 10 Dec 2026 22:01:36 +0000"
       },
       {
-        "titulo": "Dientes rotos, huesos fracturados y narices torcidas: un estudio reveló la vida oculta de las jirafas",
-        "link": "https://www.infobae.com/america/ciencia-america/2026/12/11/dientes-rotos-huesos-fracturados-y-narices-torcidas-un-estudio-revelo-la-vida-oculta-de-las-jirafas/",
-        "imagen": "https://www.infobae.com/resizer/v2/3QAASTLZCBCLBEOM6F6SN6SMXQ.png?auth=24a63a6359bca75451d9f366536f1762143815eea647a5a8f706f072e17500d6&smart=true&width=2752&height=1536",
+        "titulo": "Encuentran 10 cocodrilos en una vivienda de una banda terrorista en Ecuador: analizan posibles vínculos con la desaparición de personas",
+        "link": "https://www.infobae.com/america/mundo/2026/12/11/encuentran-10-cocodrilos-en-una-vivienda-de-una-banda-terrorista-en-ecuador-analizan-posibles-vinculos-con-la-desaparicion-de-personas/",
+        "imagen": "https://www.infobae.com/resizer/v2/7OMLDBDBXFER7LLWMAVXQ2ZNLM.png?auth=b80eb34c73ed14b33a6dfe1062bfd835c6f6f864c90ce6fce73e466222828661&smart=true&width=993&height=559",
         "fuente": "Infobae",
         "fecha": "Fri, 11 Dec 2026 09:00:01 +0000"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Anthropic reveló que su IA encontró un nuevo método para resolver problemas matemáticos que protegen internet",
         "link": "https://www.ambito.com/tecnologia/anthropic-revelo-que-su-ia-encontro-un-nuevo-metodo-resolver-problemas-matematicos-que-protegen-internet-n6351144",
         "imagen": "https://media.ambito.com/p/46b29f0e7020f56f1432528d21646b6a/adjuntos/239/imagenes/043/147/0043147035/1200x675/745x583:765x603/anthropic.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Nvidia cambia su política de exportación para evitar el desvío de chips a China",
         "link": "https://www.ambito.com/tecnologia/nvidia-cambia-su-politica-exportacion-evitar-el-desvio-chips-china-n6351025",
         "imagen": "https://media.ambito.com/p/477efc690e423db85f67362cc7ebf362/adjuntos/239/imagenes/043/019/0043019396/chips-inteligente-nvidia.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/53a7bf13f8e5b3e62417ee552a2b5929/adjuntos/326/imagenes/000/397/0000397297/1200x675/smart/chatgpt.png",
         "fuente": "C5N",
         "fecha": "Thu, 10 Dec 2026 14:12:00 -0300"
-      },
-      {
-        "titulo": "La Unión Europea declara a Amazon y Microsoft como plataformas dominantes y les impone nuevas reglas",
-        "link": "https://www.infobae.com/tecno/2026/12/11/la-union-europea-declara-a-amazon-y-microsoft-como-plataformas-dominantes-y-les-impone-nuevas-reglas/",
-        "imagen": "https://www.infobae.com/resizer/v2/7KQCTF22YNCRBMQV25E4JHYDU4.jpg?auth=eced997aa1223a770e7aacb9d144ba057466be6bea0162b7352441cda2185580&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Fri, 11 Dec 2026 10:05:40 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Thu, 10 Dec 2026 19:55:00 -0300"
       },
       {
-        "titulo": "“Avengers: Doomsday”: la vuelta de Robert Downey Jr. y el inminente choque de multiversos",
-        "link": "https://www.eldia.com/espectaculos/avengers-doomsday-la-vuelta-de-robert-downey-jr-y-el-inminente-choque-de-multiversos-espectaculos_1796975186",
+        "titulo": "Murió Punch, el mono que conmovió al mundo abrazado a su peluche",
+        "link": "https://www.eldia.com/el-mundo/murio-punch-el-mono-que-conmovio-al-mundo-abrazado-a-su-peluche-el-mundo_1796985682",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 07:46:26 GMT"
+        "fecha": "Fri, 11 Dec 2026 10:41:32 GMT"
       },
       {
         "titulo": "Excombatientes del CECIM La Plata reclamaron a la Corte Suprema que resuelva la causa por torturas en Malvinas",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 10 Dec 2026 07:56:00 -0300"
       },
       {
-        "titulo": "Joaco Burgos: “Cuando algo es lindo no tiene época”",
-        "link": "https://www.eldia.com/espectaculos/joaco-burgos-cuando-algo-es-lindo-no-tiene-epoca-espectaculos_1796975066",
+        "titulo": "El Día Nacional el Tango se celebra a dúo en la Ciudad",
+        "link": "https://www.eldia.com/espectaculos/el-dia-nacional-el-tango-se-celebra-a-duo-en-la-ciudad-espectaculos_1796975126",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 07:44:26 GMT"
+        "fecha": "Fri, 11 Dec 2026 07:45:26 GMT"
       },
       {
         "titulo": "Faustino Oro hizo historia en La Plata y se convirtió en el campeón argentino de ajedrez más joven",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 05 Dec 2026 11:45:00 -0300"
       },
       {
-        "titulo": "Paoloski, arrepentido: “Palabras que lastiman”",
-        "link": "https://www.eldia.com/espectaculos/paoloski-arrepentido-palabras-que-lastiman-espectaculos_1796974946",
+        "titulo": "“Hechizo de amor”: fracasó en cines, se convirtió en un clásico de culto y ahora estrena su secuela en la tevé",
+        "link": "https://www.eldia.com/espectaculos/hechizo-de-amor-fracaso-en-cines-se-convirtio-en-un-clasico-de-culto-y-ahora-estrena-su-secuela-en-la-teve-espectaculos_1796975006",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 11 Dec 2026 07:42:26 GMT"
+        "fecha": "Fri, 11 Dec 2026 07:43:26 GMT"
       }
     ]
   }
