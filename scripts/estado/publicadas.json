@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "De \"democratizar las finanzas\" a convertirse en un banco: una década de crecimiento de Mercado Pago y la tensión con las entidades",
-   "link": "https://www.clarin.com/economia/democratizar-finanzas-convertirse-banco-decada-crecimiento-mercado-pago-tension-entidades_0_Faa5FFPaiJ.html",
-   "categoria": "economia",
-   "cuando": "2026-12-07T13:29:10.002074+00:00"
-  },
   {
    "titulo": "Video: Di María, del fallo con el arco vacío al gol de penal ante Boca",
    "link": "https://www.ole.com.ar/rosario-central/video-di-maria-fallo-arco-vacio-gol-penal-boca_0_2yr69Athi0.html",
@@ -7782,6 +7776,24 @@
    "link": "https://www.infobae.com/cultura/2026/12/11/groucho-marx-humorista-estadounidense-encuentro-la-television-muy-educativa-cada-vez-que-alguien-la-enciende-me-retiro-a-otra-habitacion-y-leo-un-libro/",
    "categoria": "internacional",
    "cuando": "2026-12-11T13:27:02.697221+00:00"
+  },
+  {
+   "titulo": "Asado más barato para las fiestas: cuánto cuesta cada corte tras la baja de precios de noviembre",
+   "link": "https://www.infobae.com/economia/2026/12/11/asado-mas-barato-para-las-fiestas-cuanto-cuesta-cada-corte-tras-la-baja-de-precios-de-noviembre/",
+   "categoria": "economia",
+   "cuando": "2026-12-11T13:32:02.843917+00:00"
+  },
+  {
+   "titulo": "Los futbolistas de Boca Juniors que deberán buscarse club luego de confirmarse la salida de Agustín Marchesín",
+   "link": "https://www.infobae.com/deportes/2026/12/11/los-futbolistas-de-boca-juniors-que-deberan-buscarse-club-luego-de-confirmarse-la-salida-de-agustin-marchesin/",
+   "categoria": "deportes",
+   "cuando": "2026-12-11T13:32:27.113345+00:00"
+  },
+  {
+   "titulo": "El álbum de fotos de la íntima boda de Carola Gil, la mejor amiga de Tini Stoessel, con el futbolista Nicolás Fonseca",
+   "link": "https://www.infobae.com/teleshow/2026/12/11/el-album-de-fotos-de-la-intima-boda-de-carola-gil-la-mejor-amiga-de-tini-stoessel-con-el-futbolista-nicolas-fonseca/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-11T13:32:51.536603+00:00"
   }
  ]
 }
