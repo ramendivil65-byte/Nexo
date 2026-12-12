@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T11:40:52.499295+00:00",
+  "actualizado": "2026-12-12T11:45:46.999171+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "A qué hora juega River vs Rosario Central por la final del Torneo Clausura 2026: cómo verlo en vivo",
         "link": "https://www.c5n.com/deportes/a-que-hora-juega-river-vs-rosario-central-la-final-del-torneo-clausura-2026-como-verlo-vivo-n256788",
-        "imagen": "https://media.c5n.com/p/d3196739ea658a3868843c1a79a0d49e/adjuntos/326/imagenes/000/413/0000413184/1200x675/smart/river-rosario-central.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 08:18:00 -0300"
       },
@@ -270,7 +270,7 @@
       {
         "titulo": "Rige una alerta amarilla y naranja por tormentas en 16 provincias de Argentina para el fin de semana",
         "link": "https://www.c5n.com/sociedad/rige-una-alerta-amarilla-y-naranja-tormentas-16-provincias-argentina-el-fin-semana-n256849",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2701ace08a5a21185c14a12dfc8e6b77/adjuntos/326/imagenes/000/407/0000407112/1200x675/smart/tormenta-lluvia-caba.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 08:37:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Entrega de cajas navideñas gratis: se amplió el padrón de asistencia alimentaria",
         "link": "https://www.c5n.com/sociedad/entrega-cajas-navidenas-gratis-se-amplio-el-padron-asistencia-alimentaria-n256785",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b37bac02bd1dfff5d259bce096961bd4/adjuntos/326/imagenes/000/413/0000413170/1200x675/smart/cajas-navidenas-gratis.jpeg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 08:10:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Decretaron feriado el viernes 18 de diciembre: quiénes tendrán un fin de semana largo antes de las Fiestas",
         "link": "https://www.c5n.com/sociedad/decretaron-feriado-el-viernes-18-diciembre-quienes-tendran-un-fin-semana-largo-antes-las-fiestas-n256661",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/e1295af816a48a4c8145dc62d469425a/adjuntos/326/imagenes/000/254/0000254070/1200x675/smart/feriados.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 08:05:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Viajar de vacaciones con mascotas: una tendencia que crece y reconfigura los hospedajes",
         "link": "https://www.c5n.com/sociedad/viajar-vacaciones-mascotas-una-tendencia-que-crece-y-reconfigura-los-hospedajes-n256782",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/bfcdabb5df04733474b954ef5cc02216/adjuntos/326/imagenes/000/413/0000413165/1200x675/smart/vacaciones-perro.png",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 00:00:00 -0300"
       },
@@ -784,6 +784,13 @@
         "fecha": "Sat, 12 Dec 2026 07:00:00 +0000"
       },
       {
+        "titulo": "Síndrome del corazón festivo: la alerta de los cardiólogos por el consumo excesivo de alcohol en fin de año",
+        "link": "https://www.infobae.com/salud/2026/12/12/sindrome-del-corazon-festivo-la-alerta-de-los-cardiologos-por-el-consumo-excesivo-de-alcohol-en-fin-de-ano/",
+        "imagen": "https://www.infobae.com/resizer/v2/2DF76GM7WFE63MUNR3NA4XHWVY.png?auth=4cc104b743b73670d81f2076dcfd290f6119ac2c8519e9eba0399116223c4de6&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Sat, 12 Dec 2026 05:00:00 +0000"
+      },
+      {
         "titulo": "El vínculo entre madre e hijo: por qué no siempre surge de inmediato y qué factores influyen",
         "link": "https://www.infobae.com/salud/2026/12/12/el-vinculo-entre-madre-e-hijo-por-que-no-siempre-surge-de-inmediato-y-que-factores-influyen/",
         "imagen": "https://www.infobae.com/resizer/v2/JSGAWTGBBZAADL2RQSD35O7WLY.png?auth=2b1033db2075291d80facd62d8cb454856ceeab97c430de7ddf8a9339ed0a6b4&smart=true&width=1920&height=1080",
@@ -794,13 +801,6 @@
         "titulo": "El boom del aceite de oliva y la dieta mediterránea en la generación Z: por qué crece su interés y cuáles son las nuevas formas de consumo",
         "link": "https://www.infobae.com/salud/2026/12/12/el-boom-del-aceite-de-oliva-y-la-dieta-mediterranea-en-la-generacion-z-por-que-crece-su-interes-y-cuales-son-las-nuevas-formas-de-consumo/",
         "imagen": "https://www.infobae.com/resizer/v2/AFJZ75BN5RCEXGRNHULEBCM6K4.png?auth=c8ad066b8663c8167f38affc7a956a707ee6ae9456c64238d6aea5a0fea91108&smart=true&width=2311&height=1300",
-        "fuente": "Infobae Salud",
-        "fecha": "Sat, 12 Dec 2026 05:00:00 +0000"
-      },
-      {
-        "titulo": "Síndrome del corazón festivo: la alerta de los cardiólogos por el consumo excesivo de alcohol en fin de año",
-        "link": "https://www.infobae.com/salud/2026/12/12/sindrome-del-corazon-festivo-la-alerta-de-los-cardiologos-por-el-consumo-excesivo-de-alcohol-en-fin-de-ano/",
-        "imagen": "https://www.infobae.com/resizer/v2/2DF76GM7WFE63MUNR3NA4XHWVY.png?auth=4cc104b743b73670d81f2076dcfd290f6119ac2c8519e9eba0399116223c4de6&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 12 Dec 2026 05:00:00 +0000"
       },
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "Sábado templado y con cielo cubierto en La Plata, en la previa de un domingo de lluvias",
-        "link": "https://www.0221.com.ar/sabado-templado-y-cielo-cubierto-la-plata-la-previa-un-domingo-lluvias-n138870",
-        "imagen": "https://media.0221.com.ar/p/f782a992e1d4b9a5e09e9b937fc39e56/adjuntos/357/imagenes/100/265/0100265685/1200x630/1943x1537:1963x1557/nubes-cielo-nublado-3.jpeg",
+        "titulo": "La Fundación Ludovica vende el pan dulce de Plaza Mayor y junta juguetes para las fiestas",
+        "link": "https://www.0221.com.ar/la-plata/la-fundacion-ludovica-vende-el-pan-dulce-plaza-mayor-y-junta-juguetes-las-fiestas-n138855",
+        "imagen": "https://media.0221.com.ar/p/a1e48fbb6fa05291f7c8b3eff2930c21/adjuntos/357/imagenes/100/202/0100202698/1200x630/smart/pan-dulce-3jpg.jpg",
         "fuente": "0221",
-        "fecha": "Sat, 12 Dec 2026 07:45:00 -0300"
+        "fecha": "Sat, 12 Dec 2026 08:45:00 -0300"
       },
       {
         "titulo": "Distinguieron a los egresados con mejores promedios de cuatro universidades de La Plata",
@@ -849,11 +849,11 @@
         "fecha": "Sat, 12 Dec 2026 11:00:44 GMT"
       },
       {
-        "titulo": "Piden saber cuántas inmobiliarias de La Plata podrían verse afectadas por la prohibición de las franquicias",
-        "link": "https://www.0221.com.ar/la-plata/piden-saber-cuantas-inmobiliarias-la-plata-podrian-verse-afectadas-la-prohibicion-las-franquicias-n138746",
-        "imagen": "https://media.0221.com.ar/p/7eb395b4718cc670a19d86bf914fba1f/adjuntos/357/imagenes/100/226/0100226122/1200x630/1055x602:1075x622/alquileres-png.png",
+        "titulo": "Sábado templado y con cielo cubierto en La Plata, en la previa de un domingo de lluvias",
+        "link": "https://www.0221.com.ar/sabado-templado-y-cielo-cubierto-la-plata-la-previa-un-domingo-lluvias-n138870",
+        "imagen": "https://media.0221.com.ar/p/f782a992e1d4b9a5e09e9b937fc39e56/adjuntos/357/imagenes/100/265/0100265685/1200x630/1943x1537:1963x1557/nubes-cielo-nublado-3.jpeg",
         "fuente": "0221",
-        "fecha": "Sat, 12 Dec 2026 07:33:00 -0300"
+        "fecha": "Sat, 12 Dec 2026 07:45:00 -0300"
       },
       {
         "titulo": "Polémica en la facultad de Medicina de la UNLP por un proyecto para eliminar una fecha de examen parcial",
@@ -877,11 +877,11 @@
         "fecha": "Sat, 12 Dec 2026 10:48:39 GMT"
       },
       {
-        "titulo": "Voto digital, licencias y sesiones públicas: el Concejo Deliberante reformó su Reglamento Interno",
-        "link": "https://www.0221.com.ar/la-plata/voto-digital-licencias-y-sesiones-publicas-el-concejo-deliberante-reformo-su-reglamento-interno-n138869",
-        "imagen": "https://media.0221.com.ar/p/47c03ba9110d034da0ee7e51999d79dc/adjuntos/357/imagenes/100/300/0100300838/1200x630/1865x1202:1885x1222/sesion-concejo-deliberante.jpg",
+        "titulo": "Piden saber cuántas inmobiliarias de La Plata podrían verse afectadas por la prohibición de las franquicias",
+        "link": "https://www.0221.com.ar/la-plata/piden-saber-cuantas-inmobiliarias-la-plata-podrian-verse-afectadas-la-prohibicion-las-franquicias-n138746",
+        "imagen": "https://media.0221.com.ar/p/7eb395b4718cc670a19d86bf914fba1f/adjuntos/357/imagenes/100/226/0100226122/1200x630/1055x602:1075x622/alquileres-png.png",
         "fuente": "0221",
-        "fecha": "Sat, 12 Dec 2026 07:25:00 -0300"
+        "fecha": "Sat, 12 Dec 2026 07:33:00 -0300"
       },
       {
         "titulo": "Murió un destacado docente de la facultad de Ciencias Económicas de la UNLP",
