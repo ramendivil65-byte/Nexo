@@ -1,12 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "La Argentina perdió más de 34.000 empresas desde 2023: es la mayor destrucción en 30 años, detrás de la crisis de 2001",
-   "link": "https://www.infobae.com/economia/2026/12/08/la-argentina-perdio-mas-de-34000-empresas-desde-2023-es-la-mayor-destruccion-en-30-anos-detras-de-la-crisis-de-2001/",
-   "categoria": "economia",
-   "cuando": "2026-12-08T21:43:42.163182+00:00"
-  },
   {
    "titulo": "Dólar hoy: a cuánto cotiza este martes 8 de diciembre",
    "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-8-diciembre-n6353518",
@@ -10770,6 +10764,12 @@
    "link": "https://www.infobae.com/tecno/2026/12/12/ashton-kutcher-paso-de-two-and-a-half-men-a-ser-inversionista-de-anthropic-uber-y-mas-big-tech/",
    "categoria": "tecnologia",
    "cuando": "2026-12-12T21:32:29.710341+00:00"
+  },
+  {
+   "titulo": "Enzo Pérez, presente en un palco para alentar a River junto a otras glorias millonarias",
+   "link": "https://www.c5n.com/deportes/enzo-perez-presente-un-palco-alentar-river-junto-otras-glorias-millonarias-n256896",
+   "categoria": "deportes",
+   "cuando": "2026-12-12T21:46:34.408045+00:00"
   }
  ]
 }
