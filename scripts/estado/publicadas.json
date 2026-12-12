@@ -1,5 +1,5 @@
 {
- "siguiente": 5,
+ "siguiente": 7,
  "publicadas": [
   {
    "titulo": "Hero lanzó en Argentina la nueva Hunk 250R",
@@ -9876,6 +9876,12 @@
    "link": "https://www.infobae.com/deportes/2026/12/12/anthony-joshua-se-habria-fracturado-la-mandibula-durante-la-pelea-en-la-que-derroto-a-tyson-fury/",
    "categoria": "deportes",
    "cuando": "2026-12-12T13:11:55.054020+00:00"
+  },
+  {
+   "titulo": "ChatGPT ahora mira videos y escucha audios: qué cambia con GPT-6.3 Astra",
+   "link": "https://www.infobae.com/tecno/2026/12/12/chatgpt-ahora-mira-videos-y-escucha-audios-que-cambia-con-gpt-63-astra/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-12T13:21:34.638881+00:00"
   }
  ]
 }
