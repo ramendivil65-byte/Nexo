@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Dólar hoy: a cuánto cotiza este martes 8 de diciembre",
-   "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-8-diciembre-n6353518",
-   "categoria": "deportes",
-   "cuando": "2026-12-08T21:46:46.432991+00:00"
-  },
-  {
-   "titulo": "Se separó tras un escándalo mediático, fue vinculada a un famoso y ahora presentó su nuevo novio",
-   "link": "https://www.c5n.com/ratingcero/se-separo-un-escandalo-mediatico-fue-vinculada-un-famoso-y-ahora-presento-su-nuevo-novio-n256431",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-08T21:49:50.056620+00:00"
-  },
   {
    "titulo": "Cómo un implante experimental de Neuralink permite mover un brazo robótico con el pensamiento",
    "link": "https://www.infobae.com/tecno/2026/12/08/como-un-implante-experimental-de-neuralink-permite-mover-un-brazo-robotico-con-el-pensamiento/",
@@ -10770,6 +10758,12 @@
    "link": "https://www.c5n.com/deportes/enzo-perez-presente-un-palco-alentar-river-junto-otras-glorias-millonarias-n256896",
    "categoria": "deportes",
    "cuando": "2026-12-12T21:46:34.408045+00:00"
+  },
+  {
+   "titulo": "Pasos para activar la nueva alerta de WhatsApp contra estafas",
+   "link": "https://www.infobae.com/tecno/2026/12/12/pasos-para-activar-la-nueva-alerta-de-whatsapp-contra-estafas/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-12T21:51:45.165994+00:00"
   }
  ]
 }
