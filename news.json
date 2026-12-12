@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T00:01:23.121306+00:00",
+  "actualizado": "2026-12-12T00:05:37.861280+00:00",
   "categorias": {
     "politica": [
       {
@@ -31,11 +31,11 @@
         "fecha": "Fri, 11 Dec 2026 19:26:00 -0300"
       },
       {
-        "titulo": "El ministro de Defensa relevó al Jefe de la Fuerza Aérea: lo reemplazará el Brigadier Ricardo Cappabianca",
-        "link": "https://www.infobae.com/politica/2026/12/11/el-ministro-de-defensa-relevo-al-jefe-de-la-fuerza-aerea-lo-reemplazara-el-brigadier-ricardo-cappabianca/",
-        "imagen": "https://www.infobae.com/resizer/v2/JEM74R57MFAT5LFTKA5G46R4IA.jpg?auth=e18cea68e6ee823492023edcb5ddfb245b6858c08ba31316bee4c85f3b252de2&smart=true&width=1920&height=1080",
+        "titulo": "La UBA eligió a Emiliano Yacobitti como nuevo rector: “Defendemos la universidad pública y no le tenemos miedo a nada”",
+        "link": "https://www.infobae.com/politica/2026/12/11/la-uba-elegira-hoy-al-nuevo-rector-emiliano-yacobitti-llega-como-el-principal-candidato/",
+        "imagen": "https://www.infobae.com/resizer/v2/KKFEUN4BEZCIFDTLYP7X3YY3VM.JPG?auth=3afa9bf95434a8f24dad675598ccd9e7ad5674c6dfc317558616bf3607683cd1&smart=true&width=6000&height=4000",
         "fuente": "Infobae",
-        "fecha": "Fri, 11 Dec 2026 23:46:45 +0000"
+        "fecha": "Sat, 12 Dec 2026 00:00:12 +0000"
       },
       {
         "titulo": "La justicia aceptó el pedido de Cristina Kirchner para que Casación revise las condiciones de la prisión domiciliaria",
@@ -73,11 +73,11 @@
         "fecha": "Fri, 11 Dec 2026 18:32:00 -0300"
       },
       {
-        "titulo": "Jorge Capitanich habló de la interna del PJ y evitó respaldar a Kicillof o Massa: “Prefiero al que salga por consenso”",
-        "link": "https://www.infobae.com/politica/2026/12/11/jorge-capitanich-hablo-de-la-interna-del-pj-y-evito-respaldar-a-kicillof-o-massa-prefiero-al-que-salga-por-consenso/",
-        "imagen": "https://www.infobae.com/resizer/v2/BKXJDTS2RRD6LE4FALAANFLBEQ.png?auth=c12b1d2fd2ee300658005225bd0b43aaad8369faf165bd6c951d716a050abb16&smart=true&width=761&height=534",
+        "titulo": "El ministro de Defensa relevó al Jefe de la Fuerza Aérea: lo reemplazará el Brigadier Ricardo Cappabianca",
+        "link": "https://www.infobae.com/politica/2026/12/11/el-ministro-de-defensa-relevo-al-jefe-de-la-fuerza-aerea-lo-reemplazara-el-brigadier-ricardo-cappabianca/",
+        "imagen": "https://www.infobae.com/resizer/v2/JEM74R57MFAT5LFTKA5G46R4IA.jpg?auth=e18cea68e6ee823492023edcb5ddfb245b6858c08ba31316bee4c85f3b252de2&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Fri, 11 Dec 2026 23:41:22 +0000"
+        "fecha": "Fri, 11 Dec 2026 23:46:45 +0000"
       },
       {
         "titulo": "Casación confirmó el apartamiento de los querellantes y dejó la causa $Libra al borde del cierre",
@@ -270,7 +270,7 @@
       {
         "titulo": "Qué establece el decreto clave de Javier Milei que activa un doble feriado con siete días de diferencia",
         "link": "https://www.c5n.com/sociedad/que-establece-el-decreto-clave-javier-milei-que-activa-un-doble-feriado-siete-dias-diferencia-n256831",
-        "imagen": "https://media.c5n.com/p/84ce8cf89235d14e75ec7ffaca4ea901/adjuntos/326/imagenes/000/413/0000413406/javier-milei-decreto.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 19:51:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Día Nacional del Tango: el recorrido arrabalero para vivir el \"Almagro de mi vida\" que inmortalizó Carlos Gardel",
         "link": "https://www.c5n.com/sociedad/dia-nacional-del-tango-el-recorrido-arrabalero-vivir-el-almagro-mi-vida-que-inmortalizo-carlos-gardel-n256825",
-        "imagen": "https://media.c5n.com/p/2347946c0df55c743fcf8c99a01d2ae3/adjuntos/326/imagenes/000/413/0000413391/1200x675/smart/boliche-roberto.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 19:08:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "El TramBus empieza a funcionar este lunes en CABA: paradas, recorrido y cuánto sale el boleto",
         "link": "https://www.c5n.com/sociedad/el-trambus-empieza-funcionar-este-lunes-caba-paradas-recorrido-y-cuanto-sale-el-boleto-n256817",
-        "imagen": "https://media.c5n.com/p/ba359a5081b5cc7eb63ed42173c30da2/adjuntos/326/imagenes/000/357/0000357974/1200x675/smart/trambus-caba-ciudad-buenos-aires-transporte-publico.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 18:28:00 -0300"
       },
@@ -440,11 +440,11 @@
         "fecha": "Fri, 11 Dec 2026 17:05:00 -0300"
       },
       {
-        "titulo": "Quién es Guadalupe, la hermana no vidente de Eva Bargiela: su vínculo con la modelo, el bullying y la perdida de su mamá",
-        "link": "https://www.c5n.com/ratingcero/quien-es-guadalupe-la-hermana-no-vidente-eva-bargiela-su-vinculo-la-modelo-el-bullying-y-la-perdida-su-mama-n256832",
+        "titulo": "Confirmaron qué estrella mundial estará en la boda de Tini Stoessel y Rodrigo de Paul: \"Todos lo esperan\"",
+        "link": "https://www.c5n.com/ratingcero/confirmaron-que-estrella-mundial-estara-la-boda-tini-stoessel-y-rodrigo-paul-todos-lo-esperan-n256836",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 11 Dec 2026 20:07:00 -0300"
+        "fecha": "Fri, 11 Dec 2026 21:02:00 -0300"
       },
       {
         "titulo": "De Rocco Granata a Román El Original, cómo \"Marina\" pasó de ser un hit italiano a un clásico de la cumbia villera",
@@ -468,11 +468,11 @@
         "fecha": "Fri, 11 Dec 2026 16:47:00 -0300"
       },
       {
-        "titulo": "La China Suárez compartió las fotos de su viaje a México con Mauro Icardi y lanzó una picante indirecta: \"Mala vibra\"",
-        "link": "https://www.c5n.com/ratingcero/la-china-suarez-compartio-las-fotos-su-viaje-mexico-mauro-icardi-y-lanzo-una-picante-indirecta-mala-vibra-n256824",
+        "titulo": "Quién es Guadalupe, la hermana no vidente de Eva Bargiela: su vínculo con la modelo, el bullying y la perdida de su mamá",
+        "link": "https://www.c5n.com/ratingcero/quien-es-guadalupe-la-hermana-no-vidente-eva-bargiela-su-vinculo-la-modelo-el-bullying-y-la-perdida-su-mama-n256832",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 11 Dec 2026 19:15:00 -0300"
+        "fecha": "Fri, 11 Dec 2026 20:07:00 -0300"
       },
       {
         "titulo": "Xuxa vuelve a la Argentina con su gira de despedida y prepara un reencuentro cargado de nostalgia",
@@ -496,11 +496,11 @@
         "fecha": "Fri, 11 Dec 2026 16:07:00 -0300"
       },
       {
-        "titulo": "Salieron las entradas para Duki: cómo comprarlas y cuáles son las fechas para cada provincia de Argentina",
-        "link": "https://www.c5n.com/ratingcero/salieron-las-entradas-duki-como-comprarlas-y-cuales-son-las-fechas-cada-provincia-argentina-n256823",
+        "titulo": "La China Suárez compartió las fotos de su viaje a México con Mauro Icardi y lanzó una picante indirecta: \"Mala vibra\"",
+        "link": "https://www.c5n.com/ratingcero/la-china-suarez-compartio-las-fotos-su-viaje-mexico-mauro-icardi-y-lanzo-una-picante-indirecta-mala-vibra-n256824",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 11 Dec 2026 18:55:00 -0300"
+        "fecha": "Fri, 11 Dec 2026 19:15:00 -0300"
       },
       {
         "titulo": "Rock en Baradero confirmó su regreso en 2027: cuándo es, el precio de las entradas y cómo comprarlas",
