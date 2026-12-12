@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Un jubilado fue hallado muerto y cubierto con un colchón en el baño de su casa de Lanús",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/08/un-jubilado-fue-hallado-muerto-y-cubierto-con-un-colchon-en-el-bano-de-su-casa-de-lanus/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-08T14:42:03.523975+00:00"
-  },
   {
    "titulo": "Cuál es el procedimiento que podría detectar una clase de aneurisma antes de los síntomas",
    "link": "https://www.infobae.com/salud/2026/12/08/cual-es-el-procedimiento-que-podria-detectar-una-clase-de-aneurisma-antes-de-los-sintomas/",
@@ -10002,6 +9996,18 @@
    "link": "https://www.c5n.com/sociedad/cambio-el-pronostico-y-vuelven-las-lluvias-y-tormentas-al-amba-que-hora-se-larga-y-cuando-mejora-el-clima-n256863",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-12T14:36:29.383169+00:00"
+  },
+  {
+   "titulo": "\"Javier Milei no quedará impune\": el mensaje de Enrique Santiago luego de ser deportado de la Argentina",
+   "link": "https://www.ambito.com/mundo/javier-milei-no-quedara-impune-el-mensaje-enrique-santiago-luego-ser-deportado-la-argentina-n6355144",
+   "categoria": "politica",
+   "cuando": "2026-12-12T14:46:31.266486+00:00"
+  },
+  {
+   "titulo": "Alerta en Reino Unido: la agencia nuclear británica sufrió “un incidente de ciberseguridad”",
+   "link": "https://www.infobae.com/america/mundo/2026/12/12/alerta-en-reino-unido-la-agencia-nuclear-britanica-sufrio-un-incidente-de-ciberseguridad/",
+   "categoria": "internacional",
+   "cuando": "2026-12-12T14:46:55.618737+00:00"
   }
  ]
 }
