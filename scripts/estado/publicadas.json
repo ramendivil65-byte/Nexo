@@ -1,5 +1,5 @@
 {
- "siguiente": 1,
+ "siguiente": 7,
  "publicadas": [
   {
    "titulo": "Cuál es el procedimiento que podría detectar una clase de aneurisma antes de los síntomas",
@@ -10566,6 +10566,12 @@
    "link": "https://www.0221.com.ar/la-plata/se-rompio-un-cano-absa-y-falta-agua-un-amplio-sector-la-plata-la-explicacion-la-empresa-n138892",
    "categoria": "local",
    "cuando": "2026-12-12T19:36:31.787621+00:00"
+  },
+  {
+   "titulo": "Mozilla halló 146 fallas en Firefox en tres semanas con un modelo de IA de OpenAI",
+   "link": "https://www.infobae.com/tecno/2026/12/12/mozilla-hallo-146-fallas-en-firefox-en-tres-semanas-con-un-modelo-de-ia-de-openai/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-12T19:41:46.703314+00:00"
   }
  ]
 }
