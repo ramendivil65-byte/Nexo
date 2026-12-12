@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T14:35:37.838672+00:00",
+  "actualizado": "2026-12-12T14:40:53.462673+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Causa ANDIS: el juez Ariel Lijo rechazó el pedido de sobreseimiento de Diego Spagnuolo",
         "link": "https://www.c5n.com/politica/causa-andis-el-juez-ariel-lijo-rechazo-el-pedido-sobreseimiento-diego-spagnuolo-n256828",
-        "imagen": "https://media.c5n.com/p/5d8adf75406ac7d20f4f124440918f15/adjuntos/326/imagenes/000/390/0000390396/1200x675/smart/diego-spagnuolo.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 19:26:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Tensión: Javier Milei se despidió de Mar del Plata entre gritos e insultos",
         "link": "https://www.c5n.com/politica/tension-javier-milei-se-despidio-mar-del-plata-gritos-e-insultos-n256820",
-        "imagen": "https://media.c5n.com/p/3e2173cce04b2f72230e717b5eed1a1a/adjuntos/326/imagenes/000/413/0000413369/javier-milei-mar-del-plata.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 18:32:00 -0300"
       },
@@ -356,7 +356,7 @@
       {
         "titulo": "Masiva marcha contra Giorgia Meloni en Italia: \"Estamos viviendo lo mismo que Argentina\"",
         "link": "https://www.c5n.com/mundo/masiva-marcha-contra-giorgia-meloni-italia-estamos-viviendo-lo-mismo-que-argentina-n256862",
-        "imagen": "https://media.c5n.com/p/210091db914fbf66e829ba090083f8f4/adjuntos/326/imagenes/000/413/0000413469/1200x675/smart/italia-pro.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 11:18:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Temporal en Paraguay: los vecinos están desesperados porque no pueden salir de sus casas",
         "link": "https://www.c5n.com/mundo/temporal-paraguay-muertos-sabado-12-diciembre-2026",
-        "imagen": "https://media.c5n.com/p/9f01997a4a4172281b1428b07a465316/adjuntos/326/videos/000/413/0000413464/1200x675/smart/no-podemos-salir-la-desesperacion-las-victimas-del-tragico-temporal-paraguay.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 09:46:00 -0300"
       },
@@ -547,13 +547,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -582,13 +575,6 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/3ad064847a9a3dd5c34f1a2e162cb5fe/adjuntos/326/imagenes/000/413/0000413128/1200x675/smart/gta-6.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 08:28:00 -0300"
+      },
+      {
+        "titulo": "Criptomonedas: el costo de ethereum para este sábado",
+        "link": "https://www.infobae.com/tecno/2026/12/12/criptomonedas-el-costo-de-ethereum-para-este-sabado/",
+        "imagen": "https://www.infobae.com/resizer/v2/6MQ7MBR2V5FWJJE2EY2XFDF5AQ.jpg?auth=795e836d41aadf34549bc814bab05c1b0626a6b6e4945dab8ff1eff18f9036e9&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Tecno",
+        "fecha": "Sat, 12 Dec 2026 14:16:06 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
