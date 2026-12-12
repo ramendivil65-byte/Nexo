@@ -1,12 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Fitbit Edge de Google ya detecta que duermes y apaga la pantalla",
-   "link": "https://www.infobae.com/tecno/2026/12/08/fitbit-edge-de-google-ya-detecta-que-duermes-y-apaga-la-pantalla/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-08T03:04:25.642675+00:00"
-  },
   {
    "titulo": "Entrevista con Gérard Neveu: cuáles son los claves de las subastas de autos clásicos",
    "link": "https://parabrisas.perfil.com/noticias/clasicos/Entrevista-con-Gérard-Neveu:-cuáles-son-los-claves-de-las-subastas-de-autos-clásicos.phtml",
@@ -9462,6 +9456,24 @@
    "link": "https://www.infobae.com/tecno/2026/12/12/como-activar-el-control-parental-en-instagram-y-youtube-para-cuentas-de-adolescentes/",
    "categoria": "tecnologia",
    "cuando": "2026-12-12T02:54:13.720394+00:00"
+  },
+  {
+   "titulo": "Ley de Competitividad Financiera: qué dicen los especialistas sobre el proyecto que ingresó a Diputados",
+   "link": "https://www.ambito.com/politica/ley-competitividad-financiera-que-dicen-los-especialistas-el-proyecto-que-ingreso-diputados-n6355087",
+   "categoria": "politica",
+   "cuando": "2026-12-12T03:06:28.709021+00:00"
+  },
+  {
+   "titulo": "Crece la disputa global por los recursos energéticos: ¿qué oportunidades de inversión abre para la Argentina?",
+   "link": "https://www.ambito.com/economia/crece-la-disputa-global-los-recursos-energeticos-que-oportunidades-inversion-abre-la-argentina-n6354892",
+   "categoria": "economia",
+   "cuando": "2026-12-12T03:06:52.498792+00:00"
+  },
+  {
+   "titulo": "Los nuevos sujetos de la economía",
+   "link": "https://www.ambito.com/opiniones/los-nuevos-sujetos-la-economia-n6355054",
+   "categoria": "economia",
+   "cuando": "2026-12-12T03:07:16.516867+00:00"
   }
  ]
 }
