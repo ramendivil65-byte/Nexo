@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T05:05:45.361412+00:00",
+  "actualizado": "2026-12-12T05:10:47.520432+00:00",
   "categorias": {
     "politica": [
       {
@@ -31,11 +31,11 @@
         "fecha": "Fri, 11 Dec 2026 19:26:00 -0300"
       },
       {
-        "titulo": "La UBA eligió a Emiliano Yacobitti como nuevo rector: “Defendemos la universidad pública y no le tenemos miedo a nada”",
-        "link": "https://www.infobae.com/politica/2026/12/11/la-uba-elegira-hoy-al-nuevo-rector-emiliano-yacobitti-llega-como-el-principal-candidato/",
-        "imagen": "https://www.infobae.com/resizer/v2/KKFEUN4BEZCIFDTLYP7X3YY3VM.JPG?auth=3afa9bf95434a8f24dad675598ccd9e7ad5674c6dfc317558616bf3607683cd1&smart=true&width=6000&height=4000",
+        "titulo": "Karina Milei desembarca en Córdoba para respaldar a Bornoroni en medio de la disputa por la candidatura a gobernador",
+        "link": "https://www.infobae.com/politica/2026/12/12/karina-milei-desembarca-en-cordoba-para-respaldar-a-bornoroni-en-medio-de-la-disputa-por-la-candidatura-a-gobernador/",
+        "imagen": "https://www.infobae.com/resizer/v2/33ZUYLUSUBBR3JVQTV75WF36QQ.jpg?auth=1e5cf0b26b183f915d995e86194008dc128d7468c8c913a5e3ebbec34ea3f4f9&smart=true&width=1980&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 12 Dec 2026 00:00:12 +0000"
+        "fecha": "Sat, 12 Dec 2026 05:06:25 +0000"
       },
       {
         "titulo": "La justicia aceptó el pedido de Cristina Kirchner para que Casación revise las condiciones de la prisión domiciliaria",
@@ -73,11 +73,11 @@
         "fecha": "Fri, 11 Dec 2026 18:32:00 -0300"
       },
       {
-        "titulo": "El ministro de Defensa relevó al Jefe de la Fuerza Aérea: lo reemplazará el Brigadier Ricardo Cappabianca",
-        "link": "https://www.infobae.com/politica/2026/12/11/el-ministro-de-defensa-relevo-al-jefe-de-la-fuerza-aerea-lo-reemplazara-el-brigadier-ricardo-cappabianca/",
-        "imagen": "https://www.infobae.com/resizer/v2/JEM74R57MFAT5LFTKA5G46R4IA.jpg?auth=e18cea68e6ee823492023edcb5ddfb245b6858c08ba31316bee4c85f3b252de2&smart=true&width=1920&height=1080",
+        "titulo": "El Congreso enfrenta una semana decisiva: los proyectos que ponen a prueba la fortaleza del Gobierno",
+        "link": "https://www.infobae.com/politica/2026/12/12/el-congreso-enfrenta-una-semana-decisiva-los-proyectos-que-ponen-a-prueba-la-fortaleza-del-gobierno/",
+        "imagen": "https://www.infobae.com/resizer/v2/XMPDZ36XDVEOXMQOHZ5GRNZFLA.png?auth=d6b28c103b52ab5c3cde5ff56cceef1747da5754ad59670154bb39ce7c9dcedc&smart=true&width=974&height=563",
         "fuente": "Infobae",
-        "fecha": "Fri, 11 Dec 2026 23:46:45 +0000"
+        "fecha": "Sat, 12 Dec 2026 05:06:02 +0000"
       },
       {
         "titulo": "Casación confirmó el apartamiento de los querellantes y dejó la causa $Libra al borde del cierre",
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "Entre nuevas narrativas y una construcción colectiva de saberes: Hablemos de Chagas festeja sus 15 años",
+        "link": "https://www.ctys.com.ar/entre-nuevas-narrativas-y-una-construccion-colectiva-de-saberes-hablemos-de-chagas-festeja-sus-15-anos/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Wed, 09 Dec 2026 15:49:36 +0000"
+      },
+      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "El legado de Roberto Salvarezza: \"un científico y ciudadano profundamente comprometido\"",
+        "link": "https://www.ctys.com.ar/el-legado-de-roberto-salvarezza-un-cientifico-y-ciudadano-profundamente-comprometido/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Tue, 08 Dec 2026 19:19:19 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/3ad064847a9a3dd5c34f1a2e162cb5fe/adjuntos/326/imagenes/000/413/0000413128/1200x675/smart/gta-6.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 11 Dec 2026 08:28:00 -0300"
-      },
-      {
-        "titulo": "Cómo activar el control parental en Instagram y YouTube para cuentas de adolescentes",
-        "link": "https://www.infobae.com/tecno/2026/12/12/como-activar-el-control-parental-en-instagram-y-youtube-para-cuentas-de-adolescentes/",
-        "imagen": "https://www.infobae.com/resizer/v2/GCDLN4KLOBANTE5UAUAR7YDP7A.jpg?auth=a538a0a9d9b1b13227f17908952441d19eb5b52f1a5911626c5511da7a9ea894&smart=true&width=6845&height=4563",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sat, 12 Dec 2026 02:50:30 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -870,11 +870,11 @@
         "fecha": "Fri, 11 Dec 2026 14:30:00 -0300"
       },
       {
-        "titulo": "Fiebre del burako: el juego que reúne a 200 personas cada jueves",
-        "link": "https://www.eldia.com/la-ciudad/fiebre-del-burako-el-juego-que-reune-a-200-personas-cada-jueves-la-ciudad_1797049970",
+        "titulo": "Tres aprehendidos y más de 100 dosis de cocaína",
+        "link": "https://www.eldia.com/policiales/tres-aprehendidos-y-mas-de-100-dosis-de-cocaina-policiales_1797051826",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 12 Dec 2026 04:32:50 GMT"
+        "fecha": "Sat, 12 Dec 2026 05:03:46 GMT"
       },
       {
         "titulo": "De la crisis global a las oportunidades locales: el plan que une La Plata con Italia para generar trabajo",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 11 Dec 2026 09:16:00 -0300"
       },
       {
-        "titulo": "Reconocimiento a los mejores promedios universitarios",
-        "link": "https://www.eldia.com/la-ciudad/reconocimiento-a-los-mejores-promedios-universitarios-la-ciudad_1797049850",
+        "titulo": "Una foto de un arma y amenazas de muerte",
+        "link": "https://www.eldia.com/policiales/una-foto-de-un-arma-y-amenazas-de-muerte-policiales_1797051706",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 12 Dec 2026 04:30:50 GMT"
+        "fecha": "Sat, 12 Dec 2026 05:01:46 GMT"
       }
     ]
   }
