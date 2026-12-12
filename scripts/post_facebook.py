@@ -156,6 +156,16 @@ def uso_dominio(publicadas, link, ultimas=30):
     return sum(1 for p in publicadas[-ultimas:] if dominio(p.get("link", "")) == d)
 
 
+# Tope por medio: de las ultimas VENTANA_MEDIO publicaciones, un mismo medio puede tener a lo sumo MAX_POR_MEDIO.
+# Si una categoria solo tiene notas de un medio que ya llego al tope, esa categoria se saltea en esta vuelta.
+VENTANA_MEDIO = 15
+MAX_POR_MEDIO = 3
+
+
+def medio_al_tope(publicadas, link):
+    return uso_dominio(publicadas, link, VENTANA_MEDIO) >= MAX_POR_MEDIO
+
+
 def elegir_varias(news, estado, ahora, maximo, extra=None):
     """Devuelve una lista de (categoria, nota, siguiente) en orden de rotacion.
     'siguiente' es la posicion de rotacion que queda despues de esa nota."""
@@ -174,6 +184,7 @@ def elegir_varias(news, estado, ahora, maximo, extra=None):
         candidatas = [
             x for x in cats.get(cat, [])
             if x.get("link") not in descartadas and not tema_bloqueado(x) and es_candidata(x, vistas, ahora)
+            and not medio_al_tope(vistas["publicadas"], x.get("link", ""))
         ]
         candidatas.sort(key=lambda x: fecha_nota(x) or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
         # Variedad de medios: se prefieren los medios menos usados en las ultimas publicaciones
