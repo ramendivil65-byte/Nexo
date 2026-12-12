@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Estados Unidos reconoce la trayectoria del sismólogo costarricense Marino Protti por sus aportes al estudio de los terremotos",
-   "link": "https://www.infobae.com/costa-rica/2026/12/08/estados-unidos-reconoce-la-trayectoria-del-sismologo-costarricense-marino-protti-por-sus-aportes-al-estudio-de-los-terremotos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-08T03:22:51.962350+00:00"
-  },
-  {
-   "titulo": "CABA proyecta un impacto económico de $49.000 millones por el fin de semana largo",
-   "link": "https://www.ambito.com/economia/caba-proyecta-un-impacto-economico-49000-millones-el-fin-semana-largo-n6353504",
-   "categoria": "economia",
-   "cuando": "2026-12-08T03:25:55.889802+00:00"
-  },
   {
    "titulo": "Luto en el fútbol amateur: murió un juvenil de 18 años en un accidente de tránsito",
    "link": "https://www.c5n.com/deportes/luto-el-futbol-amateur-murio-un-juvenil-18-anos-un-accidente-transito-n256417",
@@ -9462,6 +9450,12 @@
    "link": "https://www.c5n.com/sociedad/otro-ataque-homofobico-esta-vez-villa-crespo-no-deberiamos-estar-obligados-saber-defendernos-n256838",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-12T03:12:35.043346+00:00"
+  },
+  {
+   "titulo": "El Salvador se corona en el Mundial de Robótica con una plataforma para aprender bailes tradicionales",
+   "link": "https://www.infobae.com/el-salvador/2026/12/12/el-salvador-se-corona-en-el-mundial-de-robotica-con-una-plataforma-para-aprender-bailes-tradicionales/",
+   "categoria": "internacional",
+   "cuando": "2026-12-12T03:26:17.113122+00:00"
   }
  ]
 }
