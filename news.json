@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T16:05:38.381799+00:00",
+  "actualizado": "2026-12-12T16:10:50.650640+00:00",
   "categorias": {
     "politica": [
       {
@@ -24,9 +24,9 @@
         "fecha": "Sat, 12 Dec 2026 11:49:00 -0300"
       },
       {
-        "titulo": "\"Hay un pueblo que va a echarle\": el duro mensaje del diputado español deportado contra Javier Milei",
+        "titulo": "\"Hay un pueblo que va a echarle\": el duro mensaje contra Javier Milei del diputado español deportado",
         "link": "https://www.c5n.com/politica/hay-un-pueblo-que-va-echarle-el-duro-mensaje-del-diputado-espanol-deportado-contra-javier-milei-n256871",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/076860d9862ab10559554f3d44796598/adjuntos/326/imagenes/000/413/0000413522/1200x675/smart/enrique-santiago-espana.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 13:04:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Por las tensiones diplomáticas con Chile, Javier Milei desplazó a Jorge Faurie como embajador",
         "link": "https://www.c5n.com/politica/por-las-tensiones-diplomaticas-chile-javier-milei-desplazo-jorge-faurie-como-embajador-n256866",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ed83cb9307c7b7e9b53d9247bdcb9f0e/adjuntos/326/imagenes/000/255/0000255533/1200x675/smart/jorge-faurie-22-3-24-1png.png",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 11:39:00 -0300"
       },
@@ -91,7 +91,7 @@
       {
         "titulo": "Economía 2027: qué proyecta la city para el dólar, la inflación y el crecimiento en un año electoral",
         "link": "https://www.ambito.com/economia/2027-que-proyecta-la-city-el-dolar-la-inflacion-y-el-crecimiento-un-ano-electoral-n6354969",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/08ea898f14617840446a2d3f5f92ba79/adjuntos/239/imagenes/040/878/0040878880/banco-central-bcra-rem-tasas.jpg",
         "fuente": "Ámbito",
         "fecha": "Sat, 12 Dec 2026 07:00:00 -0300"
       },
@@ -126,7 +126,7 @@
       {
         "titulo": "Coparticipación: a 30 años de una deuda constitucional, qué provincias ganan y cuáles pierden con el actual reparto",
         "link": "https://www.ambito.com/economia/coparticipacion-30-anos-una-deuda-constitucional-que-provincias-ganan-y-cuales-pierden-el-actual-reparto-n6355044",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/da553b98d9b14db459977e2f46798c1f/adjuntos/239/imagenes/043/445/0043445483/1200x675/2307x1725:2327x1745/vista-ciudad-buenos-aires-congreso.jpg",
         "fuente": "Ámbito",
         "fecha": "Sat, 12 Dec 2026 07:00:00 -0300"
       },
@@ -161,7 +161,7 @@
       {
         "titulo": "Crece la disputa global por los recursos energéticos: ¿qué oportunidades de inversión abre para la Argentina?",
         "link": "https://www.ambito.com/economia/crece-la-disputa-global-los-recursos-energeticos-que-oportunidades-inversion-abre-la-argentina-n6354892",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/5ba41fe42dc4ef7f66fdd741c4ca2dfe/adjuntos/239/imagenes/043/828/0043828808/1200x675/smart/globo-industrial-aguas-profundas.png",
         "fuente": "Ámbito",
         "fecha": "Sat, 12 Dec 2026 00:00:00 -0300"
       },
@@ -231,6 +231,13 @@
         "fecha": "Sat, 12 Dec 2026 06:48:57 GMT"
       },
       {
+        "titulo": "Máximo Cabrera firmó su primer contrato profesional con Gimnasia hasta 2029",
+        "link": "https://www.0221.com.ar/gimnasia/maximo-cabrera-firmo-su-primer-contrato-profesional-gimnasia-2029-n138881",
+        "imagen": "https://media.0221.com.ar/p/655026230db402011709e2585af93609/adjuntos/357/imagenes/100/308/0100308150/1200x630/982x634:1002x654/maximo-cabrera-gimnasia-arquero.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Sat, 12 Dec 2026 13:10:00 -0300"
+      },
+      {
         "titulo": "Gimnasia presentó \"Memoria Tripera\", una web con 75 historias de víctimas del terrorismo de Estado",
         "link": "https://www.0221.com.ar/gimnasia/gimnasia-presento-memoria-tripera-una-web-75-historias-victimas-del-terrorismo-estado-n138878",
         "imagen": "",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/8bc0ea72cf6c3676882b512ca55b3ae6/adjuntos/357/imagenes/100/248/0100248766/1200x630/2432x1911:2452x1931/estadio-unico-ciudad-la-plata.jpg",
         "fuente": "0221 Deportes",
         "fecha": "Sat, 12 Dec 2026 12:11:00 -0300"
-      },
-      {
-        "titulo": "Gimnasia blindó a una de sus promesas goleadoras con un contrato hasta 2028",
-        "link": "https://www.0221.com.ar/gimnasia/gimnasia-blindo-una-sus-promesas-goleadoras-un-contrato-2028-n138877",
-        "imagen": "https://media.0221.com.ar/p/45902970138bdec736b6039fa2c42ab2/adjuntos/357/imagenes/100/308/0100308145/1200x630/372x244:392x264/francisco-ballesteros-delantero-gimnasia.jpeg",
-        "fuente": "0221 Deportes",
-        "fecha": "Sat, 12 Dec 2026 11:55:00 -0300"
       },
       {
         "titulo": "Murió Carlos \"Pantera\" Rodríguez, el exarquero de Boca que fue campeón junto a Diego Maradona",
@@ -356,7 +356,7 @@
       {
         "titulo": "Masiva marcha contra Giorgia Meloni en Italia: \"Estamos viviendo lo mismo que Argentina\"",
         "link": "https://www.c5n.com/mundo/masiva-marcha-contra-giorgia-meloni-italia-estamos-viviendo-lo-mismo-que-argentina-n256862",
-        "imagen": "https://media.c5n.com/p/240ae8f03a6a5c875a15cec8ceb84259/adjuntos/326/videos/000/413/0000413497/1200x675/smart/protestas-roma-contra-meloni-y-el-alto-costo-vida.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 11:18:00 -0300"
       },
@@ -372,7 +372,7 @@
         "link": "https://www.infobae.com/america/mundo/2026/12/12/en-vivo-explosiones-en-serbia/",
         "imagen": "https://www.infobae.com/resizer/v2/YCHZIXS5TNCMPI7YRHDIHWXC3M.JPG?auth=58f6264f162f4d99fecdb442b3050156b8baa33216372f9f32aa0cccffca6253&smart=true&width=5000&height=3333",
         "fuente": "Infobae",
-        "fecha": "Sat, 12 Dec 2026 15:56:36 +0000"
+        "fecha": "Sat, 12 Dec 2026 16:02:46 +0000"
       },
       {
         "titulo": "Brasil aprobó un nuevo impuesto a los gigantes tecnológicos: qué busca Lula da Silva con la medida",
@@ -412,7 +412,7 @@
       {
         "titulo": "Temporal en Paraguay: los vecinos están desesperados porque no pueden salir de sus casas",
         "link": "https://www.c5n.com/mundo/temporal-paraguay-muertos-sabado-12-diciembre-2026",
-        "imagen": "https://media.c5n.com/p/9f01997a4a4172281b1428b07a465316/adjuntos/326/videos/000/413/0000413464/1200x675/smart/no-podemos-salir-la-desesperacion-las-victimas-del-tragico-temporal-paraguay.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 09:46:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Video: así fue el momento en que se rompió una valla en el show de Airbag",
         "link": "https://www.c5n.com/ratingcero/video-asi-fue-el-momento-que-se-rompio-una-valla-el-show-airbag-n256867",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/f0f6335dac46f579193d996f39a36e26/adjuntos/326/imagenes/000/413/0000413518/1200x675/smart/airbag.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 12:00:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Impactante: murió un querido actor mientras miraba una película en el cine",
         "link": "https://www.c5n.com/ratingcero/impactante-murio-un-querido-actor-mientras-miraba-una-pelicula-el-cine-n256864",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2d20792b4271f3b1392a6fb653551cdf/adjuntos/326/imagenes/000/407/0000407205/1200x675/smart/luto-actor-11-11-26.png",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 11:56:00 -0300"
       },
@@ -547,11 +547,11 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "titulo": "Entre nuevas narrativas y una construcción colectiva de saberes: Hablemos de Chagas festeja sus 15 años",
+        "link": "https://www.ctys.com.ar/entre-nuevas-narrativas-y-una-construccion-colectiva-de-saberes-hablemos-de-chagas-festeja-sus-15-anos/",
         "imagen": "",
         "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+        "fecha": "Wed, 09 Dec 2026 15:49:36 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -582,11 +582,11 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "titulo": "El legado de Roberto Salvarezza: \"un científico y ciudadano profundamente comprometido\"",
+        "link": "https://www.ctys.com.ar/el-legado-de-roberto-salvarezza-un-cientifico-y-ciudadano-profundamente-comprometido/",
         "imagen": "",
         "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+        "fecha": "Tue, 08 Dec 2026 19:19:19 +0000"
       },
       {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Tai chi mejora el equilibrio y suma beneficios para la salud a cualquier edad",
+        "link": "https://www.infobae.com/salud/2026/12/12/tai-chi-mejora-el-equilibrio-y-suma-beneficios-para-la-salud-a-cualquier-edad/",
+        "imagen": "https://www.infobae.com/resizer/v2/2VJRHZ5VCZBFHBNNGGBGFNCWKA.png?auth=1501ef2104e67a983ed269ed7765fd09bfc342f8191dae35565d577be6082b55&smart=true&width=1408&height=768",
+        "fuente": "Infobae Salud",
+        "fecha": "Sat, 12 Dec 2026 16:04:58 +0000"
+      },
+      {
         "titulo": "Qué aportan las frutas deshidratadas, cómo elegirlas y en qué se diferencian de las versiones frescas",
         "link": "https://www.infobae.com/salud/2026/12/12/que-aportan-las-frutas-deshidratadas-como-elegirlas-y-en-que-se-diferencian-de-las-versiones-frescas/",
         "imagen": "https://www.infobae.com/resizer/v2/KBHY7ZUKGZCCVF3K2FNSCD6CUU.png?auth=d6e3db0cc9d023a50d1cd514c5682bdc2e285ab1dd92fccd7ab1cbfef86d5bdc&smart=true&width=2752&height=1536",
@@ -791,16 +798,16 @@
         "fecha": "Sat, 12 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "Síndrome del corazón festivo: la alerta de los cardiólogos por el consumo excesivo de alcohol en fin de año",
-        "link": "https://www.infobae.com/salud/2026/12/12/sindrome-del-corazon-festivo-la-alerta-de-los-cardiologos-por-el-consumo-excesivo-de-alcohol-en-fin-de-ano/",
-        "imagen": "https://www.infobae.com/resizer/v2/2DF76GM7WFE63MUNR3NA4XHWVY.png?auth=4cc104b743b73670d81f2076dcfd290f6119ac2c8519e9eba0399116223c4de6&smart=true&width=2752&height=1536",
+        "titulo": "El boom del aceite de oliva y la dieta mediterránea en la generación Z: por qué crece su interés y cuáles son las nuevas formas de consumo",
+        "link": "https://www.infobae.com/salud/2026/12/12/el-boom-del-aceite-de-oliva-y-la-dieta-mediterranea-en-la-generacion-z-por-que-crece-su-interes-y-cuales-son-las-nuevas-formas-de-consumo/",
+        "imagen": "https://www.infobae.com/resizer/v2/AFJZ75BN5RCEXGRNHULEBCM6K4.png?auth=c8ad066b8663c8167f38affc7a956a707ee6ae9456c64238d6aea5a0fea91108&smart=true&width=2311&height=1300",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 12 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "El boom del aceite de oliva y la dieta mediterránea en la generación Z: por qué crece su interés y cuáles son las nuevas formas de consumo",
-        "link": "https://www.infobae.com/salud/2026/12/12/el-boom-del-aceite-de-oliva-y-la-dieta-mediterranea-en-la-generacion-z-por-que-crece-su-interes-y-cuales-son-las-nuevas-formas-de-consumo/",
-        "imagen": "https://www.infobae.com/resizer/v2/AFJZ75BN5RCEXGRNHULEBCM6K4.png?auth=c8ad066b8663c8167f38affc7a956a707ee6ae9456c64238d6aea5a0fea91108&smart=true&width=2311&height=1300",
+        "titulo": "Síndrome del corazón festivo: la alerta de los cardiólogos por el consumo excesivo de alcohol en fin de año",
+        "link": "https://www.infobae.com/salud/2026/12/12/sindrome-del-corazon-festivo-la-alerta-de-los-cardiologos-por-el-consumo-excesivo-de-alcohol-en-fin-de-ano/",
+        "imagen": "https://www.infobae.com/resizer/v2/2DF76GM7WFE63MUNR3NA4XHWVY.png?auth=4cc104b743b73670d81f2076dcfd290f6119ac2c8519e9eba0399116223c4de6&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 12 Dec 2026 05:00:00 +0000"
       },
@@ -810,13 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/B4H7LPBVLBHUFAGBZ5H74FPDXQ.png?auth=fd7ac653ebea380239452eafeca28742f363fef9c532879277710d7a53ad409d&smart=true&width=1920&height=1080",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 12 Dec 2026 00:21:09 +0000"
-      },
-      {
-        "titulo": "“La migraña no se ve, pero discapacita”: las señales de alerta detrás de un dolor de cabeza que obliga a frenar",
-        "link": "https://www.infobae.com/salud/2026/12/11/la-migrana-no-se-ve-pero-discapacita-las-senales-de-alerta-detras-de-un-dolor-de-cabeza-que-obliga-a-frenar/",
-        "imagen": "https://www.infobae.com/resizer/v2/HZSCQJ54MBG4LPSTWEUXR6QANI.png?auth=d03b47f582cb8299e5b6a505a7597a2d37cbec9a6700a51ab9d72439d3ae51ea&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 11 Dec 2026 20:55:46 +0000"
       }
     ],
     "local": [
@@ -842,11 +842,11 @@
         "fecha": "Sat, 12 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "El Gobierno desplazó a Faurie como embajador en Chile: \"Quirno me invitó a cumplir la instrucción\"",
-        "link": "https://www.eldia.com/politica-y-economia/el-gobierno-desplazo-a-faurie-como-embajador-en-chile-quirno-me-invito-a-cumplir-la-instruccion-politica-y-economia_1797088440",
+        "titulo": "Por qué Bad Bunny es el Ícono del Año 2026 para la revista Time",
+        "link": "https://www.eldia.com/espectaculos/por-que-bad-bunny-es-el-icono-del-ano-2026-para-la-revista-time-espectaculos_1797091694",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 12 Dec 2026 15:41:08 GMT"
+        "fecha": "Sat, 12 Dec 2026 16:08:20 GMT"
       },
       {
         "titulo": "Nuevo revés para el acuaso por la muerte de Rocío Alvarito: rechazaron el pedido de prisión domiciliaria",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 11 Dec 2026 17:36:00 -0300"
       },
       {
-        "titulo": "Profanaron la tumba de El Noba en Florencio Varela: el ataúd estaba tirado en el suelo",
-        "link": "https://www.eldia.com/espectaculos/profanaron-la-tumba-de-el-noba-en-florencio-varela-el-ataud-estaba-tirado-en-el-suelo-espectaculos_1797087840",
+        "titulo": "La Plata, ciudad vallada: operativos de seguridad por la definición del Clausura y el recital de Tan Biónica",
+        "link": "https://www.eldia.com/la-ciudad/la-plata-ciudad-vallada-despliegan-operativos-de-seguridad-por-la-definicion-del-clausura-y-el-recital-de-tan-bionica-la-ciudad_1797087000",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 12 Dec 2026 15:06:51 GMT"
+        "fecha": "Sat, 12 Dec 2026 15:10:04 GMT"
       },
       {
         "titulo": "La Fundación Ludovica vende el pan dulce de Plaza Mayor y junta juguetes para las fiestas",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 11 Dec 2026 14:30:00 -0300"
       },
       {
-        "titulo": "Incendio en la toma de Los Hornos: varias casillas destruidas",
-        "link": "https://www.eldia.com/policiales/incendio-en-la-toma-de-los-hornos-varias-casillas-destruidas-policiales_1797084060",
+        "titulo": "Explosiones en una fábrica de explosivos de Serbia causan varias muertes y más de 1000 heridos",
+        "link": "https://www.eldia.com/el-mundo/explosiones-en-una-fabrica-de-explosivos-de-serbia-causan-varias-muertes-y-mas-de-1000-heridos-el-mundo_1797086040",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 12 Dec 2026 14:05:37 GMT"
+        "fecha": "Sat, 12 Dec 2026 14:43:47 GMT"
       }
     ]
   }
