@@ -1,18 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Cómo un implante experimental de Neuralink permite mover un brazo robótico con el pensamiento",
-   "link": "https://www.infobae.com/tecno/2026/12/08/como-un-implante-experimental-de-neuralink-permite-mover-un-brazo-robotico-con-el-pensamiento/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-08T21:52:53.938879+00:00"
-  },
-  {
-   "titulo": "BYD Dolphin Mini: registró menos ventas que en octubre, pero su crecimiento interanual se mantiene de forma sostenida en el país",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/08/byd-dolphin-mini-registro-menos-ventas-que-en-octubre-pero-su-crecimiento-interanual-se-mantiene-de-forma-sostenida-en-el-pais/",
-   "categoria": "autos",
-   "cuando": "2026-12-08T21:55:57.454901+00:00"
-  },
   {
    "titulo": "Tenía tobillera electrónica, pero salió a robar una joyería con una ametralladora",
    "link": "https://www.clarin.com/policiales/tobillera-electronica-salio-robar-joyeria-ametralladora_0_KFzHuCyW4S.html",
@@ -10764,6 +10752,18 @@
    "link": "https://www.infobae.com/tecno/2026/12/12/pasos-para-activar-la-nueva-alerta-de-whatsapp-contra-estafas/",
    "categoria": "tecnologia",
    "cuando": "2026-12-12T21:51:45.165994+00:00"
+  },
+  {
+   "titulo": "Coimas, un allanamiento y una muerte dudosa: el escándalo en Santa Cruz que sacude al Gobierno de Milei",
+   "link": "https://www.clarin.com/politica/coimas-allanamiento-muerte-dudosa-escandalo-santa-cruz-sacude-gobierno-milei_0_SIwxIgHDds.html",
+   "categoria": "politica",
+   "cuando": "2026-12-12T21:56:25.802610+00:00"
+  },
+  {
+   "titulo": "Karina Milei ordenaría bajar candidatos propios en 12 provincias para sostener la alianza con los gobernadores",
+   "link": "https://www.clarin.com/politica/karina-milei-ordenaria-bajar-candidatos-propios-12-provincias-sostener-alianza-gobernadores_0_1w9zV36t5q.html",
+   "categoria": "politica",
+   "cuando": "2026-12-12T21:56:49.024224+00:00"
   }
  ]
 }
