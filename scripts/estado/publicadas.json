@@ -1,18 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Entrevista con Gérard Neveu: cuáles son los claves de las subastas de autos clásicos",
-   "link": "https://parabrisas.perfil.com/noticias/clasicos/Entrevista-con-Gérard-Neveu:-cuáles-son-los-claves-de-las-subastas-de-autos-clásicos.phtml",
-   "categoria": "autos",
-   "cuando": "2026-12-08T03:07:31.247394+00:00"
-  },
-  {
-   "titulo": "Tragedia en Córdoba: un empleado municipal murió tras ser atacado por un enjambre de abejas mientras trabajaba",
-   "link": "https://www.c5n.com/sociedad/tragedia-cordoba-un-empleado-municipal-murio-ser-atacado-un-enjambre-abejas-mientras-trabajaba-n256418",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-08T03:10:35.457665+00:00"
-  },
   {
    "titulo": "La falta de médicos de familia perjudica más a las comunidades rurales",
    "link": "https://www.infobae.com/salud/2026/12/07/la-falta-de-medicos-de-familia-perjudica-mas-a-las-comunidades-rurales/",
@@ -9474,6 +9462,24 @@
    "link": "https://www.ambito.com/opiniones/los-nuevos-sujetos-la-economia-n6355054",
    "categoria": "economia",
    "cuando": "2026-12-12T03:07:16.516867+00:00"
+  },
+  {
+   "titulo": "Viajar de vacaciones con mascotas: una tendencia que crece y reconfigura los hospedajes",
+   "link": "https://www.c5n.com/sociedad/viajar-vacaciones-mascotas-una-tendencia-que-crece-y-reconfigura-los-hospedajes-n256782",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-12T03:11:48.525956+00:00"
+  },
+  {
+   "titulo": "El régimen de Irán atraviesa un feriado inesperado por su crisis de energía provocada por la guerra en Medio Oriente",
+   "link": "https://www.infobae.com/america/mundo/2026/12/12/el-regimen-de-iran-atraviesa-un-feriado-inesperado-por-su-crisis-de-energia-provocada-por-la-guerra-en-medio-oriente/",
+   "categoria": "internacional",
+   "cuando": "2026-12-12T03:12:11.534143+00:00"
+  },
+  {
+   "titulo": "Otro ataque homofóbico, esta vez en Villa Crespo: \"No deberíamos estar obligados a saber defendernos\"",
+   "link": "https://www.c5n.com/sociedad/otro-ataque-homofobico-esta-vez-villa-crespo-no-deberiamos-estar-obligados-saber-defendernos-n256838",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-12T03:12:35.043346+00:00"
   }
  ]
 }
