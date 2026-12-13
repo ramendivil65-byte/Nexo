@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T00:05:57.434806+00:00",
+  "actualizado": "2026-12-13T00:10:50.206099+00:00",
   "categorias": {
     "politica": [
       {
@@ -38,11 +38,11 @@
         "fecha": "Sat, 12 Dec 2026 23:32:18 +0000"
       },
       {
-        "titulo": "Los cinco grandes ejes de la gestión de Jorge Macri que dañaron la vida de los porteños",
-        "link": "https://www.tiempoar.com.ar/ta_article/cinco-grandes-ejes-de-la-gestion-de-jorge-macri-que-danaron-la-vida-de-los-portenos/",
+        "titulo": "Inflación 2026: rienda suelta a los tarifazos y compresión de precios de los bienes básicos",
+        "link": "https://www.tiempoar.com.ar/ta_article/inflacion-2026-rienda-suelta-a-los-tarifazos-y-compresion-de-precios-de-los-bienes-basicos/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Sun, 13 Dec 2026 00:00:27 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:03:10 +0000"
       },
       {
         "titulo": "En la final del Abierto de Polo, Javier Milei habló sobre su compañero de fórmula y se entusiasmó: \"No tengo dudas que reelijo\"",
@@ -80,18 +80,18 @@
         "fecha": "Sat, 12 Dec 2026 22:24:06 +0000"
       },
       {
-        "titulo": "Alertan sobre el “enorme riesgo ambiental” que afecta a Comodoro Rivadavia",
-        "link": "https://www.tiempoar.com.ar/ta_article/alertan-sobre-enorme-riesgo-ambiental-que-afecta-a-comodoro-rivadavia/",
+        "titulo": "Los cinco grandes ejes de la gestión de Jorge Macri que dañaron la vida de los porteños",
+        "link": "https://www.tiempoar.com.ar/ta_article/cinco-grandes-ejes-de-la-gestion-de-jorge-macri-que-danaron-la-vida-de-los-portenos/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Sat, 12 Dec 2026 23:54:22 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:00:27 +0000"
       }
     ],
     "economia": [
       {
         "titulo": "Las proyecciones de los expertos para el 2027 para blindar inversiones en el año electoral",
         "link": "https://www.ambito.com/economia/las-proyecciones-los-expertos-el-2027-blindar-inversiones-el-ano-electoral-n6355282",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/dbe2e36bb81f3f845296089ac9872a5d/adjuntos/239/imagenes/043/703/0043703196/1200x675/825x448:845x468/mercados-acciones-bolsas-cedear-inversiones-finanzas-vivo-wall-street-cedears-riesgo-pais-merval-dolar.jpg",
         "fuente": "Ámbito",
         "fecha": "Sat, 12 Dec 2026 20:45:00 -0300"
       },
@@ -126,7 +126,7 @@
       {
         "titulo": "Los precios de los alimentos volvieron a acelerar y registraron la mayor suba semanal en un mes",
         "link": "https://www.ambito.com/economia/los-precios-los-alimentos-volvieron-acelerar-y-registraron-la-mayor-suba-semanal-un-mes-n6355232",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/f4e1a1f4424370d2095115de4b433d0c/adjuntos/239/imagenes/043/489/0043489030/1200x675/smart/consumo.jpg",
         "fuente": "Ámbito",
         "fecha": "Sat, 12 Dec 2026 17:16:00 -0300"
       },
@@ -161,7 +161,7 @@
       {
         "titulo": "PlayStation y Xbox: cómo comprar GTA 6 al mejor precio en Argentina en Navidad",
         "link": "https://www.ambito.com/economia/gta-6-regalar-navidad-cuanto-cuesta-hoy-argentina-y-que-edicion-conviene-ps5-y-xbox-n6354805",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/806428f33b2214554a4b5f5d4cebff93/adjuntos/239/imagenes/043/827/0043827923/1200x675/684x347:704x367/arbol-navidad-regalos.jpg",
         "fuente": "Ámbito",
         "fecha": "Sat, 12 Dec 2026 17:00:00 -0300"
       },
@@ -177,7 +177,7 @@
       {
         "titulo": "River y Rosario Central no se sacaron diferencia en los '90, en una final atravesada por el VAR: anularon dos goles",
         "link": "https://www.ambito.com/deportes/river-y-rosario-central-definen-el-torneo-clausura-hora-formaciones-y-como-ver-la-final-n6355140",
-        "imagen": "https://media.ambito.com/p/63a7c4356b2a606f6160bf03f60a4d57/adjuntos/239/imagenes/043/830/0043830991/1200x675/smart/angel-correa-gonzalo-montiel-river.jpg",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Sat, 12 Dec 2026 21:02:00 -0300"
       },
@@ -196,11 +196,11 @@
         "fecha": "Sat, 12 Dec 2026 21:04:00 -0300"
       },
       {
-        "titulo": "River Plate y Rosario Central jugarán el alargue para definir al campeón del Torneo Clausura",
-        "link": "https://www.infobae.com/deportes/2026/12/12/river-plate-y-rosario-central-definen-al-campeon-del-torneo-clausura-en-la-plata-hora-tv-y-probables-formaciones/",
-        "imagen": "https://www.infobae.com/resizer/v2/Q6JBUG7QDNBQPAF3KOXDDX35AQ.jpeg?auth=240d53552e754d495d8500fbcb45c0ec7d35823814dde33f4322a922a194f578&smart=true&width=5827&height=3278",
+        "titulo": "El golazo que le anularon a Thiago Almada en la final River-Rosario Central con el fuera de juego semiautomático",
+        "link": "https://www.infobae.com/deportes/2026/12/13/el-golazo-que-le-anularon-a-thiago-almada-en-la-final-river-rosario-central-con-el-fuera-de-juego-semiautomatico/",
+        "imagen": "https://www.infobae.com/resizer/v2/SCH7YX26DZCTTFUHUMY5BL4PJU.jpg?auth=8f8def5d6bda937e284c7a99a31bad38f35633620c4b49063e2921b9287fd2b4&smart=true&width=1200&height=675",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 00:00:44 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:08:10 +0000"
       },
       {
         "titulo": "El offside en el golazo de Almada para River",
@@ -254,7 +254,7 @@
       {
         "titulo": "Netflix le ganó la pulseada a Fox: transmitirá los Mundiales de 2030 y 2034 en EEUU",
         "link": "https://www.ambito.com/deportes/netflix-le-gano-la-pulseada-fox-transmitira-los-mundiales-2030-y-2034-eeuu-n6355193",
-        "imagen": "https://media.ambito.com/p/a9d8e4bf52aebfde4b0c79bc5ccbb4eb/adjuntos/239/imagenes/043/830/0043830753/netflix-copa-del-mundo-mundial.jpeg",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Sat, 12 Dec 2026 14:57:00 -0300"
       }
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/3821e4dac4329e76e8897e6dd05e0324/adjuntos/326/imagenes/000/407/0000407704/1200x675/smart/gta-vi.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 13:42:00 -0300"
-      },
-      {
-        "titulo": "Hackers robaron miles de documentos internos de Samsung a través de un proveedor de servicios en la nube",
-        "link": "https://www.infobae.com/tecno/2026/12/12/hackers-robaron-miles-de-documentos-internos-de-samsung-a-traves-de-un-proveedor-de-servicios-en-la-nube/",
-        "imagen": "https://www.infobae.com/resizer/v2/HBBUH2PJEBBHJCG5L3VJVC2OH4.JPG?auth=7537cf907159ff42a3be5097d251502b3635e1d78c6768500c1661174d1a096e&smart=true&width=3000&height=2001",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sat, 12 Dec 2026 22:45:23 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
