@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Más de tres mil científicos respaldaron a Agustín Salvia y repudiaron los ataques de Javier Milei",
-   "link": "https://www.ambito.com/politica/mas-tres-mil-cientificos-respaldaron-agustin-salvia-y-repudiaron-los-ataques-javier-milei-n6354241",
-   "categoria": "politica",
-   "cuando": "2026-12-09T23:46:41.569360+00:00"
-  },
   {
    "titulo": "ChatGPT fue la app gratuita más descargada en iPhone en 2026, por delante de TikTok",
    "link": "https://www.infobae.com/tecno/2026/12/09/chatgpt-fue-la-app-gratuita-mas-descargada-en-iphone-en-2026-por-delante-de-tiktok/",
@@ -11574,6 +11568,18 @@
    "link": "https://www.infobae.com/costa-rica/2026/12/13/finca-fronteriza-de-costa-rica-registro-4217-bovinos-donde-las-autoridades-no-hallaron-ninguno/",
    "categoria": "internacional",
    "cuando": "2026-12-13T23:47:38.518779+00:00"
+  },
+  {
+   "titulo": "Drones con inteligencia artificial vigilarán las rutas bonaerenses en verano para detectar infracciones",
+   "link": "https://www.c5n.com/sociedad/drones-inteligencia-artificial-vigilaran-las-rutas-bonaerenses-verano-detectar-infracciones-n256978",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-13T23:51:46.610019+00:00"
+  },
+  {
+   "titulo": "Un festival al borde la tragedia: cayó y se incendió una avioneta acrobática en Santa Teresita",
+   "link": "https://www.c5n.com/sociedad/un-festival-al-borde-la-tragedia-cayo-y-se-incendio-una-avioneta-acrobatica-santa-teresita-n256977",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-13T23:52:09.758925+00:00"
   }
  ]
 }
