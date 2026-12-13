@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T23:45:53.736487+00:00",
+  "actualizado": "2026-12-13T23:50:49.733121+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "Colón vs. Deportivo Madryn por Pelota Libre y Roja Directa: por qué evitarlo",
         "link": "https://www.c5n.com/deportes/colon-vs-deportivo-madryn-pelota-libre-y-roja-directa-que-evitarlo-n256969",
-        "imagen": "https://media.c5n.com/p/b2f08408fd6c72bdbf7eb73b87f5369a/adjuntos/326/imagenes/000/414/0000414016/estadio-colon.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 19:30:00 -0300"
       },
@@ -270,7 +270,7 @@
       {
         "titulo": "Drones con inteligencia artificial vigilarán las rutas bonaerenses en verano para detectar infracciones",
         "link": "https://www.c5n.com/sociedad/drones-inteligencia-artificial-vigilaran-las-rutas-bonaerenses-verano-detectar-infracciones-n256978",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/4a45dfdddb8ff459b757b54b99abbd3b/adjuntos/326/imagenes/000/414/0000414047/1200x675/smart/drones-rutas-bonaerenses.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 20:42:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Un festival al borde la tragedia: cayó y se incendió una avioneta acrobática en Santa Teresita",
         "link": "https://www.c5n.com/sociedad/un-festival-al-borde-la-tragedia-cayo-y-se-incendio-una-avioneta-acrobatica-santa-teresita-n256977",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/21f9369d23b71af73658a7250958e2bf/adjuntos/326/imagenes/000/414/0000414043/1200x675/smart/bonocuore-acrobacia-aerea.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 20:36:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Córdoba: una tormenta derribó torres de iluminación y árboles en el autódromo de Río Cuarto",
         "link": "https://www.c5n.com/sociedad/cordoba-una-tormenta-derribo-torres-iluminacion-y-arboles-el-autodromo-rio-cuarto-n256975",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/725f26a90f6d0d9508aac3d40bd826be/adjuntos/326/imagenes/000/413/0000413985/1200x675/smart/autodromo-rio-cuarto.png",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 19:44:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "River y los festejos familiares: el hábito de un prófugo por homicidio que le costó su captura tras casi tres años",
         "link": "https://www.c5n.com/sociedad/river-y-los-festejos-familiares-el-habito-un-profugo-homicidio-que-le-costo-su-captura-casi-tres-anos-n256963",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/5fd463911aa3a7b197c4f7a8732c7f23/adjuntos/326/imagenes/000/190/0000190201/1200x675/smart/estadio-river-boca-monumental.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 19:09:00 -0300"
       },
@@ -537,7 +537,7 @@
         "link": "https://www.infobae.com/tecno/2026/12/13/de-limpiar-banos-a-ser-imitado-en-san-francisco-el-recorrido-de-jensen-huang-el-ceo-de-nvidia-que-se-volvio-viral/",
         "imagen": "https://www.infobae.com/resizer/v2/RT7BHMLSIZDFLNBDVPQF36UJWA.png?auth=e7f09d34f2625aefd4bc3ad522907bf9eadd57ce74d70cdc8a35448fccabd6fe&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 23:42:01 +0000"
+        "fecha": "Sun, 13 Dec 2026 23:43:01 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/7d5443dc04c6a1858af25bfda3c77ffb/adjuntos/326/imagenes/000/233/0000233539/1200x675/smart/audios-whatsappwebp.png",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 14:22:00 -0300"
-      },
-      {
-        "titulo": "Cómo convertir un celular Android en control de PS4 o PS5 para jugar en PC",
-        "link": "https://www.infobae.com/tecno/2026/12/13/como-convertir-un-celular-android-en-control-de-ps4-o-ps5-para-jugar-en-pc/",
-        "imagen": "https://www.infobae.com/resizer/v2/IIKL7WAJSVGNTCSM3ANH6B234Y.jpeg?auth=a21458b7d47cdf9b7e66b50725627d61b80e9189f4224c1b77a03cdc98fcda29&smart=true&width=2390&height=1792",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 21:30:31 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
