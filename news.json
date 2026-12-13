@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-13T15:10:54.494772+00:00",
+  "actualizado": "2026-12-13T15:15:52.020197+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "Karina Milei activa la mesa política y toma las riendas de la estrategia oficialista mientras Javier viaja al G20",
         "link": "https://www.ambito.com/politica/karina-milei-activa-la-mesa-y-toma-las-riendas-la-estrategia-oficialista-mientras-javier-viaja-al-g20-n6355361",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/b94488e4e214142db62382b14d41aedc/adjuntos/239/imagenes/042/921/0042921040/1200x675/811x310:831x330/karina-milei.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 11:35:41 -0300"
       },
@@ -47,7 +47,7 @@
       {
         "titulo": "Javier Milei viajó a EEUU para el G20 y buscará una nueva foto con Donald Trump",
         "link": "https://www.ambito.com/politica/javier-milei-viaja-eeuu-el-g20-expectativa-una-reunion-donald-trump-y-medio-la-tension-el-reino-unido-n6355292",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/29ba5ccaf5eb2db00a84a5b7f8030cab/adjuntos/239/imagenes/043/714/0043714850/1200x675/1397x300:1417x320/javier-milei-y-donald-trump.png",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 11:35:00 -0300"
       },
@@ -191,7 +191,7 @@
       {
         "titulo": "Con River y Boca, cuándo será el sorteo de la fase de grupos para la Copa Libertadores 2027",
         "link": "https://www.c5n.com/deportes/con-river-y-boca-cuando-sera-el-sorteo-la-fase-grupos-la-copa-libertadores-2027-n256936",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/6463d5ad59ab0da7aefd01886117f90c/adjuntos/326/imagenes/000/254/0000254441/1200x675/smart/copa-libertadores.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 11:54:00 -0300"
       },
@@ -203,7 +203,7 @@
         "fecha": "Sun, 13 Dec 2026 15:02:58 +0000"
       },
       {
-        "titulo": "Video: los festejos de Ramiro Funes Mori por el título de River",
+        "titulo": "Video: el festejo viral de Ramiro Funes Mori por el título de River",
         "link": "https://www.ole.com.ar/river-plate/ramiro-funes-mori-river-plate-festejo-video-titulo-campeon-torneo-clausura_0_OlcQux8Mz9.html",
         "imagen": "https://www.ole.com.ar/images/2026/12/13/K37E6PWrD_1200x630__1.jpg",
         "fuente": "Olé",
@@ -231,6 +231,13 @@
         "fecha": "Sun, 13 Dec 2026 07:49:37 GMT"
       },
       {
+        "titulo": "Video: el festejo viral de Ramiro Funes Mori por el campeonato de River en La Plata",
+        "link": "https://www.0221.com.ar/estudiantes/video-el-festejo-viral-ramiro-funes-mori-el-campeonato-river-la-plata-n138923",
+        "imagen": "https://media.0221.com.ar/p/bfffb7828f76a3bfbe7264411b20af2c/adjuntos/357/imagenes/100/213/0100213619/1200x630/1156x411:1176x431/funes-mori-river-campeonjpg.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Sun, 13 Dec 2026 12:14:00 -0300"
+      },
+      {
         "titulo": "La suma de dólares que recibe Estudiantes por la llegada de Esteban Obregón al Puebla",
         "link": "https://www.0221.com.ar/estudiantes/la-suma-dolares-que-recibe-estudiantes-la-llegada-esteban-obregon-al-puebla-n138919",
         "imagen": "https://media.0221.com.ar/p/5d1e2a04779c7a535a7f3233aee4acd6/adjuntos/357/imagenes/100/234/0100234162/1200x630/smart/esteban-obregonpng.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/9f21aa75444ab532dcb5ec2f740d9456/adjuntos/357/imagenes/100/308/0100308223/1200x630/824x389:844x409/hinchada-river-incidentes-el-estadio-unico-5-final-torneo-clausura.jpeg",
         "fuente": "0221 Deportes",
         "fecha": "Sun, 13 Dec 2026 08:38:00 -0300"
-      },
-      {
-        "titulo": "La gesta de Estudiantes para ganar el Apertura 2006: la vuelta de Verón, una charla clave y una frase icónica",
-        "link": "https://www.0221.com.ar/estudiantes/la-gesta-estudiantes-ganar-el-apertura-2006-la-vuelta-veron-una-charla-clave-y-una-frase-iconica-n138456",
-        "imagen": "https://media.0221.com.ar/p/d3bf83c051ef57de64120df2cada7e41/adjuntos/357/imagenes/100/259/0100259410/1200x630/1279x785:1299x805/estudiantes-campeon-2006.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Sun, 13 Dec 2026 08:12:00 -0300"
       },
       {
         "titulo": "Con River campeón, así quedaron los clasificados argentinos a la Copa Libertadores 2027",
@@ -275,11 +275,11 @@
         "fecha": "Sun, 13 Dec 2026 10:06:00 -0300"
       },
       {
-        "titulo": "Tragedia vial en Córdoba: un muerto y tres heridos tras el choque entre dos vehículos en Villa Dolores",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/tragedia-vial-en-cordoba-un-muerto-y-tres-heridos-tras-el-choque-entre-dos-vehiculos-en-villa-dolores/",
-        "imagen": "https://www.infobae.com/resizer/v2/XFHTVG44HRGCTDYBW4Z5KDPRVI.jpg?auth=c5c561fc7c421b7699b50d489f2b14e35ac0ac1ae76703c1bc9162b74a411332&smart=true&width=786&height=480",
+        "titulo": "La Justicia investiga la profanación de la tumba de “El Noba”: ¿robo de joyas o secuestro del cadáver?",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/la-justicia-investiga-la-profanacion-de-la-tumba-de-el-noba-robo-de-joyas-o-secuestro-del-cadaver/",
+        "imagen": "https://www.infobae.com/resizer/v2/UASM2OAYJNHXLCWJEXVP7V5WD4.jpg?auth=6bad5c7235ca66f4d76a2f1e4b088b2d3d21d82669f7d9e8504a49c8941b75e7&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 15:01:23 +0000"
+        "fecha": "Sun, 13 Dec 2026 15:13:32 +0000"
       },
       {
         "titulo": "Tras los motines, desplazan a ocho trabajadores de un instituto de menores de Lomas de Zamora por abuso de autoridad e instigación a cometer delitos",
@@ -296,11 +296,11 @@
         "fecha": "Sun, 13 Dec 2026 09:45:00 -0300"
       },
       {
-        "titulo": "“Si reflexionás y devolvés las cosas, capaz que vivís”: la interna narco que desembocó en los crímenes de Pilar y Recoleta",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/si-reflexionas-y-devolves-las-cosas-capaz-que-vivis-la-interna-narco-que-desemboco-en-los-crimenes-de-pilar-y-recoleta/",
-        "imagen": "https://www.infobae.com/resizer/v2/OW3IRWLYCZCVZBKE7JKL2DIOZM.jpeg?auth=6325174f061dec370f06ec3eaddd29b86b723239e3930ada51a99483daae21a8&smart=true&width=1280&height=575",
+        "titulo": "Tragedia vial en Córdoba: un muerto y tres heridos tras el choque entre dos vehículos en Villa Dolores",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/tragedia-vial-en-cordoba-un-muerto-y-tres-heridos-tras-el-choque-entre-dos-vehiculos-en-villa-dolores/",
+        "imagen": "https://www.infobae.com/resizer/v2/XFHTVG44HRGCTDYBW4Z5KDPRVI.jpg?auth=c5c561fc7c421b7699b50d489f2b14e35ac0ac1ae76703c1bc9162b74a411332&smart=true&width=786&height=480",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 13:12:05 +0000"
+        "fecha": "Sun, 13 Dec 2026 15:01:23 +0000"
       },
       {
         "titulo": "Salta: condenaron a un cardiólogo por abusar sexualmente de su esposa durante casi 20 años",
@@ -317,11 +317,11 @@
         "fecha": "Sun, 13 Dec 2026 09:10:00 -0300"
       },
       {
-        "titulo": "Habla por primera vez el padre de Tatiana Fernández, la trabajadora sexual asesinada en Retiro: “Mi hija no me defraudó”",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/habla-por-primera-vez-el-padre-de-tatiana-fernandez-la-trabajadora-sexual-asesinada-en-retiro-mi-hija-no-me-defraudo/",
-        "imagen": "https://www.infobae.com/resizer/v2/Y7EPB3IKLBCZ7MKCWWTP5I6QAU.png?auth=2f958665ddf399b68078555e5de03413092e025cfc7de1b961ab8995199f85a6&smart=true&width=1366&height=751",
+        "titulo": "“Si reflexionás y devolvés las cosas, capaz que vivís”: la interna narco que desembocó en los crímenes de Pilar y Recoleta",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/si-reflexionas-y-devolves-las-cosas-capaz-que-vivis-la-interna-narco-que-desemboco-en-los-crimenes-de-pilar-y-recoleta/",
+        "imagen": "https://www.infobae.com/resizer/v2/OW3IRWLYCZCVZBKE7JKL2DIOZM.jpeg?auth=6325174f061dec370f06ec3eaddd29b86b723239e3930ada51a99483daae21a8&smart=true&width=1280&height=575",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 13:07:38 +0000"
+        "fecha": "Sun, 13 Dec 2026 13:12:05 +0000"
       },
       {
         "titulo": "El caso del gendarme que cuidaba de la hija de su pareja y abusó de la niña por más de dos años en Misiones",
@@ -338,11 +338,11 @@
         "fecha": "Sun, 13 Dec 2026 08:51:00 -0300"
       },
       {
-        "titulo": "Clausuraron un centro dermatológico y de estética en el barrio porteño de Palermo: expedía recetas con el sello de una médica fallecida",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/clausuraron-un-centro-dermatologico-y-de-estetica-en-el-barrio-porteno-de-palermo-expedia-recetas-con-el-sello-de-una-medica-fallecida/",
-        "imagen": "https://www.infobae.com/resizer/v2/M3SIO36YXJHX7IIIP3LLG4GYOA.jpg?auth=5ffc039099ec79329eafeb722324eab2f2ffe9034b064989553593b4ea2c873c&smart=true&width=1920&height=1999",
+        "titulo": "Habla por primera vez el padre de Tatiana Fernández, la trabajadora sexual asesinada en Retiro: “Mi hija no me defraudó”",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/habla-por-primera-vez-el-padre-de-tatiana-fernandez-la-trabajadora-sexual-asesinada-en-retiro-mi-hija-no-me-defraudo/",
+        "imagen": "https://www.infobae.com/resizer/v2/Y7EPB3IKLBCZ7MKCWWTP5I6QAU.png?auth=2f958665ddf399b68078555e5de03413092e025cfc7de1b961ab8995199f85a6&smart=true&width=1366&height=751",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 11:54:27 +0000"
+        "fecha": "Sun, 13 Dec 2026 13:07:38 +0000"
       }
     ],
     "internacional": [
@@ -433,16 +433,16 @@
     ],
     "espectaculos": [
       {
-        "titulo": "Adiós al \"Hombre nuclear\": murió Lee Majors, el actor de \"El hombre de los seis millones de dólares\"",
-        "link": "https://www.ambito.com/espectaculos/adios-al-hombre-nuclear-murio-lee-majors-el-actor-el-hombre-los-seis-millones-dolares-n6355347",
+        "titulo": "De qué murió Lee Majors, el actor de \"El hombre nuclear\" y \"Profesión peligro\"",
+        "link": "https://www.ambito.com/espectaculos/de-que-murio-lee-majors-el-actor-el-hombre-nuclear-y-profesion-peligro-n6355368",
         "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Sun, 13 Dec 2026 10:55:00 -0300"
+        "fecha": "Sun, 13 Dec 2026 12:12:21 -0300"
       },
       {
         "titulo": "El polémico video del cumpleaños de Wanda Nara: Martín Migueles quedó en la mira por un gesto con uno de sus hijos",
         "link": "https://www.c5n.com/ratingcero/el-polemico-video-del-cumpleanos-wanda-nara-martin-migueles-quedo-la-mira-un-gesto-uno-sus-hijos-n256916",
-        "imagen": "https://media.c5n.com/p/66e9c2876f21836f2f647d6fde2cd03f/adjuntos/326/imagenes/000/413/0000413815/1200x675/smart/wanda-migueles-video.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 23:17:00 -0300"
       },
@@ -461,16 +461,16 @@
         "fecha": "Sun, 13 Dec 2026 14:33:22 +0000"
       },
       {
-        "titulo": "Mirtha Legrand vuelve a la televisión: Juana Viale anunció la fecha y anticipó sorpresas en su programa",
-        "link": "https://www.ambito.com/espectaculos/mirtha-legrand-vuelve-la-television-juana-viale-anuncio-la-fecha-y-anticipo-sorpresas-su-programa-n6355332",
-        "imagen": "",
+        "titulo": "Adiós al \"Hombre nuclear\": murió Lee Majors, el actor de \"El hombre de los seis millones de dólares\"",
+        "link": "https://www.ambito.com/espectaculos/adios-al-hombre-nuclear-murio-lee-majors-el-actor-el-hombre-los-seis-millones-dolares-n6355347",
+        "imagen": "https://media.ambito.com/p/787809e6e37dd1a2ed948a4a3933da91/adjuntos/239/imagenes/043/831/0043831210/1200x675/smart/lee-majors-hombre-nuclear.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sun, 13 Dec 2026 09:43:23 -0300"
+        "fecha": "Sun, 13 Dec 2026 10:55:00 -0300"
       },
       {
         "titulo": "Preocupación por la salud de Coca, la mamá de Iliana y Marina Calabró: fue internada de urgencia",
         "link": "https://www.c5n.com/ratingcero/preocupacion-la-salud-coca-la-mama-iliana-y-marina-calabro-fue-internada-urgencia-n256913",
-        "imagen": "https://media.c5n.com/p/96813a4a23e28c9430a668be21a5ac54/adjuntos/326/imagenes/000/413/0000413793/1200x675/smart/coca-y-iliana-marina.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 22:33:00 -0300"
       },
@@ -489,16 +489,16 @@
         "fecha": "Sun, 13 Dec 2026 13:53:35 +0000"
       },
       {
-        "titulo": "\"Diccionario político de Inteligencia Artificial\": poder definir el rumbo de la tecnología",
-        "link": "https://www.ambito.com/espectaculos/diccionario-politico-inteligencia-artificial-poder-definir-el-rumbo-la-tecnologia-n6355303",
-        "imagen": "",
+        "titulo": "Mirtha Legrand vuelve a la televisión: Juana Viale anunció la fecha y anticipó sorpresas en su programa",
+        "link": "https://www.ambito.com/espectaculos/mirtha-legrand-vuelve-la-television-juana-viale-anuncio-la-fecha-y-anticipo-sorpresas-su-programa-n6355332",
+        "imagen": "https://media.ambito.com/p/f8e7baed1f0f4b5f504d3df224a134d9/adjuntos/239/imagenes/043/712/0043712717/mirtha-legrand.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sun, 13 Dec 2026 00:00:00 -0300"
+        "fecha": "Sun, 13 Dec 2026 09:43:23 -0300"
       },
       {
         "titulo": "El sentido mensaje de La Joaqui tras la profanación de la tumba de El Noba: \"Todos con vos siempre\"",
         "link": "https://www.c5n.com/ratingcero/el-sentido-mensaje-la-joaqui-la-profanacion-la-tumba-el-noba-todos-vos-siempre-n256909",
-        "imagen": "https://media.c5n.com/p/b1f19be3a9a680a5f4b454177d1bd5e0/adjuntos/326/imagenes/000/413/0000413743/1200x675/smart/la-joaqui-y-el-noba.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 21:28:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/3821e4dac4329e76e8897e6dd05e0324/adjuntos/326/imagenes/000/407/0000407704/1200x675/smart/gta-vi.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 13:42:00 -0300"
-      },
-      {
-        "titulo": "Cuánto cuesta la criptomoneda ethereum este día",
-        "link": "https://www.infobae.com/tecno/2026/12/13/cuanto-cuesta-la-criptomoneda-ethereum-este-dia/",
-        "imagen": "https://www.infobae.com/resizer/v2/6MQ7MBR2V5FWJJE2EY2XFDF5AQ.jpg?auth=795e836d41aadf34549bc814bab05c1b0626a6b6e4945dab8ff1eff18f9036e9&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 14:31:03 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
