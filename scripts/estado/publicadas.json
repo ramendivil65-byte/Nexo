@@ -1,12 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "¿Por qué el dolor lumbar afecta más a las mujeres que a los hombres?",
-   "link": "https://www.infobae.com/america/the-new-york-times/2026/12/08/el-dolor-lumbar-afecta-mas-a-las-mujeres-que-a-los-hombres-por-que/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-09T12:44:03.204820+00:00"
-  },
   {
    "titulo": "¿A qué hora llegan las lluvias y las tormentas a La Plata este miércoles?",
    "link": "https://www.0221.com.ar/la-plata/a-que-hora-llegan-las-lluvias-y-las-tormentas-la-plata-este-miercoles-n138712",
@@ -11790,6 +11784,18 @@
    "link": "https://www.infobae.com/tecno/2026/12/13/usuarios-de-taiwan-denuncian-cuentas-robadas-tras-instalar-muse-el-nuevo-asistente-de-ia-de-meta/",
    "categoria": "tecnologia",
    "cuando": "2026-12-13T12:36:57.952378+00:00"
+  },
+  {
+   "titulo": "El Grupo de Puebla cierra su encuentro en La Rioja con la IA y el impuesto a los superricos en debate",
+   "link": "https://www.c5n.com/politica/grupo-puebla-encuentro-la-rioja-13-diciembre-2026",
+   "categoria": "politica",
+   "cuando": "2026-12-13T12:46:47.578823+00:00"
+  },
+  {
+   "titulo": "Mirtha Legrand vuelve a la televisión: Juana Viale anunció la fecha y anticipó sorpresas en su programa",
+   "link": "https://www.ambito.com/espectaculos/mirtha-legrand-vuelve-la-television-juana-viale-anuncio-la-fecha-y-anticipo-sorpresas-su-programa-n6355332",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-13T12:47:15.794405+00:00"
   }
  ]
 }
