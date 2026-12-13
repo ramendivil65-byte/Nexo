@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Conmoción en Colombia: atacaron con un dron el helicóptero en el que viajaba el presidente Abelardo de la Espriella",
-   "link": "https://www.c5n.com/mundo/conmocion-colombia-atacaron-un-dron-el-helicoptero-el-que-viajaba-el-presidente-abelardo-la-espriella-n256597",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T22:06:34.778523+00:00"
-  },
-  {
-   "titulo": "Un gigante europeo tienen a Tiago Palacios en el radar para este mercado de pases",
-   "link": "https://www.0221.com.ar/estudiantes/un-gigante-europeo-tienen-tiago-palacios-el-radar-este-mercado-pases-n138754",
-   "categoria": "deportes",
-   "cuando": "2026-12-09T22:07:00.745706+00:00"
-  },
   {
    "titulo": "Cómo limitar Meta AI en WhatsApp: borrar chats, eliminarlo de grupos y activar el chat limitado",
    "link": "https://www.infobae.com/tecno/2026/12/09/como-limitar-meta-ai-en-whatsapp-borrar-chats-eliminarlo-de-grupos-y-activar-el-chat-limitado/",
@@ -11700,6 +11688,30 @@
    "link": "https://www.ole.com.ar/futbol-primera/sudamerica-titulos-argentina-panorama-resto-paises-sudamerica_0_fK9GJzsYVk.html",
    "categoria": "deportes",
    "cuando": "2026-12-13T22:06:26.756183+00:00"
+  },
+  {
+   "titulo": "Mauricio Macri mantiene abierta la negociación con Milei, pero deja jugar a Lacunza y dilata un acuerdo para marzo",
+   "link": "https://www.clarin.com/politica/mauricio-macri-mantiene-abierta-negociacion-milei-deja-jugar-lacunza-dilata-acuerdo-marzo_0_S0sEu8uouy.html",
+   "categoria": "politica",
+   "cuando": "2026-12-13T22:11:43.677594+00:00"
+  },
+  {
+   "titulo": "Autoridades dominicanas decomisan 105 cigarrillos electrónicos con presunta marihuana procedentes de Estados Unidos",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/13/autoridades-dominicanas-decomisan-105-cigarrillos-electronicos-con-presunta-marihuana-procedentes-de-estados-unidos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T22:12:07.475485+00:00"
+  },
+  {
+   "titulo": "\"Agencia de autos AFA\": el testaferro de Toviggino tuvo 115 vehículos entre 2022 y 2025 y solo la mitad fueron valuados en más de 4,5 mil millones de pesos",
+   "link": "https://www.clarin.com/politica/agencia-autos-afa-testaferro-toviggino-115-vehiculos-2022-2025-solo-mitad-valuados-45-mil-millones-pesos_0_aNyLEQY8PI.html",
+   "categoria": "politica",
+   "cuando": "2026-12-13T22:12:31.073797+00:00"
+  },
+  {
+   "titulo": "Brasil desempolva su proyecto faraónico: el tren de alta velocidad entre San Pablo y Rio de Janeiro",
+   "link": "https://www.clarin.com/mundo/brasil-desempolva-proyecto-faraonico-tren-alta-velocidad-san-pablo-rio-janeiro_0_AXvqWwUT72.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T22:12:54.258240+00:00"
   }
  ]
 }
