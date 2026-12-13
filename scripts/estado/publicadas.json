@@ -1,5 +1,5 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
   {
    "titulo": "Volkswagen anunció los precios y versiones del nuevo Atlas Cross Sport",
@@ -12054,6 +12054,18 @@
    "link": "https://www.infobae.com/deportes/2026/12/13/el-accidente-con-un-vidrio-que-sufrio-un-jugador-argentino-en-la-concentracion-de-su-equipo-un-corte-bastante-profundo/",
    "categoria": "deportes",
    "cuando": "2026-12-13T15:04:59.041607+00:00"
+  },
+  {
+   "titulo": "Tragedia vial en Córdoba: un muerto y tres heridos tras el choque entre dos vehículos en Villa Dolores",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/tragedia-vial-en-cordoba-un-muerto-y-tres-heridos-tras-el-choque-entre-dos-vehiculos-en-villa-dolores/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-13T15:06:24.736199+00:00"
+  },
+  {
+   "titulo": "Cubanos exiliados en Miami protestaron por el fin del régimen",
+   "link": "https://www.infobae.com/cuba/2026/12/13/cubanos-exiliados-en-miami-protestaron-por-el-fin-del-regimen/",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T15:06:50.331790+00:00"
   }
  ]
 }
