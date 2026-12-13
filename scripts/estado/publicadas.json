@@ -1,24 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Farizon desembarcó en Argentina con tres utilitarios 100% eléctricos: modelos y precios",
-   "link": "https://parabrisas.perfil.com/noticias/novedades/farizon-desembarco-en-argentina-con-tres-utilitarios-100-electricos-modelos-y-precios.phtml",
-   "categoria": "autos",
-   "cuando": "2026-12-09T18:26:37.176262+00:00"
-  },
-  {
-   "titulo": "“Mamá, nos están robando”: una nena de 12 años se escondió en un ropero durante un asalto en Córdoba y llamó al 911 para pedir ayuda",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/09/mama-nos-estan-robando-una-nena-de-12-anos-se-escondio-en-un-ropero-durante-un-asalto-en-cordoba-y-llamo-al-911-para-pedir-ayuda/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-09T18:28:42.625393+00:00"
-  },
-  {
-   "titulo": "López Rosetti explicó por qué los estudios anatómicos de Leonardo da Vinci aún tienen vigencia",
-   "link": "https://www.infobae.com/salud/2026/12/09/lopez-rosetti-explico-por-que-los-estudios-anatomicos-de-leonardo-da-vinci-aun-tienen-vigencia/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-09T18:30:47.131137+00:00"
-  },
   {
    "titulo": "Gaam Drako confirmó que este 2026 no se sumará a la tradición de los muñecos de fin de año",
    "link": "https://www.0221.com.ar/la-plata/gaam-drako-confirmo-que-no-este-ano-no-se-sumara-la-tradicion-los-munecos-este-fin-ano-n138729",
@@ -12450,6 +12432,30 @@
    "link": "https://www.ole.com.ar/river-plate/river-plate-festejos-titulo-campeonato-torneo-clausura-posteos-jugadores-familia_0_n62Ud3moaX.html",
    "categoria": "deportes",
    "cuando": "2026-12-13T18:27:13.023724+00:00"
+  },
+  {
+   "titulo": "Señales del peronismo y pedido de libertad a Cristina Kirchner, con Ricardo Quintela como anfitrión del Grupo de Puebla",
+   "link": "https://www.ambito.com/politica/senales-del-peronismo-y-pedido-libertad-cristina-kirchner-ricardo-quintela-como-anfitrion-del-grupo-puebla-n6355393",
+   "categoria": "politica",
+   "cuando": "2026-12-13T18:32:00.641345+00:00"
+  },
+  {
+   "titulo": "Propuesta de reactivar el Tratado Interamericano de Asistencia Recíproca no logra consenso en reunión de la OEA en Panamá",
+   "link": "https://www.infobae.com/panama/2026/12/13/propuesta-de-reactivar-el-tratado-interamericano-de-asistencia-reciproca-no-logra-consenso-en-reunion-de-la-oea-en-panama/",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T18:32:24.240585+00:00"
+  },
+  {
+   "titulo": "El precio del tomate sube cerca de 21% en Costa Rica durante noviembre",
+   "link": "https://www.infobae.com/costa-rica/2026/12/13/el-precio-del-tomate-sube-cerca-de-21-en-costa-rica-durante-noviembre/",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T18:32:49.551886+00:00"
+  },
+  {
+   "titulo": "Guatemala supera los 68 mil retornados desde Estados Unidos y México en 2026",
+   "link": "https://www.infobae.com/guatemala/2026/12/13/guatemala-supera-los-68-mil-retornados-desde-estados-unidos-y-mexico-en-2026/",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T18:33:13.430880+00:00"
   }
  ]
 }
