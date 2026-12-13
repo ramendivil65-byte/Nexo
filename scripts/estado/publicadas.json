@@ -1,36 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "El riesgo país volvió a superar los 900 puntos y las acciones argentinas subieron tras el aumento de tasas de la Fed",
-   "link": "https://www.infobae.com/economia/2026/12/09/el-riesgo-pais-volvio-a-superar-los-900-puntos-y-las-acciones-argentinas-subieron-tras-el-aumento-de-tasas-de-la-fed/",
-   "categoria": "economia",
-   "cuando": "2026-12-09T21:36:31.597974+00:00"
-  },
-  {
-   "titulo": "Silver Fox, el grupo que surgió en China y amplía sus ataques con IA hacia América Latina",
-   "link": "https://www.infobae.com/tecno/2026/12/09/silver-fox-el-grupo-que-surgio-en-china-y-amplia-sus-ataques-con-ia-hacia-america-latina/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-09T21:36:55.531982+00:00"
-  },
-  {
-   "titulo": "Irán ordenó el confinamiento obligatorio ante un brote de gripe y la escasez de gas",
-   "link": "https://www.ambito.com/mundo/iran-ordeno-el-confinamiento-obligatorio-un-brote-gripe-y-la-escasez-gas-n6353998",
-   "categoria": "politica",
-   "cuando": "2026-12-09T21:37:19.040794+00:00"
-  },
-  {
-   "titulo": "Después del temporal, ¿cómo sigue el clima en Paraguay y qué efectos puede tener sobre la Argentina?",
-   "link": "https://www.ambito.com/mundo/despues-del-temporal-como-sigue-el-clima-paraguay-y-que-efectos-puede-tener-la-argentina-n6353912",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T21:37:42.958279+00:00"
-  },
-  {
-   "titulo": "Choque en una ruta de Chile: cuatro argentinos murieron y uno quedó herido de gravedad",
-   "link": "https://www.ambito.com/mundo/choque-una-ruta-chile-cuatro-argentinos-murieron-y-uno-quedo-herido-gravedad-n6353881",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T21:38:08.177967+00:00"
-  },
   {
    "titulo": "Ignacio Malcorra puso en duda su continuidad en Unión: \"Todavía no tengo nada decidido\"",
    "link": "https://www.ole.com.ar/futbol-primera/ignaciomalcorra-union-leonardomadelon-cristiantarragona_0_xb4BpP0Wr7.html",
@@ -11844,6 +11814,12 @@
    "link": "https://www.ole.com.ar/futbol-primera/river-belgrano-encuesta-ole-trofeo-campeones-ganara_0_1HleY9zt7R.html",
    "categoria": "deportes",
    "cuando": "2026-12-13T21:37:08.807746+00:00"
+  },
+  {
+   "titulo": "De limpiar baños a ser imitado en San Francisco: el recorrido de Jensen Huang, el CEO de Nvidia que se volvió viral",
+   "link": "https://www.infobae.com/tecno/2026/12/13/de-limpiar-banos-a-ser-imitado-en-san-francisco-el-recorrido-de-jensen-huang-el-ceo-de-nvidia-que-se-volvio-viral/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-13T21:41:32.980906+00:00"
   }
  ]
 }
