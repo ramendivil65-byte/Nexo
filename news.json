@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T20:20:46.025464+00:00",
+  "actualizado": "2026-12-13T20:25:36.853768+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "Elecciones en Independiente, en vivo: boca de urna, conteo y resultados, minuto a minuto",
         "link": "https://www.c5n.com/deportes/independiente-elecciones-en-vivo-13-diciembre-2026",
-        "imagen": "https://media.c5n.com/p/e11c1147541cecfea8c9694ee0b3d979/adjuntos/326/imagenes/000/413/0000413840/1200x675/smart/independiente-elecciones-votacion-13-diciembre-2026.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 16:40:00 -0300"
       },
@@ -435,7 +435,7 @@
       {
         "titulo": "El antecedente de Marvel cuando canceló una serie de Los Vengadores que tenía al Doctor Doom más aterrador de todos",
         "link": "https://www.ambito.com/espectaculos/el-antecedente-marvel-cuando-cancelo-una-serie-los-vengadores-que-tenia-al-doctor-doom-mas-aterrador-todos-n6355410",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/028eae33babe99d16cc5658b7888988b/adjuntos/239/imagenes/043/831/0043831470/1200x675/1017x293:1037x313/doctor-doom-marvel-2.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 16:26:13 -0300"
       },
@@ -463,7 +463,7 @@
       {
         "titulo": "Murió Deen Castronovo, histórico baterista de Journey",
         "link": "https://www.ambito.com/espectaculos/murio-deen-castronovo-historico-baterista-journey-n6355408",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/6cb84b03f040a0599ed9c7377088344a/adjuntos/239/imagenes/043/831/0043831466/1200x675/smart/deen-castronovo.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 16:07:00 -0300"
       },
@@ -537,7 +537,7 @@
         "link": "https://www.infobae.com/tecno/2026/12/13/ver-alianza-lima-vs-universitario-en-xuper-tv-en-google-que-recomendaciones-de-ciberseguridad-hay/",
         "imagen": "https://www.infobae.com/resizer/v2/F4LJNGW4NVAYNOLLOY2RQ53BRQ.png?auth=13408d48dc456b621d7628fcd54cd24519257d861e21a28ae533ab42f8da075a&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 20:17:25 +0000"
+        "fecha": "Sun, 13 Dec 2026 20:24:05 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,13 +545,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
-      },
-      {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -582,13 +575,6 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/3821e4dac4329e76e8897e6dd05e0324/adjuntos/326/imagenes/000/407/0000407704/1200x675/smart/gta-vi.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 13:42:00 -0300"
+      },
+      {
+        "titulo": "Una editorial demandó a la empresa de Elon Musk: acusa a Grok de entrenarse con libros pirateados",
+        "link": "https://www.infobae.com/estados-unidos/2026/12/13/una-editorial-demando-a-la-empresa-de-elon-musk-acusa-a-grok-de-entrenarse-con-libros-pirateados/",
+        "imagen": "https://www.infobae.com/resizer/v2/J7CCXI2EVJBCFL5CHUTETACZWY.png?auth=2d291ed76b658282bd4a4510c7314ddddb1b0c6a7d6c5cfbb09d79674f14bb1d&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Tecno",
+        "fecha": "Sun, 13 Dec 2026 19:42:18 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "“Vendepatria”: Patricia Bullrich fue repudiada por hinchas al retirarse de votar en Independiente",
-        "link": "https://www.eldia.com/politica-y-economia/vendepatria-patricia-bullrich-fue-repudiada-por-hinchas-al-retirarse-de-votar-en-independiente-politica-y-economia_1797193173",
+        "titulo": "León XIV anunció a sus primeros siete cardenales de su pontificado",
+        "link": "https://www.eldia.com/el-mundo/leon-xiv-anuncio-a-sus-primeros-siete-cardenales-de-su-pontificado-el-mundo_1797193331",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 13 Dec 2026 20:19:33 GMT"
+        "fecha": "Sun, 13 Dec 2026 20:22:11 GMT"
       },
       {
         "titulo": "La Municipalidad de La Plata reforzó la limpieza tras la final en el Estadio Único y el show de Tan Biónica",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 12 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "En La Plata, un mozo salvó a un hombre atragantado durante una cena de fin de año y fue aplaudido",
-        "link": "https://www.eldia.com/la-ciudad/en-la-plata-un-mozo-salvo-a-un-hombre-atragantado-durante-una-cena-de-fin-de-ano-y-fue-aplaudido-la-ciudad_1797191581",
+        "titulo": "Elecciones en Independiente: votaron los cinco candidatos y hay récord de asistentes",
+        "link": "https://www.eldia.com/deportes/elecciones-en-independiente-donde-votar-y-quienes-son-los-candidatos-deportes_1797172560",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 13 Dec 2026 19:53:08 GMT"
+        "fecha": "Sun, 13 Dec 2026 20:22:20 GMT"
       },
       {
         "titulo": "Bronca de vecinos del Estadio Único con la Municipalidad por la acumulación de basura tras la final",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 11 Dec 2026 17:36:00 -0300"
       },
       {
-        "titulo": "Las estaciones de servicio cerrarán durante Navidad y Año Nuevo: hasta qué hora estarán abiertas",
-        "link": "https://www.eldia.com/la-ciudad/las-estaciones-de-servicio-cerraran-durante-navidad-y-ano-nuevo-hasta-que-hora-estaran-abiertas-la-ciudad_1797189783",
+        "titulo": "El duro relato de Aníbal Pachano sobre su salud: tres operaciones, un viaje al límite y un ACV inadvertido",
+        "link": "https://www.eldia.com/espectaculos/el-duro-relato-de-anibal-pachano-sobre-su-salud-tres-operaciones-un-viaje-al-limite-y-un-acv-inadvertido-espectaculos_1797191075",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 13 Dec 2026 19:23:06 GMT"
+        "fecha": "Sun, 13 Dec 2026 19:45:46 GMT"
       }
     ]
   }
