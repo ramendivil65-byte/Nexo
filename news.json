@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T14:31:20.023913+00:00",
+  "actualizado": "2026-12-13T14:35:41.034889+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Javier Milei volvió a cruzar a la UCA: \"No mide la pobreza, analiza la situación de los pobres\"",
         "link": "https://www.c5n.com/politica/javier-milei-volvio-cruzar-la-uca-no-mide-la-pobreza-analiza-la-situacion-los-pobres-n256934",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/08d7e064e7e9da128e672cb61d8cfe9b/adjuntos/326/imagenes/000/395/0000395689/1200x675/smart/milei-enojado.png",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 11:27:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Caso $LIBRA: las mil y una para blindar al Presidente",
         "link": "https://www.c5n.com/politica/caso-libra-las-mil-y-una-blindar-al-presidente-n256932",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ee7a4a0c7115461e22d00424ae81abc6/adjuntos/326/imagenes/000/359/0000359974/1200x675/smart/libra-milei.png",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 10:59:28 -0300"
       },
@@ -191,7 +191,7 @@
       {
         "titulo": "Toda la intimidad de los festejos de River tras salir campeón del Torneo Clausura: los mejores videos",
         "link": "https://www.c5n.com/deportes/toda-la-intimidad-los-festejos-river-salir-campeon-del-torneo-clausura-los-mejores-videos-n256930",
-        "imagen": "https://media.c5n.com/p/d68eab28c27427cccb95030ebef4db85/adjuntos/326/imagenes/000/413/0000413839/1200x675/smart/otamendi-festejos-vestuario.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 11:15:00 -0300"
       },
@@ -454,11 +454,11 @@
         "fecha": "Sun, 13 Dec 2026 10:15:02 +0000"
       },
       {
-        "titulo": "Kike Teruel reveló el costado desconocido de su esposa: “Tengo muchos episodios de exorcismo”",
-        "link": "https://www.infobae.com/teleshow/2026/12/13/kike-teruel-revelo-el-costado-desconocido-de-su-esposa-tengo-muchos-episodios-de-exorcismo/",
-        "imagen": "https://www.infobae.com/resizer/v2/VLK7TWNJ5NCR5HTQ76FO6KVEBI.jpg?auth=ae25f310e7e3596e13f264b5efc5a556f806da994ff8b127f7920b7f0c8d1693&smart=true&width=1920&height=1080",
+        "titulo": "Música en vivo, playa y besos: la China Suárez e Icardi viajaron a Miami, mientras Vicuña acompañó a Amancio en su egreso",
+        "link": "https://www.infobae.com/teleshow/2026/12/13/musica-en-vivo-playa-y-besos-la-china-suarez-e-icardi-viajaron-a-miami-mientras-vicuna-acompano-a-amancio-en-su-egreso/",
+        "imagen": "https://www.infobae.com/resizer/v2/JGGDCEOWC5DP7DROX6HOSN6CE4.png?auth=dc7ae6ad1b61f499b31efb978018b7a0b8f14e1e8056680d3c1acf9ee421b237&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 13:53:35 +0000"
+        "fecha": "Sun, 13 Dec 2026 14:33:22 +0000"
       },
       {
         "titulo": "Mirtha Legrand vuelve a la televisión: Juana Viale anunció la fecha y anticipó sorpresas en su programa",
@@ -482,11 +482,11 @@
         "fecha": "Sun, 13 Dec 2026 09:00:16 +0000"
       },
       {
-        "titulo": "Noelia Marzol habla sobre la libertad que existe en su matrimonio: \"Lo decís y todos flashean que andás picoteando por otros lados\"",
-        "link": "https://www.infobae.com/teleshow/2026/12/13/noelia-marzol-habla-sobre-la-libertad-que-existe-en-su-matrimonio-lo-decis-y-todos-flashean-que-andas-picoteando-por-otros-lados/",
-        "imagen": "https://www.infobae.com/resizer/v2/7DHZ7CXYRZG3JF3ZCYSAOEN4GM.png?auth=6fd3c609511cbfa6e87b71e4aa77cd18a3431f251969e5192a37628067559d12&smart=true&width=2752&height=1536",
+        "titulo": "Kike Teruel reveló el costado desconocido de su esposa: “Tengo muchos episodios de exorcismo”",
+        "link": "https://www.infobae.com/teleshow/2026/12/13/kike-teruel-revelo-el-costado-desconocido-de-su-esposa-tengo-muchos-episodios-de-exorcismo/",
+        "imagen": "https://www.infobae.com/resizer/v2/VLK7TWNJ5NCR5HTQ76FO6KVEBI.jpg?auth=ae25f310e7e3596e13f264b5efc5a556f806da994ff8b127f7920b7f0c8d1693&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 05:00:00 +0000"
+        "fecha": "Sun, 13 Dec 2026 13:53:35 +0000"
       },
       {
         "titulo": "\"Diccionario político de Inteligencia Artificial\": poder definir el rumbo de la tecnología",
@@ -510,9 +510,9 @@
         "fecha": "Sun, 13 Dec 2026 09:00:16 +0000"
       },
       {
-        "titulo": "Los ocho escándalos de 2026 que nadie pudo dejar de seguir: cuáles fueron las historias que más agitaron al espectáculo",
-        "link": "https://www.infobae.com/teleshow/2026/12/13/los-ocho-escandalos-de-2026-que-nadie-pudo-dejar-de-seguir-las-historias-que-mas-agitaron-al-espectaculo/",
-        "imagen": "https://www.infobae.com/resizer/v2/VUD73CKXW5CLBNJN4NAWB2ACM4.jpg?auth=a64af6b8cc28c2e7a07b5b577e400d5f3f33d63ea18fc00a929d6e22369a3b30&smart=true&width=1920&height=1080",
+        "titulo": "Kevin Johansen, el músico que nació en Alaska, encontró su identidad en la Argentina y convirtió la libertad en bandera",
+        "link": "https://www.infobae.com/teleshow/2026/12/13/kevin-johansen-el-musico-que-nacio-en-alaska-encontro-su-identidad-en-la-argentina-y-convirtio-la-libertad-en-bandera/",
+        "imagen": "https://www.infobae.com/resizer/v2/N6CODQ54UNDATEBANFGP34HKJI.jpeg?auth=35112ffe9a21dd32f8e56818ab32050a0a67aeb15d1349d015c1e76bfbe1658a&smart=true&width=1280&height=853",
         "fuente": "Infobae",
         "fecha": "Sun, 13 Dec 2026 05:00:00 +0000"
       }
@@ -533,11 +533,11 @@
         "fecha": "Sat, 12 Dec 2026 20:16:00 -0300"
       },
       {
-        "titulo": "Bitcoin: cuál es el precio de esta criptomoneda este día",
-        "link": "https://www.infobae.com/tecno/2026/12/13/bitcoin-cual-es-el-precio-de-esta-criptomoneda-este-dia/",
-        "imagen": "https://www.infobae.com/resizer/v2/2ZF5HBVUE5AMBA3KXWPYATD4NE.jpg?auth=54e891509b38611f853ce0ca84228242d413832eef074a40bab36ca84a9ca3da&smart=true&width=1920&height=1076",
+        "titulo": "Cuánto cuesta la criptomoneda ethereum este día",
+        "link": "https://www.infobae.com/tecno/2026/12/13/cuanto-cuesta-la-criptomoneda-ethereum-este-dia/",
+        "imagen": "https://www.infobae.com/resizer/v2/6MQ7MBR2V5FWJJE2EY2XFDF5AQ.jpg?auth=795e836d41aadf34549bc814bab05c1b0626a6b6e4945dab8ff1eff18f9036e9&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 14:16:16 +0000"
+        "fecha": "Sun, 13 Dec 2026 14:31:03 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -568,11 +568,11 @@
         "fecha": "Sat, 12 Dec 2026 14:22:00 -0300"
       },
       {
-        "titulo": "Search Live de Google ahora muestra texto e imágenes en pantalla mientras el usuario habla",
-        "link": "https://www.infobae.com/tecno/2026/12/13/search-live-de-google-ahora-muestra-texto-e-imagenes-en-pantalla-mientras-el-usuario-habla/",
-        "imagen": "https://www.infobae.com/resizer/v2/PGFLWHIZQRDT7FWNF3TP5P2UL4.jpg?auth=7b889ab348f91de2e6f51f4f03221f8f8e48d88e30f5ec2cd2d13eef06c5a38f&smart=true&width=1920&height=1080",
+        "titulo": "Ver online y gratis la gran final Santa Fe vs. Bucaramanga: Xuper TV, Roja Directa y otras URL, por qué son peligrosas",
+        "link": "https://www.infobae.com/tecno/2026/12/13/ver-online-y-gratis-la-gran-final-santa-fe-vs-bucaramanga-xuper-tv-roja-directa-y-otras-url-por-que-son-peligrosas/",
+        "imagen": "https://www.infobae.com/resizer/v2/NSLZZIAVWRCSDNOP4VKBVKNGC4.jpg?auth=a6fe298af0b318b01a6b2871f88d5beb391c2c0ff395b5100cc5da01bcee39de&smart=true&width=900&height=600",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 14:15:37 +0000"
+        "fecha": "Sun, 13 Dec 2026 14:28:02 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -805,16 +805,16 @@
         "fecha": "Sun, 13 Dec 2026 11:52:11 +0000"
       },
       {
-        "titulo": "Cómo influye el exceso de peso en la apnea del sueño y qué cambios pueden mejorarla",
-        "link": "https://www.infobae.com/salud/2026/12/13/como-influye-el-exceso-de-peso-en-la-apnea-del-sueno-y-que-cambios-pueden-mejorarla/",
-        "imagen": "https://www.infobae.com/resizer/v2/27E3C46ODBAH3OQB7SV4JEXNI4.png?auth=8e083089084c2cf1725d282259a4f77745c6a9e3564824dedacf8ebed900382e&smart=true&width=2752&height=1536",
+        "titulo": "Qué hacer para combatir el insomnio: los 8 hábitos que recomiendan los especialistas",
+        "link": "https://www.infobae.com/salud/2026/12/13/que-hacer-para-combatir-el-insomnio-los-8-habitos-que-recomiendan-los-especialistas/",
+        "imagen": "https://www.infobae.com/resizer/v2/2KYAOIYVQVGZLEURRP3PXKZYIE.png?auth=6c3b3aa0d0098992fc582b4700384e4ce57778b8e7dab16a8e726e784d4adc08&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 13 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Qué hacer para combatir el insomnio: los 8 hábitos que recomiendan los especialistas",
-        "link": "https://www.infobae.com/salud/2026/12/13/que-hacer-para-combatir-el-insomnio-los-8-habitos-que-recomiendan-los-especialistas/",
-        "imagen": "https://www.infobae.com/resizer/v2/2KYAOIYVQVGZLEURRP3PXKZYIE.png?auth=6c3b3aa0d0098992fc582b4700384e4ce57778b8e7dab16a8e726e784d4adc08&smart=true&width=2752&height=1536",
+        "titulo": "Cómo influye el exceso de peso en la apnea del sueño y qué cambios pueden mejorarla",
+        "link": "https://www.infobae.com/salud/2026/12/13/como-influye-el-exceso-de-peso-en-la-apnea-del-sueno-y-que-cambios-pueden-mejorarla/",
+        "imagen": "https://www.infobae.com/resizer/v2/27E3C46ODBAH3OQB7SV4JEXNI4.png?auth=8e083089084c2cf1725d282259a4f77745c6a9e3564824dedacf8ebed900382e&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 13 Dec 2026 09:00:01 +0000"
       }
