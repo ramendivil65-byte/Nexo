@@ -1,24 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Murió un destacado docente de la facultad de Ciencias Económicas de la UNLP",
-   "link": "https://www.0221.com.ar/universidad/murio-un-destacado-docente-la-facultad-ciencias-economicas-la-unlp-n138751",
-   "categoria": "local",
-   "cuando": "2026-12-09T21:32:00.861245+00:00"
-  },
-  {
-   "titulo": "El Gobierno insistió en que la naviera del buque Danstar debe pedir autorización para operar en Malvinas",
-   "link": "https://www.infobae.com/politica/2026/12/09/el-gobierno-insistio-en-que-la-naviera-del-buque-danstar-debe-pedir-autorizacion-para-operar-en-malvinas/",
-   "categoria": "politica",
-   "cuando": "2026-12-09T21:32:25.034504+00:00"
-  },
-  {
-   "titulo": "La SIP condena las presiones ejercida por la dictadura contra periodistas de La Hora en Camagüey",
-   "link": "https://www.infobae.com/cuba/2026/12/09/la-sip-condena-las-presiones-ejercida-por-la-dictadura-contra-periodistas-de-la-hora-en-camaguey/",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T21:32:49.027243+00:00"
-  },
   {
    "titulo": "El riesgo país volvió a superar los 900 puntos y las acciones argentinas subieron tras el aumento de tasas de la Fed",
    "link": "https://www.infobae.com/economia/2026/12/09/el-riesgo-pais-volvio-a-superar-los-900-puntos-y-las-acciones-argentinas-subieron-tras-el-aumento-de-tasas-de-la-fed/",
@@ -11844,6 +11826,24 @@
    "link": "https://www.infobae.com/tecno/2026/12/13/como-convertir-un-celular-android-en-control-de-ps4-o-ps5-para-jugar-en-pc/",
    "categoria": "tecnologia",
    "cuando": "2026-12-13T21:32:08.321825+00:00"
+  },
+  {
+   "titulo": "Entre Ríos: ¿Qué se sabe de la sorpresiva muerte de una maestra rural?",
+   "link": "https://www.c5n.com/sociedad/entre-rios-que-se-sabe-la-sorpresiva-muerte-una-maestra-rural-n256962",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-13T21:36:21.228833+00:00"
+  },
+  {
+   "titulo": "Policía Nacional Civil refuerza seguridad en mercados y carreteras con el 100% de su personal por el aguinaldo y las compras navideñas en Guatemala",
+   "link": "https://www.infobae.com/guatemala/2026/12/13/policia-nacional-civil-refuerza-seguridad-en-mercados-y-carreteras-con-el-100-de-su-personal-por-el-aguinaldo-y-las-compras-navidenas-en-guatemala/",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T21:36:45.249030+00:00"
+  },
+  {
+   "titulo": "Encuesta Olé: ¿quién ganará el Trofeo de Campeones?",
+   "link": "https://www.ole.com.ar/futbol-primera/river-belgrano-encuesta-ole-trofeo-campeones-ganara_0_1HleY9zt7R.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-13T21:37:08.807746+00:00"
   }
  ]
 }
