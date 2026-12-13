@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T00:55:39.011611+00:00",
+  "actualizado": "2026-12-13T01:01:29.886647+00:00",
   "categorias": {
     "politica": [
       {
@@ -38,11 +38,11 @@
         "fecha": "Sun, 13 Dec 2026 00:42:46 +0000"
       },
       {
-        "titulo": "Universidades: claves del acuerdo que “no resuelve lo estructural”",
-        "link": "https://www.tiempoar.com.ar/ta_article/universidades-acuerdo-que-no-resuelve-lo-estructural/",
+        "titulo": "Diputados: La Libertad Avanza tiene los votos para la reforma política y no habrá PASO en 2027",
+        "link": "https://www.tiempoar.com.ar/ta_article/diputados-la-libertad-avanza-tiene-los-votos-para-la-reforma-politica-y-no-habra-paso-en-2027/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Sun, 13 Dec 2026 00:41:59 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:56:14 +0000"
       },
       {
         "titulo": "Reunión en Rosario pidió por \"otro modelo de país\": \"Con este, no hay futuro posible\"",
@@ -80,11 +80,11 @@
         "fecha": "Sat, 12 Dec 2026 23:32:18 +0000"
       },
       {
-        "titulo": "Prueba clave para Kicillof: el debate del Presupuesto bonaerense 2027",
-        "link": "https://www.tiempoar.com.ar/ta_article/prueba-clave-para-kicillof-el-debate-del-presupuesto-bonaerense-2027/",
+        "titulo": "Universidades: claves del acuerdo que “no resuelve lo estructural”",
+        "link": "https://www.tiempoar.com.ar/ta_article/universidades-acuerdo-que-no-resuelve-lo-estructural/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Sun, 13 Dec 2026 00:32:19 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:41:59 +0000"
       }
     ],
     "economia": [
@@ -177,9 +177,9 @@
       {
         "titulo": "River se hizo grande en los penales y se convirtió en el campeón del Torneo Clausura",
         "link": "https://www.ambito.com/deportes/river-y-rosario-central-definen-el-torneo-clausura-hora-formaciones-y-como-ver-la-final-n6355140",
-        "imagen": "https://media.ambito.com/p/98543e8df1c335ff702b6cc468bd97a6/adjuntos/239/imagenes/043/831/0043831029/1200x675/smart/montiel-di-maria-rosario-central-river-final.jpg",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Sat, 12 Dec 2026 21:54:00 -0300"
+        "fecha": "Sat, 12 Dec 2026 21:57:00 -0300"
       },
       {
         "titulo": "La final del Clausura, ¿o la copa Potrero?: River y Rosario Central juegan en un campo de juego deplorable",
@@ -196,18 +196,25 @@
         "fecha": "Sat, 12 Dec 2026 21:29:00 -0300"
       },
       {
-        "titulo": "River Plate venció por penales a Rosario Central y se consagró campeón del Torneo Clausura",
-        "link": "https://www.infobae.com/deportes/2026/12/12/river-plate-y-rosario-central-definen-al-campeon-del-torneo-clausura-en-la-plata-hora-tv-y-probables-formaciones/",
-        "imagen": "https://www.infobae.com/resizer/v2/Q6JBUG7QDNBQPAF3KOXDDX35AQ.jpeg?auth=240d53552e754d495d8500fbcb45c0ec7d35823814dde33f4322a922a194f578&smart=true&width=5827&height=3278",
+        "titulo": "River Plate jugará la Copa Libertadores 2027: se definieron los 7 clubes argentinos clasificados al torneo internacional",
+        "link": "https://www.infobae.com/deportes/2026/12/13/river-plate-jugara-la-copa-libertadores-2027-se-definieron-los-7-clubes-argentinos-clasificados-al-torneo-internacional/",
+        "imagen": "https://www.infobae.com/resizer/v2/MUZ66LZQAFGMRC3WJ44ZTFEXR4.png?auth=15158e49f22189d1f75f835d62ca157518e825cce113f95ffdc15f187b4ccdd5&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 00:53:30 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:56:29 +0000"
       },
       {
-        "titulo": "El offside en el golazo de Almada para River",
-        "link": "https://www.ole.com.ar/river-plate/river-anulado-gol-final-rosario-central-almada_0_jQgFuwjk2W.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/12/Ej-_pvmM1_1200x630__1.jpg",
+        "titulo": "Video: el tremendo cierre con el que Giovanni González salvó a River en la última del partido",
+        "link": "https://www.ole.com.ar/futbol-primera/river-plate-rosario-central-torneo-giovanni-gonzalez-cierre-video-jugada_0_yDvwjVtbor.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/13/Uc1jyxNlt_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Sat, 12 Dec 2026 23:48:40 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:47:55 +0000"
+      },
+      {
+        "titulo": "River es campeón del Torneo Clausura: venció a Rosario Central por penales en La Plata",
+        "link": "https://www.eldia.com/deportes/central-y-river-van-por-toda-la-plata-y-la-gloria-deportes_1797058197",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sun, 13 Dec 2026 00:54:50 GMT"
       },
       {
         "titulo": "VIDEO | Así fue el estreno del offside semiautomático en La Plata",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sat, 12 Dec 2026 23:19:45 GMT"
-      },
-      {
-        "titulo": "VIDEO | Cruces e insultos en la previa entre Canallas y Pinchas",
-        "link": "https://www.eldia.com/deportes/video-cruces-e-insultos-en-la-previa-entre-canallas-y-pinchas-deportes_1797116962",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sat, 12 Dec 2026 23:22:53 GMT"
       },
       {
         "titulo": "River le ganó por penales a Rosario Central en La Plata y se consagró campeón del Torneo Clausura",
@@ -252,11 +252,11 @@
         "fecha": "Sat, 12 Dec 2026 18:11:00 -0300"
       },
       {
-        "titulo": "Javier Milei viaja a EEUU para el G20, con expectativa por una reunión con Donald Trump y en medio de la tensión con el Reino Unido",
-        "link": "https://www.ambito.com/politica/javier-milei-viaja-eeuu-el-g20-expectativa-una-reunion-donald-trump-y-medio-la-tension-el-reino-unido-n6355292",
-        "imagen": "https://media.ambito.com/p/29ba5ccaf5eb2db00a84a5b7f8030cab/adjuntos/239/imagenes/043/714/0043714850/1200x675/1397x300:1417x320/javier-milei-y-donald-trump.png",
+        "titulo": "Netflix le ganó la pulseada a Fox: transmitirá los Mundiales de 2030 y 2034 en EEUU",
+        "link": "https://www.ambito.com/deportes/netflix-le-gano-la-pulseada-fox-transmitira-los-mundiales-2030-y-2034-eeuu-n6355193",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Sat, 12 Dec 2026 21:48:00 -0300"
+        "fecha": "Sat, 12 Dec 2026 14:57:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -361,11 +361,11 @@
         "fecha": "Sat, 12 Dec 2026 15:02:00 -0300"
       },
       {
-        "titulo": "Carles Puigdemont: un regreso épico que agita el escenario político en España y pone en aprietos al futuro gobierno",
-        "link": "https://www.clarin.com/mundo/carles-puigdemont-regreso-epico-agita-escenario-politico-espana-pone-aprietos-futuro-gobierno_0_yKNf7r0T6Z.html",
-        "imagen": "https://www.clarin.com/img/2026/12/12/r96rQST1d_1200x630__1.jpg",
+        "titulo": "Violenta marcha en Israel: cientos de manifestantes convocados por Benjamin Netanyahu chocan con la policía y gritan “muerte a los árabes”",
+        "link": "https://www.clarin.com/mundo/violenta-marcha-israel-cientos-manifestantes-convocados-benjamin-netanyahu-chocan-policia-gritan-muerte-arabes_0_895ATyCDbm.html",
+        "imagen": "https://www.clarin.com/img/2026/12/12/o_nhPxIbW_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 12 Dec 2026 19:59:27 +0000"
+        "fecha": "Sat, 12 Dec 2026 22:28:21 +0000"
       },
       {
         "titulo": "Nicolás Escobar Urquijo, sobrino de Pablo Escobar se suma al Deportivo Coatepeque un proyecto de fútbol en Guatemala",
@@ -389,11 +389,11 @@
         "fecha": "Sat, 12 Dec 2026 13:36:00 -0300"
       },
       {
-        "titulo": "La derecha española pone en riesgo la renovación de las sanciones europeas a Venezuela",
-        "link": "https://www.clarin.com/mundo/derecha-espanola-pone-riesgo-renovacion-sanciones-europeas-venezuela_0_Fvn5RbBcth.html",
-        "imagen": "https://www.clarin.com/img/2026/12/12/4marUD8-__1200x630__1.jpg",
+        "titulo": "Carles Puigdemont: un regreso épico que agita el escenario político en España y pone en aprietos al futuro gobierno",
+        "link": "https://www.clarin.com/mundo/carles-puigdemont-regreso-epico-agita-escenario-politico-espana-pone-aprietos-futuro-gobierno_0_yKNf7r0T6Z.html",
+        "imagen": "https://www.clarin.com/img/2026/12/12/r96rQST1d_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 12 Dec 2026 18:04:00 +0000"
+        "fecha": "Sat, 12 Dec 2026 19:59:27 +0000"
       },
       {
         "titulo": "Nicaragüense muerto a tiros al salir de un supermercado en Milwaukee",
@@ -417,11 +417,11 @@
         "fecha": "Sat, 12 Dec 2026 11:18:00 -0300"
       },
       {
-        "titulo": "Puigdemont volvió a España tras nueve años de exilio y llamó a reactivar la independencia de Cataluña",
-        "link": "https://www.clarin.com/mundo/puigdemont-volvio-espana-anos-auxilio-llamo-reactivar-independencia-cataluna_0_wn0Yol3aqb.html",
-        "imagen": "https://www.clarin.com/img/2026/12/12/35BU5gkVv_1200x630__1.jpg",
+        "titulo": "La derecha española pone en riesgo la renovación de las sanciones europeas a Venezuela",
+        "link": "https://www.clarin.com/mundo/derecha-espanola-pone-riesgo-renovacion-sanciones-europeas-venezuela_0_Fvn5RbBcth.html",
+        "imagen": "https://www.clarin.com/img/2026/12/12/4marUD8-__1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 12 Dec 2026 13:48:59 +0000"
+        "fecha": "Sat, 12 Dec 2026 18:04:00 +0000"
       },
       {
         "titulo": "La Iglesia llena el vacío que el régimen cubano deja en sus ancianos más vulnerables",
@@ -454,11 +454,11 @@
         "fecha": "Sat, 12 Dec 2026 19:02:49 +0000"
       },
       {
-        "titulo": "La respuesta de Dillom cuando lo compararon con Spinetta, Zeta Bosio y Lali: “Hablá si escuchás un músico mejor que vos”",
-        "link": "https://www.infobae.com/teleshow/2026/12/13/la-respuesta-de-dillom-cuando-lo-compararon-con-spinetta-zeta-bosio-y-lali-habla-si-escuchas-un-musico-mejor-que-vos/",
-        "imagen": "https://www.infobae.com/resizer/v2/PNWVEP34YVGT7KWSRRWSZEBYBQ.png?auth=0566e2ebd086b3813f2e620c4aa5419275618d21d62f7a2d91785e3181f444c1&smart=true&width=1920&height=1080",
+        "titulo": "Quién es el ex Gran Hermano que sorprendió al abrir una cuenta de OnlyFans: las fotos que vende a 15 dólares",
+        "link": "https://www.infobae.com/teleshow/2026/12/13/quien-es-el-ex-gran-hermano-que-sorprendio-al-abrir-una-cuenta-de-onlyfans-las-fotos-que-vende-a-15-dolares/",
+        "imagen": "https://www.infobae.com/resizer/v2/WTWVBQJQM5CRLJOEGTHEZKXFUE.png?auth=8e57b40087b2aaf8851e242eeef8f41a973df803dabb3080d8f867f0f94e9f51&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 00:22:19 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:51:11 +0000"
       },
       {
         "titulo": "Keanu Reeves volverá al universo de \"Cyberpunk 2077\" en una nueva serie antológica de Netflix",
@@ -482,11 +482,11 @@
         "fecha": "Sat, 12 Dec 2026 16:30:20 +0000"
       },
       {
-        "titulo": "Zaira Nara habló de su reconciliación con Jakob Von Plessen: “Es mi gran amor, lo vuelvo a elegir”",
-        "link": "https://www.infobae.com/teleshow/2026/12/12/zaira-nara-hablo-de-su-reconciliacion-con-jakob-von-plessen-es-mi-gran-amor-lo-vuelvo-a-elegir/",
-        "imagen": "https://www.infobae.com/resizer/v2/PAUPZXW4B5H3HLZUKWTL6AJU54.jpg?auth=069fe62cadc992f3b5b02fa73eb77ef44e6a2b98f991fbb5633fede8c37667aa&smart=true&width=1920&height=1080",
+        "titulo": "La respuesta de Dillom cuando lo compararon con Spinetta, Zeta Bosio y Lali: “Hablá si escuchás un músico mejor que vos”",
+        "link": "https://www.infobae.com/teleshow/2026/12/13/la-respuesta-de-dillom-cuando-lo-compararon-con-spinetta-zeta-bosio-y-lali-habla-si-escuchas-un-musico-mejor-que-vos/",
+        "imagen": "https://www.infobae.com/resizer/v2/PNWVEP34YVGT7KWSRRWSZEBYBQ.png?auth=0566e2ebd086b3813f2e620c4aa5419275618d21d62f7a2d91785e3181f444c1&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 12 Dec 2026 23:50:44 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:22:19 +0000"
       },
       {
         "titulo": "Mirtha Legrand será condecorada por la Embajada de España en Argentina",
@@ -510,11 +510,11 @@
         "fecha": "Sat, 12 Dec 2026 15:00:04 +0000"
       },
       {
-        "titulo": "La divertida noche de Juana Repetto y Linda Peretz en SEX: baile, sensualidad y coqueteo con los bailarines",
-        "link": "https://www.infobae.com/teleshow/2026/12/12/la-divertida-noche-de-juana-repetto-y-linda-peretz-en-sex-baile-sensualidad-y-coqueteo-con-los-bailarines/",
-        "imagen": "https://www.infobae.com/resizer/v2/DWIW2ZPIV5CRNGAREDQOGE6YFM.png?auth=8dc52bf62dfb660b45052c90f0678c394a9a14f8f15086257a09b96863ac244b&smart=true&width=1920&height=1080",
+        "titulo": "Zaira Nara habló de su reconciliación con Jakob Von Plessen: “Es mi gran amor, lo vuelvo a elegir”",
+        "link": "https://www.infobae.com/teleshow/2026/12/12/zaira-nara-hablo-de-su-reconciliacion-con-jakob-von-plessen-es-mi-gran-amor-lo-vuelvo-a-elegir/",
+        "imagen": "https://www.infobae.com/resizer/v2/PAUPZXW4B5H3HLZUKWTL6AJU54.jpg?auth=069fe62cadc992f3b5b02fa73eb77ef44e6a2b98f991fbb5633fede8c37667aa&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 12 Dec 2026 23:22:26 +0000"
+        "fecha": "Sat, 12 Dec 2026 23:50:44 +0000"
       }
     ],
     "tecnologia": [
@@ -533,11 +533,11 @@
         "fecha": "Sat, 12 Dec 2026 20:16:00 -0300"
       },
       {
-        "titulo": "Cómo hacer stickers con sonido en WhatsApp de los Saja Boys de Las guerreras K-pop",
-        "link": "https://www.infobae.com/tecno/2026/12/13/como-hacer-stickers-con-sonido-en-whatsapp-de-los-saja-boys-de-las-guerreras-k-pop/",
-        "imagen": "https://www.infobae.com/resizer/v2/KH7E44JUFNCWLPJJ25YUYCBVI4.jpeg?auth=7090ead6a9fef241adbc55b0dcca61e79d649f2730a879c58d50ea05af76b433&smart=true&width=1200&height=538",
+        "titulo": "ChatGPT permitirá que sus asistentes de IA tengan correo propio y respondan mensajes",
+        "link": "https://www.infobae.com/tecno/2026/12/13/chatgpt-permitira-que-sus-asistentes-de-ia-tengan-correo-propio-y-respondan-mensajes/",
+        "imagen": "https://www.infobae.com/resizer/v2/DDUQQEYXY5EKNIQ26PSIZI3YP4.JPG?auth=ff3c893eef2c6034294cd274342c8dd0aeca51f26f8bd04dc5360713763d42e3&smart=true&width=3000&height=2002",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 00:42:41 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:55:03 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -568,11 +568,11 @@
         "fecha": "Sat, 12 Dec 2026 14:22:00 -0300"
       },
       {
-        "titulo": "OpenAI aplazó a 2027 la presentación de su primer dispositivo, pero ya avanzan con patentes",
-        "link": "https://www.infobae.com/tecno/2026/12/13/openai-aplazo-a-2027-la-presentacion-de-su-primer-dispositivo-pero-ya-avanzan-con-patentes/",
-        "imagen": "https://www.infobae.com/resizer/v2/4QZLNXBWRJGTVHGG2CXJNC2MJA.JPG?auth=5cd03b8e991ef898607dfc616177881e3e70218beaa83e51ca44335ef57e125b&smart=true&width=3500&height=2333",
+        "titulo": "Cómo hacer stickers con sonido en WhatsApp de los Saja Boys de Las guerreras K-pop",
+        "link": "https://www.infobae.com/tecno/2026/12/13/como-hacer-stickers-con-sonido-en-whatsapp-de-los-saja-boys-de-las-guerreras-k-pop/",
+        "imagen": "https://www.infobae.com/resizer/v2/KH7E44JUFNCWLPJJ25YUYCBVI4.jpeg?auth=7090ead6a9fef241adbc55b0dcca61e79d649f2730a879c58d50ea05af76b433&smart=true&width=1200&height=538",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 00:32:59 +0000"
+        "fecha": "Sun, 13 Dec 2026 00:42:41 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -842,11 +842,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "Volcó una camioneta en la Ruta 2, a la altura de La Plata: el conductor fue hospitalizado",
-        "link": "https://www.eldia.com/policiales/volco-una-camioneta-en-la-ruta-2-a-la-altura-de-la-plata-el-conductor-fue-hospitalizado-policiales_1797122639",
+        "titulo": "Panorama definido para Gimnasia: jugará la Copa Sudamericana tras el triunfo de River en La Plata",
+        "link": "https://www.eldia.com/deportes/panorama-definido-para-gimnasia-jugara-la-copa-sudamericana-tras-el-triunfo-de-river-en-la-plata-deportes_1797123377",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 13 Dec 2026 00:44:10 GMT"
+        "fecha": "Sun, 13 Dec 2026 00:58:54 GMT"
       },
       {
         "titulo": "Violentos incidentes en el Estadio Único en la previa de la final entre River y Rosario",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 12 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "Cientos de hinchas de River quedaron afuera de la final en La Plata pese a tener entradas",
-        "link": "https://www.eldia.com/deportes/cientos-de-hinchas-de-river-quedaron-afuera-de-la-final-en-la-plata-pese-a-tener-entradas-deportes_1797117542",
+        "titulo": "Volcó una camioneta en la Ruta 2, a la altura de La Plata: el conductor fue hospitalizado",
+        "link": "https://www.eldia.com/policiales/volco-una-camioneta-en-la-ruta-2-a-la-altura-de-la-plata-el-conductor-fue-hospitalizado-policiales_1797122639",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 12 Dec 2026 23:19:45 GMT"
+        "fecha": "Sun, 13 Dec 2026 00:44:10 GMT"
       },
       {
         "titulo": "Se rompió un caño de ABSA y falta agua en un amplio sector de La Plata: la explicación de la empresa",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 11 Dec 2026 17:36:00 -0300"
       },
       {
-        "titulo": "FOTOS | A diferencia de la previa, adentro del Estadio hubo fiesta en las tribunas",
-        "link": "https://www.eldia.com/deportes/fotos-a-diferencia-de-la-previa-adentro-del-estadio-hubo-fiesta-en-las-tribunas-deportes_1797116244",
+        "titulo": "Cientos de hinchas de River quedaron afuera de la final en La Plata pese a tener entradas",
+        "link": "https://www.eldia.com/deportes/cientos-de-hinchas-de-river-quedaron-afuera-de-la-final-en-la-plata-pese-a-tener-entradas-deportes_1797117542",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 12 Dec 2026 22:57:57 GMT"
+        "fecha": "Sat, 12 Dec 2026 23:19:45 GMT"
       }
     ]
   }
