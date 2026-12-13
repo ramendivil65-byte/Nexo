@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Marixa Balli enfrentó a Esteban Mirol y contó la verdad de su pelea: “Me invitó a salir dos veces y se sintió muy rechazado”",
-   "link": "https://www.infobae.com/teleshow/2026/02/05/marixa-balli-enfrento-a-esteban-mirol-y-conto-la-verdad-de-su-pelea-me-invito-a-salir-dos-veces-y-se-sintio-muy-rechazado/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-09T22:31:53.346315+00:00"
-  },
   {
    "titulo": "Wall Street cerró con leve alza tras la suba de tasas de la Fed y previo a informe financiero de Nvidia",
    "link": "https://www.ambito.com/finanzas/los-futuros-wall-street-adelantan-una-caida-la-espera-la-decision-la-fed-y-los-balances-nvidia-n6353853",
@@ -11682,6 +11676,24 @@
    "link": "https://www.infobae.com/deportes/2026/12/13/el-manchester-united-perdio-con-el-ultimo-de-la-premier-league-y-continua-en-zona-de-descenso-el-gesto-del-final-de-pochettino/",
    "categoria": "deportes",
    "cuando": "2026-12-13T22:26:30.159600+00:00"
+  },
+  {
+   "titulo": "La felicidad de Moria Casán por ser la voz de El cielo de Abu, el corto animado con IA de Infobae: “Es hermoso”",
+   "link": "https://www.infobae.com/teleshow/2026/12/13/la-felicidad-de-moria-casan-por-ser-la-voz-de-el-cielo-de-abu-el-corto-animado-con-ia-de-infobae-es-hermoso/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-13T22:36:33.612044+00:00"
+  },
+  {
+   "titulo": "Tetris, Pong y NetHack: así usaron videojuegos como trampa para ralentizar a agentes de IA",
+   "link": "https://www.infobae.com/tecno/2026/12/13/tetris-pong-y-nethack-asi-usaron-videojuegos-como-trampa-para-ralentizar-a-agentes-de-ia/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-13T22:36:58.107118+00:00"
+  },
+  {
+   "titulo": "Investigan un brutal crimen en González Catán: lo mataron sin mediar palabra mientras estacionaba su auto",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/investigan-un-brutal-crimen-en-gonzalez-catan-lo-mataron-sin-mediar-palabra-mientras-estacionaba-su-auto/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-13T22:37:22.264772+00:00"
   }
  ]
 }
