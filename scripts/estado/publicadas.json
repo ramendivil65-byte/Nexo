@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Nvidia confirma nuevo salario de Jensen Huang: 1 dólar hasta 2028",
-   "link": "https://www.infobae.com/tecno/2026/12/09/nvidia-confirma-nuevo-salario-de-jensen-huang-1-dolar-hasta-2028/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-09T23:26:35.596066+00:00"
-  },
-  {
-   "titulo": "Polémica en la facultad de Medicina de la UNLP por un proyecto para eliminar una fecha de examen parcial",
-   "link": "https://www.0221.com.ar/universidad/polemica-la-facultad-medicina-la-unlp-un-proyecto-eliminar-una-fecha-examen-parcial-n138753",
-   "categoria": "local",
-   "cuando": "2026-12-09T23:26:59.856521+00:00"
-  },
   {
    "titulo": "Final del Torneo Clausura 2026: qué recorrido tendrán los hinchas de River y Rosario Central para ir a La Plata",
    "link": "https://www.c5n.com/deportes/final-del-torneo-clausura-2026-que-recorrido-tendran-los-hinchas-river-y-rosario-central-ir-la-plata-n256602",
@@ -11568,6 +11556,12 @@
    "link": "https://www.infobae.com/honduras/2026/12/13/alcalde-en-honduras-exige-justicia-tras-asesinato-de-sus-dos-hermanos-y-un-amigo/",
    "categoria": "internacional",
    "cuando": "2026-12-13T23:27:04.835427+00:00"
+  },
+  {
+   "titulo": "Semáforo de la economía: la recesión técnica podría prolongarse y dejar un arrastre negativo para 2027",
+   "link": "https://www.infobae.com/economia/2026/12/13/semaforo-de-la-economia-la-recesion-tecnica-podria-prolongarse-y-dejar-un-arrastre-negativo-para-2027/",
+   "categoria": "economia",
+   "cuando": "2026-12-13T23:31:49.609364+00:00"
   }
  ]
 }
