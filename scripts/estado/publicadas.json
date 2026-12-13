@@ -2,18 +2,6 @@
  "siguiente": 3,
  "publicadas": [
   {
-   "titulo": "Disney+ anunció la nueva serie documental \"Calvin Klein: El hombre detrás de la moda\"",
-   "link": "https://www.ambito.com/espectaculos/disney-anuncio-la-nueva-serie-documental-calvin-klein-el-hombre-detras-la-moda-n6354099",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-09T18:43:11.299980+00:00"
-  },
-  {
-   "titulo": "NVIDIA y Perplexity lanzan agentes de IA que pueden trabajar desde la nube o en tu computadora",
-   "link": "https://www.infobae.com/tecno/2026/12/09/nvidia-y-perplexity-lanzan-agentes-de-ia-que-pueden-trabajar-desde-la-nube-o-en-tu-computadora/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-09T18:45:15.092920+00:00"
-  },
-  {
    "titulo": "Ford Explorer ST: el SUV deportivo de 400 CV que llegará a la Argentina en 2027 y marcará su regreso",
    "link": "https://parabrisas.perfil.com/noticias/autos/ford-explorer-st-el-suv-deportivo-de-400-cv-que-llegara-a-la-argentina-en-2027-y-marcara-su-regreso.phtml",
    "categoria": "autos",
@@ -12456,6 +12444,30 @@
    "link": "https://www.infobae.com/america/mundo/2026/12/13/nuevo-hackeo-en-europa-el-tesoro-frances-sufrio-un-ciberataque-tras-los-robos-de-datos-del-verano/",
    "categoria": "internacional",
    "cuando": "2026-12-13T18:43:12.741575+00:00"
+  },
+  {
+   "titulo": "Guillermo Mondino: \"La Argentina hoy no tiene dinero para hacer una recompra de deuda”",
+   "link": "https://www.ambito.com/economia/guillermo-mondino-la-argentina-hoy-no-tiene-dinero-hacer-una-recompra-deuda-n6355286",
+   "categoria": "economia",
+   "cuando": "2026-12-13T18:46:34.476043+00:00"
+  },
+  {
+   "titulo": "Entre viñedos y montañas, las postales de Cami Homs y José Sosa en su viaje a Mendoza con su hija Aitana",
+   "link": "https://www.infobae.com/teleshow/2026/12/13/entre-vinedos-y-montanas-las-postales-de-cami-homs-y-jose-sosa-en-su-viaje-a-mendoza-con-su-hija-aitana/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-13T18:46:57.536166+00:00"
+  },
+  {
+   "titulo": "Verduras frescas o congeladas: qué factores definen su aporte nutricional en cada comida",
+   "link": "https://www.infobae.com/salud/2026/12/13/verduras-frescas-o-congeladas-que-factores-definen-su-aporte-nutricional-en-cada-comida/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-13T18:47:21.131959+00:00"
+  },
+  {
+   "titulo": "Rizo Libre: el proyecto cubano que usa el cuidado del cabello afro para hablar de identidad en la infancia",
+   "link": "https://www.infobae.com/cuba/2026/12/13/rizo-libre-el-proyecto-cubano-que-usa-el-cuidado-del-cabello-afro-para-hablar-de-identidad-en-la-infancia/",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T18:47:44.990190+00:00"
   }
  ]
 }
