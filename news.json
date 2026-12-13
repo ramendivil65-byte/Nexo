@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T02:21:00.038487+00:00",
+  "actualizado": "2026-12-13T02:25:38.342675+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Fernando Borroni, sobre los tres años de Javier Milei: \"Una de las peores imágenes de la democracia\"",
         "link": "https://www.c5n.com/politica/fernando-borroni-los-tres-anos-javier-milei-una-las-peores-imagenes-la-democracia-n256915",
-        "imagen": "https://media.c5n.com/p/8d978ecc5b04c33aadc3c0030ee3be97/adjuntos/326/videos/000/413/0000413823/1200x675/smart/milei-es-incapaz-entender-el-dolor-ajeno-fernando-borroni-tvr.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 23:07:27 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Javier Milei admitió que fue un \"año complicado\", pero aseguró: \"No tengo ninguna duda de que voy a ser reelecto\"",
         "link": "https://www.c5n.com/politica/javier-milei-admitio-que-fue-un-ano-complicado-pero-aseguro-no-tengo-ninguna-duda-que-voy-ser-reelecto-n256891",
-        "imagen": "https://media.c5n.com/p/0fa35208637fb3fba1885e61642f975b/adjuntos/326/imagenes/000/413/0000413585/1200x675/smart/javier-milei-6.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 17:34:00 -0300"
       },
@@ -203,11 +203,11 @@
         "fecha": "Sun, 13 Dec 2026 02:14:18 +0000"
       },
       {
-        "titulo": "Otamendi, luego de gritar campeón con River: \"Es un sueño del que no quiero despertar\"",
-        "link": "https://www.ole.com.ar/river-plate/river-rosario-central-torneo-clausura-campeon-nicolas-otamendi-primer-titulo_0_bRnJkYbQyY.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/13/BrxAJOuPz_1200x630__1.jpg",
+        "titulo": "Penal decisivo y desahogo de Almada: \"Escuchaba que vine a River por la plata y no es así\" y \"esto no se paga con nada\"",
+        "link": "https://www.ole.com.ar/river-plate/river-plate-thiago-almada-gol-penal-decisivo-millones-plata-mierda_0_K8VPzaneIf.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/13/dG5pzqXbM_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Sun, 13 Dec 2026 02:01:49 +0000"
+        "fecha": "Sun, 13 Dec 2026 02:10:42 +0000"
       },
       {
         "titulo": "El mal estado del césped del Estadio Único de La Plata también empañó la final entre River y Rosario Central",
@@ -442,7 +442,7 @@
       {
         "titulo": "El polémico video del cumpleaños de Wanda Nara: Martín Migueles quedó en la mira por un gesto con uno de sus hijos",
         "link": "https://www.c5n.com/ratingcero/el-polemico-video-del-cumpleanos-wanda-nara-martin-migueles-quedo-la-mira-un-gesto-uno-sus-hijos-n256916",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/66e9c2876f21836f2f647d6fde2cd03f/adjuntos/326/imagenes/000/413/0000413815/1200x675/smart/wanda-migueles-video.png",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 23:17:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Preocupación por la salud de Coca, la mamá de Iliana y Marina Calabró: fue internada de urgencia",
         "link": "https://www.c5n.com/ratingcero/preocupacion-la-salud-coca-la-mama-iliana-y-marina-calabro-fue-internada-urgencia-n256913",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/96813a4a23e28c9430a668be21a5ac54/adjuntos/326/imagenes/000/413/0000413793/1200x675/smart/coca-y-iliana-marina.jpeg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 22:33:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "El sentido mensaje de La Joaqui tras la profanación de la tumba de El Noba: \"Todos con vos siempre\"",
         "link": "https://www.c5n.com/ratingcero/el-sentido-mensaje-la-joaqui-la-profanacion-la-tumba-el-noba-todos-vos-siempre-n256909",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b1f19be3a9a680a5f4b454177d1bd5e0/adjuntos/326/imagenes/000/413/0000413743/1200x675/smart/la-joaqui-y-el-noba.jpeg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 21:28:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/3821e4dac4329e76e8897e6dd05e0324/adjuntos/326/imagenes/000/407/0000407704/1200x675/smart/gta-vi.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 13:42:00 -0300"
-      },
-      {
-        "titulo": "ChatGPT permitirá que sus asistentes de IA tengan correo propio y respondan mensajes",
-        "link": "https://www.infobae.com/tecno/2026/12/13/chatgpt-permitira-que-sus-asistentes-de-ia-tengan-correo-propio-y-respondan-mensajes/",
-        "imagen": "https://www.infobae.com/resizer/v2/DDUQQEYXY5EKNIQ26PSIZI3YP4.JPG?auth=ff3c893eef2c6034294cd274342c8dd0aeca51f26f8bd04dc5360713763d42e3&smart=true&width=3000&height=2002",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 00:55:03 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
