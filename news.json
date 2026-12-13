@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T20:25:36.853768+00:00",
+  "actualizado": "2026-12-13T20:31:05.188901+00:00",
   "categorias": {
     "politica": [
       {
@@ -19,7 +19,7 @@
       {
         "titulo": "Javier Milei volvió a cruzar a la UCA: \"No mide la pobreza, analiza la situación de los pobres\"",
         "link": "https://www.c5n.com/politica/javier-milei-volvio-cruzar-la-uca-no-mide-la-pobreza-analiza-la-situacion-los-pobres-n256934",
-        "imagen": "https://media.c5n.com/p/08d7e064e7e9da128e672cb61d8cfe9b/adjuntos/326/imagenes/000/395/0000395689/1200x675/smart/milei-enojado.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 11:27:00 -0300"
       },
@@ -54,7 +54,7 @@
       {
         "titulo": "Caso $LIBRA: las mil y una para blindar al Presidente",
         "link": "https://www.c5n.com/politica/caso-libra-las-mil-y-una-blindar-al-presidente-n256932",
-        "imagen": "https://media.c5n.com/p/ee7a4a0c7115461e22d00424ae81abc6/adjuntos/326/imagenes/000/359/0000359974/1200x675/smart/libra-milei.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 10:59:28 -0300"
       },
@@ -177,7 +177,7 @@
       {
         "titulo": "Video del escándalo de Gabriel Valverde en Bolivia: lo echaron, pisó al árbitro y le pegó una trompada",
         "link": "https://www.ambito.com/deportes/video-del-escandalo-gabriel-valverde-bolivia-lo-echaron-piso-al-arbitro-y-le-pego-una-trompada-n6355392",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/0b7be039d807a345820996a8aa12d92c/adjuntos/239/imagenes/043/831/0043831426/1200x675/629x174:649x194/captura-agresion-futbol-bolivia-valverde.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 14:23:50 -0300"
       },
@@ -196,11 +196,11 @@
         "fecha": "Sun, 13 Dec 2026 16:40:00 -0300"
       },
       {
-        "titulo": "Las emotivas palabras de Santiago Espíndola tras el título con River: de las cuatro comidas al día a la formación como persona",
-        "link": "https://www.infobae.com/deportes/2026/12/13/las-emotivas-palabras-de-santiago-espindola-tras-el-titulo-con-river-de-las-cuatro-comidas-al-dia-a-la-formacion-como-persona/",
-        "imagen": "https://www.infobae.com/resizer/v2/XUQVUHZJRVE6ZCOOGV5KPH62VI.JPG?auth=be36ac0ab5e752dfe4fc4d2a18562fc9f6ead147de29a61ba3e963c95907fae0&smart=true&width=4182&height=2767",
+        "titulo": "Elecciones históricas en Independiente, con cinco listas en la pelea por la presidencia: el horario de votación se extendió hasta las 19",
+        "link": "https://www.infobae.com/deportes/2026/12/13/independiente-celebrara-unas-elecciones-historicas-con-cinco-listas-en-la-pelea-por-la-presidencia-todo-lo-que-hay-que-saber/",
+        "imagen": "https://www.infobae.com/resizer/v2/A43EXGS2WBBS7JNAVSHT3PPQ5Y.jpg?auth=7c69c167949a84dbcff8b0575377d5436ebe5d9af92c896fb464aa1d756bedef&smart=true&width=1920&height=1281",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 20:08:44 +0000"
+        "fecha": "Sun, 13 Dec 2026 20:23:41 +0000"
       },
       {
         "titulo": "El giro de Gio González, el héroe de River de último minuto",
@@ -214,7 +214,7 @@
         "link": "https://www.eldia.com/deportes/elecciones-en-independiente-donde-votar-y-quienes-son-los-candidatos-deportes_1797172560",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Sun, 13 Dec 2026 20:03:45 GMT"
+        "fecha": "Sun, 13 Dec 2026 20:22:20 GMT"
       },
       {
         "titulo": "La Conmebol saludó a Estudiantes y Gimnasia por su clasificación a la Copa Sudamericana",
@@ -254,7 +254,7 @@
       {
         "titulo": "Elecciones en Independiente: cinco candidatos disputan la presidencia del club de Avellaneda",
         "link": "https://www.ambito.com/deportes/elecciones-independiente-cinco-candidatos-disputan-la-presidencia-del-club-avellaneda-n6355375",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/286b331ded200e2dd7db35bb8831724b/adjuntos/239/imagenes/043/831/0043831461/1200x675/553x417:573x437/elecciones-independiente-hinchas-sede-social.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 12:54:00 -0300"
       }
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/3821e4dac4329e76e8897e6dd05e0324/adjuntos/326/imagenes/000/407/0000407704/1200x675/smart/gta-vi.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 13:42:00 -0300"
-      },
-      {
-        "titulo": "Una editorial demandó a la empresa de Elon Musk: acusa a Grok de entrenarse con libros pirateados",
-        "link": "https://www.infobae.com/estados-unidos/2026/12/13/una-editorial-demando-a-la-empresa-de-elon-musk-acusa-a-grok-de-entrenarse-con-libros-pirateados/",
-        "imagen": "https://www.infobae.com/resizer/v2/J7CCXI2EVJBCFL5CHUTETACZWY.png?auth=2d291ed76b658282bd4a4510c7314ddddb1b0c6a7d6c5cfbb09d79674f14bb1d&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 19:42:18 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
