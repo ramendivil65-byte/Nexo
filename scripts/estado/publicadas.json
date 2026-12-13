@@ -1,84 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Santa Fe: hallaron muerto a un matrimonio de ancianos e investigan un femicidio seguido de suicidio",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/09/santa-fe-hallaron-muerto-a-un-matrimonio-de-ancianos-e-investigan-un-femicidio-seguido-de-suicidio/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-09T19:06:27.357698+00:00"
-  },
-  {
-   "titulo": "Vapear se asocia a cambios en la estructura del ojo que aumentan el riesgo de pérdida de visión",
-   "link": "https://www.infobae.com/salud/2026/12/09/vapear-se-asocia-a-cambios-en-la-estructura-del-ojo-que-aumentan-el-riesgo-de-perdida-de-vision/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-09T19:06:51.369036+00:00"
-  },
-  {
-   "titulo": "Caso $LIBRA: la PIA presentó dos nuevos recursos para intentar voltear los sobreseimientos",
-   "link": "https://www.c5n.com/politica/caso-librala-pia-presento-dos-nuevos-recursos-intentar-voltear-los-sobreseimientos-n256556",
-   "categoria": "politica",
-   "cuando": "2026-12-09T19:07:16.130181+00:00"
-  },
-  {
-   "titulo": "Ante al avance de la ultraderecha en Alemania, el Vaticano confía en que Europa resistirá: \"Esperamos que tenga la fuerza suficiente\"",
-   "link": "https://www.clarin.com/mundo/avance-ultraderecha-alemania-vaticano-confia-europa-resistira-esperamos-fuerza-suficiente_0_xHQmH4PmJP.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T19:07:40.127377+00:00"
-  },
-  {
-   "titulo": "En medio del conflicto judicial, la UATRE apeló la resolución y ratificó la candidatura de Voytenco",
-   "link": "https://www.clarin.com/rural/medio-conflicto-judicial-uatre-apelo-resolucion-ratifico-candidatura-voytenco_0_RZdGgEhX2E.html",
-   "categoria": "economia",
-   "cuando": "2026-12-09T19:08:04.279243+00:00"
-  },
-  {
-   "titulo": "El pedido de Boca que podría cambiar los planes de Estudiantes para la Recopa de Campeones",
-   "link": "https://www.0221.com.ar/estudiantes/el-inesperado-pedido-que-boca-hizo-afa-y-podria-alterar-los-planes-estudiantes-n138739",
-   "categoria": "deportes",
-   "cuando": "2026-12-09T19:08:27.291405+00:00"
-  },
-  {
-   "titulo": "Nora Colosimo publicó un video de sus clases de danza y encendió los rumores de su inclusión en Bailando con las Estrellas",
-   "link": "https://www.infobae.com/teleshow/2026/12/09/nora-colosimo-publico-un-video-de-sus-clases-de-danza-y-encendio-los-rumores-de-su-inclusion-en-bailando-con-las-estrellas/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-09T19:08:50.389473+00:00"
-  },
-  {
-   "titulo": "Cordón rojo vs. cordón amarillo: qué maniobras están prohibidas en cada caso según la Ley Nacional de Tránsito",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/09/cordon-rojo-vs-cordon-amarillo-que-maniobras-estan-prohibidas-en-cada-caso-segun-la-ley-nacional-de-transito/",
-   "categoria": "autos",
-   "cuando": "2026-12-09T19:09:13.458052+00:00"
-  },
-  {
-   "titulo": "Vivía en barrios cerrados con identidad falsa: cayó un capo narco uruguayo que ordenó dos fusilamientos en Recoleta y Pilar",
-   "link": "https://www.clarin.com/policiales/vivia-barrios-cerrados-identidad-falsa-cayo-capo-narco-uruguayo-ordeno-fusilamientos-recoleta-pilar_0_jfqDJszIQU.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-09T19:09:36.387137+00:00"
-  },
-  {
-   "titulo": "Javier Milei volvió a arremeter contra Agustín Salvia: lo trató de \"delincuente\" y habló de \"maniobras cómplices\"",
-   "link": "https://www.ambito.com/politica/javier-milei-volvio-arremeter-contra-agustin-salvia-lo-trato-delincuente-y-hablo-maniobras-complices-n6354084",
-   "categoria": "politica",
-   "cuando": "2026-12-09T19:09:59.662869+00:00"
-  },
-  {
-   "titulo": "Qué razones dio la Justicia española para absolver al exfutbolista Dani Alves por la acusación de violar a una joven de 22 años",
-   "link": "https://www.c5n.com/mundo/que-razones-dio-la-justicia-espanola-absolver-al-exfutbolista-dani-alves-la-acusacion-violar-una-joven-22-anos-n256567",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T19:10:23.238075+00:00"
-  },
-  {
-   "titulo": "Más litros, menos dólares: la paradoja detrás de la recuperación de las exportaciones argentinas de vino",
-   "link": "https://www.infobae.com/economia/2026/12/09/mas-litros-menos-dolares-la-paradoja-detras-de-la-recuperacion-de-las-exportaciones-argentinas-de-vino/",
-   "categoria": "economia",
-   "cuando": "2026-12-09T19:10:46.541936+00:00"
-  },
-  {
-   "titulo": "\"Me faltaron el respeto\" y \"tengo amigos muy mecha corta\": Leandro Paredes contó cómo se generó el escándalo en la panchería",
-   "link": "https://www.clarin.com/deportes/faltaron-respeto-amigos-mecha-corta-leandro-paredes-conto-genero-escandalo-pancheria_0_r2Qub9CuQF.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-09T19:11:10.226999+00:00"
-  },
   {
    "titulo": "Bad Bunny fue elegido ícono de 2026 por la revista Time: las claves de su consagración mundial",
    "link": "https://www.clarin.com/espectaculos/bad-bunny-elegido-icono-2026-revista-time-claves-consagracion-mundial_0_ovzkwkxqew.html",
@@ -12336,6 +12258,12 @@
    "link": "https://www.ambito.com/economia/conviene-un-plazo-fijo-tradicional-o-conviene-apostar-al-plazo-fijo-uva-diciembre-n6354975",
    "categoria": "economia",
    "cuando": "2026-12-13T19:06:27.484917+00:00"
+  },
+  {
+   "titulo": "iOS 27 para iPhone en Android: así lo lograron con una app y reconoce gestos",
+   "link": "https://www.infobae.com/tecno/2026/12/13/ios-27-para-iphone-en-android-asi-lo-lograron-con-una-app-y-reconoce-gestos/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-13T19:11:36.091475+00:00"
   }
  ]
 }
