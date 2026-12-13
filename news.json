@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T01:35:38.994618+00:00",
+  "actualizado": "2026-12-13T01:40:57.657274+00:00",
   "categorias": {
     "politica": [
       {
@@ -38,11 +38,11 @@
         "fecha": "Sun, 13 Dec 2026 00:42:46 +0000"
       },
       {
-        "titulo": "El contexto internacional juega a favor de CFK en el reclamo ante la ONU",
-        "link": "https://www.tiempoar.com.ar/ta_article/el-contexto-internacional-juega-a-favor-de-cfk-en-reclamo-ante-la-onu/",
+        "titulo": "El Episcopado cree que el ataque de Milei no es solo contra Salvia",
+        "link": "https://www.tiempoar.com.ar/ta_article/el-episcopado-cree-que-el-ataque-de-milei-no-es-solo-contra-salvia/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Sun, 13 Dec 2026 01:26:47 +0000"
+        "fecha": "Sun, 13 Dec 2026 01:36:30 +0000"
       },
       {
         "titulo": "Reunión en Rosario pidió por \"otro modelo de país\": \"Con este, no hay futuro posible\"",
@@ -80,11 +80,11 @@
         "fecha": "Sat, 12 Dec 2026 23:32:18 +0000"
       },
       {
-        "titulo": "El enigma detrás de la explosiva denuncia de un diputado de LLA contra Santiago Caputo",
-        "link": "https://www.tiempoar.com.ar/ta_article/enigma-detras-de-explosiva-denuncia-de-diputado-de-lla-contra-santiago-caputo/",
+        "titulo": "El contexto internacional juega a favor de CFK en el reclamo ante la ONU",
+        "link": "https://www.tiempoar.com.ar/ta_article/el-contexto-internacional-juega-a-favor-de-cfk-en-reclamo-ante-la-onu/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Sun, 13 Dec 2026 01:10:54 +0000"
+        "fecha": "Sun, 13 Dec 2026 01:26:47 +0000"
       }
     ],
     "economia": [
@@ -177,7 +177,7 @@
       {
         "titulo": "Con River campeón, así quedaron los clasificados argentinos a la Copa Libertadores 2027",
         "link": "https://www.ambito.com/deportes/con-river-campeon-asi-quedaron-los-clasificados-argentinos-la-copa-libertadores-2027-n6355304",
-        "imagen": "https://media.ambito.com/p/92ce877071bc8e1b701b62e506273fad/adjuntos/239/imagenes/043/831/0043831056/1200x675/smart/libertadores.png",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Sat, 12 Dec 2026 22:31:00 -0300"
       },
@@ -191,7 +191,7 @@
       {
         "titulo": "River campeón: los mejores memes de la final entre el Millonario y Rosario Central",
         "link": "https://www.c5n.com/deportes/river-campeon-los-mejores-memes-la-final-el-millonario-y-rosario-central-n256917",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/226b295aec91f3c20b071fa4fa087979/adjuntos/326/imagenes/000/413/0000413817/1200x675/smart/san-beltran.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 22:25:00 -0300"
       },
@@ -214,7 +214,7 @@
         "link": "https://www.eldia.com/deportes/el-mal-estado-del-cesped-del-estadio-unico-de-la-plata-tambien-empano-la-final-entre-river-y-rosario-central-deportes_1797124657",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Sun, 13 Dec 2026 01:23:38 GMT"
+        "fecha": "Sun, 13 Dec 2026 01:32:25 GMT"
       },
       {
         "titulo": "VIDEO | La definición por penales: River campeón tras vencer a Rosario Central en La Plata",
@@ -231,6 +231,13 @@
         "fecha": "Sun, 13 Dec 2026 00:58:54 GMT"
       },
       {
+        "titulo": "El campeonato que River consiguió en La Plata se festejó en 7 y 50",
+        "link": "https://www.0221.com.ar/deportes/el-campeonato-que-river-consiguio-la-plata-se-festejo-7-y-50-n138911",
+        "imagen": "https://media.0221.com.ar/p/0bf8349d829b72ed65390713003193be/adjuntos/357/imagenes/100/308/0100308253/1200x630/2122x1505:2142x1525/fesyejo-river-7-y-50-7.jpeg",
+        "fuente": "0221 Deportes",
+        "fecha": "Sat, 12 Dec 2026 22:30:00 -0300"
+      },
+      {
         "titulo": "Después de tres años, Gimnasia regresa a la Copa Sudamericana",
         "link": "https://www.0221.com.ar/gimnasia/despues-tres-anos-gimnasia-regresa-la-copa-sudamericana-n138897",
         "imagen": "https://media.0221.com.ar/p/77f29a357ea24dddd00c501caa44d18d/adjuntos/357/imagenes/100/302/0100302903/1200x630/2152x929:2172x949/gimnasia-belgrano-janson-seoane-festejo-3-gol.jpeg",
@@ -240,23 +247,16 @@
       {
         "titulo": "River le ganó por penales a Rosario Central en La Plata y se consagró campeón del Torneo Clausura",
         "link": "https://www.0221.com.ar/deportes/river-le-gano-penales-rosario-central-la-plata-y-se-consagro-campeon-del-torneo-clausura-n138910",
-        "imagen": "https://media.0221.com.ar/p/661291073ac065e68acef17185b8f810/adjuntos/357/imagenes/100/307/0100307569/1200x630/1108x584:1128x604/river-rosario-central-borre-ibarra.png",
+        "imagen": "https://media.0221.com.ar/p/8499b33ef30b40c07988af065c76ea3f/adjuntos/357/imagenes/100/308/0100308257/1200x630/671x591:691x611/river-campeon-del-torneo-clausura-2026-1.jpeg",
         "fuente": "0221 Deportes",
         "fecha": "Sat, 12 Dec 2026 21:53:00 -0300"
       },
       {
-        "titulo": "En medio del escándalo en el Estadio Único, cientos de hinchas que tenían entradas no pudieron ingresar",
-        "link": "https://www.0221.com.ar/deportes/en-medio-del-escandalo-el-estadio-unico-cientos-hinchas-que-tenian-entradas-no-pudieron-ingresar-n138909",
-        "imagen": "https://media.0221.com.ar/p/10c75774309285c2903e07c9a5cc4f12/adjuntos/357/imagenes/100/308/0100308249/1200x630/1048x479:1068x499/final-river-rosario-central-hincha-entrada.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Sat, 12 Dec 2026 21:06:00 -0300"
-      },
-      {
-        "titulo": "Dólar hoy: a cuánto cotiza este sábado 12 de diciembre",
-        "link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-sabado-12-diciembre-n6355119",
-        "imagen": "https://media.ambito.com/p/9dc6ef35a1f5f1b47947609dd433594b/adjuntos/239/imagenes/042/747/0042747608/dolar-blue.jpg",
+        "titulo": "River se hizo grande en los penales y se convirtió en el campeón del Torneo Clausura",
+        "link": "https://www.ambito.com/deportes/river-y-rosario-central-definen-el-torneo-clausura-hora-formaciones-y-como-ver-la-final-n6355140",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Sat, 12 Dec 2026 22:09:00 -0300"
+        "fecha": "Sat, 12 Dec 2026 21:57:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -442,7 +442,7 @@
       {
         "titulo": "Preocupación por la salud de Coca, la mamá de Iliana y Marina Calabró: fue internada de urgencia",
         "link": "https://www.c5n.com/ratingcero/preocupacion-la-salud-coca-la-mama-iliana-y-marina-calabro-fue-internada-urgencia-n256913",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/96813a4a23e28c9430a668be21a5ac54/adjuntos/326/imagenes/000/413/0000413793/1200x675/smart/coca-y-iliana-marina.jpeg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 22:33:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "El sentido mensaje de La Joaqui tras la profanación de la tumba de El Noba: \"Todos con vos siempre\"",
         "link": "https://www.c5n.com/ratingcero/el-sentido-mensaje-la-joaqui-la-profanacion-la-tumba-el-noba-todos-vos-siempre-n256909",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b1f19be3a9a680a5f4b454177d1bd5e0/adjuntos/326/imagenes/000/413/0000413743/1200x675/smart/la-joaqui-y-el-noba.jpeg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 21:28:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "El doloroso episodio que vivió Danelik de Gran Hermano y que provocó su furioso descargo: \"No saben el dolor que me da\"",
         "link": "https://www.c5n.com/ratingcero/el-doloroso-episodio-que-vivio-danelik-gran-hermano-y-que-provoco-su-furioso-descargo-no-saben-el-dolor-que-me-da-n256899",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/5052115ee09dba558d671bd316ee5591/adjuntos/326/imagenes/000/413/0000413672/1200x675/smart/danelikkk.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 20:26:00 -0300"
       },
