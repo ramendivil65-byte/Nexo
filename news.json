@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-13T11:15:49.059406+00:00",
+  "actualizado": "2026-12-13T11:20:49.633813+00:00",
   "categorias": {
     "politica": [
       {
-        "titulo": "Con el Presupuesto 2027, Reforma Política y Malvinas como protagonistas, se viene una semana de doble sesión",
-        "link": "https://www.ambito.com/politica/con-el-presupuesto-reforma-y-malvinas-como-protagonistas-se-viene-una-semana-doble-sesion-n6354873",
-        "imagen": "https://media.ambito.com/p/93a0bf647ee9c6785707b5464c288291/adjuntos/239/imagenes/043/336/0043336776/1200x675/2664x1691:2684x1711/javier-milei-karina-milei-congreso.jpg",
+        "titulo": "Operativo primera vuelta: el fantasma del balotaje acelera la interna libertaria y les sube el precio a los aliados",
+        "link": "https://www.ambito.com/politica/operativo-primera-vuelta-el-fantasma-del-balotaje-acelera-la-interna-libertaria-y-les-sube-el-precio-los-aliados-n6355015",
+        "imagen": "https://media.ambito.com/p/2f6aeb3068c23a5b65e1a39c783d8419/adjuntos/239/imagenes/043/830/0043830956/1200x675/smart/javier-milei-bcra-bullrich.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 00:00:00 -0300"
       },
@@ -45,9 +45,9 @@
         "fecha": "Sun, 13 Dec 2026 01:36:30 +0000"
       },
       {
-        "titulo": "Operativo primera vuelta: el fantasma del balotaje acelera la interna libertaria y les sube el precio a los aliados",
-        "link": "https://www.ambito.com/politica/operativo-primera-vuelta-el-fantasma-del-balotaje-acelera-la-interna-libertaria-y-les-sube-el-precio-los-aliados-n6355015",
-        "imagen": "https://media.ambito.com/p/2f6aeb3068c23a5b65e1a39c783d8419/adjuntos/239/imagenes/043/830/0043830956/1200x675/smart/javier-milei-bcra-bullrich.jpg",
+        "titulo": "Con el Presupuesto 2027, Reforma Política y Malvinas como protagonistas, se viene una semana de doble sesión",
+        "link": "https://www.ambito.com/politica/con-el-presupuesto-reforma-y-malvinas-como-protagonistas-se-viene-una-semana-doble-sesion-n6354873",
+        "imagen": "https://media.ambito.com/p/93a0bf647ee9c6785707b5464c288291/adjuntos/239/imagenes/043/336/0043336776/1200x675/2664x1691:2684x1711/javier-milei-karina-milei-congreso.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 00:00:00 -0300"
       },
@@ -777,13 +777,6 @@
     ],
     "vida_sana": [
       {
-        "titulo": "Cómo influye el exceso de peso en la apnea del sueño y qué cambios pueden mejorarla",
-        "link": "https://www.infobae.com/salud/2026/12/13/como-influye-el-exceso-de-peso-en-la-apnea-del-sueno-y-que-cambios-pueden-mejorarla/",
-        "imagen": "https://www.infobae.com/resizer/v2/27E3C46ODBAH3OQB7SV4JEXNI4.png?auth=8e083089084c2cf1725d282259a4f77745c6a9e3564824dedacf8ebed900382e&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Sun, 13 Dec 2026 09:00:01 +0000"
-      },
-      {
         "titulo": "Qué hacer para combatir el insomnio: los 8 hábitos que recomiendan los especialistas",
         "link": "https://www.infobae.com/salud/2026/12/13/que-hacer-para-combatir-el-insomnio-los-8-habitos-que-recomiendan-los-especialistas/",
         "imagen": "https://www.infobae.com/resizer/v2/2KYAOIYVQVGZLEURRP3PXKZYIE.png?auth=6c3b3aa0d0098992fc582b4700384e4ce57778b8e7dab16a8e726e784d4adc08&smart=true&width=2752&height=1536",
@@ -791,16 +784,23 @@
         "fecha": "Sun, 13 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Más allá de la banana: 10 alimentos que pueden sumar potasio al desayuno",
-        "link": "https://www.infobae.com/salud/2026/12/13/mas-alla-de-la-banana-10-alimentos-que-pueden-sumar-potasio-al-desayuno/",
-        "imagen": "https://www.infobae.com/resizer/v2/5MIP65OE2ZGJZKNFQQTHM3FFMA.png?auth=bd81333331d14b0f29ecf76be7d546bb1136214e8b08b4500998f7aa6bd9edfc&smart=true&width=2752&height=1536",
+        "titulo": "Cómo influye el exceso de peso en la apnea del sueño y qué cambios pueden mejorarla",
+        "link": "https://www.infobae.com/salud/2026/12/13/como-influye-el-exceso-de-peso-en-la-apnea-del-sueno-y-que-cambios-pueden-mejorarla/",
+        "imagen": "https://www.infobae.com/resizer/v2/27E3C46ODBAH3OQB7SV4JEXNI4.png?auth=8e083089084c2cf1725d282259a4f77745c6a9e3564824dedacf8ebed900382e&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Sun, 13 Dec 2026 07:00:00 +0000"
+        "fecha": "Sun, 13 Dec 2026 09:00:01 +0000"
       },
       {
         "titulo": "Cómo reconocer una trombosis venosa profunda y qué hacer para reducir sus riesgos",
         "link": "https://www.infobae.com/salud/2026/12/13/como-reconocer-una-trombosis-venosa-profunda-y-que-hacer-para-reducir-sus-riesgos/",
         "imagen": "https://www.infobae.com/resizer/v2/G3Z27CMI3NE7TIC34KMIQRHMR4.png?auth=4ae98e00e5dac6cbeaf130458607d6e010ea58d7e0f8f209bf3e6bc03c91180e&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Sun, 13 Dec 2026 07:00:00 +0000"
+      },
+      {
+        "titulo": "Más allá de la banana: 10 alimentos que pueden sumar potasio al desayuno",
+        "link": "https://www.infobae.com/salud/2026/12/13/mas-alla-de-la-banana-10-alimentos-que-pueden-sumar-potasio-al-desayuno/",
+        "imagen": "https://www.infobae.com/resizer/v2/5MIP65OE2ZGJZKNFQQTHM3FFMA.png?auth=bd81333331d14b0f29ecf76be7d546bb1136214e8b08b4500998f7aa6bd9edfc&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 13 Dec 2026 07:00:00 +0000"
       },
@@ -842,11 +842,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "Muerte, presuntas coimas y un allanamiento: los indicios que refuerzan la hipótesis del suicidio del funcionario del PAMI",
+        "titulo": "Muerte, presuntas coimas y un allanamiento: indicios refuerzan la hipótesis del suicidio del funcionario del PAMI",
         "link": "https://www.eldia.com/policiales/muerte-presuntas-coimas-y-un-allanamiento-los-indicios-que-refuerzan-la-hipotesis-del-suicidio-del-funcionario-del-pami-policiales_1797160020",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 13 Dec 2026 11:12:39 GMT"
+        "fecha": "Sun, 13 Dec 2026 11:20:14 GMT"
       },
       {
         "titulo": "El papá de Kim Gómez realizará una mateada en La Plata para promover una rifa solidaria",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 11 Dec 2026 17:36:00 -0300"
       },
       {
-        "titulo": "Se esperan tormentas durante todo el domingo y hay alertas en gran parte del país",
-        "link": "https://www.eldia.com/informacion-general/se-esperan-tormentas-durante-todo-el-domingo-y-hay-alertas-en-gran-parte-del-pais-informacion-general_1797157440",
+        "titulo": "Banda descontrolada: River volvió a ponerse de pie",
+        "link": "https://www.eldia.com/deportes/banda-descontrolada-river-volvio-a-ponerse-de-pie-deportes_1797148237",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 13 Dec 2026 10:30:19 GMT"
+        "fecha": "Sun, 13 Dec 2026 10:12:15 GMT"
       }
     ]
   }
