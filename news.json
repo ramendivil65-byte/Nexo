@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T14:40:52.730230+00:00",
+  "actualizado": "2026-12-13T14:45:51.270840+00:00",
   "categorias": {
     "politica": [
       {
@@ -47,7 +47,7 @@
       {
         "titulo": "Javier Milei viajó a EEUU para el G20 y buscará una nueva foto con Donald Trump",
         "link": "https://www.ambito.com/politica/javier-milei-viaja-eeuu-el-g20-expectativa-una-reunion-donald-trump-y-medio-la-tension-el-reino-unido-n6355292",
-        "imagen": "https://media.ambito.com/p/29ba5ccaf5eb2db00a84a5b7f8030cab/adjuntos/239/imagenes/043/714/0043714850/1200x675/1397x300:1417x320/javier-milei-y-donald-trump.png",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 11:35:00 -0300"
       },
@@ -114,7 +114,7 @@
         "link": "https://www.infobae.com/economia/2026/12/13/posible-cepo-dolar-y-deuda-la-vision-de-un-ex-funcionario-del-fmi-para-que-la-argentina-preserve-el-cambio-de-rumbo-que-inicio-milei/",
         "imagen": "https://www.infobae.com/resizer/v2/G5UOBRGGFRFZVCW2ZVF627HLAY.png?auth=ce3ed09424beb38206d7402f270dcd439c644fddd58ba6008bac230b34bd1a87&smart=true&width=956&height=561",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 14:21:40 +0000"
+        "fecha": "Sun, 13 Dec 2026 14:38:59 +0000"
       },
       {
         "titulo": "Parques solares en Buenos Aires",
@@ -203,11 +203,18 @@
         "fecha": "Sun, 13 Dec 2026 13:41:34 +0000"
       },
       {
-        "titulo": "La Roca, el ex seguridad de River que reapareció en la final del Clausura contra Central",
-        "link": "https://www.ole.com.ar/river-plate/river-laroca-diegomoreno-estadiounicolaplata_0_Z2Cdv3645R.html",
-        "imagen": "https://www.ole.com.ar/images/2026/03/10/hHFnF8zsz_1200x630__1.jpg",
+        "titulo": "Volvió el suéter rojo de D'Onofrio en la final de River en La Plata",
+        "link": "https://www.ole.com.ar/river-plate/river-rodolfodonofrio-sueterrojo-estadiounicodiegoarmandomaradona_0_VEG8pdxwth.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/13/x9qD8PWCV_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Sun, 13 Dec 2026 13:50:29 +0000"
+        "fecha": "Sun, 13 Dec 2026 14:28:51 +0000"
+      },
+      {
+        "titulo": "Elecciones en Independiente: dónde votar en Avellaneda y quiénes son los candidatos",
+        "link": "https://www.eldia.com/deportes/elecciones-en-independiente-donde-votar-y-quienes-son-los-candidatos-deportes_1797172560",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sun, 13 Dec 2026 14:40:21 GMT"
       },
       {
         "titulo": "Banda descontrolada: River volvió a ponerse de pie y es campeón del Torneo Clausura",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sun, 13 Dec 2026 07:49:37 GMT"
-      },
-      {
-        "titulo": "Gravísimos incidentes: palos, corridas y varios hinchas heridos",
-        "link": "https://www.eldia.com/deportes/gravisimos-incidentes-palos-corridas-y-varios-hinchas-heridos-deportes_1797148117",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sun, 13 Dec 2026 07:48:37 GMT"
       },
       {
         "titulo": "La suma de dólares que recibe Estudiantes por la llegada de Esteban Obregón al Puebla",
@@ -510,9 +510,9 @@
         "fecha": "Sun, 13 Dec 2026 09:00:16 +0000"
       },
       {
-        "titulo": "Kevin Johansen, el músico que nació en Alaska, encontró su identidad en la Argentina y convirtió la libertad en bandera",
-        "link": "https://www.infobae.com/teleshow/2026/12/13/kevin-johansen-el-musico-que-nacio-en-alaska-encontro-su-identidad-en-la-argentina-y-convirtio-la-libertad-en-bandera/",
-        "imagen": "https://www.infobae.com/resizer/v2/N6CODQ54UNDATEBANFGP34HKJI.jpeg?auth=35112ffe9a21dd32f8e56818ab32050a0a67aeb15d1349d015c1e76bfbe1658a&smart=true&width=1280&height=853",
+        "titulo": "Noelia Marzol habla sobre la libertad que existe en su matrimonio: \"Lo decís y todos flashean que andás picoteando por otros lados\"",
+        "link": "https://www.infobae.com/teleshow/2026/12/13/noelia-marzol-habla-sobre-la-libertad-que-existe-en-su-matrimonio-lo-decis-y-todos-flashean-que-andas-picoteando-por-otros-lados/",
+        "imagen": "https://www.infobae.com/resizer/v2/7DHZ7CXYRZG3JF3ZCYSAOEN4GM.png?auth=6fd3c609511cbfa6e87b71e4aa77cd18a3431f251969e5192a37628067559d12&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
         "fecha": "Sun, 13 Dec 2026 05:00:00 +0000"
       }
