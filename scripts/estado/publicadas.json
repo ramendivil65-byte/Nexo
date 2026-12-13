@@ -1,30 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Un estudiante de la UTN quedó detenido por acceder a más de 1.400 cuentas de correo: más del 90% de las víctimas son mujeres",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/09/un-estudiante-de-la-utn-quedo-detenido-por-acceder-a-mas-de-1400-cuentas-de-correo-mas-del-90-de-las-victimas-son-mujeres/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-09T21:46:57.008938+00:00"
-  },
-  {
-   "titulo": "Firma de circular conjunta entre Finanzas y Contraloría permitirá detectar posibles irregularidades en licitaciones en Guatemala",
-   "link": "https://www.infobae.com/guatemala/2026/12/09/firma-de-circular-conjunta-entre-finanzas-y-contraloria-permitira-detectar-posibles-irregularidades-en-licitaciones-en-guatemala/",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T21:47:20.274514+00:00"
-  },
-  {
-   "titulo": "Gobierno de Guatemala presenta un registro para consultar la asistencia estatal y reducir la discrecionalidad",
-   "link": "https://www.infobae.com/guatemala/2026/12/09/gobierno-de-guatemala-presenta-un-registro-para-consultar-la-asistencia-estatal-y-reducir-la-discrecionalidad/",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T21:47:45.130653+00:00"
-  },
-  {
-   "titulo": "Marco Rubio afirma que el embargo a Cuba apunta al sector militar y permite el comercio privado",
-   "link": "https://www.infobae.com/cuba/2026/12/09/marco-rubio-afirma-que-el-embargo-a-cuba-apunta-al-sector-militar-y-permite-el-comercio-privado/",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T21:48:09.218966+00:00"
-  },
   {
    "titulo": "Del fútbol al ring: Brian Sarmiento y Emiliano Vecchio pelearán en un evento de streamers a fin de año",
    "link": "https://www.ambito.com/deportes/del-futbol-al-ring-brian-sarmiento-y-emiliano-vecchio-pelearan-un-evento-streamers-fin-ano-n6354191",
@@ -11814,6 +11790,12 @@
    "link": "https://www.infobae.com/tecno/2026/12/13/de-limpiar-banos-a-ser-imitado-en-san-francisco-el-recorrido-de-jensen-huang-el-ceo-de-nvidia-que-se-volvio-viral/",
    "categoria": "tecnologia",
    "cuando": "2026-12-13T21:41:32.980906+00:00"
+  },
+  {
+   "titulo": "Chubut y PAE apuestan al petróleo no convencional con USD 1.200 millones de inversión y capacitación de trabajadores en Estados Unidos",
+   "link": "https://www.infobae.com/economia/2026/12/13/chubut-y-pae-apuestan-al-petroleo-no-convencional-con-usd-1200-millones-de-inversion-y-capacitacion-de-trabajadores-en-estados-unidos/",
+   "categoria": "economia",
+   "cuando": "2026-12-13T21:51:26.408878+00:00"
   }
  ]
 }
