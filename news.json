@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T18:55:37.773038+00:00",
+  "actualizado": "2026-12-13T19:01:20.212177+00:00",
   "categorias": {
     "politica": [
       {
@@ -19,7 +19,7 @@
       {
         "titulo": "El G20 se muda a los hoteles de Donald Trump en Miami: lujo, diplomacia y cuestionamientos por conflictos de interés",
         "link": "https://www.ambito.com/mundo/el-g20-se-muda-los-hoteles-donald-trump-miami-lujo-diplomacia-y-cuestionamientos-conflictos-interes-n6355404",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/e3d8f9de7465d546aacccc0d4900753f/adjuntos/239/imagenes/042/747/0042747017/1200x675/520x292:540x312/mar-a-lago.jpg",
         "fuente": "Ámbito Mundo",
         "fecha": "Sun, 13 Dec 2026 15:39:00 -0300"
       },
@@ -61,7 +61,7 @@
       {
         "titulo": "Vladimir Putin activa Sarmat, el misil nuclear más poderoso de Rusia y lanza una advertencia a EEUU",
         "link": "https://www.ambito.com/mundo/vladimir-putin-activa-sarmat-el-misil-nuclear-mas-poderoso-rusia-y-lanza-una-advertencia-eeuu-n6355394",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/d865646855e3c0b1c8f64b578c8f0301/adjuntos/239/imagenes/043/831/0043831429/1200x675/smart/sarmat-misil-rusia.jpg",
         "fuente": "Ámbito Mundo",
         "fecha": "Sun, 13 Dec 2026 14:44:30 -0300"
       },
@@ -189,11 +189,11 @@
         "fecha": "Sun, 13 Dec 2026 16:30:18 +0000"
       },
       {
-        "titulo": "Números oficiales: cuántos hinchas de Boca asistieron a La Bombonera por el Día del Hincha",
-        "link": "https://www.c5n.com/deportes/numeros-oficiales-cuantos-hinchas-boca-asistieron-la-bombonera-el-dia-del-hincha-n256950",
-        "imagen": "",
+        "titulo": "Quién gana las elecciones en Independiente: los boca de urna y a qué hora se conocen los resultados",
+        "link": "https://www.c5n.com/deportes/quien-gana-las-elecciones-independiente-los-boca-urna-y-que-hora-se-conocen-los-resultados-n256952",
+        "imagen": "https://media.c5n.com/p/6a5594b934c0747dbddf0de23f1211c4/adjuntos/326/imagenes/000/413/0000413901/independiente-elecciones.jpg",
         "fuente": "C5N",
-        "fecha": "Sun, 13 Dec 2026 15:18:00 -0300"
+        "fecha": "Sun, 13 Dec 2026 15:55:00 -0300"
       },
       {
         "titulo": "El saludo de Antonelli que sorprendió, el incómodo momento de Russell y por qué no fue Verstappen: las perlitas de la gala de la FIA",
@@ -231,6 +231,13 @@
         "fecha": "Sun, 13 Dec 2026 11:22:53 GMT"
       },
       {
+        "titulo": "Estudiantes resolvió qué pasará con uno de los defensores surgidos de sus inferiores",
+        "link": "https://www.0221.com.ar/estudiantes/estudiantes-resolvio-que-pasara-uno-los-defensores-surgidos-sus-inferiores-n138933",
+        "imagen": "https://media.0221.com.ar/p/a0bb0ba29b4afe8c880869857299d42e/adjuntos/357/imagenes/100/183/0100183852/1200x630/1924x1221:1944x1241/gimnasia-estudiantes-clasico-reserva-43-gol-festejojpg.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Sun, 13 Dec 2026 15:53:00 -0300"
+      },
+      {
         "titulo": "Un juvenil de Estudiantes quedó libre y llega como promesa a otro equipo de Primera",
         "link": "https://www.0221.com.ar/estudiantes/un-juvenil-estudiantes-quedo-libre-y-llega-como-promesa-otro-equipo-primera-n138929",
         "imagen": "https://media.0221.com.ar/p/483e381c70e773bfa3448c21de7e758d/adjuntos/357/imagenes/100/216/0100216764/1200x630/946x620:966x640/estudiantes-2006-gimenezpng.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/585d60067a9974e4538f7dce59bddd1b/adjuntos/357/imagenes/100/308/0100308281/1200x630/smart/copa-sudamericana-trofeo.png",
         "fuente": "0221 Deportes",
         "fecha": "Sun, 13 Dec 2026 13:20:00 -0300"
-      },
-      {
-        "titulo": "Video: el festejo viral de Ramiro Funes Mori por el campeonato de River en La Plata",
-        "link": "https://www.0221.com.ar/estudiantes/video-el-festejo-viral-ramiro-funes-mori-el-campeonato-river-la-plata-n138923",
-        "imagen": "https://media.0221.com.ar/p/bfffb7828f76a3bfbe7264411b20af2c/adjuntos/357/imagenes/100/213/0100213619/1200x630/1156x411:1176x431/funes-mori-river-campeonjpg.jpg",
-        "fuente": "0221 Deportes",
-        "fecha": "Sun, 13 Dec 2026 12:14:00 -0300"
       },
       {
         "titulo": "Elecciones en Independiente: cinco candidatos disputan la presidencia del club de Avellaneda",
@@ -279,7 +279,7 @@
         "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/los-partidos-de-river-y-el-cumpleanos-de-su-madre-las-pistas-que-llevaron-a-localizar-a-un-profugo-por-homicidio/",
         "imagen": "https://www.infobae.com/resizer/v2/CCWCLSFSLNFXDADUSDZXL7VO2M.JPG?auth=de846a277247dd54c08e341a36f1d9fd9e00afc78f4e00f4ffde3198ea306093&smart=true&width=5754&height=3237",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 18:35:44 +0000"
+        "fecha": "Sun, 13 Dec 2026 18:56:21 +0000"
       },
       {
         "titulo": "Tras los motines, desplazan a ocho trabajadores de un instituto de menores de Lomas de Zamora por abuso de autoridad e instigación a cometer delitos",
@@ -349,7 +349,7 @@
       {
         "titulo": "El G20 se muda a los hoteles de Donald Trump en Miami: lujo, diplomacia y cuestionamientos por conflictos de interés",
         "link": "https://www.ambito.com/mundo/el-g20-se-muda-los-hoteles-donald-trump-miami-lujo-diplomacia-y-cuestionamientos-conflictos-interes-n6355404",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/e3d8f9de7465d546aacccc0d4900753f/adjuntos/239/imagenes/042/747/0042747017/1200x675/520x292:540x312/mar-a-lago.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 15:39:00 -0300"
       },
@@ -377,7 +377,7 @@
       {
         "titulo": "Vladimir Putin activa Sarmat, el misil nuclear más poderoso de Rusia y lanza una advertencia a EEUU",
         "link": "https://www.ambito.com/mundo/vladimir-putin-activa-sarmat-el-misil-nuclear-mas-poderoso-rusia-y-lanza-una-advertencia-eeuu-n6355394",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/d865646855e3c0b1c8f64b578c8f0301/adjuntos/239/imagenes/043/831/0043831429/1200x675/smart/sarmat-misil-rusia.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 14:44:30 -0300"
       },
@@ -405,7 +405,7 @@
       {
         "titulo": "Japón aprobó una ley que impide a la princesa Aiko convertirse en emperatriz y crecen las protestas",
         "link": "https://www.ambito.com/informacion-general/japon-aprobo-una-ley-que-impide-la-princesa-aiko-convertirse-emperatriz-y-crecen-las-protestas-n6355389",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/981d7b3da1f4be53f6bb109d86aedfa8/adjuntos/239/imagenes/043/831/0043831390/protestas-japon-la-princesa-1.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 14:06:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Sat, 12 Dec 2026 20:16:00 -0300"
       },
       {
-        "titulo": "IShowSpeed vs. un robot chino: la pelea que le faltaba al influencer de Estados Unidos",
-        "link": "https://www.infobae.com/tecno/2026/12/13/ishowspeed-vs-un-robot-chino-la-pelea-que-le-faltaba-al-influencer-de-estados-unidos/",
-        "imagen": "https://www.infobae.com/resizer/v2/UWHDBPCBFRGQHMQ62EJ34KK4HI.png?auth=4d45e202a971fdc7dab1816251567775e5e47dac082fb628d3df1331acba8200&smart=true&width=866&height=555",
+        "titulo": "El copiloto de la IA: el MIT desarrolló un sistema que decide cómo deben pensar los modelos de lenguaje",
+        "link": "https://www.infobae.com/tecno/2026/12/13/el-copiloto-de-la-ia-el-mit-desarrollo-un-sistema-que-decide-como-deben-pensar-los-modelos-de-lenguaje/",
+        "imagen": "https://www.infobae.com/resizer/v2/SJCUYRRLNBF6XE5BWBFVSMUQFQ.jpg?auth=6a79f0951e6eb4aa1b35c73ff10dee34f6146a68d2601169054888a54e0d5ac3&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 18:48:41 +0000"
+        "fecha": "Sun, 13 Dec 2026 18:58:05 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -568,11 +568,11 @@
         "fecha": "Sat, 12 Dec 2026 14:22:00 -0300"
       },
       {
-        "titulo": "Juega desde tu celular el minijuego del dinosaurio de Google aún con internet",
-        "link": "https://www.infobae.com/tecno/2026/12/13/juega-desde-tu-celular-el-minijuego-del-dinosaurio-de-google-aun-con-internet/",
-        "imagen": "https://www.infobae.com/resizer/v2/OAY24KGSRBHERNKPNDJOTUIXF4.jpg?auth=183890fe871657a199649bbb3ea3c97866d1ee1e9c772714303ed0912c9ece5a&smart=true&width=899&height=566",
+        "titulo": "IShowSpeed vs. un robot chino: la pelea que le faltaba al influencer de Estados Unidos",
+        "link": "https://www.infobae.com/tecno/2026/12/13/ishowspeed-vs-un-robot-chino-la-pelea-que-le-faltaba-al-influencer-de-estados-unidos/",
+        "imagen": "https://www.infobae.com/resizer/v2/UWHDBPCBFRGQHMQ62EJ34KK4HI.png?auth=4d45e202a971fdc7dab1816251567775e5e47dac082fb628d3df1331acba8200&smart=true&width=866&height=555",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 18:33:29 +0000"
+        "fecha": "Sun, 13 Dec 2026 18:48:41 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
