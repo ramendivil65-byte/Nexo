@@ -1,66 +1,74 @@
 {
-  "actualizado": "2026-12-11T05:00:49.910814+00:00",
+  "actualizado": "2026-12-13T05:47:27.524105+00:00",
   "merval": {
     "subas": [
       {
-        "simbolo": "BBAR",
-        "porcentaje": 2.77778
+        "simbolo": "SUPV",
+        "porcentaje": 1.62601
       },
       {
         "simbolo": "BMA",
-        "porcentaje": 2.080966
+        "porcentaje": 1.31579
       },
       {
         "simbolo": "GGAL",
-        "porcentaje": 1.7975
+        "porcentaje": 1.22523
       },
       {
-        "simbolo": "PAM",
-        "porcentaje": 1.39535
+        "simbolo": "CRESY",
+        "porcentaje": 0.98400889
       },
       {
-        "simbolo": "SUPV",
-        "porcentaje": 0.20367066
+        "simbolo": "TX",
+        "porcentaje": 0.72734963
       }
     ],
     "bajas": [
       {
-        "simbolo": "TX",
-        "porcentaje": -4.28975
+        "simbolo": "YPF",
+        "porcentaje": -1.13942
       },
       {
-        "simbolo": "CRESY",
-        "porcentaje": -1.81159
+        "simbolo": "PAM",
+        "porcentaje": -0.079093722
       }
     ]
   },
   "dowjones": {
     "subas": [
       {
+        "simbolo": "NVDA",
+        "porcentaje": 1.56088
+      },
+      {
+        "simbolo": "HD",
+        "porcentaje": 0.25206291
+      },
+      {
         "simbolo": "MCD",
-        "porcentaje": 0.36132468
+        "porcentaje": 0.16235756
       }
     ],
     "bajas": [
       {
-        "simbolo": "CAT",
-        "porcentaje": -7.77045
-      },
-      {
-        "simbolo": "NVDA",
-        "porcentaje": -5.45852
-      },
-      {
-        "simbolo": "MSFT",
-        "porcentaje": -3.55762
+        "simbolo": "KO",
+        "porcentaje": -1.050641
       },
       {
         "simbolo": "AAPL",
-        "porcentaje": -3.077184
+        "porcentaje": -0.81422219
+      },
+      {
+        "simbolo": "MSFT",
+        "porcentaje": -0.38269982
       },
       {
         "simbolo": "JPM",
-        "porcentaje": -3.041354
+        "porcentaje": -0.092353977
+      },
+      {
+        "simbolo": "CAT",
+        "porcentaje": -0.037723916
       }
     ]
   }
