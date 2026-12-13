@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T19:10:43.778753+00:00",
+  "actualizado": "2026-12-13T19:15:45.107905+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "El cambio de último momento que anunció Independiente en medio de las elecciones",
         "link": "https://www.c5n.com/deportes/el-cambio-ultimo-momento-que-anuncio-independiente-medio-las-elecciones-n256954",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/83b382a5740977d48292a7d8ada32b91/adjuntos/326/imagenes/000/413/0000413942/independiente-elecciones.png",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 16:08:00 -0300"
       },
@@ -435,7 +435,7 @@
       {
         "titulo": "Murió Deen Castronovo, histórico baterista de Journey",
         "link": "https://www.ambito.com/espectaculos/murio-deen-castronovo-historico-baterista-journey-n6355408",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/6cb84b03f040a0599ed9c7377088344a/adjuntos/239/imagenes/043/831/0043831466/1200x675/smart/deen-castronovo.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 16:07:00 -0300"
       },
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "La Municipalidad de La Plata reforzó la limpieza tras la final en el Estadio Único y el show de Tan Biónica",
-        "link": "https://www.0221.com.ar/la-plata/la-municipalidad-la-plata-reforzo-la-limpieza-la-final-el-estadio-unico-y-el-show-tan-bionica-n138931",
-        "imagen": "https://media.0221.com.ar/p/80c9f89789f5bbb446e9e5dbe6ea18f6/adjuntos/357/imagenes/100/308/0100308299/1200x630/smart/operativo-limpieza-8.jpeg",
+        "titulo": "Un mozo salvó a un profesor de La Plata que se había atragantado durante una cena de fin de año",
+        "link": "https://www.0221.com.ar/la-plata/un-mozo-un-profesor-la-plata-que-se-habia-atragantado-una-cena-fin-ano-n138930",
+        "imagen": "https://media.0221.com.ar/p/b3da78c71ced7de5470899502f0af11a/adjuntos/357/imagenes/100/127/0100127342/1200x630/1712x1101:1732x1121/emergencia-urgencia-ambulancia-hospital-2jpg.jpg",
         "fuente": "0221",
-        "fecha": "Sun, 13 Dec 2026 15:34:00 -0300"
+        "fecha": "Sun, 13 Dec 2026 16:14:00 -0300"
       },
       {
         "titulo": "Distinguieron a la Facultad de Ingeniería de la UNLP por su aporte a la misión Artemis II de la NASA",
@@ -849,11 +849,11 @@
         "fecha": "Sun, 13 Dec 2026 19:02:42 GMT"
       },
       {
-        "titulo": "Bronca de vecinos del Estadio Único con la Municipalidad por la acumulación de basura tras la final",
-        "link": "https://www.0221.com.ar/la-plata/bronca-vecinos-del-estadio-unico-la-municipalidad-la-acumulacion-basura-la-final-n138922",
-        "imagen": "https://media.0221.com.ar/p/39a52c1f0d67ffc181770aab019096a9/adjuntos/357/imagenes/100/308/0100308277/1200x630/1033x464:1053x484/portada-2.png",
+        "titulo": "La Municipalidad de La Plata reforzó la limpieza tras la final en el Estadio Único y el show de Tan Biónica",
+        "link": "https://www.0221.com.ar/la-plata/la-municipalidad-la-plata-reforzo-la-limpieza-la-final-el-estadio-unico-y-el-show-tan-bionica-n138931",
+        "imagen": "https://media.0221.com.ar/p/80c9f89789f5bbb446e9e5dbe6ea18f6/adjuntos/357/imagenes/100/308/0100308299/1200x630/smart/operativo-limpieza-8.jpeg",
         "fuente": "0221",
-        "fecha": "Sun, 13 Dec 2026 11:58:00 -0300"
+        "fecha": "Sun, 13 Dec 2026 15:34:00 -0300"
       },
       {
         "titulo": "Distinguieron a los egresados con mejores promedios de cuatro universidades de La Plata",
@@ -877,11 +877,11 @@
         "fecha": "Sun, 13 Dec 2026 18:25:01 GMT"
       },
       {
-        "titulo": "Susto en Ruta 2: un auto despistó y terminó adentro de una zanja",
-        "link": "https://www.0221.com.ar/la-plata/susto-ruta-2-un-auto-despisto-y-termino-adentro-una-zanja-n138914",
-        "imagen": "https://media.0221.com.ar/p/6fc9b5800aef2931ab05e81814f04108/adjuntos/357/imagenes/100/308/0100308262/1200x630/831x364:851x384/accidente-ruta-2.png",
+        "titulo": "Bronca de vecinos del Estadio Único con la Municipalidad por la acumulación de basura tras la final",
+        "link": "https://www.0221.com.ar/la-plata/bronca-vecinos-del-estadio-unico-la-municipalidad-la-acumulacion-basura-la-final-n138922",
+        "imagen": "https://media.0221.com.ar/p/39a52c1f0d67ffc181770aab019096a9/adjuntos/357/imagenes/100/308/0100308277/1200x630/1033x464:1053x484/portada-2.png",
         "fuente": "0221",
-        "fecha": "Sun, 13 Dec 2026 09:28:00 -0300"
+        "fecha": "Sun, 13 Dec 2026 11:58:00 -0300"
       },
       {
         "titulo": "Polémica en la facultad de Medicina de la UNLP por un proyecto para eliminar una fecha de examen parcial",
