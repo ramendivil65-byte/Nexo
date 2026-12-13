@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "La Provincia licitó una obra para ampliar la red de agua potable y mejorar la presión en La Plata",
-   "link": "https://www.0221.com.ar/provincia/la-provincia-licito-una-obra-ampliar-la-red-agua-potable-y-mejorar-la-presion-la-plata-n138748",
-   "categoria": "local",
-   "cuando": "2026-12-09T23:41:39.298916+00:00"
-  },
   {
    "titulo": "Más de tres mil científicos respaldaron a Agustín Salvia y repudiaron los ataques de Javier Milei",
    "link": "https://www.ambito.com/politica/mas-tres-mil-cientificos-respaldaron-agustin-salvia-y-repudiaron-los-ataques-javier-milei-n6354241",
@@ -11562,6 +11556,24 @@
    "link": "https://www.0221.com.ar/estudiantes/la-definicion-del-futbol-ecuatoriano-favorecio-estudiantes-la-carrera-el-mundial-clubes-2029-n138943",
    "categoria": "deportes",
    "cuando": "2026-12-13T23:41:58.225472+00:00"
+  },
+  {
+   "titulo": "Detienen a una mujer involucrada en un supuesto crimen pasional de un transportista en Panamá",
+   "link": "https://www.infobae.com/panama/2026/12/13/detienen-a-una-mujer-involucrada-en-un-supuesto-crimen-pasional-de-un-transportista-en-panama/",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T23:46:51.198548+00:00"
+  },
+  {
+   "titulo": "La despedida de Gastón Ávila de Rosario Central",
+   "link": "https://www.ole.com.ar/rosario-central/gastonavila-rosariocentral-ajax-paisesbajos_0_9dWujmtBwc.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-13T23:47:14.692563+00:00"
+  },
+  {
+   "titulo": "Finca fronteriza de Costa Rica registró 4.217 bovinos donde las autoridades no hallaron ninguno",
+   "link": "https://www.infobae.com/costa-rica/2026/12/13/finca-fronteriza-de-costa-rica-registro-4217-bovinos-donde-las-autoridades-no-hallaron-ninguno/",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T23:47:38.518779+00:00"
   }
  ]
 }
