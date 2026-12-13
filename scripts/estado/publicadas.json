@@ -1,24 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Daniel Vila con Olé: \"Me metí en el fútbol por Carlos Bilardo\"",
-   "link": "https://www.ole.com.ar/futbol-primera/daniel-vila-presidente-independiente-rivadavia-villa-salas-arce-river-boca_0_QRJSPz3ux5.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-09T22:02:16.888577+00:00"
-  },
-  {
-   "titulo": "La música hecha con inteligencia artificial, bajo la lupa de las grandes plataformas",
-   "link": "https://www.clarin.com/espectaculos/musica-hecha-inteligencia-artificial-lupa-grandes-plataformas_0_4mwjXYonI6.html",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-09T22:02:44.242149+00:00"
-  },
-  {
-   "titulo": "Bajo la lluvia y de cara a su militancia, Javier Milei celebró la reforma de la Carta Orgánica y la calificó como un \"cepo a la decadencia\"",
-   "link": "https://www.ambito.com/politica/javier-milei-encabezara-un-acto-el-banco-central-la-reforma-la-carta-organica-n6353489",
-   "categoria": "politica",
-   "cuando": "2026-12-09T22:03:06.849174+00:00"
-  },
   {
    "titulo": "Conmoción en Colombia: atacaron con un dron el helicóptero en el que viajaba el presidente Abelardo de la Espriella",
    "link": "https://www.c5n.com/mundo/conmocion-colombia-atacaron-un-dron-el-helicoptero-el-que-viajaba-el-presidente-abelardo-la-espriella-n256597",
@@ -11712,6 +11694,12 @@
    "link": "https://www.c5n.com/sociedad/la-resolucion-6102026-del-ministerio-gobierno-activo-un-feriado-antes-navidad-como-es-el-descanso-n256968",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-13T22:02:52.319503+00:00"
+  },
+  {
+   "titulo": "De los siete títulos de Argentina a los dos de Bolivia: el panorama de las estrellas que se entregan en Sudamérica",
+   "link": "https://www.ole.com.ar/futbol-primera/sudamerica-titulos-argentina-panorama-resto-paises-sudamerica_0_fK9GJzsYVk.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-13T22:06:26.756183+00:00"
   }
  ]
 }
