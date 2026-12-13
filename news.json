@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T11:40:46.687960+00:00",
+  "actualizado": "2026-12-13T11:45:49.232962+00:00",
   "categorias": {
     "politica": [
       {
@@ -231,6 +231,13 @@
         "fecha": "Sun, 13 Dec 2026 07:48:37 GMT"
       },
       {
+        "titulo": "Incidentes en la final entre River y Rosario Central en el Estadio Único: más de 30 personas detenidas",
+        "link": "https://www.0221.com.ar/policiales/incidentes-la-final-river-y-rosario-central-el-estadio-unico-mas-30-personas-detenidas-n138913",
+        "imagen": "https://media.0221.com.ar/p/9f21aa75444ab532dcb5ec2f740d9456/adjuntos/357/imagenes/100/308/0100308223/1200x630/824x389:844x409/hinchada-river-incidentes-el-estadio-unico-5-final-torneo-clausura.jpeg",
+        "fuente": "0221 Deportes",
+        "fecha": "Sun, 13 Dec 2026 08:38:00 -0300"
+      },
+      {
         "titulo": "La gesta de Estudiantes para ganar el Apertura 2006: la vuelta de Verón, una charla clave y una frase icónica",
         "link": "https://www.0221.com.ar/estudiantes/la-gesta-estudiantes-ganar-el-apertura-2006-la-vuelta-veron-una-charla-clave-y-una-frase-iconica-n138456",
         "imagen": "https://media.0221.com.ar/p/d3bf83c051ef57de64120df2cada7e41/adjuntos/357/imagenes/100/259/0100259410/1200x630/1279x785:1299x805/estudiantes-campeon-2006.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/0bf8349d829b72ed65390713003193be/adjuntos/357/imagenes/100/308/0100308253/1200x630/2122x1505:2142x1525/fesyejo-river-7-y-50-7.jpeg",
         "fuente": "0221 Deportes",
         "fecha": "Sat, 12 Dec 2026 22:30:00 -0300"
-      },
-      {
-        "titulo": "Después de tres años, Gimnasia regresa a la Copa Sudamericana",
-        "link": "https://www.0221.com.ar/gimnasia/despues-tres-anos-gimnasia-regresa-la-copa-sudamericana-n138897",
-        "imagen": "https://media.0221.com.ar/p/77f29a357ea24dddd00c501caa44d18d/adjuntos/357/imagenes/100/302/0100302903/1200x630/2152x929:2172x949/gimnasia-belgrano-janson-seoane-festejo-3-gol.jpeg",
-        "fuente": "0221 Deportes",
-        "fecha": "Sat, 12 Dec 2026 22:05:00 -0300"
       },
       {
         "titulo": "River mostró su jerarquía en los penales y se convirtió en el campeón del Torneo Clausura",
@@ -270,7 +270,7 @@
       {
         "titulo": "Decretaron feriado el lunes 21 de diciembre: quiénes tendrán un fin de semana largo antes de las Fiestas",
         "link": "https://www.c5n.com/sociedad/decretaron-feriado-el-lunes-21-diciembre-quienes-tendran-un-fin-semana-largo-antes-las-fiestas-n256671",
-        "imagen": "https://media.c5n.com/p/929ad4c6c24c5cdf986d4d56d66c9eda/adjuntos/326/imagenes/000/199/0000199261/1200x675/smart/calendario-feriados.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 08:31:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Asisten a personas en situación de calle y no llegan a cubrir las cenas navideñas por la crisis: piden ayuda urgente",
         "link": "https://www.c5n.com/sociedad/asisten-personas-situacion-calle-y-no-llegan-cubrir-las-cenas-navidenas-la-crisis-piden-ayuda-urgente-n256834",
-        "imagen": "https://media.c5n.com/p/73da055b15b26f5b8de3689975eb101a/adjuntos/326/imagenes/000/413/0000413428/1200x675/smart/amigos-el-camino.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 00:07:50 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Loto Plus: resultado del sorteo 3943 del sábado 12 de diciembre de 2026",
         "link": "https://www.c5n.com/sociedad/loto-plus-resultado-del-sorteo-3943-del-sabado-12-diciembre-2026-n256902",
-        "imagen": "https://media.c5n.com/p/8443571ef8a981a6d6797b92eeb229b4/adjuntos/326/imagenes/000/159/0000159967/1200x675/smart/loto-plus.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 23:14:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Femicidio en Misiones: las contradicciones de los acusados por el asesinato de Luciana Ramírez",
         "link": "https://www.c5n.com/sociedad/femicidio-misiones-las-contradicciones-los-acusados-el-asesinato-luciana-ramirez-n256906",
-        "imagen": "https://media.c5n.com/p/5ad2a55996d07a51e57e230dbb110e01/adjuntos/326/imagenes/000/413/0000413768/1200x675/smart/femicidio-luciana-ramirez-misiones.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 21:35:14 -0300"
       },
@@ -777,13 +777,6 @@
     ],
     "vida_sana": [
       {
-        "titulo": "Qué hacer para combatir el insomnio: los 8 hábitos que recomiendan los especialistas",
-        "link": "https://www.infobae.com/salud/2026/12/13/que-hacer-para-combatir-el-insomnio-los-8-habitos-que-recomiendan-los-especialistas/",
-        "imagen": "https://www.infobae.com/resizer/v2/2KYAOIYVQVGZLEURRP3PXKZYIE.png?auth=6c3b3aa0d0098992fc582b4700384e4ce57778b8e7dab16a8e726e784d4adc08&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Sun, 13 Dec 2026 09:00:01 +0000"
-      },
-      {
         "titulo": "Cómo influye el exceso de peso en la apnea del sueño y qué cambios pueden mejorarla",
         "link": "https://www.infobae.com/salud/2026/12/13/como-influye-el-exceso-de-peso-en-la-apnea-del-sueno-y-que-cambios-pueden-mejorarla/",
         "imagen": "https://www.infobae.com/resizer/v2/27E3C46ODBAH3OQB7SV4JEXNI4.png?auth=8e083089084c2cf1725d282259a4f77745c6a9e3564824dedacf8ebed900382e&smart=true&width=2752&height=1536",
@@ -791,11 +784,11 @@
         "fecha": "Sun, 13 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Cómo reconocer una trombosis venosa profunda y qué hacer para reducir sus riesgos",
-        "link": "https://www.infobae.com/salud/2026/12/13/como-reconocer-una-trombosis-venosa-profunda-y-que-hacer-para-reducir-sus-riesgos/",
-        "imagen": "https://www.infobae.com/resizer/v2/G3Z27CMI3NE7TIC34KMIQRHMR4.png?auth=4ae98e00e5dac6cbeaf130458607d6e010ea58d7e0f8f209bf3e6bc03c91180e&smart=true&width=2752&height=1536",
+        "titulo": "Qué hacer para combatir el insomnio: los 8 hábitos que recomiendan los especialistas",
+        "link": "https://www.infobae.com/salud/2026/12/13/que-hacer-para-combatir-el-insomnio-los-8-habitos-que-recomiendan-los-especialistas/",
+        "imagen": "https://www.infobae.com/resizer/v2/2KYAOIYVQVGZLEURRP3PXKZYIE.png?auth=6c3b3aa0d0098992fc582b4700384e4ce57778b8e7dab16a8e726e784d4adc08&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Sun, 13 Dec 2026 07:00:00 +0000"
+        "fecha": "Sun, 13 Dec 2026 09:00:01 +0000"
       },
       {
         "titulo": "Más allá de la banana: 10 alimentos que pueden sumar potasio al desayuno",
@@ -805,16 +798,23 @@
         "fecha": "Sun, 13 Dec 2026 07:00:00 +0000"
       },
       {
-        "titulo": "Rumiación mental: los 8 pensamientos repetitivos que pueden aumentar la ansiedad",
-        "link": "https://www.infobae.com/salud/2026/12/13/rumiacion-mental-los-8-pensamientos-repetitivos-que-pueden-aumentar-la-ansiedad/",
-        "imagen": "https://www.infobae.com/resizer/v2/J6S4PHEGORBGFIV2UTPIBDAOXU.png?auth=344d7f65fd8deb61833040cec0d465168863c6be255f62ca450e7520caf8659c&smart=true&width=2752&height=1536",
+        "titulo": "Cómo reconocer una trombosis venosa profunda y qué hacer para reducir sus riesgos",
+        "link": "https://www.infobae.com/salud/2026/12/13/como-reconocer-una-trombosis-venosa-profunda-y-que-hacer-para-reducir-sus-riesgos/",
+        "imagen": "https://www.infobae.com/resizer/v2/G3Z27CMI3NE7TIC34KMIQRHMR4.png?auth=4ae98e00e5dac6cbeaf130458607d6e010ea58d7e0f8f209bf3e6bc03c91180e&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Sun, 13 Dec 2026 05:00:00 +0000"
+        "fecha": "Sun, 13 Dec 2026 07:00:00 +0000"
       },
       {
         "titulo": "Mantener hábitos saludables en diciembre es posible: 9 recomendaciones de especialistas para lograrlo",
         "link": "https://www.infobae.com/salud/2026/12/13/mantener-habitos-saludables-en-diciembre-es-posible-9-recomendaciones-de-especialistas-para-lograrlo/",
         "imagen": "https://www.infobae.com/resizer/v2/YXZA2S65A5DD5EITLUOUP6KBLY.png?auth=5d58ad6b65042bb87c9a71dae44ee4ade91b55aaa22635525516962fd729d808&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Sun, 13 Dec 2026 05:00:00 +0000"
+      },
+      {
+        "titulo": "Rumiación mental: los 8 pensamientos repetitivos que pueden aumentar la ansiedad",
+        "link": "https://www.infobae.com/salud/2026/12/13/rumiacion-mental-los-8-pensamientos-repetitivos-que-pueden-aumentar-la-ansiedad/",
+        "imagen": "https://www.infobae.com/resizer/v2/J6S4PHEGORBGFIV2UTPIBDAOXU.png?auth=344d7f65fd8deb61833040cec0d465168863c6be255f62ca450e7520caf8659c&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 13 Dec 2026 05:00:00 +0000"
       }
