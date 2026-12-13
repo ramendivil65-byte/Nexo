@@ -1,24 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "El cantante de Maná, a los besos y algo más en Buenos Aires antes de su show en River",
-   "link": "https://www.infobae.com/teleshow/2026/12/08/el-cantante-de-mana-a-los-besos-y-algo-mas-en-buenos-aires-antes-de-su-show-en-river/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-09T20:16:49.024738+00:00"
-  },
-  {
-   "titulo": "Cientos de personas revolvieron mil bolsas de basura para encontrar una billetera electrónica con Bitcoin",
-   "link": "https://www.c5n.com/mundo/cientos-personas-revolvieron-mil-bolsas-basura-encontrar-una-billetera-electronica-bitcoin-n256577",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T20:17:12.360671+00:00"
-  },
-  {
-   "titulo": "Conmoción en Brasil: un hombre encapuchado acribilló a un alcalde derechista en plena calle",
-   "link": "https://www.c5n.com/mundo/conmocion-brasil-un-hombre-encapuchado-acribillo-un-alcalde-derechista-plena-calle-n256578",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T20:17:35.620168+00:00"
-  },
   {
    "titulo": "El Gobierno llamó a licitación para renovar la Terminal de Ómnibus de Retiro: cuáles serán los cambios",
    "link": "https://www.c5n.com/economia/el-gobierno-llamo-licitacion-renovar-la-terminal-omnibus-retiro-cuales-seran-los-cambios-n256579",
@@ -12012,6 +11994,18 @@
    "link": "https://www.clarin.com/espectaculos/rating-sabado-andy-kusnetzoff-volvio-imponerse-juana-viale-jornada-numeros-bajos_0_HGBgT6fax8.html",
    "categoria": "espectaculos",
    "cuando": "2026-12-13T20:12:40.755272+00:00"
+  },
+  {
+   "titulo": "Bill Gates dice que tratar bien a la IA es un error enorme",
+   "link": "https://www.infobae.com/tecno/2026/12/13/bill-gates-dice-que-tratar-bien-a-la-ia-es-un-error-enorme/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-13T20:21:43.491229+00:00"
+  },
+  {
+   "titulo": "Qué pasará con el dólar, la inflación y la economía después de las elecciones presidenciales, según los principales analistas",
+   "link": "https://www.infobae.com/economia/2026/12/13/que-pasara-con-el-dolar-la-inflacion-y-la-economia-despues-de-las-elecciones-presidenciales-segun-los-principales-analistas/",
+   "categoria": "economia",
+   "cuando": "2026-12-13T20:22:07.372744+00:00"
   }
  ]
 }
