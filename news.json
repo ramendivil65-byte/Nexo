@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T21:45:45.649664+00:00",
+  "actualizado": "2026-12-13T21:50:46.231691+00:00",
   "categorias": {
     "politica": [
       {
@@ -110,11 +110,11 @@
         "fecha": "Sun, 13 Dec 2026 14:53:00 -0300"
       },
       {
-        "titulo": "Qué pasará con el dólar, la inflación y la economía después de las elecciones presidenciales, según los principales analistas",
-        "link": "https://www.infobae.com/economia/2026/12/13/que-pasara-con-el-dolar-la-inflacion-y-la-economia-despues-de-las-elecciones-presidenciales-segun-los-principales-analistas/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZPZPXDT73VHU3L4XDCXEKUEMFU.JPG?auth=c86db23a32617062b7a1c0a48da71d7c58f589a0d18bdb6624a8584e96746326&smart=true&width=4000&height=2668",
+        "titulo": "Chubut y PAE apuestan al petróleo no convencional con USD 1.200 millones de inversión y capacitación de trabajadores en Estados Unidos",
+        "link": "https://www.infobae.com/economia/2026/12/13/chubut-y-pae-apuestan-al-petroleo-no-convencional-con-usd-1200-millones-de-inversion-y-capacitacion-de-trabajadores-en-estados-unidos/",
+        "imagen": "https://www.infobae.com/resizer/v2/L4V3RN5C3FDDJGFSDCQNWZAYRU.jpeg?auth=9fbc576c6ad72d9699477b7e9c82de6399ff8cf4da523b63c8e3c0d6f29c3c6a&smart=true&width=1280&height=854",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 20:13:26 +0000"
+        "fecha": "Sun, 13 Dec 2026 21:46:18 +0000"
       },
       {
         "titulo": "Parques solares en Buenos Aires",
@@ -145,11 +145,11 @@
         "fecha": "Sun, 13 Dec 2026 10:36:00 -0300"
       },
       {
-        "titulo": "Transporte urbano: las 10 ciudades más caras, las 10 más baratas y dónde aumentó más el precio del boleto durante 2026",
-        "link": "https://www.infobae.com/economia/2026/12/13/transporte-urbano-las-10-ciudades-mas-caras-las-10-mas-baratas-y-donde-aumento-mas-el-precio-del-boleto-durante-2026/",
-        "imagen": "https://www.infobae.com/resizer/v2/C546QELNCRANZHMSYES7PQBMFI.jpg?auth=e7484dd57272b6f582e586d5c049178313eda5ac9ff7987736aa25930f8b5a2c&smart=true&width=1920&height=1080",
+        "titulo": "Qué pasará con el dólar, la inflación y la economía después de las elecciones presidenciales, según los principales analistas",
+        "link": "https://www.infobae.com/economia/2026/12/13/que-pasara-con-el-dolar-la-inflacion-y-la-economia-despues-de-las-elecciones-presidenciales-segun-los-principales-analistas/",
+        "imagen": "https://www.infobae.com/resizer/v2/ZPZPXDT73VHU3L4XDCXEKUEMFU.JPG?auth=c86db23a32617062b7a1c0a48da71d7c58f589a0d18bdb6624a8584e96746326&smart=true&width=4000&height=2668",
         "fuente": "Infobae",
-        "fecha": "Sun, 13 Dec 2026 17:22:48 +0000"
+        "fecha": "Sun, 13 Dec 2026 20:13:26 +0000"
       },
       {
         "titulo": "Electromovilidad: las cooperativas eléctricas pueden ser protagonistas",
@@ -191,9 +191,9 @@
       {
         "titulo": "Elecciones en Independiente, en vivo: boca de urna, conteo y resultados, minuto a minuto",
         "link": "https://www.c5n.com/deportes/independiente-elecciones-en-vivo-13-diciembre-2026",
-        "imagen": "https://media.c5n.com/p/e11c1147541cecfea8c9694ee0b3d979/adjuntos/326/imagenes/000/413/0000413840/1200x675/smart/independiente-elecciones-votacion-13-diciembre-2026.png",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 13 Dec 2026 18:13:00 -0300"
+        "fecha": "Sun, 13 Dec 2026 18:45:00 -0300"
       },
       {
         "titulo": "Elecciones históricas en Independiente, con cinco listas en la pelea por la presidencia: el horario de votación se extendió hasta las 19",
@@ -270,7 +270,7 @@
       {
         "titulo": "Entre Ríos: ¿Qué se sabe de la sorpresiva muerte de una maestra rural?",
         "link": "https://www.c5n.com/sociedad/entre-rios-que-se-sabe-la-sorpresiva-muerte-una-maestra-rural-n256962",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/9782c46de20421fd411ed7438437f0ed/adjuntos/326/imagenes/000/413/0000413980/1200x675/smart/maria-jose-schalpeter.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 18:25:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Granizo XL en Mendoza: un cascote de hielo gigante le destrozó el parabrisas a un remisero",
         "link": "https://www.c5n.com/sociedad/granizo-xl-mendoza-un-cascote-hielo-gigante-le-destrozo-el-parabrisas-un-remisero-n256958",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/821ecaa1dc8ab3ec2f88bbf6fe3abe7f/adjuntos/326/imagenes/000/413/0000413977/1200x675/smart/granizo-gigante-mendoza.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 16:51:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "A qué hora llueve hoy en el AMBA: cambió el pronóstico y llega un tormentón de casi dos días de duración",
         "link": "https://www.c5n.com/sociedad/a-que-hora-llueve-hoy-el-amba-cambio-el-pronostico-y-llega-un-tormenton-casi-dos-dias-duracion-n256956",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/e06de4b96732a3672890fe9083967fa0/adjuntos/326/imagenes/000/413/0000413965/tormenta-buenos-aires.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 16:33:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Día del Petróleo en Argentina: cómo era cargar nafta hace 100 años",
         "link": "https://www.c5n.com/sociedad/dia-del-petroleo-argentina-como-era-cargar-nafta-hace-100-anos-n256949",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/6e467259e606dc236be4fbc9301e41ee/adjuntos/326/imagenes/000/413/0000413890/1200x675/smart/ypf-suetidor-calle-plaza-congreso.png",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 15:39:00 -0300"
       },
@@ -537,7 +537,7 @@
         "link": "https://www.infobae.com/tecno/2026/12/13/de-limpiar-banos-a-ser-imitado-en-san-francisco-el-recorrido-de-jensen-huang-el-ceo-de-nvidia-que-se-volvio-viral/",
         "imagen": "https://www.infobae.com/resizer/v2/RT7BHMLSIZDFLNBDVPQF36UJWA.png?auth=e7f09d34f2625aefd4bc3ad522907bf9eadd57ce74d70cdc8a35448fccabd6fe&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 21:34:02 +0000"
+        "fecha": "Sun, 13 Dec 2026 21:45:35 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/3821e4dac4329e76e8897e6dd05e0324/adjuntos/326/imagenes/000/407/0000407704/1200x675/smart/gta-vi.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 13:42:00 -0300"
-      },
-      {
-        "titulo": "Ver Alianza Lima vs. Universitario en XUPER TV en Google: qué recomendaciones de ciberseguridad hay",
-        "link": "https://www.infobae.com/tecno/2026/12/13/ver-alianza-lima-vs-universitario-en-xuper-tv-en-google-que-recomendaciones-de-ciberseguridad-hay/",
-        "imagen": "https://www.infobae.com/resizer/v2/F4LJNGW4NVAYNOLLOY2RQ53BRQ.png?auth=13408d48dc456b621d7628fcd54cd24519257d861e21a28ae533ab42f8da075a&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 13 Dec 2026 20:24:05 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
