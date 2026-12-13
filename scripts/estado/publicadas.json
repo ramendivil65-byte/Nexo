@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Volkswagen anunció los precios y versiones del nuevo Atlas Cross Sport",
-   "link": "https://parabrisas.perfil.com/noticias/novedades/volkswagen-anuncio-los-precios-y-versiones-del-nuevo-atlas-cross-sport.phtml",
-   "categoria": "autos",
-   "cuando": "2026-12-09T18:05:49.825811+00:00"
-  },
   {
    "titulo": "Nuevo motín en Lomas de Zamora: 15 jóvenes tomaron un pabellón del instituto de menores e intervino la Policía",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/09/nuevo-motin-en-lomas-de-zamora-tomaron-un-pabellon-del-instituto-de-menores-e-interviene-la-policia/",
@@ -12462,6 +12456,18 @@
    "link": "https://www.infobae.com/deportes/2026/12/13/la-dura-carta-contra-dibu-martinez-de-una-leyenda-del-futbol-de-birmingham-tras-sus-dichos-sobre-la-ciudad-en-un-video/",
    "categoria": "deportes",
    "cuando": "2026-12-13T18:02:40.571853+00:00"
+  },
+  {
+   "titulo": "Netflix estrena el documental sobre el asesinato sin resolver de la viuda del banquero",
+   "link": "https://www.ambito.com/espectaculos/es-tendencia-netflix-y-cuenta-un-crimen-real-resolver-que-trata-quien-mato-la-viuda-del-banquero-n6354968",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-13T18:06:35.075267+00:00"
+  },
+  {
+   "titulo": "Britannica demandó a la empresa creadora de Claude por copiar sus artículos para entrenar inteligencia artificial",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/13/britannica-demando-a-la-empresa-creadora-de-claude-por-copiar-sus-articulos-para-entrenar-inteligencia-artificial/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-13T18:07:01.550040+00:00"
   }
  ]
 }
