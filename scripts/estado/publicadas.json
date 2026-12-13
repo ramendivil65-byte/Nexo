@@ -1,24 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Eliminación de las PASO: el Gobierno oficializó la fecha para votar su reforma política en Diputados",
-   "link": "https://www.ambito.com/politica/eliminacion-las-paso-el-gobierno-oficializo-la-fecha-votar-su-reforma-diputados-n6354029",
-   "categoria": "politica",
-   "cuando": "2026-12-09T22:21:47.336507+00:00"
-  },
-  {
-   "titulo": "Ministerio Público ordena capturas contra exfuncionarios de Honduras por presunta corrupción en el “gramillazo” y la OABI",
-   "link": "https://www.infobae.com/honduras/2026/12/09/ministerio-publico-ordena-capturas-contra-exfuncionarios-de-honduras-por-presunta-corrupcion-en-el-gramillazo-y-la-oabi/",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T22:22:11.869247+00:00"
-  },
-  {
-   "titulo": "Estalló la interna en el vestuario del Bayern Múnich: gestos polémicos, “atmósfera negativa” y una estrella bajo la lupa",
-   "link": "https://www.infobae.com/deportes/2026/12/09/estallo-la-interna-en-el-vestuario-del-bayern-munich-gestos-polemicos-atmosfera-negativa-y-una-estrella-bajo-la-lupa/",
-   "categoria": "deportes",
-   "cuando": "2026-12-09T22:22:35.186670+00:00"
-  },
   {
    "titulo": "El Eternauta: revelaron nuevos detalles sobre la segunda temporada de la serie protagonizada por Ricardo Darín",
    "link": "https://www.c5n.com/ratingcero/el-eternauta-revelaron-nuevos-detalles-la-segunda-temporada-la-serie-protagonizada-ricardo-darin-n256596",
@@ -11724,6 +11706,12 @@
    "link": "https://www.c5n.com/mundo/ataque-drones-colombia-seis-militares-murieron-y-cuatro-resultaron-heridos-n256967",
    "categoria": "internacional",
    "cuando": "2026-12-13T22:22:23.263036+00:00"
+  },
+  {
+   "titulo": "El Manchester United perdió con el último de la Premier League y continúa en zona de descenso: el gesto del final de Pochettino",
+   "link": "https://www.infobae.com/deportes/2026/12/13/el-manchester-united-perdio-con-el-ultimo-de-la-premier-league-y-continua-en-zona-de-descenso-el-gesto-del-final-de-pochettino/",
+   "categoria": "deportes",
+   "cuando": "2026-12-13T22:26:30.159600+00:00"
   }
  ]
 }
