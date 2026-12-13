@@ -1,30 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "El VAR semiautomático llega a Argentina: cómo funciona la tecnología que se estrenará en la final del Torneo Clausura",
-   "link": "https://www.ole.com.ar/futbol-primera/var-semiautomatico-llega-argentina-funciona-tecnologia-estrena-final-torneo-clausura-river-rosario-central_0_rPWK7rGnGx.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-09T21:02:20.819602+00:00"
-  },
-  {
-   "titulo": "Las claves e interrogantes en el caso del terrorista italiano Leonardo Bertulazzi a un mes de su fuga de película",
-   "link": "https://www.clarin.com/policiales/claves-interrogantes-caso-terrorista-italiano-leonardo-bertulazzi-mes-fuga-pelicula_0_eVWjlEps3P.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-09T21:02:44.157683+00:00"
-  },
-  {
-   "titulo": "Aval Asset Management permitirá retirar dinero de fondos de inversión a través de Bre-B",
-   "link": "https://www.infobae.com/america/inhouse/2026/12/09/aval-asset-management-permitira-retirar-dinero-de-fondos-de-inversion-a-traves-de-bre-b/",
-   "categoria": "internacional",
-   "cuando": "2026-12-09T21:03:07.734239+00:00"
-  },
-  {
-   "titulo": "Qué dice el cartel que fue modificado por el kirchnerismo y ahora bajará Milei del hall del Banco Central",
-   "link": "https://www.infobae.com/economia/2026/12/09/que-dice-el-cartel-que-fue-modificado-por-el-kirchnerismo-y-bajara-milei-del-hall-del-banco-central/",
-   "categoria": "economia",
-   "cuando": "2026-12-09T21:03:30.195693+00:00"
-  },
   {
    "titulo": "Plazo fijo en dólares: cuánto debés invertir para obtener u$s100",
    "link": "https://www.ambito.com/economia/plazo-fijo-dolares-cuanto-debes-invertir-obtener-us100-n6354103",
@@ -11916,6 +11892,18 @@
    "link": "https://www.ambito.com/deportes/italia-vencio-espana-y-se-consagro-campeon-del-mundial-sub-17-primera-vez-su-historia-n6355425",
    "categoria": "deportes",
    "cuando": "2026-12-13T21:03:00.027907+00:00"
+  },
+  {
+   "titulo": "¿Qué series de Disney y películas de Marvel ver antes de Avengers: Doomsday?",
+   "link": "https://www.ambito.com/espectaculos/que-series-disney-y-peliculas-marvel-ver-antes-avengers-doomsday-n6354990",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-13T21:06:34.494227+00:00"
+  },
+  {
+   "titulo": "Los 10,000 pesos (USD 10.31) que apenas alcanzan para sobrevivir en Cuba y el colapso silencioso del poder adquisitivo",
+   "link": "https://www.infobae.com/cuba/2026/12/13/los-10000-pesos-usd-1031-que-apenas-alcanzan-para-sobrevivir-en-cuba-y-el-colapso-silencioso-del-poder-adquisitivo/",
+   "categoria": "internacional",
+   "cuando": "2026-12-13T21:06:59.099953+00:00"
   }
  ]
 }
