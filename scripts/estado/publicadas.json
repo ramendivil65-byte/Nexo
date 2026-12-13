@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Se viene el repechaje de MasterChef Celebrity: una figura inesperada, un humorista y una diosa de los 80 confirmados",
-   "link": "https://www.infobae.com/teleshow/2026/12/08/se-viene-el-repechaje-de-masterchef-celebrity-una-figura-inesperada-un-humorista-y-una-diosa-de-los-80-confirmados/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-09T07:59:00.155992+00:00"
-  },
   {
    "titulo": "Anthropic bloquea funciones de Claude para prevenir ataques contra sistemas de cifrado",
    "link": "https://www.infobae.com/tecno/2026/12/08/anthropic-bloquea-funciones-de-claude-para-prevenir-ataques-contra-sistemas-de-cifrado/",
@@ -11592,6 +11586,12 @@
    "link": "https://www.clarin.com/deportes/memes-titulo-river-beltran-superheroe-miles-cargadas-chiqui-tapia-estado-campo-juego_0_1oJUuM2mu5.html",
    "categoria": "deportes",
    "cuando": "2026-12-13T07:56:28.490483+00:00"
+  },
+  {
+   "titulo": "Dictaron prisión preventiva al hombre que mató a su pareja por error durante una pelea familiar",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/13/dictaron-prision-preventiva-al-hombre-que-mato-a-su-pareja-por-error-durante-una-pelea-familiar/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-13T08:02:15.266861+00:00"
   }
  ]
 }
