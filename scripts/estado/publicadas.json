@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "La Fundación Ethereum adelantó para marzo de 2027 su plan de protección contra computadoras cuánticas",
-   "link": "https://www.infobae.com/tecno/2026/12/10/la-fundacion-ethereum-adelanto-para-marzo-de-2027-su-plan-de-proteccion-contra-computadoras-cuanticas/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T00:16:50.556885+00:00"
-  },
   {
    "titulo": "La nueva \"costumbre\" de Otamendi y Almada",
    "link": "https://www.ole.com.ar/river-plate/river-otamendi-almada-selfie-instituto-independiente_0_2mQMqzCDPR.html",
@@ -11538,6 +11532,12 @@
    "link": "https://www.infobae.com/guatemala/2026/12/14/expresidente-alfonso-portillo-busca-por-cuarta-vez-una-diputacion-que-el-tribunal-le-ha-negado-en-tres-elecciones/",
    "categoria": "internacional",
    "cuando": "2026-12-14T00:17:19.901760+00:00"
+  },
+  {
+   "titulo": "El mensaje de Di María luego de perder la final con River: \"Vamos a seguir dejando la vida\"",
+   "link": "https://www.ole.com.ar/rosario-central/angeldimaria-mensaje-final-river-rosariocentral-vamos-seguir-dejando-vida-continuidad_0_0lrlUtXzfs.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-14T00:21:29.864954+00:00"
   }
  ]
 }
