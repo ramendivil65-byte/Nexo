@@ -1,24 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "El temporal destruyó dos muñecos de fin de año en Los Hornos y sus creadores necesitan ayuda",
-   "link": "https://www.0221.com.ar/la-plata/el-temporal-destruyo-dos-munecos-fin-ano-los-hornos-y-sus-creadores-necesitan-ayuda-n138798",
-   "categoria": "local",
-   "cuando": "2026-12-10T20:56:28.334647+00:00"
-  },
-  {
-   "titulo": "Incertidumbre en UATRE: no pudo asumir el delegado nombrado por la Justicia y la CGT jugó fuerte por Voytenco",
-   "link": "https://www.infobae.com/politica/2026/12/10/incertidumbre-en-uatre-no-pudo-asumir-el-delegado-nombrado-por-la-justicia-y-la-cgt-jugo-fuerte-por-voytenco/",
-   "categoria": "politica",
-   "cuando": "2026-12-10T20:56:51.302407+00:00"
-  },
-  {
-   "titulo": "La AFA confirmó el calendario: cuándo se sortea el fixture del Torneo Apertura 2027",
-   "link": "https://www.c5n.com/deportes/la-afa-confirmo-el-calendario-cuando-se-sortea-el-fixture-del-torneo-apertura-2027-n256700",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T20:57:15.166237+00:00"
-  },
   {
    "titulo": "Cuáles fueron los tres insultos qué más repitió Javier Milei en sus tres años de gobierno: \"kuka\" es uno",
    "link": "https://www.c5n.com/politica/cuales-fueron-los-tres-insultos-que-mas-repitio-javier-milei-sus-tres-anos-gobierno-kuka-es-uno-n256701",
@@ -10674,6 +10656,18 @@
    "link": "https://www.infobae.com/politica/2026/12/14/nuevo-conflicto-en-el-hospital-garrahan-las-autoridades-denunciaron-un-posible-sabotaje-contra-las-instalaciones/",
    "categoria": "politica",
    "cuando": "2026-12-14T20:52:50.869305+00:00"
+  },
+  {
+   "titulo": "Más de 50 detenidos y una estructura de 70 integrantes: Policía amplía operaciones contra el Cártel del Diablo en Honduras",
+   "link": "https://www.infobae.com/honduras/2026/12/14/mas-de-50-detenidos-y-una-estructura-de-70-integrantes-policia-amplia-operaciones-contra-el-cartel-del-diablo-en-honduras/",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T21:02:06.556386+00:00"
+  },
+  {
+   "titulo": "ONU distribuye 1.3 millones de condones en Cuba ante la escasez de anticonceptivos",
+   "link": "https://www.infobae.com/cuba/2026/12/14/onu-distribuye-13-millones-de-condones-en-cuba-ante-la-escasez-de-anticonceptivos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T21:02:30.709961+00:00"
   }
  ]
 }
