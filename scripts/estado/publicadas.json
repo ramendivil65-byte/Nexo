@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "La Corte Interamericana ordena a Nicaragua liberar de inmediato a 22 personas detenidas bajo medidas provisionales",
-   "link": "https://www.infobae.com/nicaragua/2026/12/10/la-corte-interamericana-ordena-a-nicaragua-liberar-de-inmediato-a-22-personas-detenidas-bajo-medidas-provisionales/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T02:06:49.420324+00:00"
-  },
-  {
-   "titulo": "Investigación sobre una combinación rara de hemoglobina gana premio en congreso internacional de hematología en Panamá",
-   "link": "https://www.infobae.com/panama/2026/12/10/investigacion-sobre-una-combinacion-rara-de-hemoglobina-gana-premio-en-congreso-internacional-de-hematologia-en-panama/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T02:07:13.349417+00:00"
-  },
   {
    "titulo": "Criptografía poscuántica: qué es y cómo se debe preparar cualquier empresa",
    "link": "https://www.infobae.com/tecno/2026/12/10/criptografia-poscuantica-que-es-y-como-se-debe-preparar-cualquier-empresa/",
@@ -11388,6 +11376,18 @@
    "link": "https://www.c5n.com/sociedad/quini-6-los-resultados-del-sorteo-3434-del-domingo-13-diciembre-2026-n256982",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-14T01:51:28.882097+00:00"
+  },
+  {
+   "titulo": "Murió Pasqual Maragall, el ex alcalde de la Barcelona que organizó los Juegos Olímpicos de 1992 y transformó la ciudad",
+   "link": "https://www.clarin.com/mundo/murio-pasqual-maragall-ex-alcalde-barcelona-organizo-juegos-olimpicos-1992-transformo-ciudad_0_sSAcfyxMnp.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T02:11:38.239668+00:00"
+  },
+  {
+   "titulo": "Berazategui está de fiesta: le ganó a Estrella del Sur y volvió a la Primera B Metropolitana tras 25 años",
+   "link": "https://www.clarin.com/deportes/berazategui-fiesta-gano-estrella-sur-volvio-primera-b-metropolitana-25-anos_0_yHPvZhI1XF.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-14T02:12:01.950884+00:00"
   }
  ]
 }
