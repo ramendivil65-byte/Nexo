@@ -1,18 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Escándalo en la Policía Bonaerense: cómo funcionaba la presunta red de recaudación ilegal que investiga la Justicia",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/escandalo-en-la-policia-bonaerense-como-funcionaba-la-presunta-red-de-recaudacion-ilegal-que-investiga-la-justicia/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T19:02:13.908131+00:00"
-  },
-  {
-   "titulo": "Samsung lanzó un parche de seguridad para los Galaxy S25 y S26 que corrige fallas en la cámara y las huellas",
-   "link": "https://www.infobae.com/tecno/2026/12/10/samsung-lanzo-un-parche-de-seguridad-para-los-galaxy-s25-y-s26-que-corrige-fallas-en-la-camara-y-las-huellas/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T19:02:37.717396+00:00"
-  },
   {
    "titulo": "El Senado bonaerense aprobó por unanimidad la ley de ludopatía",
    "link": "https://www.infobae.com/politica/2026/12/10/el-senado-bonaerense-aprobo-por-unanimidad-la-ley-de-ludopatia/",
@@ -10860,6 +10848,18 @@
    "link": "https://www.infobae.com/tecno/2026/12/14/siri-ai-puede-leer-tus-mensajes-en-el-iphone-como-limitarlo-o-volver-a-la-version-anterior/",
    "categoria": "tecnologia",
    "cuando": "2026-12-14T19:03:16.755456+00:00"
+  },
+  {
+   "titulo": "La Iglesia católica de Cuba pidió soluciones profundas ante el deterioro del país",
+   "link": "https://www.ambito.com/mundo/la-iglesia-catolica-cuba-pidio-soluciones-profundas-el-deterioro-del-pais-n6355709",
+   "categoria": "politica",
+   "cuando": "2026-12-14T19:06:38.401151+00:00"
+  },
+  {
+   "titulo": "Uruguay fortalece la red de carga eléctrica de autos y avanza hacia la cobertura nacional de 1.000 puntos",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/14/uruguay-fortalece-la-red-de-carga-electrica-de-autos-y-avanza-hacia-la-cobertura-nacional-de-1000-puntos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T19:07:02.550391+00:00"
   }
  ]
 }
