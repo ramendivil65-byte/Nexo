@@ -1,12 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "El Ministerio de Justicia lanzó un mapa nacional de riesgo criminal y un plan para modernizar las estadísticas penales",
-   "link": "https://www.ambito.com/politica/el-ministerio-justicia-lanzo-un-mapa-nacional-riesgo-criminal-y-un-plan-modernizar-las-estadisticas-penales-n6354276",
-   "categoria": "politica",
-   "cuando": "2026-12-10T10:41:32.815547+00:00"
-  },
   {
    "titulo": "Son de La Plata y ponen mástiles en las puertas de las casas para reivindicar la bandera y unir a los vecinos",
    "link": "https://www.0221.com.ar/la-plata/son-la-plata-y-ponen-mastiles-las-puertas-las-casas-reivindicar-la-bandera-y-unir-los-vecinos-n138735",
@@ -11256,6 +11250,24 @@
    "link": "https://www.infobae.com/aroundtherings/2026/12/14/pese-a-una-super-campana-triguera-las-heladas-impidieron-un-nuevo-record/",
    "categoria": "economia",
    "cuando": "2026-12-14T10:42:45.726914+00:00"
+  },
+  {
+   "titulo": "Futsal, pádel y hyrox sueñan con ser olímpicos: el COI empieza a definir el programa de Brisbane 2032",
+   "link": "https://www.clarin.com/deportes/futsal-padel-hyrox-suenan-olimpicos-coi-empieza-definir-programa-brisbane-2032_0_RKTY2HRxtE.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-14T10:46:35.817897+00:00"
+  },
+  {
+   "titulo": "\"Una noche de cristal\": ¿cómo es el biodrama ricotero que repasa las últimas horas de la banda?",
+   "link": "https://www.clarin.com/espectaculos/noche-cristal-biodrama-ricotero-repasa-ultimas-horas-banda_0_XpoCjvfjpi.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-14T10:46:59.669783+00:00"
+  },
+  {
+   "titulo": "Un buque de guerra inglés realizó un ejercicio militar con disparos frente a las Malvinas días antes del fallo del Tribunal del Mar",
+   "link": "https://www.clarin.com/politica/buque-guerra-ingles-realizo-ejercicio-militar-disparos-frente-malvinas-dias-fallo-tribunal-mar_0_VL9dvhlrAe.html",
+   "categoria": "politica",
+   "cuando": "2026-12-14T10:47:22.739776+00:00"
   }
  ]
 }
