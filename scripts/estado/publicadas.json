@@ -1,18 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 8,
  "publicadas": [
-  {
-   "titulo": "Estados Unidos prepara nuevas restricciones para exportar chips de IA a China tras el escándalo de Nvidia",
-   "link": "https://www.c5n.com/mundo/estados-unidos-prepara-nuevas-restricciones-exportar-chips-ia-china-el-escandalo-nvidia-n256634",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T02:51:41.947257+00:00"
-  },
-  {
-   "titulo": "Milei apuntó a los shocks externos y advirtió que habrá \"nuevas tempestades\"",
-   "link": "https://www.clarin.com/economia/milei-apunto-shocks-externos-advirtio-nuevas-tempestades_0_CB4ypNwqKb.html",
-   "categoria": "economia",
-   "cuando": "2026-12-10T02:56:19.510835+00:00"
-  },
   {
    "titulo": "Racing empezó la reestructuración: la renuncia de Sebastián Saja como director deportivo y su autocrítica por los malos resultados",
    "link": "https://www.clarin.com/deportes/racing-empezo-reestructuracion-renuncia-sebastian-saja-director-deportivo-autocritica-malos-resultados_0_5cjlgvDqPx.html",
@@ -11376,6 +11364,12 @@
    "link": "https://www.infobae.com/tecno/2026/12/14/apple-lanzaria-en-2027-la-mayor-cantidad-de-nuevos-productos-de-su-historia/",
    "categoria": "tecnologia",
    "cuando": "2026-12-14T02:46:41.306654+00:00"
+  },
+  {
+   "titulo": "Carlos Moltir, mecánico: “Si tu motor hace alguno de estos 5 ruidos, apagalo y no le des otra vuelta a la cuadra ni intentes llegar andando al taller”",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/13/carlos-moltir-mecanico-si-tu-motor-hace-alguno-de-estos-5-ruidos-apagalo-y-no-le-des-otra-vuelta-a-la-cuadra/",
+   "categoria": "autos",
+   "cuando": "2026-12-14T02:56:32.885004+00:00"
   }
  ]
 }
