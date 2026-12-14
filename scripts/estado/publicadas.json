@@ -1,12 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Los dos orbitadores de BepiColombo se separaron en Mercurio tras ocho años de viaje juntos",
-   "link": "https://www.infobae.com/tecno/2026/12/10/los-dos-orbitadores-de-bepicolombo-se-separaron-en-mercurio-tras-ocho-anos-de-viaje-juntos/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T11:02:16.407158+00:00"
-  },
   {
    "titulo": "La Plata Muerde, Usted Señálemelo, Chaza Peña y más en la agenda cultural de La Plata",
    "link": "https://www.0221.com.ar/que-hago/la-plata-muerde-usted-senalemelo-chaza-pena-y-mas-la-agenda-cultural-la-plata-n138724",
@@ -11262,6 +11256,18 @@
    "link": "https://www.clarin.com/economia/ethereum-hoy-cotizacion-y-precio-del-eth-este-lunes-14-de-diciembre-de-2026_0_3RewwBVopL.html",
    "categoria": "economia",
    "cuando": "2026-12-14T11:02:53.870144+00:00"
+  },
+  {
+   "titulo": "Alerta naranja en el AMBA por tormentas: a qué hora llegan las lluvias que podrían durar dos días",
+   "link": "https://www.c5n.com/sociedad/clima-pronostico-alertas-smn-14-diciembre-2026",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-14T11:06:32.294418+00:00"
+  },
+  {
+   "titulo": "EN VIVO | Cumbre del G20 en Miami: la agenda de la jornada inicial y los primeros encuentros bilaterales",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/14/en-vivo-cumbre-del-g20-en-miami/",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T11:06:55.338757+00:00"
   }
  ]
 }
