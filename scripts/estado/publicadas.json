@@ -1,24 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Los libros digitales de Amazon provocan aumento en ventas y más lectores digitales",
-   "link": "https://www.infobae.com/tecno/2026/12/10/los-libros-digitales-de-amazon-provocan-aumento-en-ventas-y-mas-lectores-digitales/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T15:32:08.414508+00:00"
-  },
-  {
-   "titulo": "La Ciudad trasladó a 350 presos desde comisarías porteñas al nuevo penal de Marcos Paz",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/la-ciudad-traslado-a-350-presos-desde-comisarias-portenas-al-nuevo-penal-de-marcos-paz/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T15:32:32.230670+00:00"
-  },
-  {
-   "titulo": "Mauricio Macri: \"El acuerdo con La Libertad Avanza está en stand by\"",
-   "link": "https://www.ambito.com/politica/mauricio-macri-el-acuerdo-la-libertad-avanza-esta-stand-by-n6354443",
-   "categoria": "politica",
-   "cuando": "2026-12-10T15:36:34.495690+00:00"
-  },
   {
    "titulo": "MrBeast rompe 1.500 años de historia: el Coliseo Romano volverá a ser escenario de juegos",
    "link": "https://www.c5n.com/mundo/mrbeast-rompe-1500-anos-historia-el-coliseo-romano-volvera-ser-escenario-juegos-n256668",
@@ -10968,6 +10950,36 @@
    "link": "https://www.clarin.com/mundo/feroz-interna-centroizquierda-italiana-fortalece-giorgia-meloni-grandes-aspiraciones_0_O8U5Nng6xP.html",
    "categoria": "internacional",
    "cuando": "2026-12-14T15:32:53.791561+00:00"
+  },
+  {
+   "titulo": "Las dos realidades del sector vitivinícola: crecen las exportaciones, pero los productores aseguran que llegan a perder $2 millones por hectáreas",
+   "link": "https://www.clarin.com/rural/realidades-sector-vitivinicola-crecen-exportaciones-productores-aseguran-llegan-perder-2-millones-hectareas_0_1f6YzQ8OT6.html",
+   "categoria": "economia",
+   "cuando": "2026-12-14T15:36:50.793494+00:00"
+  },
+  {
+   "titulo": "El CEO de Apple defiende su apuesta por Siri con IA: “Queremos crear funciones que a la gente le encanten”",
+   "link": "https://www.infobae.com/tecno/2026/12/14/el-ceo-de-apple-defiende-su-apuesta-por-siri-con-ia-queremos-crear-funciones-que-a-la-gente-le-encanten/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-14T15:37:14.314400+00:00"
+  },
+  {
+   "titulo": "Seguí la cumbre del G20: los líderes de las principales economías se reúnen en Miami",
+   "link": "https://www.c5n.com/www.c5n.com/politica/cumbre-g20-miami-14-diciembre-2026",
+   "categoria": "politica",
+   "cuando": "2026-12-14T15:37:38.719720+00:00"
+  },
+  {
+   "titulo": "Mientras se disparan las muertes civiles por la guerra en Ucrania, Rusia confirmó un alto al fuego durante las Fiestas",
+   "link": "https://www.clarin.com/mundo/ejercito-ruso-confirmo-alto-fuego-ucrania-fiestas-fin-ano_0_n2RRuqDwGC.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T15:38:03.066041+00:00"
+  },
+  {
+   "titulo": "\"Regalías privadas\": cómo son los negocios entre empresas del cobre antes de que empiece la producción",
+   "link": "https://www.clarin.com/energia-y-mineria/regalias-privadas-negocios-empresas-cobre-empiece-produccion_0_CMbjcgM4l3.html",
+   "categoria": "economia",
+   "cuando": "2026-12-14T15:38:27.555599+00:00"
   }
  ]
 }
