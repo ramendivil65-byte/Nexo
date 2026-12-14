@@ -1,24 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "¿Cómo se han comportado las criptomonedas hoy? Análisis de su volatilidad y tendencias",
-   "link": "https://www.infobae.com/tecno/2026/12/10/como-se-han-comportado-las-criptomonedas-hoy-analisis-de-su-volatilidad-y-tendencias/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T11:36:32.101312+00:00"
-  },
-  {
-   "titulo": "Lluvias intensas, vientos de 75 km/h y árboles caídos: un temporal azotó a La Plata y generó complicaciones",
-   "link": "https://www.0221.com.ar/la-plata/lluvias-intensas-vientos-75-kmh-y-arboles-caidos-un-temporal-azoto-la-plata-y-genero-complicaciones-n138765",
-   "categoria": "local",
-   "cuando": "2026-12-10T11:36:57.033272+00:00"
-  },
-  {
-   "titulo": "Google lanzó en todo el mundo su agente de IA para el trabajo y sumará modelos de Anthropic y OpenAI",
-   "link": "https://www.infobae.com/tecno/2026/12/10/google-lanzo-en-todo-el-mundo-su-agente-de-ia-para-el-trabajo-y-sumara-modelos-de-anthropic-y-openai/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T11:37:22.037932+00:00"
-  },
   {
    "titulo": "Tras el temporal, La Plata amaneció con fresco y sol y así continuará el clima en la ciudad",
    "link": "https://www.0221.com.ar/la-plata/tras-el-temporal-la-plata-amanecio-fresco-y-sol-y-asi-continuara-el-clima-la-ciudad-n138766",
@@ -11250,6 +11232,12 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/14/san-fernando-un-nene-de-10-anos-fue-baleado-en-la-cabeza-en-medio-de-un-tiroteo-y-lucha-por-su-vida/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-14T11:36:27.323098+00:00"
+  },
+  {
+   "titulo": "¿Cómo se han comportado las criptomonedas hoy? Análisis de su volatilidad y tendencias",
+   "link": "https://www.infobae.com/tecno/2026/12/14/como-se-han-comportado-las-criptomonedas-hoy-analisis-de-su-volatilidad-y-tendencias/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-14T11:41:25.240210+00:00"
   }
  ]
 }
