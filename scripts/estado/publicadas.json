@@ -1,24 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Docentes de la UBA cuestionaron la oferta del Gobierno y pidieron que cumpla con la ley de financiamiento",
-   "link": "https://www.infobae.com/politica/2026/12/10/docentes-de-la-uba-cuestionaron-la-oferta-del-gobierno-y-pidieron-que-cumpla-con-la-ley-de-financiamiento/",
-   "categoria": "politica",
-   "cuando": "2026-12-10T11:21:51.564862+00:00"
-  },
-  {
-   "titulo": "El impresionante caño de Thiago Messi en Inter Miami que generó comparaciones con su papá",
-   "link": "https://www.c5n.com/deportes/el-impresionante-cano-thiago-messi-inter-miami-que-genero-comparaciones-su-papa-n256639",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T11:22:14.996362+00:00"
-  },
-  {
-   "titulo": "Quirno defendió el acuerdo comercial con EEUU ante las críticas de Brasil y aseguró: “No hay intenciones de hacer tambalear el Mercosur”",
-   "link": "https://www.infobae.com/politica/2026/12/10/quirno-defendio-el-acuerdo-comercial-con-eeuu-ante-las-criticas-de-brasil-y-aseguro-no-hay-intenciones-de-hacer-tambalear-el-mercosur/",
-   "categoria": "politica",
-   "cuando": "2026-12-10T11:22:38.651991+00:00"
-  },
   {
    "titulo": "¿Cómo se han comportado las criptomonedas hoy? Análisis de su volatilidad y tendencias",
    "link": "https://www.infobae.com/tecno/2026/12/10/como-se-han-comportado-las-criptomonedas-hoy-analisis-de-su-volatilidad-y-tendencias/",
@@ -11226,6 +11208,24 @@
    "link": "https://www.clarin.com/mundo/espana-sanchez-feijoo-reunen-primera-vez-anos-traspaso-poderes_0_N8BTea1Ri7.html",
    "categoria": "internacional",
    "cuando": "2026-12-14T11:12:07.109976+00:00"
+  },
+  {
+   "titulo": "Boca cambió sus planes en el mercado de pases: Arruabarrena decidió que Braida se queda",
+   "link": "https://www.ambito.com/deportes/boca-cambio-sus-planes-el-mercado-pases-arruabarrena-decidio-que-braida-se-queda-n6355515",
+   "categoria": "deportes",
+   "cuando": "2026-12-14T11:26:45.724084+00:00"
+  },
+  {
+   "titulo": "Río de Janeiro endurece los controles en sus playas: qué objetos están prohibidos y cómo será el operativo de seguridad",
+   "link": "https://www.ambito.com/mundo/rio-janeiro-endurece-los-controles-sus-playas-que-objetos-estan-prohibidos-y-como-sera-el-operativo-seguridad-n6355525",
+   "categoria": "politica",
+   "cuando": "2026-12-14T11:27:09.318979+00:00"
+  },
+  {
+   "titulo": "Suman a carteles mexicanos, la Mara Salvatrucha y la Hermandad Musulmana de Sudán al registro de terrorismo",
+   "link": "https://www.ambito.com/politica/suman-carteles-mexicanos-la-mara-salvatrucha-y-la-hermandad-musulmana-sudan-al-registro-terrorismo-n6355499",
+   "categoria": "politica",
+   "cuando": "2026-12-14T11:27:33.146401+00:00"
   }
  ]
 }
