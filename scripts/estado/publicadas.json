@@ -2,12 +2,6 @@
  "siguiente": 5,
  "publicadas": [
   {
-   "titulo": "El funcionario despedido por un comentario racista aseguró que su salida ya estaba pactada",
-   "link": "https://www.infobae.com/politica/2026/12/10/el-funcionario-despedido-por-un-comentario-racista-aseguro-que-su-salida-ya-estaba-pactada/",
-   "categoria": "politica",
-   "cuando": "2026-12-10T07:32:03.737633+00:00"
-  },
-  {
    "titulo": "Robó una ambulancia tras salir de una fiesta, manejó borracho y chocó contra un árbol",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/robo-una-ambulancia-tras-salir-de-una-fiesta-manejo-borracho-y-choco-contra-un-arbol/",
    "categoria": "policiales_actualidad",
@@ -11316,6 +11310,12 @@
    "link": "https://www.clarin.com/deportes/equivocaste-club-hijo-ricardo-bochini-estallo-triunfo-luciano-nakis-independiente_0_uXjYaTlqHC.html",
    "categoria": "deportes",
    "cuando": "2026-12-14T07:11:36.965394+00:00"
+  },
+  {
+   "titulo": "Prohibieron el ingreso a las canchas a tres hinchas por incidentes en el partido entre Colón y Ferrocarril Midland",
+   "link": "https://www.infobae.com/deportes/2026/12/14/prohibieron-el-ingreso-a-las-canchas-a-tres-hinchas-por-incidentes-en-el-partido-entre-colon-y-ferrocarril-midland/",
+   "categoria": "deportes",
+   "cuando": "2026-12-14T07:36:52.180554+00:00"
   }
  ]
 }
