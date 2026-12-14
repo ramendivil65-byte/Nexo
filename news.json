@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T02:50:45.896217+00:00",
+  "actualizado": "2026-12-14T02:55:37.432058+00:00",
   "categorias": {
     "politica": [
       {
@@ -19,7 +19,7 @@
       {
         "titulo": "Reforma Política, Presupuesto 2027 y Ley Malvinas: el Gobierno afronta una semana de doble sesión en el Congreso",
         "link": "https://www.c5n.com/politica/reforma-politica-presupuesto-2027-y-ley-malvinas-el-gobierno-afronta-una-semana-doble-sesion-el-congreso-n256985",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/9353c74e76fda152f857bb7fb5a3c995/adjuntos/326/imagenes/000/396/0000396261/1200x675/smart/diputados.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 23:46:00 -0300"
       },
@@ -52,9 +52,9 @@
         "fecha": "Sun, 13 Dec 2026 21:58:19 +0000"
       },
       {
-        "titulo": "Javier Milei partió a Miami para participar de la cumbre del G20 y buscar una ansiada foto con Donald Trump",
-        "link": "https://www.c5n.com/politica/javier-milei-partio-miami-participar-la-cumbre-del-g20-y-buscar-una-ansiada-foto-donald-trump-n256960",
-        "imagen": "",
+        "titulo": "Javier Milei viajó a Miami para participar de la cumbre del G20 y buscar una ansiada foto con Donald Trump",
+        "link": "https://www.c5n.com/politica/javier-milei-viajo-miami-participar-la-cumbre-del-g20-y-buscar-una-ansiada-foto-donald-trump-n256960",
+        "imagen": "https://media.c5n.com/p/51d3a779f50d2a00825dcb078eca3188/adjuntos/326/imagenes/000/382/0000382473/1200x675/smart/javier-milei-donald-trump.png",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 17:42:00 -0300"
       },
@@ -270,7 +270,7 @@
       {
         "titulo": "Apareció la mujer de 63 años con demencia senil que era buscada en Entre Ríos",
         "link": "https://www.c5n.com/sociedad/aparecio-la-mujer-63-anos-demencia-senil-que-era-buscada-rios-n256983",
-        "imagen": "https://media.c5n.com/p/d0c550a68b5a14b0de16e5e98897aec6/adjuntos/326/imagenes/000/414/0000414069/1200x675/smart/marcia-caraballo.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 23:30:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Quini 6: los resultados del sorteo 3.434 del domingo 13 de diciembre de 2026",
         "link": "https://www.c5n.com/sociedad/quini-6-los-resultados-del-sorteo-3434-del-domingo-13-diciembre-2026-n256982",
-        "imagen": "https://media.c5n.com/p/ba2c95dac92b0aea411f56a66ff82e33/adjuntos/326/imagenes/000/238/0000238127/1200x675/smart/quini-6.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 22:40:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Drones con inteligencia artificial vigilarán las rutas bonaerenses en verano para detectar infracciones",
         "link": "https://www.c5n.com/sociedad/drones-inteligencia-artificial-vigilaran-las-rutas-bonaerenses-verano-detectar-infracciones-n256978",
-        "imagen": "https://media.c5n.com/p/4a45dfdddb8ff459b757b54b99abbd3b/adjuntos/326/imagenes/000/414/0000414047/1200x675/smart/drones-rutas-bonaerenses.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 20:42:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Un festival al borde la tragedia: cayó y se incendió una avioneta acrobática en Santa Teresita",
         "link": "https://www.c5n.com/sociedad/un-festival-al-borde-la-tragedia-cayo-y-se-incendio-una-avioneta-acrobatica-santa-teresita-n256977",
-        "imagen": "https://media.c5n.com/p/21f9369d23b71af73658a7250958e2bf/adjuntos/326/imagenes/000/414/0000414043/1200x675/smart/bonocuore-acrobacia-aerea.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 20:36:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Sun, 13 Dec 2026 19:11:00 -0300"
       },
       {
-        "titulo": "Apple lanzaría en 2027 la mayor cantidad de nuevos productos de su historia",
-        "link": "https://www.infobae.com/tecno/2026/12/14/apple-lanzaria-en-2027-la-mayor-cantidad-de-nuevos-productos-de-su-historia/",
-        "imagen": "https://www.infobae.com/resizer/v2/WTGDVPOZNBEWXC3ZSUTQU4DKJA.jpg?auth=2b080a02cc41eff875ae9090f94516e87252fc77dc3293628c12c227180cc17e&smart=true&width=6910&height=4606",
+        "titulo": "Microsoft vuelve a fallar: Azure deja sin servicios a varias empresas",
+        "link": "https://www.infobae.com/tecno/2026/12/14/microsoft-vuelve-a-fallar-servicios-de-azure-dejan-sin-servicio-a-varias-empresas/",
+        "imagen": "https://www.infobae.com/resizer/v2/N4TJUCSRZ5EEDE2VGMLUAHRUUM.JPG?auth=8a8b0ac077f92e2ea8e4375482ae7e2de5aa3f12dd1270d07664c670e613b7f2&smart=true&width=4000&height=2666",
         "fuente": "Infobae Tecno",
-        "fecha": "Mon, 14 Dec 2026 02:47:00 +0000"
+        "fecha": "Mon, 14 Dec 2026 02:51:21 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -561,11 +568,11 @@
         "fecha": "Sat, 12 Dec 2026 20:16:00 -0300"
       },
       {
-        "titulo": "Microsoft vuelve a fallar: Azure dejan sin servicios a varias empresas",
-        "link": "https://www.infobae.com/tecno/2026/12/14/microsoft-vuelve-a-fallar-servicios-de-azure-dejan-sin-servicio-a-varias-empresas/",
-        "imagen": "https://www.infobae.com/resizer/v2/N4TJUCSRZ5EEDE2VGMLUAHRUUM.JPG?auth=8a8b0ac077f92e2ea8e4375482ae7e2de5aa3f12dd1270d07664c670e613b7f2&smart=true&width=4000&height=2666",
+        "titulo": "Apple lanzaría en 2027 la mayor cantidad de nuevos productos de su historia",
+        "link": "https://www.infobae.com/tecno/2026/12/14/apple-lanzaria-en-2027-la-mayor-cantidad-de-nuevos-productos-de-su-historia/",
+        "imagen": "https://www.infobae.com/resizer/v2/WTGDVPOZNBEWXC3ZSUTQU4DKJA.jpg?auth=2b080a02cc41eff875ae9090f94516e87252fc77dc3293628c12c227180cc17e&smart=true&width=6910&height=4606",
         "fuente": "Infobae Tecno",
-        "fecha": "Mon, 14 Dec 2026 02:11:31 +0000"
+        "fecha": "Mon, 14 Dec 2026 02:47:00 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -573,6 +580,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
+      },
+      {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/7d5443dc04c6a1858af25bfda3c77ffb/adjuntos/326/imagenes/000/233/0000233539/1200x675/smart/audios-whatsappwebp.png",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 14:22:00 -0300"
-      },
-      {
-        "titulo": "El truco de GTA 6 para ahorrar dinero: así se evitan los peajes del juego",
-        "link": "https://www.infobae.com/tecno/2026/12/14/el-truco-de-gta-6-para-ahorrar-dinero-asi-se-evitan-los-peajes-del-juego/",
-        "imagen": "https://www.infobae.com/resizer/v2/PGB3QDADB5BBLFKALUGGNV4BYQ.png?auth=106943e96fac351951bd0d298eb1a6331aeccf48791d4cbab33ffd10a00c201f&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Mon, 14 Dec 2026 01:55:53 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -612,11 +612,11 @@
         "fecha": "Sun, 13 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Llegó el Mercedes-AMG GLA 35 4Matic: un nuevo SUV deportivo",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/13/el-mercedes-amg-gla-35-4matic-llego-a-la-argentina-como-es-y-cuanto-cuesta-la-version-deportiva-del-suv/",
-        "imagen": "https://tn.com.ar/resizer/v2/6N4EE6TL7BHGBILP4KIL6AEPI4.jpeg?auth=d45264b3cacc74425a8f201a3441fbc392155e4027fe1a78d43d17828d4298da",
+        "titulo": "Carlos Moltir, mecánico: “Si tu motor hace alguno de estos 5 ruidos, apagalo y no le des otra vuelta a la cuadra ni intentes llegar andando al taller”",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/13/carlos-moltir-mecanico-si-tu-motor-hace-alguno-de-estos-5-ruidos-apagalo-y-no-le-des-otra-vuelta-a-la-cuadra/",
+        "imagen": "https://tn.com.ar/resizer/v2/6CXBELAKEVBKZK7JCKJT7AM4EI.png?auth=1cd3b2fbe6348ca4904f8cc29bccfce54c3296b36c8763d0dad9641cebae9355",
         "fuente": "TN Autos",
-        "fecha": "2026-12-13T05:16:25-03:00"
+        "fecha": "2026-12-13T23:49:53-03:00"
       },
       {
         "titulo": "XPENG: todo sobre la nueva marca china premium que debuta en Argentina",
@@ -626,11 +626,11 @@
         "fecha": "Sat, 12 Dec 2026 10:54:06 GMT"
       },
       {
-        "titulo": "BYD prueba una pick up que competiría con la Fiat Strada",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/13/byd-prueba-una-nueva-pick-up-mas-pequena-que-la-mako-podria-competir-con-la-fiat-strada/",
-        "imagen": "https://tn.com.ar/resizer/v2/SHSFM624CRB65FLUZ3MF45DPQA.jpg?auth=15eefc4e3925ce399395bf6a19a9bfa26e3269ae274b017cd6e09c8b946e243a",
+        "titulo": "Llegó el Mercedes-AMG GLA 35 4Matic: un nuevo SUV deportivo",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/13/el-mercedes-amg-gla-35-4matic-llego-a-la-argentina-como-es-y-cuanto-cuesta-la-version-deportiva-del-suv/",
+        "imagen": "https://tn.com.ar/resizer/v2/6N4EE6TL7BHGBILP4KIL6AEPI4.jpeg?auth=d45264b3cacc74425a8f201a3441fbc392155e4027fe1a78d43d17828d4298da",
         "fuente": "TN Autos",
-        "fecha": "2026-12-13T05:14:51-03:00"
+        "fecha": "2026-12-13T05:16:25-03:00"
       },
       {
         "titulo": "Maserati presentó el Tridente Concept Car: puertas ala de gaviota, cuatro plazas y anticipo de un nuevo motor V8 Nettuno",
@@ -640,11 +640,11 @@
         "fecha": "Fri, 11 Dec 2026 12:37:35 GMT"
       },
       {
-        "titulo": "Nueva Toyota Hilux 2027 en Argentina: así quedó la pick up",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/13/toyota-lanzo-la-nueva-hilux-2027-en-argentina-novedades-y-precios-de-la-pick-up/",
-        "imagen": "https://tn.com.ar/resizer/v2/M4KOXYRVNNHAZELILLWA24O3LM.webp?auth=f04df4a8e3260e7b6b2b31332c380277f203b8e11d95350ca007d9dbfc03f188",
+        "titulo": "BYD prueba una pick up que competiría con la Fiat Strada",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/13/byd-prueba-una-nueva-pick-up-mas-pequena-que-la-mako-podria-competir-con-la-fiat-strada/",
+        "imagen": "https://tn.com.ar/resizer/v2/SHSFM624CRB65FLUZ3MF45DPQA.jpg?auth=15eefc4e3925ce399395bf6a19a9bfa26e3269ae274b017cd6e09c8b946e243a",
         "fuente": "TN Autos",
-        "fecha": "2026-12-13T05:07:32-03:00"
+        "fecha": "2026-12-13T05:14:51-03:00"
       },
       {
         "titulo": "Llega al país el Mercedes-AMG GLA 35 4MATIC: Precio y detalles",
@@ -654,11 +654,11 @@
         "fecha": "Fri, 11 Dec 2026 12:21:44 GMT"
       },
       {
-        "titulo": "Chevrolet Captiva XL: cómo es y donde será lanzado el SUV",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/12/chevrolet-amplia-su-gama-suv-con-la-nueva-captiva-xl-como-es-y-donde-estara-disponible/",
-        "imagen": "https://tn.com.ar/resizer/v2/GL4JNLDWT5FK7KSOQEQ77XCKEE.webp?auth=178650a75d8407d92d3c549153bb02c789a2dfdc80c1cd3f03cc585a9e66a052",
+        "titulo": "Nueva Toyota Hilux 2027 en Argentina: así quedó la pick up",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/13/toyota-lanzo-la-nueva-hilux-2027-en-argentina-novedades-y-precios-de-la-pick-up/",
+        "imagen": "https://tn.com.ar/resizer/v2/M4KOXYRVNNHAZELILLWA24O3LM.webp?auth=f04df4a8e3260e7b6b2b31332c380277f203b8e11d95350ca007d9dbfc03f188",
         "fuente": "TN Autos",
-        "fecha": "2026-12-12T10:54:01-03:00"
+        "fecha": "2026-12-13T05:07:32-03:00"
       },
       {
         "titulo": "Honda lanzó el nuevo City Hatchback en Argentina: precios y versiones",
@@ -668,11 +668,11 @@
         "fecha": "Fri, 11 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Así es el Fiat Argo X: el nuevo modelo llegará a la Argentina",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/12/las-claves-del-fiat-argo-x-el-nuevo-modelo-brasileno-que-llegara-a-la-argentina/",
-        "imagen": "https://tn.com.ar/resizer/v2/WHSLRFPI5JFULAQK2FTCMNIQ44.webp?auth=0449d897a335925d6043ac21bba51825c36c58c4a9fad8ae850ffe81e1d90fa0",
+        "titulo": "Chevrolet Captiva XL: cómo es y donde será lanzado el SUV",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/12/chevrolet-amplia-su-gama-suv-con-la-nueva-captiva-xl-como-es-y-donde-estara-disponible/",
+        "imagen": "https://tn.com.ar/resizer/v2/GL4JNLDWT5FK7KSOQEQ77XCKEE.webp?auth=178650a75d8407d92d3c549153bb02c789a2dfdc80c1cd3f03cc585a9e66a052",
         "fuente": "TN Autos",
-        "fecha": "2026-12-12T10:24:03-03:00"
+        "fecha": "2026-12-12T10:54:01-03:00"
       },
       {
         "titulo": "Los edificios de Buenos Aires deberán prepararse para instalar cargadores de autos eléctricos",
@@ -682,11 +682,11 @@
         "fecha": "Fri, 11 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Este domingo en TN Autos probamos la Renault Niagara argentina",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/12/este-domingo-en-tn-autos-probamos-la-renault-niagara-la-nueva-pick-up-producida-en-argentina/",
-        "imagen": "https://tn.com.ar/resizer/v2/BHXY5ME25ZEJZNPFDGM3Q7YMLI.webp?auth=b710d242dd982b2d3b9dca089dd39f31c0085fb289e38ea8172775813c00fb35",
+        "titulo": "Así es el Fiat Argo X: el nuevo modelo llegará a la Argentina",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/12/las-claves-del-fiat-argo-x-el-nuevo-modelo-brasileno-que-llegara-a-la-argentina/",
+        "imagen": "https://tn.com.ar/resizer/v2/WHSLRFPI5JFULAQK2FTCMNIQ44.webp?auth=0449d897a335925d6043ac21bba51825c36c58c4a9fad8ae850ffe81e1d90fa0",
         "fuente": "TN Autos",
-        "fecha": "2026-12-12T09:39:11-03:00"
+        "fecha": "2026-12-12T10:24:03-03:00"
       }
     ],
     "turismo": [
