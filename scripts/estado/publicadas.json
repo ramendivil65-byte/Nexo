@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "OpenAI reveló que 30 millones de consultas a ChatGPT consumen el agua equivalente a una ducha",
-   "link": "https://www.infobae.com/tecno/2026/12/10/openai-revelo-que-30-millones-de-consultas-a-chatgpt-consumen-el-agua-equivalente-a-una-ducha/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T15:11:37.269146+00:00"
-  },
   {
    "titulo": "Crearon un mapa de la piel humana que podría orientar nuevos tratamientos contra el eccema y la psoriasis",
    "link": "https://www.infobae.com/salud/ciencia/2026/12/10/crearon-un-mapa-de-la-piel-humana-que-podria-orientar-nuevos-tratamientos-contra-el-eccema-y-la-psoriasis/",
@@ -10986,6 +10980,12 @@
    "link": "https://www.ole.com.ar/river-plate/river-clausura-campeon-fiesta-festejos-jugadores-plantel-momentos-curiosos-out-context-videos-imagenes_0_XR6sEnTVHQ.html",
    "categoria": "deportes",
    "cuando": "2026-12-14T15:12:36.396510+00:00"
+  },
+  {
+   "titulo": "Confirmada la fecha de pago del aguinaldo para trabajadores estatales bonaerenses",
+   "link": "https://www.c5n.com/sociedad/confirmada-la-fecha-pago-del-aguinaldo-trabajadores-estatales-bonaerenses-n257006",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-14T15:16:41.764239+00:00"
   }
  ]
 }
