@@ -1,18 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "El Salvador: Consejo Superior del Trabajo acuerda no continuar el debate sobre los horarios laborales",
-   "link": "https://www.infobae.com/el-salvador/2026/12/10/el-salvador-consejo-superior-del-trabajo-acuerda-no-continuar-el-debate-sobre-los-horarios-laborales/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T00:32:05.119840+00:00"
-  },
-  {
-   "titulo": "Bombazo en Racing: Saja se va del club",
-   "link": "https://www.ole.com.ar/racing/racing-diego-milito-sebastian-saja-renuncia-secretaria-tecnica_0_kUZe9wKY0i.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T00:36:19.813657+00:00"
-  },
   {
    "titulo": "La drástica decisión de Yanina Latorre luego del supuesto embargo de la China Suárez: “Me quiere hacer callar”",
    "link": "https://www.infobae.com/teleshow/2026/12/10/la-drastica-decision-de-yanina-latorre-luego-del-supuesto-embargo-de-la-china-suarez-me-quiere-hacer-callar/",
@@ -11526,6 +11514,12 @@
    "link": "https://www.infobae.com/teleshow/2026/12/14/marcos-de-bake-off-mostro-cuanto-cuesta-hacer-un-kilo-de-milanesas-en-noruega-les-parecio-caro-o-barato/",
    "categoria": "espectaculos",
    "cuando": "2026-12-14T00:26:29.811424+00:00"
+  },
+  {
+   "titulo": "Tiempos de definiciones en Rosario Central: Almirón termina su contrato. ¿Sigue o no?",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-renovacion-belloso-contrato-fin-ano-entrenador_0_JRs5hkEf9q.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-14T00:36:38.033589+00:00"
   }
  ]
 }
