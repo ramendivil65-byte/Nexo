@@ -1,30 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Bitcoin vuelve a los u$s48.000 tras una Fed más dura de lo esperado para 2027",
-   "link": "https://www.ambito.com/finanzas/bitcoin-vuelve-los-us48000-una-fed-mas-dura-lo-esperado-2027-n6354321",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T12:41:49.431489+00:00"
-  },
-  {
-   "titulo": "ChatGPT empezó a probar un asistente que llama por teléfono a comercios por el usuario",
-   "link": "https://www.infobae.com/tecno/2026/12/10/chatgpt-empezo-a-probar-un-asistente-que-llama-por-telefono-a-comercios-por-el-usuario/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T12:42:19.181064+00:00"
-  },
-  {
-   "titulo": "Alerta por sarampión: un caso en Neuquén tras un viaje al exterior activó el seguimiento de más de 400 personas",
-   "link": "https://www.infobae.com/salud/ciencia/2026/12/10/alerta-por-sarampion-un-caso-en-neuquen-tras-un-viaje-al-exterior-activo-el-seguimiento-de-416-personas/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-10T12:42:45.021382+00:00"
-  },
-  {
-   "titulo": "Escandalosa pelea en Ferro-Peñarol por la Champions de básquet con el hermano de Lautaro Martínez entre los involucrados",
-   "link": "https://www.infobae.com/deportes/2026/12/10/escandalosa-pelea-en-ferro-penarol-por-la-champions-de-basquet-con-el-hermano-de-lautaro-martinez-entre-los-involucrados/",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T12:43:11.542931+00:00"
-  },
   {
    "titulo": "Manejar con auriculares puede costar hasta $1.170.000 de multa: qué sanciones rigen en CABA y PBA",
    "link": "https://tn.com.ar/autos/novedades/2026/12/10/manejar-con-auriculares-puede-costar-hasta-1170000-de-multa-que-sanciones-rigen-en-caba-y-pba/",
@@ -11172,6 +11148,42 @@
    "link": "https://www.infobae.com/tecno/2026/12/14/el-tribunal-de-la-ue-rechazo-el-ultimo-recurso-de-meta-contra-las-busquedas-por-palabras-clave/",
    "categoria": "tecnologia",
    "cuando": "2026-12-14T12:43:24.268646+00:00"
+  },
+  {
+   "titulo": "Un nene de 10 años recibió un tiro en la cabeza mientras jugaba en la calle en San Fernando: tiene muerte cerebral",
+   "link": "https://www.c5n.com/sociedad/un-nene-10-anos-recibio-un-tiro-la-cabeza-mientras-jugaba-la-calle-san-fernando-tiene-muerte-cerebral-n256997",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-14T12:46:50.118184+00:00"
+  },
+  {
+   "titulo": "Filadelfia se prepara para recibir a los demócratas en su convención nacional de 2028",
+   "link": "https://www.ambito.com/mundo/filadelfia-se-prepara-recibir-los-democratas-su-convencion-nacional-2028-n6355558",
+   "categoria": "politica",
+   "cuando": "2026-12-14T12:47:15.164779+00:00"
+  },
+  {
+   "titulo": "Fijan en $54,7 millones mensuales el canon que paga TEBA por la terminal de Retiro",
+   "link": "https://www.ambito.com/economia/fijan-547-millones-mensuales-el-canon-que-paga-teba-la-terminal-retiro-n6355503",
+   "categoria": "economia",
+   "cuando": "2026-12-14T12:47:39.481426+00:00"
+  },
+  {
+   "titulo": "Atlético Tucumán oficializó a Troglio: sus primeras palabras como DT del Decano",
+   "link": "https://www.ole.com.ar/atletico-tucuman/atletico-tucuman-oficializo-pedro-troglio-primeras-palabras-dt-decano_0_8UEx3H0cAI.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-14T12:48:03.230571+00:00"
+  },
+  {
+   "titulo": "El festejo de Valentín Yankelevich por sus 24 años, entre el deporte, su pareja y el emotivo mensaje de su abuelo",
+   "link": "https://www.infobae.com/teleshow/2026/12/14/el-festejo-de-valentin-yankelevich-por-sus-24-anos-entre-el-deporte-su-pareja-y-el-emotivo-mensaje-de-su-abuelo/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-14T12:48:27.572905+00:00"
+  },
+  {
+   "titulo": "El petróleo se recupera de mínimos de cuatro meses por los continuos ataques en Medio Oriente",
+   "link": "https://www.ambito.com/uruguay/economia/el-petroleo-se-recupera-minimos-cuatro-meses-los-continuos-ataques-medio-oriente-n6355551",
+   "categoria": "economia",
+   "cuando": "2026-12-14T12:48:51.681168+00:00"
   }
  ]
 }
