@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-14T16:20:48.377250+00:00",
+  "actualizado": "2026-12-14T16:25:51.102878+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "La Libertad Avanza: Karina Milei reúne la mesa política en el peor momento de la interna",
         "link": "https://www.ambito.com/politica/la-libertad-avanza-karina-milei-reune-la-mesa-el-peor-momento-la-interna-n6355650",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/ec35bff72d97d88b5380b621bdc83100/adjuntos/239/imagenes/043/716/0043716195/mesa-politica.jpeg",
         "fuente": "Ámbito",
         "fecha": "Mon, 14 Dec 2026 13:03:00 -0300"
       },
@@ -28,14 +28,14 @@
         "link": "https://www.c5n.com/politica/la-reaccion-javier-milei-la-foto-familia-del-g20-donald-trump-y-xi-jinping-n257013",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 14 Dec 2026 13:08:41 -0300"
+        "fecha": "Mon, 14 Dec 2026 13:08:00 -0300"
       },
       {
         "titulo": "G20 en Estados Unidos: Milei defenderá su programa de ajuste, se encontrará con Trump y compartirá cena con Lula",
         "link": "https://www.infobae.com/politica/2026/12/14/g20-en-estados-unidos-milei-defendera-su-programa-de-ajuste-se-encontrara-con-trump-y-compartira-cena-con-lula/",
         "imagen": "https://www.infobae.com/resizer/v2/YK66FFTOTRH4LF7EJIKDI6OCU4.JPG?auth=f164b32bee2ecc310c59557c73ba229056e7d31c0028d0e71f0fc42dba951da9&smart=true&width=2394&height=1596",
         "fuente": "Infobae",
-        "fecha": "Mon, 14 Dec 2026 16:07:55 +0000"
+        "fecha": "Mon, 14 Dec 2026 16:18:52 +0000"
       },
       {
         "titulo": "La Justicia revisará las condenas por el atentado contra Cristina Kirchner",
@@ -47,7 +47,7 @@
       {
         "titulo": "Patricia Bullrich advirtió sobre el riesgo de terminar \"como Mauricio Macri\" y pidió escuchar a la sociedad",
         "link": "https://www.ambito.com/politica/patricia-bullrich-advirtio-el-riesgo-terminar-como-macri-y-pidio-escuchar-la-sociedad-n6355574",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/fbeed5a46a11a6bb342d1aa93f07f3b6/adjuntos/239/imagenes/042/435/0042435328/macri-bullrichjpg.jpg",
         "fuente": "Ámbito",
         "fecha": "Mon, 14 Dec 2026 10:32:00 -0300"
       },
@@ -110,11 +110,11 @@
         "fecha": "Mon, 14 Dec 2026 11:16:00 -0300"
       },
       {
-        "titulo": "El dólar minorista opera estable en los bancos y bajan las cotizaciones financieras",
-        "link": "https://www.infobae.com/economia/2026/12/14/el-dolar-minorista-opera-estable-en-los-bancos-y-bajan-las-cotizaciones-financieras/",
-        "imagen": "https://www.infobae.com/resizer/v2/6G2YUZ3WUZEJDAPDX7LBU5OSGU.JPG?auth=ef4978ad49a1fec53ee72d0e123988abeb8f3633ac7c7970d0dd7a04e7c786a0&smart=true&width=4000&height=2668",
+        "titulo": "YPF y Shell presentarán un RIGI por USD 23.000 millones: cómo será la inversión conjunta",
+        "link": "https://www.infobae.com/economia/2026/12/14/ypf-y-shell-presentaran-un-rigi-por-usd-23000-millones-como-sera-la-inversion-conjunta/",
+        "imagen": "https://www.infobae.com/resizer/v2/VNTGKCHCTJHWZMUT5HWGWWJ674.jpg?auth=552d31e8180cdf74eb9844fd10ad8cad793ce635f01d5ddb2118597d918e674e&smart=true&width=1600&height=1066",
         "fuente": "Infobae",
-        "fecha": "Mon, 14 Dec 2026 16:02:15 +0000"
+        "fecha": "Mon, 14 Dec 2026 16:18:39 +0000"
       },
       {
         "titulo": "Otra vez con la soga al cuello por los vencimientos de deuda, Caputo se reúne con Scott Bessent en Miami",
@@ -145,11 +145,11 @@
         "fecha": "Mon, 14 Dec 2026 08:08:00 -0300"
       },
       {
-        "titulo": "Menos compras grandes y más visitas al comercio del barrio: cómo la crisis del bolsillo modificó el consumo de los argentinos",
-        "link": "https://www.infobae.com/economia/2026/12/14/menos-compras-grandes-y-mas-visitas-al-comercio-del-barrio-como-la-crisis-del-bolsillo-modifico-el-consumo-de-los-argentinos/",
-        "imagen": "https://www.infobae.com/resizer/v2/7ZDLZB6OQVF6DMZ4DYRJUQXKOU.jpg?auth=b0c55f89751c011d5485cbd1b8e42ed652ba2bb07383eddffa16576d150d10ba&smart=true&width=1920&height=1080",
+        "titulo": "El dólar minorista opera estable en los bancos y bajan las cotizaciones financieras",
+        "link": "https://www.infobae.com/economia/2026/12/14/el-dolar-minorista-opera-estable-en-los-bancos-y-bajan-las-cotizaciones-financieras/",
+        "imagen": "https://www.infobae.com/resizer/v2/6G2YUZ3WUZEJDAPDX7LBU5OSGU.JPG?auth=ef4978ad49a1fec53ee72d0e123988abeb8f3633ac7c7970d0dd7a04e7c786a0&smart=true&width=4000&height=2668",
         "fuente": "Infobae",
-        "fecha": "Mon, 14 Dec 2026 15:55:34 +0000"
+        "fecha": "Mon, 14 Dec 2026 16:02:15 +0000"
       },
       {
         "titulo": "Parques solares en Buenos Aires",
@@ -372,7 +372,7 @@
         "link": "https://www.infobae.com/estados-unidos/2026/12/14/en-vivo-cumbre-del-g20-en-miami/",
         "imagen": "https://www.infobae.com/resizer/v2/7GQ4KF7K7NFY3GJBIYMVX7SHEY.JPG?auth=ef5fe94056197eed8ef3319a1f4a49d9f65d207c62f1da4bbd5fc658b6ea287f&smart=true&width=3984&height=2656",
         "fuente": "Infobae",
-        "fecha": "Mon, 14 Dec 2026 16:09:39 +0000"
+        "fecha": "Mon, 14 Dec 2026 16:18:56 +0000"
       },
       {
         "titulo": "Filadelfia se prepara para recibir a los demócratas en su convención nacional de 2028",
@@ -433,11 +433,11 @@
     ],
     "espectaculos": [
       {
-        "titulo": "Netflix apuesta por una potente serie sobre el caso sin resolver de JonBenét Ramsey",
-        "link": "https://www.ambito.com/espectaculos/netflix-apuesta-una-potente-serie-el-caso-resolver-jonbenet-ramsey-n6355547",
-        "imagen": "https://media.ambito.com/p/3cf382b4dc2cccca945fe91977cb420b/adjuntos/239/imagenes/043/832/0043832158/1200x675/1407x303:1427x323/el-asesinato-jonbenet-ramsey.jpg",
+        "titulo": "Alejandro Sanz vuelve a la Argentina: cómo y dónde comprar las entradas",
+        "link": "https://www.ambito.com/espectaculos/alejandro-sanz-vuelve-la-argentina-como-y-donde-comprar-las-entradas-n6355661",
+        "imagen": "https://media.ambito.com/p/4b149e33c77ba30537f556bce5c69b2a/adjuntos/239/imagenes/043/216/0043216754/1200x675/689x190:709x210/alejandro-sanz-1.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 14 Dec 2026 09:29:00 -0300"
+        "fecha": "Mon, 14 Dec 2026 13:24:00 -0300"
       },
       {
         "titulo": "Esteban Lamothe y Débora Nishimoto publicaron fotos inéditas de su boda: \"Nos declaramos marido y mujer\"",
@@ -461,11 +461,11 @@
         "fecha": "Mon, 14 Dec 2026 15:36:51 +0000"
       },
       {
-        "titulo": "¿Qué series de Disney y películas de Marvel ver antes de Avengers: Doomsday?",
-        "link": "https://www.ambito.com/espectaculos/que-series-disney-y-peliculas-marvel-ver-antes-avengers-doomsday-n6354990",
-        "imagen": "https://media.ambito.com/p/49c415ab7fa80560242f602e1ab94c5a/adjuntos/239/imagenes/043/829/0043829677/1200x675/1011x408:1031x428/doomsday-2-disney.png",
+        "titulo": "Netflix apuesta por una potente serie sobre el caso sin resolver de JonBenét Ramsey",
+        "link": "https://www.ambito.com/espectaculos/netflix-apuesta-una-potente-serie-el-caso-resolver-jonbenet-ramsey-n6355547",
+        "imagen": "https://media.ambito.com/p/3cf382b4dc2cccca945fe91977cb420b/adjuntos/239/imagenes/043/832/0043832158/1200x675/1407x303:1427x323/el-asesinato-jonbenet-ramsey.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sun, 13 Dec 2026 18:00:00 -0300"
+        "fecha": "Mon, 14 Dec 2026 09:29:00 -0300"
       },
       {
         "titulo": "Luto por la sorpresiva muerte de una estrella de OnlyFans y el cine para adultos",
@@ -489,11 +489,11 @@
         "fecha": "Mon, 14 Dec 2026 15:13:15 +0000"
       },
       {
-        "titulo": "El antecedente de Marvel cuando canceló una serie de Los Vengadores que tenía al Doctor Doom más aterrador de todos",
-        "link": "https://www.ambito.com/espectaculos/el-antecedente-marvel-cuando-cancelo-una-serie-los-vengadores-que-tenia-al-doctor-doom-mas-aterrador-todos-n6355410",
-        "imagen": "https://media.ambito.com/p/028eae33babe99d16cc5658b7888988b/adjuntos/239/imagenes/043/831/0043831470/1200x675/1017x293:1037x313/doctor-doom-marvel-2.jpg",
+        "titulo": "¿Qué series de Disney y películas de Marvel ver antes de Avengers: Doomsday?",
+        "link": "https://www.ambito.com/espectaculos/que-series-disney-y-peliculas-marvel-ver-antes-avengers-doomsday-n6354990",
+        "imagen": "https://media.ambito.com/p/49c415ab7fa80560242f602e1ab94c5a/adjuntos/239/imagenes/043/829/0043829677/1200x675/1011x408:1031x428/doomsday-2-disney.png",
         "fuente": "Ámbito",
-        "fecha": "Sun, 13 Dec 2026 16:26:13 -0300"
+        "fecha": "Sun, 13 Dec 2026 18:00:00 -0300"
       },
       {
         "titulo": "\"Me gustaría que esté tu abuelo\", Dalma Maradona compartió que a veces sus hijas la ven llorar por Diego",
@@ -842,11 +842,11 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "Indignación en Los Hornos por corte total de agua desde el viernes",
-        "link": "https://www.eldia.com/la-ciudad/indignacion-en-los-hornos-por-corte-total-de-agua-desde-el-viernes-la-ciudad_1797265000",
+        "titulo": "Aseguran que el financiamiento con tarjeta de crédito cayó 12,1% en 2026",
+        "link": "https://www.eldia.com/politica-y-economia/aseguran-que-el-financiamiento-con-tarjeta-de-credito-cayo-12-1-en-2026-politica-y-economia_1797265180",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 14 Dec 2026 16:16:40 GMT"
+        "fecha": "Mon, 14 Dec 2026 16:20:39 GMT"
       },
       {
         "titulo": "Edelap anunció cortes de luz en dos zonas de La Plata y Ensenada por obras en la red",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "Nvidia: crecen las presiones en el Senado de EE. UU. contra Howard Lutnick",
-        "link": "https://www.eldia.com/el-mundo/nvidia-crecen-las-presiones-en-el-senado-de-ee-uu-contra-howard-lutnick-el-mundo_1797263668",
+        "titulo": "Verano 2027, dónde ir de vacaciones: el costo de volar a Brasil vs. los precios de la Costa",
+        "link": "https://www.eldia.com/informacion-general/verano-2027-donde-ir-de-vacaciones-el-costo-de-volar-a-brasil-vs-los-precios-de-la-costa-informacion-general_1797263803",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 14 Dec 2026 15:54:32 GMT"
+        "fecha": "Mon, 14 Dec 2026 16:13:17 GMT"
       },
       {
         "titulo": "La semana empieza en La Plata con un lunes de humedad, calor y chances de tormentas",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 12 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "Basural diario en parada de colectivos de Los Hornos",
-        "link": "https://www.eldia.com/la-ciudad/basural-diario-en-parada-de-colectivos-de-los-hornos-la-ciudad_1797263136",
+        "titulo": "Nueva reunión entre Caputo y Bessent, en medio del G20: ¿nueva ayuda para 2027?",
+        "link": "https://www.eldia.com/politica-y-economia/nueva-reunion-entre-caputo-y-bessent-en-medio-del-g20-nueva-ayuda-para-2027-politica-y-economia_1797263229",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 14 Dec 2026 15:45:39 GMT"
+        "fecha": "Mon, 14 Dec 2026 15:47:23 GMT"
       }
     ]
   }
