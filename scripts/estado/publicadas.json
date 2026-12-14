@@ -1,30 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "La nueva función de WhatsApp para frenar estafas y alertarte por chats sospechosos",
-   "link": "https://www.c5n.com/tecnologia/la-nueva-funcion-whatsapp-frenar-estafas-y-alertarte-chats-sospechosos-n256676",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T17:26:53.611458+00:00"
-  },
-  {
-   "titulo": "Nayib Bukele acusa a pandillas de usar civiles como escudos humanos en Haití y anuncia nuevas tácticas",
-   "link": "https://www.infobae.com/el-salvador/2026/12/10/nayib-bukele-acusa-a-pandillas-de-usar-civiles-como-escudos-humanos-en-haiti-y-anuncia-nuevas-tacticas/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T17:27:16.743794+00:00"
-  },
-  {
-   "titulo": "Motociclista fue detenido tras arrollar a un peatón mientras conducía con 400° de alcohol en San Salvador, en medio de alza del 14% de casos",
-   "link": "https://www.infobae.com/el-salvador/2026/12/10/motociclista-fue-detenido-tras-arrollar-a-un-peaton-mientras-conducia-con-400-de-alcohol-en-san-salvador-en-medio-de-alza-del-14-de-casos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T17:27:39.916688+00:00"
-  },
-  {
-   "titulo": "\"Las gratitudes\" y la gramática de lo oculto",
-   "link": "https://www.ambito.com/espectaculos/las-gratitudes-y-la-gramatica-lo-oculto-n6354487",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-10T17:28:03.398230+00:00"
-  },
   {
    "titulo": "Coinbase refuerza la seguridad de bitcoin ante el avance de la computación cuántica",
    "link": "https://www.infobae.com/tecno/2026/12/10/coinbase-refuerza-la-seguridad-de-bitcoin-ante-el-avance-de-la-computacion-cuantica/",
@@ -10806,6 +10782,12 @@
    "link": "https://www.infobae.com/economia/2026/12/14/el-gobierno-apura-una-ingenieria-financiera-para-adelantar-fondos-de-caf-y-fonplata-que-son-clave-para-el-pago-de-deuda-de-enero/",
    "categoria": "economia",
    "cuando": "2026-12-14T17:26:44.590062+00:00"
+  },
+  {
+   "titulo": "Javier Milei posó cerca de Donald Trump en la foto del G20 en un nuevo gesto político de la relación entre EEUU y Argentina",
+   "link": "https://www.infobae.com/politica/2026/12/14/javier-milei-poso-cerca-de-donald-trump-en-la-foto-del-g20-en-un-nuevo-gesto-politico-de-la-relacion-entre-eeuu-y-argentina/",
+   "categoria": "politica",
+   "cuando": "2026-12-14T17:31:58.427953+00:00"
   }
  ]
 }
