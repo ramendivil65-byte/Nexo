@@ -1,18 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Desbarataron un taller clandestino en La Matanza donde explotaban a 14 personas: hay un detenido",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/desbarataron-un-taller-clandestino-en-la-matanza-donde-explotaban-a-14-personas-hay-un-detenido/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T22:26:25.603887+00:00"
-  },
-  {
-   "titulo": "Tensión entre Argentina y Chile: se postergó la salida del carguero que debía viajar a Malvinas",
-   "link": "https://www.ambito.com/mundo/tension-argentina-y-chile-se-postergo-la-salida-del-carguero-que-debia-viajar-malvinas-n6354652",
-   "categoria": "politica",
-   "cuando": "2026-12-10T22:26:49.657459+00:00"
-  },
   {
    "titulo": "Lecornu ajustará el presupuesto de Francia para 2027 con 4000 millones de euros adicionales",
    "link": "https://www.infobae.com/america/mundo/2026/12/10/lecornu-ajustara-el-presupuesto-de-francia-para-2027-con-4000-millones-de-euros-adicionales/",
@@ -10542,6 +10530,18 @@
    "link": "https://www.ambito.com/politica/argentina-y-eeuu-firmaron-un-acuerdo-impulsar-inversiones-ia-energia-nuclear-y-el-espacio-n6355838",
    "categoria": "politica",
    "cuando": "2026-12-14T22:27:32.976160+00:00"
+  },
+  {
+   "titulo": "Cómo bloquear chats en ChatGPT con un PIN de 4 dígitos y qué no protege",
+   "link": "https://www.infobae.com/tecno/2026/12/14/como-bloquear-chats-en-chatgpt-con-un-pin-de-4-digitos-y-que-no-protege/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-14T22:31:53.066086+00:00"
+  },
+  {
+   "titulo": "Tesla convierte el maletero del Model Y en un accesorio para bañar perros o gatos",
+   "link": "https://www.infobae.com/tecno/2026/12/14/tesla-convierte-el-maletero-del-model-y-en-un-accesorio-para-banar-perros-o-gatos/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-14T22:32:15.777107+00:00"
   }
  ]
 }
