@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Mattel dijo que no desarrolla juguetes con IA para niños, a un año y medio de su alianza con OpenAI",
-   "link": "https://www.infobae.com/tecno/2026/12/10/mattel-dijo-que-no-desarrolla-juguetes-con-ia-para-ninos-a-un-ano-y-medio-de-su-alianza-con-openai/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T10:36:39.122772+00:00"
-  },
   {
    "titulo": "El Ministerio de Justicia lanzó un mapa nacional de riesgo criminal y un plan para modernizar las estadísticas penales",
    "link": "https://www.ambito.com/politica/el-ministerio-justicia-lanzo-un-mapa-nacional-riesgo-criminal-y-un-plan-modernizar-las-estadisticas-penales-n6354276",
@@ -11238,6 +11232,30 @@
    "link": "https://www.c5n.com/deportes/river-la-cima-del-mundo-40-anos-la-historica-conquista-el-steaua-bucarest-tokio-n256973",
    "categoria": "deportes",
    "cuando": "2026-12-14T10:32:23.889399+00:00"
+  },
+  {
+   "titulo": "Oscar 2027: cuáles son las chances de las tres esperanzas para la Argentina que se definen mañana",
+   "link": "https://www.clarin.com/espectaculos/oscar-2027-chances-esperanzas-argentina-definen-manana_0_qnTMrm5Q53.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-14T10:41:36.244685+00:00"
+  },
+  {
+   "titulo": "Salió campeón al fútbol, se lo dedicó a su padre fallecido y pocas horas después murió al chocar con su moto",
+   "link": "https://www.clarin.com/policiales/salio-campeon-futbol-dedico-padre-fallecido-pocas-horas-despues-murio-chocar-moto_0_QKpicNxmh0.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-14T10:41:59.519759+00:00"
+  },
+  {
+   "titulo": "Tras el fallo del Tribunal del Mar contra el pedido de Argentina, los británicos aceleran el desarrollo petrolero de Malvinas",
+   "link": "https://www.clarin.com/politica/fallo-tribunal-mar-pedido-argentina-britanicos-aceleran-desarrollo-petrolero-malvinas_0_UQ8vjjsT8G.html",
+   "categoria": "politica",
+   "cuando": "2026-12-14T10:42:22.699134+00:00"
+  },
+  {
+   "titulo": "Pese a una súper campaña triguera, las heladas impidieron un nuevo récord",
+   "link": "https://www.infobae.com/aroundtherings/2026/12/14/pese-a-una-super-campana-triguera-las-heladas-impidieron-un-nuevo-record/",
+   "categoria": "economia",
+   "cuando": "2026-12-14T10:42:45.726914+00:00"
   }
  ]
 }
