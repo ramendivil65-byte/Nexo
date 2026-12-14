@@ -1,12 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Otro bebé intoxicado con cocaína: tiene un año y está internado en un hospital de Chaco",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/otro-bebe-intoxicado-con-cocaina-tiene-un-ano-y-esta-internado-en-un-hospital-de-chaco/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T07:02:13.651870+00:00"
-  },
   {
    "titulo": "Huang comparece ante el Comité de Inteligencia para enfrentar un exhaustivo interrogatorio sobre las relaciones entre Nvidia y China",
    "link": "https://www.infobae.com/america/2026/12/10/huang-comparece-ante-el-comite-de-inteligencia-para-enfrentar-un-exhaustivo-interrogatorio-sobre-las-relaciones-entre-nvidia-y-china/",
@@ -11334,6 +11328,12 @@
    "link": "https://www.infobae.com/politica/2026/12/14/super-rigi-cuales-son-los-cambios-que-hara-el-senado-para-forzar-su-regreso-a-diputados/",
    "categoria": "politica",
    "cuando": "2026-12-14T07:02:23.778281+00:00"
+  },
+  {
+   "titulo": "Quien no fue capaz de defender su tierra carece de autoridad para amenazar a su propio pueblo",
+   "link": "https://www.infobae.com/america/opinion/2026/12/14/quien-no-fue-capaz-de-defender-su-tierra-carece-de-autoridad-para-amenazar-a-su-propio-pueblo/",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T07:06:20.317591+00:00"
   }
  ]
 }
