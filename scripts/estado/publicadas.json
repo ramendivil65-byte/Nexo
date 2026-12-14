@@ -1,30 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "DeepMind usa su IA para descifrar las señales internas de las células con 150 millones de predicciones",
-   "link": "https://www.infobae.com/tecno/2026/12/10/deepmind-usa-su-ia-para-descifrar-las-senales-internas-de-las-celulas-con-150-millones-de-predicciones/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T23:16:48.333367+00:00"
-  },
-  {
-   "titulo": "Tocaban timbre y, si nadie atendía, forzaban las puertas: la caída de tres chilenos acusados de robarle a un senador",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/tocaban-timbre-y-si-nadie-atendia-forzaban-las-puertas-la-caida-de-tres-chilenos-acusados-de-robarle-a-un-senador/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T23:17:12.644953+00:00"
-  },
-  {
-   "titulo": "Rechazaron el ingreso de un diputado español a la Argentina y denunció \"autoritarismo\" de Javier Milei",
-   "link": "https://www.ambito.com/politica/rechazaron-el-ingreso-un-diputado-espanol-la-argentina-y-denuncio-autoritarismo-javier-milei-n6354663",
-   "categoria": "politica",
-   "cuando": "2026-12-10T23:17:36.689676+00:00"
-  },
-  {
-   "titulo": "La UCA respaldó a Salvia tras las críticas de Milei: “Las controversias no deben resolverse con ataques”",
-   "link": "https://www.infobae.com/politica/2026/12/10/la-uca-respaldo-a-salvia-tras-las-criticas-de-milei-las-controversias-no-deben-resolverse-con-ataques/",
-   "categoria": "politica",
-   "cuando": "2026-12-10T23:18:00.471784+00:00"
-  },
   {
    "titulo": "Cómo activar el nuevo almacenamiento de WhatsApp de 2 GB para copias de seguridad y cifrarlas",
    "link": "https://www.infobae.com/tecno/2026/12/10/como-activar-el-nuevo-almacenamiento-de-whatsapp-de-2-gb-para-copias-de-seguridad-y-cifrarlas/",
@@ -10476,6 +10452,12 @@
    "link": "https://www.infobae.com/teleshow/2026/12/14/pampita-conto-como-es-su-vinculo-con-agustin-rada-tras-los-rumores-de-romance-hay-muchas-mujeres-enamoradas-de-el/",
    "categoria": "espectaculos",
    "cuando": "2026-12-14T23:12:50.116388+00:00"
+  },
+  {
+   "titulo": "Diputados declaró de interés un proyecto de la UNLP y el Conicet para criar pejerreyes en canteras abandonadas",
+   "link": "https://www.0221.com.ar/la-plata/diputados-declaro-interes-un-proyecto-la-unlp-y-el-conicet-criar-pejerreyes-canteras-abandonadas-n138992",
+   "categoria": "local",
+   "cuando": "2026-12-14T23:22:00.229884+00:00"
   }
  ]
 }
