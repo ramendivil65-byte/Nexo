@@ -1,36 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Cuánto ganaba Jensen Huang, CEO de Nvidia, antes de pasar a cobrar un dólar al año",
-   "link": "https://www.infobae.com/tecno/2026/12/10/cuanto-ganaba-jensen-huang-ceo-de-nvidia-antes-de-pasar-a-cobrar-un-dolar-al-ano/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T19:56:43.815699+00:00"
-  },
-  {
-   "titulo": "China desafía a EEUU con su nueva generación de armas: robots soldados, drones kamikaze y cazas furtivos",
-   "link": "https://www.ambito.com/mundo/china-desafia-eeuu-su-nueva-generacion-armas-robots-soldados-drones-kamikaze-y-cazas-furtivos-n6354498",
-   "categoria": "politica",
-   "cuando": "2026-12-10T19:57:09.676785+00:00"
-  },
-  {
-   "titulo": "Panamá regula el registro sanitario de productos de cannabis medicinal y refuerza los controles para su venta",
-   "link": "https://www.infobae.com/panama/2026/12/10/panama-regula-el-registro-sanitario-de-productos-de-cannabis-medicinal-y-refuerza-los-controles-para-su-venta/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T19:57:33.970447+00:00"
-  },
-  {
-   "titulo": "Expresidente de Guatemala Otto Pérez Molina pierde la rebaja de penas por incumplir pago de reparaciones en Cooptación del Estado",
-   "link": "https://www.infobae.com/guatemala/2026/12/10/expresidente-de-guatemala-otto-perez-molina-pierde-la-rebaja-de-penas-por-incumplir-pago-de-reparaciones-en-cooptacion-del-estado/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T19:57:57.297858+00:00"
-  },
-  {
-   "titulo": "La OPS alerta sobre “productos milagrosos” contra el dengue en redes sociales mientras El Salvador registra un aumento de casos",
-   "link": "https://www.infobae.com/el-salvador/2026/12/10/la-ops-alerta-sobre-productos-milagrosos-contra-el-dengue-en-redes-sociales-mientras-el-salvador-registra-un-aumento-de-casos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T19:58:20.075997+00:00"
-  },
   {
    "titulo": "Las fotos de las vacaciones de Yami Safdie en Venezuela: tortugas marinas, relax y playas paradisíacas",
    "link": "https://www.infobae.com/teleshow/2026/12/10/las-fotos-de-las-vacaciones-de-yami-safdie-en-venezuela-tortugas-marinas-relax-y-playas-paradisiacas/",
@@ -10830,6 +10800,18 @@
    "link": "https://www.ole.com.ar/futbol-internacional/sebastian-dominguez-nuevo-club-deportivo-garcilaso-salida-central-cordoba_0_GIX4WsuuhH.html",
    "categoria": "deportes",
    "cuando": "2026-12-14T19:57:21.043311+00:00"
+  },
+  {
+   "titulo": "Wipimix presenta Puente Arcoíris, un universo de cuentos, canciones y juegos para todas las generaciones",
+   "link": "https://www.ambito.com/espectaculos/wipimix-presenta-puente-arcoiris-un-universo-cuentos-canciones-y-juegos-todas-las-generaciones-n6355778",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-14T20:02:03.190478+00:00"
+  },
+  {
+   "titulo": "\"Exigimos la pronta aprehensión\": el reclamo de San Fernando a la Policía y a la Justicia por el nene baleado",
+   "link": "https://www.c5n.com/sociedad/exigimos-la-pronta-aprehension-el-reclamo-san-fernando-la-policia-y-la-justicia-el-nene-baleado-n257029",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-14T20:02:29.948124+00:00"
   }
  ]
 }
