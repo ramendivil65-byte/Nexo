@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Cayó una banda que robaba 4x4 de alta gama en Olavarría: su líder operaba desde la cárcel",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/cayo-una-banda-que-robaba-4x4-de-alta-gama-en-olavarria-su-lider-operaba-desde-la-carcel/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T15:56:41.532025+00:00"
-  },
-  {
-   "titulo": "Macri respaldó al Gobierno en la pulseada con las universidades y reclamó auditorías y ajuste de gasto",
-   "link": "https://www.infobae.com/politica/2026/12/10/macri-respaldo-al-gobierno-en-la-pulseada-con-las-universidades-y-reclamo-auditorias-y-ajuste-de-gasto/",
-   "categoria": "politica",
-   "cuando": "2026-12-10T15:57:05.151415+00:00"
-  },
   {
    "titulo": "Tigre suelto y elefantes rebeldes en India: un paquidermo que debía ayudar en la captura hirió a un guardabosques",
    "link": "https://www.infobae.com/america/mundo/2026/12/10/tigre-suelto-y-elefantes-rebeldes-en-india-un-paquidermo-que-debia-ayudar-en-la-captura-hirio-a-un-guardabosques/",
@@ -10956,6 +10944,12 @@
    "link": "https://www.infobae.com/el-salvador/2026/12/14/asi-se-vio-la-espectacular-lluvia-de-estrellas-geminidas-en-el-salvador/",
    "categoria": "internacional",
    "cuando": "2026-12-14T15:57:05.078373+00:00"
+  },
+  {
+   "titulo": "Menos compras grandes y más visitas al comercio del barrio: cómo la crisis del bolsillo modificó el consumo de los argentinos",
+   "link": "https://www.infobae.com/economia/2026/12/14/menos-compras-grandes-y-mas-visitas-al-comercio-del-barrio-como-la-crisis-del-bolsillo-modifico-el-consumo-de-los-argentinos/",
+   "categoria": "economia",
+   "cuando": "2026-12-14T16:02:16.581347+00:00"
   }
  ]
 }
