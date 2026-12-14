@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-14T11:35:36.994437+00:00",
+  "actualizado": "2026-12-14T11:40:44.119544+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "Suman a carteles mexicanos, la Mara Salvatrucha y la Hermandad Musulmana de Sudán al registro de terrorismo",
         "link": "https://www.ambito.com/politica/suman-carteles-mexicanos-la-mara-salvatrucha-y-la-hermandad-musulmana-sudan-al-registro-terrorismo-n6355499",
-        "imagen": "https://media.ambito.com/p/047609b3ae984f12656ab57fea8a568e/adjuntos/239/imagenes/043/654/0043654590/1200x675/642x270:662x290/captura-monteoliva.jpg",
+        "imagen": "https://media.ambito.com/p/49bd9ec2f1638ce349ecf91b7e93680e/adjuntos/239/imagenes/043/832/0043832061/1200x675/524x211:544x231/mara-salvatrucha.jpg",
         "fuente": "Ámbito",
         "fecha": "Mon, 14 Dec 2026 08:22:00 -0300"
       },
@@ -191,7 +191,7 @@
       {
         "titulo": "Sorpresa en la Fórmula 1: renunció el director de Ferrari en medio de la interna entre Hamilton y Leclerc",
         "link": "https://www.c5n.com/deportes/sorpresa-la-formula-1-renuncio-el-director-ferrari-medio-la-interna-hamilton-y-leclerc-n256992",
-        "imagen": "https://media.c5n.com/p/f6cb490cab0f68cc41d791e027f3a2e0/adjuntos/326/imagenes/000/414/0000414096/1200x675/smart/fred-vasseur-charles-leclerc-lewis-hamilton.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 14 Dec 2026 08:17:00 -0300"
       },
@@ -354,11 +354,11 @@
         "fecha": "Mon, 14 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "Ataque con drones en Colombia: seis militares murieron y cuatro resultaron heridos",
-        "link": "https://www.c5n.com/mundo/ataque-drones-colombia-seis-militares-murieron-y-cuatro-resultaron-heridos-n256967",
+        "titulo": "Brutalidad policial en Estados Unidos: un agente usó una táser y gas pimienta contra una mujer de 70 años",
+        "link": "https://www.c5n.com/mundo/brutalidad-policial-estados-unidos-un-agente-uso-una-taser-y-gas-pimienta-contra-una-mujer-70-anos-n256991",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 13 Dec 2026 19:12:00 -0300"
+        "fecha": "Mon, 14 Dec 2026 08:36:00 -0300"
       },
       {
         "titulo": "España: Sánchez y Feijóo se reúnen por primera vez en casi dos años para el traspaso de poderes",
@@ -382,11 +382,11 @@
         "fecha": "Sun, 13 Dec 2026 15:39:00 -0300"
       },
       {
-        "titulo": "Yair Lapid asumió como canciller de Israel y calificó de \"tragedia humana\" la situación en Gaza",
-        "link": "https://www.c5n.com/mundo/yair-lapid-asumio-como-canciller-israel-y-califico-tragedia-humana-la-situacion-gaza-n256941",
+        "titulo": "Ataque con drones en Colombia: seis militares murieron y cuatro resultaron heridos",
+        "link": "https://www.c5n.com/mundo/ataque-drones-colombia-seis-militares-murieron-y-cuatro-resultaron-heridos-n256967",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 13 Dec 2026 13:36:00 -0300"
+        "fecha": "Sun, 13 Dec 2026 19:12:00 -0300"
       },
       {
         "titulo": "Un terremoto de magnitud 5,8 sacudió el noroeste de China y hay al menos 61 muertos",
@@ -410,11 +410,11 @@
         "fecha": "Sun, 13 Dec 2026 14:44:30 -0300"
       },
       {
-        "titulo": "El papa León XIV nombró a sus primeros siete cardenales: quiénes son y qué función tendrán en el Vaticano",
-        "link": "https://www.c5n.com/mundo/el-papa-leon-xiv-nombro-sus-primeros-siete-cardenales-quienes-son-y-que-funcion-tendran-el-vaticano-n256938",
+        "titulo": "Yair Lapid asumió como canciller de Israel y calificó de \"tragedia humana\" la situación en Gaza",
+        "link": "https://www.c5n.com/mundo/yair-lapid-asumio-como-canciller-israel-y-califico-tragedia-humana-la-situacion-gaza-n256941",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 13 Dec 2026 12:50:00 -0300"
+        "fecha": "Sun, 13 Dec 2026 13:36:00 -0300"
       },
       {
         "titulo": "Murió Pasqual Maragall, el ex alcalde de la Barcelona que organizó los Juegos Olímpicos de 1992 y transformó la ciudad",
@@ -777,13 +777,6 @@
     ],
     "vida_sana": [
       {
-        "titulo": "La neurocientífica que sintió cómo su cerebro se apagaba durante un ACV",
-        "link": "https://www.infobae.com/salud/2026/12/14/la-neurocientifica-que-sintio-como-su-cerebro-se-apagaba-durante-un-acv/",
-        "imagen": "https://www.infobae.com/resizer/v2/H4NSMTFGPZE4JHRSTGP6GAUHBA.png?auth=f654d6fc5954a69606f38285f717e34f9328c0b7b2c99bb1efb5620b14b0daf2&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Mon, 14 Dec 2026 09:00:01 +0000"
-      },
-      {
         "titulo": "Desde qué edad pueden los adolescentes comenzar a levantar pesas y cuáles son las condiciones que deben cumplir para entrenar de forma segura",
         "link": "https://www.infobae.com/salud/2026/12/14/desde-que-edad-pueden-los-adolescentes-comenzar-a-levantar-pesas-y-cuales-son-las-condiciones-que-deben-cumplir-para-entrenar-de-forma-segura/",
         "imagen": "https://www.infobae.com/resizer/v2/5SOBUGYTQJA7PIBU3QSGWTZAHA.png?auth=198d6b0ed904dd8d39cc519f47e898dd7a94f106213c2784cb8034a1a02a797c&smart=true&width=2752&height=1536",
@@ -798,11 +791,11 @@
         "fecha": "Mon, 14 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "El nutriente poco conocido que necesitan los niños para el cerebro en desarrollo",
-        "link": "https://www.infobae.com/salud/2026/12/14/el-nutriente-poco-conocido-que-necesitan-los-ninos-para-el-cerebro-en-desarrollo/",
-        "imagen": "https://www.infobae.com/resizer/v2/GP6B6PYGTNB27BSWLBBRCGZGHA.png?auth=4be3e85ed754ca582934b04c8391c3abb4c39b3fc319402b120a6162a38634c6&smart=true&width=2752&height=1536",
+        "titulo": "La neurocientífica que sintió cómo su cerebro se apagaba durante un ACV",
+        "link": "https://www.infobae.com/salud/2026/12/14/la-neurocientifica-que-sintio-como-su-cerebro-se-apagaba-durante-un-acv/",
+        "imagen": "https://www.infobae.com/resizer/v2/H4NSMTFGPZE4JHRSTGP6GAUHBA.png?auth=f654d6fc5954a69606f38285f717e34f9328c0b7b2c99bb1efb5620b14b0daf2&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Mon, 14 Dec 2026 09:00:00 +0000"
+        "fecha": "Mon, 14 Dec 2026 09:00:01 +0000"
       },
       {
         "titulo": "Tres ejercicios para recuperar movilidad después de una jornada sentado",
@@ -812,9 +805,16 @@
         "fecha": "Mon, 14 Dec 2026 09:00:00 +0000"
       },
       {
-        "titulo": "Cocina consciente: cómo preparar una comida puede convertirse en una pausa para la mente",
-        "link": "https://www.infobae.com/salud/2026/12/14/cocina-consciente-como-preparar-una-comida-puede-convertirse-en-una-pausa-para-la-mente/",
-        "imagen": "https://www.infobae.com/resizer/v2/NS34GWCCKBAETOXVCQCH7EF4L4.png?auth=6ecadcb767930973760c126ef3030c7151814cc9e4fbb6bb460b208dc8d27e4b&smart=true&width=2752&height=1536",
+        "titulo": "El nutriente poco conocido que necesitan los niños para el cerebro en desarrollo",
+        "link": "https://www.infobae.com/salud/2026/12/14/el-nutriente-poco-conocido-que-necesitan-los-ninos-para-el-cerebro-en-desarrollo/",
+        "imagen": "https://www.infobae.com/resizer/v2/GP6B6PYGTNB27BSWLBBRCGZGHA.png?auth=4be3e85ed754ca582934b04c8391c3abb4c39b3fc319402b120a6162a38634c6&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 14 Dec 2026 09:00:00 +0000"
+      },
+      {
+        "titulo": "El sauna tras el ejercicio se asocia con menores niveles de colesterol LDL",
+        "link": "https://www.infobae.com/salud/2026/12/14/el-sauna-tras-el-ejercicio-se-asocia-con-menores-niveles-de-colesterol-ldl/",
+        "imagen": "https://www.infobae.com/resizer/v2/ZYO7EE5STJHCJK5WDW7U5AAFCA.png?auth=2b7c830e4e46b47a8afa99b64ff135142dfeef20b5ddcf8f02e1855c3bbf1e51&smart=true&width=1408&height=768",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 14 Dec 2026 08:00:00 +0000"
       }
