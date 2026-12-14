@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Por qué acusan a Darío Amodei de Anthropic de autorizar la “descarga ilegal de obras protegidas por derechos de autor”",
-   "link": "https://www.infobae.com/tecno/2026/12/10/por-que-acusan-a-dario-amodei-de-anthropic-de-autorizar-la-descarga-ilegal-de-obras-protegidas-por-derechos-de-autor/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T20:16:35.408516+00:00"
-  },
-  {
-   "titulo": "La Justicia de Quilmes lo buscaba por abusar del hijo de 11 años de su pareja: cayó en Uruguay y fue extraditado",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/la-justicia-de-quilmes-lo-buscaba-por-abusar-del-hijo-de-11-anos-de-su-pareja-cayo-en-uruguay-y-fue-extraditado/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T20:16:59.084447+00:00"
-  },
   {
    "titulo": "Christian Asinelli fue distinguido por su desempeño en la CAF, en el período de mayor crecimiento de la institución",
    "link": "https://www.infobae.com/politica/2026/12/10/christian-asinelli-fue-distinguido-por-su-desempeno-en-la-caf-en-el-periodo-de-mayor-crecimiento-de-la-institucion/",
@@ -10752,6 +10740,12 @@
    "link": "https://www.ambito.com/deportes/el-fin-una-era-las-leyendas-del-futbol-que-se-despidieron-sus-selecciones-2026-n6355731",
    "categoria": "deportes",
    "cuando": "2026-12-14T20:16:44.199001+00:00"
+  },
+  {
+   "titulo": "Alerta en Anthropic: sube a “incierto” el riesgo de su IA más potente, ya no pueden garantizar su control",
+   "link": "https://www.infobae.com/tecno/2026/12/14/alerta-en-anthropic-sube-a-incierto-el-riesgo-de-su-ia-mas-potente-ya-no-pueden-garantizar-su-control/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-14T20:21:29.919977+00:00"
   }
  ]
 }
