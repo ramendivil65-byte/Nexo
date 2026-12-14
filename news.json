@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T03:55:36.546671+00:00",
+  "actualizado": "2026-12-14T04:01:15.230093+00:00",
   "categorias": {
     "politica": [
       {
@@ -537,7 +537,7 @@
         "link": "https://www.infobae.com/tecno/2026/12/14/quien-es-ishowspeed-el-streamer-que-trabajo-en-un-asilo-y-hoy-tiene-una-fortuna-millonaria/",
         "imagen": "https://www.infobae.com/resizer/v2/DMYZG5NKCNHQNE4CAN5EROPW5Y.png?auth=24d64da0af3e62b693d2b299b31ccfebdfc12b8b58793274a8595d2842e93a4a&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Mon, 14 Dec 2026 03:50:47 +0000"
+        "fecha": "Mon, 14 Dec 2026 03:52:00 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/7d5443dc04c6a1858af25bfda3c77ffb/adjuntos/326/imagenes/000/233/0000233539/1200x675/smart/audios-whatsappwebp.png",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 14:22:00 -0300"
-      },
-      {
-        "titulo": "Cómo saber si tu router ya no recibe actualizaciones de seguridad y qué hacer",
-        "link": "https://www.infobae.com/tecno/2026/12/14/como-saber-si-tu-router-ya-no-recibe-actualizaciones-de-seguridad-y-que-hacer/",
-        "imagen": "https://www.infobae.com/resizer/v2/GX5TDGS7EBD3LJBEYPOIX5KUEY.png?auth=8e0dbf198bdc946e637021037be154328a39ed3bb7b1684c7c1f895605a6d16d&smart=true&width=1536&height=1024",
-        "fuente": "Infobae Tecno",
-        "fecha": "Mon, 14 Dec 2026 03:11:10 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -619,11 +619,11 @@
         "fecha": "2026-12-13T23:49:53-03:00"
       },
       {
-        "titulo": "Toyota lanzó la nueva Hilux argentina: precios, versiones y todos los detalles",
-        "link": "https://parabrisas.perfil.com/noticias/autos/toyota-lanzo-nueva-hilux-argentina-precios-versiones-todos-detalles-motor-hibrida-electrica-generacion-2027.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/13/trim/540/304/toyota-hilux-2375501.jpg",
+        "titulo": "Toyota Hilux BEV 2027 (eléctrica): cuándo llega al mercado argentino y qué autonomía tiene",
+        "link": "https://parabrisas.perfil.com/noticias/autos/toyota-hilux-bev-2027-electrica-cuando-llega-mercado-argentino-que-autonomia-tiene-zarate.phtml",
+        "imagen": "https://fotos.perfil.com/2026/03/05/trim/540/304/toyota-hilux-bev-2026-2197033.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Sun, 13 Dec 2026 03:01:00 GMT"
+        "fecha": "Mon, 14 Dec 2026 03:01:00 GMT"
       },
       {
         "titulo": "Llegó el Mercedes-AMG GLA 35 4Matic: un nuevo SUV deportivo",
@@ -633,11 +633,11 @@
         "fecha": "2026-12-13T05:16:25-03:00"
       },
       {
-        "titulo": "XPENG: todo sobre la nueva marca china premium que debuta en Argentina",
-        "link": "https://parabrisas.perfil.com/noticias/autos/xpeng-todo-sobre-la-nueva-marca-china-premium-que-debuta-en-argentina.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/12/trim/540/304/xpeng-l03-2375298.jpg",
+        "titulo": "Toyota lanzó la nueva Hilux argentina: precios, versiones y todos los detalles",
+        "link": "https://parabrisas.perfil.com/noticias/autos/toyota-lanzo-nueva-hilux-argentina-precios-versiones-todos-detalles-motor-hibrida-electrica-generacion-2027.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/13/trim/540/304/toyota-hilux-2375501.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Sat, 12 Dec 2026 10:54:06 GMT"
+        "fecha": "Sun, 13 Dec 2026 03:01:00 GMT"
       },
       {
         "titulo": "BYD prueba una pick up que competiría con la Fiat Strada",
@@ -647,11 +647,11 @@
         "fecha": "2026-12-13T05:14:51-03:00"
       },
       {
-        "titulo": "Maserati presentó el Tridente Concept Car: puertas ala de gaviota, cuatro plazas y anticipo de un nuevo motor V8 Nettuno",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/maserati-presento-el-tridente-concept-car-puertas-ala-de-gaviota-cuatro-plazas-y-anticipo-de-un-nuevo-motor-v8-nettuno.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/11/trim/540/304/maserati-presento-el-tridente-concept-car-puertas-ala-de-gaviota-cuatro-plazas-y-anticipo-de-un-nuevo-motor-v8-nettuno-2374978.jpg",
+        "titulo": "XPENG: todo sobre la nueva marca china premium que debuta en Argentina",
+        "link": "https://parabrisas.perfil.com/noticias/autos/xpeng-todo-sobre-la-nueva-marca-china-premium-que-debuta-en-argentina.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/12/trim/540/304/xpeng-l03-2375298.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Fri, 11 Dec 2026 12:37:35 GMT"
+        "fecha": "Sat, 12 Dec 2026 10:54:06 GMT"
       },
       {
         "titulo": "Nueva Toyota Hilux 2027 en Argentina: así quedó la pick up",
@@ -661,11 +661,11 @@
         "fecha": "2026-12-13T05:07:32-03:00"
       },
       {
-        "titulo": "Llega al país el Mercedes-AMG GLA 35 4MATIC: Precio y detalles",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/llega-al-pais-el-mercedes-amg-gla-35-4matic-precio-y-detalles.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/11/trim/540/304/llega-al-pais-el-mercedes-amg-gla-35-4matic-precio-y-detalles-2374970.jpg",
+        "titulo": "Maserati presentó el Tridente Concept Car: puertas ala de gaviota, cuatro plazas y anticipo de un nuevo motor V8 Nettuno",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/maserati-presento-el-tridente-concept-car-puertas-ala-de-gaviota-cuatro-plazas-y-anticipo-de-un-nuevo-motor-v8-nettuno.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/11/trim/540/304/maserati-presento-el-tridente-concept-car-puertas-ala-de-gaviota-cuatro-plazas-y-anticipo-de-un-nuevo-motor-v8-nettuno-2374978.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Fri, 11 Dec 2026 12:21:44 GMT"
+        "fecha": "Fri, 11 Dec 2026 12:37:35 GMT"
       },
       {
         "titulo": "Chevrolet Captiva XL: cómo es y donde será lanzado el SUV",
@@ -675,11 +675,11 @@
         "fecha": "2026-12-12T10:54:01-03:00"
       },
       {
-        "titulo": "Honda lanzó el nuevo City Hatchback en Argentina: precios y versiones",
-        "link": "https://parabrisas.perfil.com/noticias/autos/honda-lanzo-el-nuevo-city-hatchback-en-argentina-precios-y-versiones-exl-touring-motor-2027.phtml",
-        "imagen": "https://fotos.perfil.com/2026/11/05/trim/540/304/honda-city-2361454.jpg",
+        "titulo": "Llega al país el Mercedes-AMG GLA 35 4MATIC: Precio y detalles",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/llega-al-pais-el-mercedes-amg-gla-35-4matic-precio-y-detalles.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/11/trim/540/304/llega-al-pais-el-mercedes-amg-gla-35-4matic-precio-y-detalles-2374970.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Fri, 11 Dec 2026 03:01:00 GMT"
+        "fecha": "Fri, 11 Dec 2026 12:21:44 GMT"
       },
       {
         "titulo": "Así es el Fiat Argo X: el nuevo modelo llegará a la Argentina",
