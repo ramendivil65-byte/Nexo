@@ -1,48 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Cómo crear una cuenta en Magis TV y XUPER: por qué no se recomienda esa práctica en un Smart TV",
-   "link": "https://www.infobae.com/tecno/2026/12/10/como-crear-una-cuenta-en-magis-tv-y-xuper-por-que-no-se-recomienda-esa-practica-en-un-smart-tv/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T11:56:37.060607+00:00"
-  },
-  {
-   "titulo": "Cortes de luz: por el temporal, hay más de 15.000 usuarios sin suministro eléctrico",
-   "link": "https://www.c5n.com/sociedad/cortes-luz-el-temporal-hay-mas-15000-usuarios-suministro-electrico-n256645",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T11:57:01.048369+00:00"
-  },
-  {
-   "titulo": "Nuevo informe: los casos de corrupción demoran nueve años en ser investigados y hay 243 causas abiertas",
-   "link": "https://www.clarin.com/politica/nuevo-informe-casos-corrupcion-demoran-anos-investigados-243-causas-abiertas_0_Xy8Ni2zZ1x.html",
-   "categoria": "politica",
-   "cuando": "2026-12-10T11:57:24.820512+00:00"
-  },
-  {
-   "titulo": "Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este 10 de diciembre",
-   "link": "https://www.clarin.com/economia/dolar-hoy-dolar-blue-vivo-cotizacion-riesgo-pais-ultimas-noticias-10-diciembre_0_fQfgDG0XOn.html",
-   "categoria": "economia",
-   "cuando": "2026-12-10T11:57:50.020737+00:00"
-  },
-  {
-   "titulo": "Santa Fe: apareció una impresionante tromba marina en el río Paraná",
-   "link": "https://www.c5n.com/sociedad/santa-fe-aparecio-una-impresionante-tromba-marina-el-rio-parana-n256644",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T11:58:14.085055+00:00"
-  },
-  {
-   "titulo": "Javier Milei incumplió o tiene demoradas más de la mitad de sus promesas a 1 año de finalizar su mandato",
-   "link": "https://www.clarin.com/politica/javier-milei-incumplio-demoradas-mitad-promesas-1-ano-finalizar-mandato_0_YsRGuIJoOE.html",
-   "categoria": "politica",
-   "cuando": "2026-12-10T11:58:37.682245+00:00"
-  },
-  {
-   "titulo": "ANMAT prohibió la venta de productos para adelgazar que se vendían por redes sociales",
-   "link": "https://www.c5n.com/sociedad/anmat-prohibio-la-venta-productos-adelgazar-que-se-vendian-redes-sociales-n256641",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T11:59:00.951155+00:00"
-  },
   {
    "titulo": "España: el Partido Popular anunció que derogará las leyes de Amnistía y Memoria Democrática",
    "link": "https://www.ambito.com/mundo/espana-el-partido-popular-anuncio-que-derogara-las-leyes-amnistia-y-memoria-democratica-n6354297",
@@ -11226,6 +11184,18 @@
    "link": "https://www.ambito.com/economia/provincia-lanza-constructiva-un-programa-sumar-mujeres-y-diversidades-al-trabajo-infraestructura-n6355505",
    "categoria": "economia",
    "cuando": "2026-12-14T11:56:47.217624+00:00"
+  },
+  {
+   "titulo": "Adriana Salgueiro habló del cáncer de piel que tuvo por tomar sol y que cambió su vida: “Soy una adicta recuperada”",
+   "link": "https://www.infobae.com/teleshow/2026/12/14/adriana-salgueiro-hablo-del-cancer-de-piel-que-tuvo-por-tomar-sol-y-que-cambio-su-vida-soy-una-adicta-recuperada/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-14T12:02:13.613951+00:00"
+  },
+  {
+   "titulo": "Microsoft soluciona el fallo de Azure que paralizó vuelos, empresas y países de todo el mundo",
+   "link": "https://www.infobae.com/tecno/2026/12/14/microsoft-soluciona-el-fallo-de-azure-que-paralizo-vuelos-empresas-y-paises-de-todo-el-mundo/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-14T12:02:38.709141+00:00"
   }
  ]
 }
