@@ -1,12 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "El doloroso recuerdo de la madre de Gaspi a seis meses de su muerte: “¿Por qué te tuvo que pasar a vos?”",
-   "link": "https://www.infobae.com/teleshow/2026/12/10/el-doloroso-recuerdo-de-la-madre-de-gaspi-a-seis-meses-de-su-muerte-por-que-te-tuvo-que-pasar-a-vos/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-10T15:26:31.165244+00:00"
-  },
   {
    "titulo": "Los libros digitales de Amazon provocan aumento en ventas y más lectores digitales",
    "link": "https://www.infobae.com/tecno/2026/12/10/los-libros-digitales-de-amazon-provocan-aumento-en-ventas-y-mas-lectores-digitales/",
@@ -10956,6 +10950,24 @@
    "link": "https://www.infobae.com/economia/2026/12/14/con-la-vuelta-de-un-historico-modelo-ya-son-13-los-autos-compactos-que-se-venden-en-la-argentina-cuales-son-y-cuanto-cuestan/",
    "categoria": "economia",
    "cuando": "2026-12-14T15:27:01.483910+00:00"
+  },
+  {
+   "titulo": "El bailarín Hernán Piquín fue nombrado director del Ballet Oficial de Córdoba",
+   "link": "https://www.clarin.com/espectaculos/bailarin-hernan-piquin-nombrado-director-ballet-oficial-cordoba_0_H3xCa6ABOm.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-14T15:32:01.714122+00:00"
+  },
+  {
+   "titulo": "Juicio por Hotesur-Los Sauces: Cristina y Máximo Kirchner serán indagados en Comodoro Py entre febrero y marzo",
+   "link": "https://www.clarin.com/politica/juicio-hotesur-los-sauces-cristina-maximo-kirchner-indagados-comodoro-py-febrero-marzo_0_usi1VqLBxM.html",
+   "categoria": "politica",
+   "cuando": "2026-12-14T15:32:27.239928+00:00"
+  },
+  {
+   "titulo": "Una feroz interna en la centroizquierda italiana fortalece a una Giorgia Meloni con grandes aspiraciones",
+   "link": "https://www.clarin.com/mundo/feroz-interna-centroizquierda-italiana-fortalece-giorgia-meloni-grandes-aspiraciones_0_O8U5Nng6xP.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T15:32:53.791561+00:00"
   }
  ]
 }
