@@ -1,36 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "El dólar volvió a subir y alcanzó un nuevo récord nominal: qué espera el mercado",
-   "link": "https://www.ambito.com/economia/el-dolar-volvio-subir-y-alcanzo-un-nuevo-record-nominal-que-espera-el-mercado-n6354286",
-   "categoria": "economia",
-   "cuando": "2026-12-10T11:46:44.492667+00:00"
-  },
-  {
-   "titulo": "Oficial: la Fórmula 1 volverá a tener motores V8 a partir de la temporada 2030 para tener “carreras más emocionantes”",
-   "link": "https://www.infobae.com/deportes/2026/12/10/oficial-la-formula-1-volvera-a-tener-motores-v8-a-partir-de-la-temporada-2030-para-tener-carreras-mas-emocionantes/",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T11:47:07.719133+00:00"
-  },
-  {
-   "titulo": "Designan 17 jueces, 16 fiscales y defensores y 31 conjueces con acuerdo del Senado",
-   "link": "https://www.ambito.com/politica/designan-17-jueces-16-fiscales-y-defensores-y-31-conjueces-acuerdo-del-senado-n6354274",
-   "categoria": "politica",
-   "cuando": "2026-12-10T11:47:32.537176+00:00"
-  },
-  {
-   "titulo": "Una automotriz japonesa cambia su estrategia en la Argentina y reduce los precios de sus 0km hasta $11 millones",
-   "link": "https://www.ambito.com/autos/una-automotriz-japonesa-cambia-su-estrategia-la-argentina-y-reduce-los-precios-sus-0km-11-millones-n6354287",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T11:47:56.904793+00:00"
-  },
-  {
-   "titulo": "La conducción de la UCA adelantó la reunión por el caso Salvia, en medio de las críticas de Milei por las mediciones de pobreza",
-   "link": "https://www.infobae.com/politica/2026/12/10/la-conduccion-de-la-uca-adelanto-la-reunion-por-el-caso-salvia-en-medio-de-las-criticas-de-milei-por-las-mediciones-de-pobreza/",
-   "categoria": "politica",
-   "cuando": "2026-12-10T11:51:40.089846+00:00"
-  },
   {
    "titulo": "No se venderán combustibles en Navidad y Año Nuevo: en qué horario estarán cerradas las estaciones de servicio",
    "link": "https://www.infobae.com/economia/2026/12/10/no-se-venderan-combustibles-en-navidad-y-ano-nuevo-en-que-horario-estaran-cerradas-las-estaciones-de-servicio/",
@@ -11238,6 +11208,18 @@
    "link": "https://www.infobae.com/tecno/2026/12/14/amnistia-internacional-acuso-a-una-empresa-de-eeuu-y-otra-britanica-de-abastecer-un-software-de-espionaje/",
    "categoria": "tecnologia",
    "cuando": "2026-12-14T11:47:09.272692+00:00"
+  },
+  {
+   "titulo": "Giro en Israel: el gobierno de Eisenkot aprobó por unanimidad investigar la masacre del 7 de octubre",
+   "link": "https://www.clarin.com/mundo/giro-israel-gobierno-eisenkot-aprobo-unanimidad-investigar-masacre-7-octubre_0_LYWnEy1PpT.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T11:52:02.350484+00:00"
+  },
+  {
+   "titulo": "La decisión que tomó el Atlético de Madrid con el Cholo Simeone en medio del complicado presente que atraviesa el equipo",
+   "link": "https://www.infobae.com/deportes/2026/12/14/la-decision-que-tomo-el-atletico-de-madrid-con-el-cholo-simeone-en-medio-del-complicado-presente-que-atraviesa-el-equipo/",
+   "categoria": "deportes",
+   "cuando": "2026-12-14T11:52:26.994655+00:00"
   }
  ]
 }
