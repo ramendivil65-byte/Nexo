@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Pampa Energía construirá un data center para IA en la Patagonia: la inversión rondaría los USD 10.000 millones",
-   "link": "https://www.infobae.com/economia/2026/12/10/pampa-energia-construira-un-data-center-para-ia-en-la-patagonia-la-inversion-rondaria-los-usd-10000-millones/",
-   "categoria": "economia",
-   "cuando": "2026-12-10T22:21:38.911607+00:00"
-  },
-  {
-   "titulo": "Juli Poggio paseó por París con su mamá y deslumbró con cada look invernal",
-   "link": "https://www.infobae.com/teleshow/2026/12/10/juli-poggio-paseo-por-paris-con-su-mama-y-deslumbro-con-cada-look-invernal/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-10T22:22:01.999852+00:00"
-  },
   {
    "titulo": "Desbarataron un taller clandestino en La Matanza donde explotaban a 14 personas: hay un detenido",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/desbarataron-un-taller-clandestino-en-la-matanza-donde-explotaban-a-14-personas-hay-un-detenido/",
@@ -10536,6 +10524,24 @@
    "link": "https://www.infobae.com/costa-rica/2026/12/14/costa-rica-cuales-fueron-las-claves-que-permitieron-localizar-y-detener-a-alias-diablo-tras-10-anos-profugo/",
    "categoria": "internacional",
    "cuando": "2026-12-14T22:23:05.291885+00:00"
+  },
+  {
+   "titulo": "“Me solté un segundo antes del choque”: habló la mujer que se colgó de su auto para evitar que se lo robaran en Temperley",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/14/me-solte-un-segundo-antes-del-choque-hablo-la-mujer-que-se-colgo-de-su-auto-para-evitar-que-se-lo-robaran-en-temperley/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-14T22:26:44.753191+00:00"
+  },
+  {
+   "titulo": "La investigación que cercaba al funcionario del PAMI en Santa Cruz antes de su muerte: proveedores, coimas y transferencias bajo sospecha",
+   "link": "https://www.ambito.com/politica/la-investigacion-que-cercaba-al-funcionario-del-pami-santa-cruz-antes-su-muerte-proveedores-coimas-y-transferencias-sospecha-n6355804",
+   "categoria": "politica",
+   "cuando": "2026-12-14T22:27:09.122725+00:00"
+  },
+  {
+   "titulo": "Argentina y EEUU firmaron un acuerdo para impulsar inversiones en IA, energía nuclear y el espacio",
+   "link": "https://www.ambito.com/politica/argentina-y-eeuu-firmaron-un-acuerdo-impulsar-inversiones-ia-energia-nuclear-y-el-espacio-n6355838",
+   "categoria": "politica",
+   "cuando": "2026-12-14T22:27:32.976160+00:00"
   }
  ]
 }
