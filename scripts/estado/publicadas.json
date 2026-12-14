@@ -1,24 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Pruebas Aprender: el Gobierno autorizó la publicación de los resultados de cada escuela",
-   "link": "https://www.c5n.com/politica/pruebas-aprender-el-gobierno-autorizo-la-publicacion-los-resultados-cada-escuela-n256638",
-   "categoria": "politica",
-   "cuando": "2026-12-10T10:51:41.137537+00:00"
-  },
-  {
-   "titulo": "Uruguay informó al Mercosur que la organización de Sebastián Marset está activa en la frontera",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/10/uruguay-informo-al-mercosur-que-la-organizacion-de-sebastian-marset-esta-activa-en-la-frontera/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T10:52:05.457807+00:00"
-  },
-  {
-   "titulo": "9 de diciembre: de Día contra la Corrupción a Día de la Impunidad",
-   "link": "https://www.infobae.com/america/opinion/2026/12/10/9-de-diciembre-de-dia-contra-la-corrupcion-a-dia-de-la-impunidad/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T10:52:29.256225+00:00"
-  },
   {
    "titulo": "Euro hoy en Uruguay: precio y cotización de la divisa este jueves 10 de diciembre de 2026",
    "link": "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-jueves-10-de-diciembre-de-2026_0_OoeRiAfRkV.html",
@@ -11280,6 +11262,12 @@
    "link": "https://www.infobae.com/tecno/2026/12/14/meta-pagara-el-gravamen-australiano-a-las-noticias-en-vez-de-firmar-acuerdos-con-los-medios-del-pais/",
    "categoria": "tecnologia",
    "cuando": "2026-12-14T10:52:07.606492+00:00"
+  },
+  {
+   "titulo": "La llamativa actitud de Wanda Nara durante el bautismo del hijo de Maxi López y Daniela Christiansson",
+   "link": "https://www.infobae.com/teleshow/2026/12/14/la-llamativa-actitud-de-wanda-nara-durante-el-bautismo-del-hijo-de-maxi-lopez-y-daniela-christiansson/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-14T10:56:18.731136+00:00"
   }
  ]
 }
