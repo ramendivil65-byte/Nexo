@@ -1,42 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Cómo activar el nuevo almacenamiento de WhatsApp de 2 GB para copias de seguridad y cifrarlas",
-   "link": "https://www.infobae.com/tecno/2026/12/10/como-activar-el-nuevo-almacenamiento-de-whatsapp-de-2-gb-para-copias-de-seguridad-y-cifrarlas/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T23:26:31.805032+00:00"
-  },
-  {
-   "titulo": "Juan José Ebenezer, mecánico: “La temperatura que toma el auto en verano no es lo que daña la pintura ni la parte de dentro”",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/10/juan-jose-ebenezer-mecanico-la-temperatura-que-toma-el-auto-en-verano-no-es-lo-que-dana-la-pintura-ni-la-parte-de-dentro/",
-   "categoria": "autos",
-   "cuando": "2026-12-10T23:26:54.958536+00:00"
-  },
-  {
-   "titulo": "Dirigentes de distintos espacios homenajearon a Raúl Alfonsín en Chascomús",
-   "link": "https://www.ambito.com/politica/dirigentes-distintos-espacios-homenajearon-raul-alfonsin-chascomus-n6354659",
-   "categoria": "politica",
-   "cuando": "2026-12-10T23:27:19.082844+00:00"
-  },
-  {
-   "titulo": "Javier Milei volvió a insultar a Agustín Salvia tras los datos de pobreza de la UCA: \"Pésimo profesional y delincuente\"",
-   "link": "https://www.c5n.com/politica/javier-milei-volvio-insultar-agustin-salvia-los-datos-pobreza-la-uca-pesimo-profesional-y-delincuente-n256726",
-   "categoria": "politica",
-   "cuando": "2026-12-10T23:27:42.707254+00:00"
-  },
-  {
-   "titulo": "Venezuela: un fuerte temblor de 4,9 se sintió en Caracas y activó alertas sísmicas en la zona",
-   "link": "https://www.c5n.com/mundo/venezuela-un-fuerte-temblor-49-se-sintio-caracas-y-activo-alertas-sismicas-la-zona-n256727",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T23:31:57.201239+00:00"
-  },
-  {
-   "titulo": "Se filtró la invitación al festejo de los 40 de Wanda Nara: el dardo a Icardi, el dress code y la cláusula que firmarán los invitados",
-   "link": "https://www.infobae.com/teleshow/2026/12/10/se-filtro-la-invitacion-al-festejo-de-los-40-de-wanda-nara-el-dardo-a-icardi-el-dress-code-y-la-clausula-que-firmaran-los-invitados/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-10T23:32:20.749516+00:00"
-  },
   {
    "titulo": "La Justicia investiga si el hacker de la UNC robó y difundió o vendió fotos íntimas de alumnas",
    "link": "https://www.c5n.com/sociedad/la-justicia-investiga-si-el-hacker-la-unc-robo-y-difundio-o-vendio-fotos-intimas-alumnas-n256724",
@@ -10464,6 +10428,12 @@
    "link": "https://www.ole.com.ar/estudiantes/estudiantes-lp-cristian-gallardo-fabricio-perez-mercado-pases-mls_0_QjUSD22flL.html",
    "categoria": "deportes",
    "cuando": "2026-12-14T23:26:35.508619+00:00"
+  },
+  {
+   "titulo": "El dólar global se mantuvo cerca de máximos de 21 meses mientras Wall Street cayó ante las dudas sobre la IA",
+   "link": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-mantuvo-cerca-maximos-21-meses-mientras-wall-street-cayo-las-dudas-la-ia-n6355546",
+   "categoria": "economia",
+   "cuando": "2026-12-14T23:32:48.916574+00:00"
   }
  ]
 }
