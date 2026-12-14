@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "ChatGPT bajo la lupa: expertos advierten riesgos de confiar en la IA para tratar enfermedades",
-   "link": "https://www.infobae.com/tecno/2026/12/10/chatgpt-bajo-la-lupa-expertos-advierten-riesgos-de-confiar-en-la-ia-para-tratar-enfermedades/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T17:10:39.212203+00:00"
-  },
-  {
-   "titulo": "El Gobierno salvadoreño pagará la próxima semana la compensación atrasada al transporte colectivo, según dirigente empresarial",
-   "link": "https://www.infobae.com/el-salvador/2026/12/10/el-gobierno-salvadoreno-pagara-la-proxima-semana-la-compensacion-atrasada-al-transporte-colectivo-segun-dirigente-empresarial/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T17:11:01.919604+00:00"
-  },
   {
    "titulo": "El dólar toma calor al final del año: sube por tercer día consecutivo, mientras retrocede el riesgo país",
    "link": "https://www.clarin.com/economia/dolar-toma-calor-final-ano-sube-tercer-dia-consecutivo-retrocede-riesgo-pais_0_CFV5hD8jEX.html",
@@ -10830,6 +10818,36 @@
    "link": "https://www.c5n.com/deportes/interclubes-aat-cruces-calientes-figuras-primer-nivel-y-dos-hinchadas-protagonistas-la-semana-del-tenis-n257015",
    "categoria": "deportes",
    "cuando": "2026-12-14T17:06:28.731238+00:00"
+  },
+  {
+   "titulo": "Rating del domingo: con Tuli Acosta en reemplazo de Luck Ra, MasterChef Celebrity volvió a dominar la pantalla",
+   "link": "https://www.clarin.com/espectaculos/rating-domingo-tuli-acosta-reemplazo-luck-ra-masterchef-celebrity-volvio-dominar-pantalla_0_SUbDnqfEmh.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-14T17:11:43.959931+00:00"
+  },
+  {
+   "titulo": "Rappi contrató a Morgan Stanley para vender su operación en Latinoamérica",
+   "link": "https://www.infobae.com/tecno/2026/12/14/rappi-contrato-a-morgan-stanley-para-vender-su-operacion-en-latinoamerica/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-14T17:12:08.692600+00:00"
+  },
+  {
+   "titulo": "Uno por uno, los 20 viajes de Milei a Estados Unidos: entre el alineamiento con Trump y las dudas por los resultados",
+   "link": "https://www.clarin.com/politica/21-viajes-milei-estados-unidos-alineamiento-trump-dudas-resultados_0_eFgedm4LVA.html",
+   "categoria": "politica",
+   "cuando": "2026-12-14T17:12:32.831607+00:00"
+  },
+  {
+   "titulo": "Violencia sin fin: al menos 13 muertos en un ataque armado en el oeste de Colombia",
+   "link": "https://www.clarin.com/mundo/violencia-fin-13-muertos-ataque-armado-oeste-colombia_0_V5DNtrTBQ0.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T17:12:57.011609+00:00"
+  },
+  {
+   "titulo": "Del álbum del Mundial al robot de Westcol: cuánto cuesta lo que más buscaron los colombianos en Google en 2026",
+   "link": "https://www.infobae.com/tecno/2026/12/14/del-album-del-mundial-al-robot-de-westcol-cuanto-cuesta-lo-que-mas-buscaron-los-colombianos-en-google-en-2026/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-14T17:13:21.299956+00:00"
   }
  ]
 }
