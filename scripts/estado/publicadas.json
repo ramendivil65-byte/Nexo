@@ -1,60 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "España: el Partido Popular anunció que derogará las leyes de Amnistía y Memoria Democrática",
-   "link": "https://www.ambito.com/mundo/espana-el-partido-popular-anuncio-que-derogara-las-leyes-amnistia-y-memoria-democratica-n6354297",
-   "categoria": "politica",
-   "cuando": "2026-12-10T12:02:18.752703+00:00"
-  },
-  {
-   "titulo": "Salario mínimo de Guatemala para 2027: la fórmula económica que definirá el aumento tras el fracaso del acuerdo tripartito",
-   "link": "https://www.infobae.com/guatemala/2026/12/10/salario-minimo-de-guatemala-para-2027-la-formula-economica-que-definira-el-aumento-tras-el-fracaso-del-acuerdo-tripartito/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T12:02:42.806954+00:00"
-  },
-  {
-   "titulo": "Wall Street adelanta una corrección por el tono hawkish de la Fed y la advertencia de Nvidia",
-   "link": "https://www.ambito.com/finanzas/wall-street-adelanta-una-correccion-el-tono-hawkish-la-fed-y-la-advertencia-nvidia-n6354292",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T12:03:06.806088+00:00"
-  },
-  {
-   "titulo": "El ángel guardián: como Rambo, Duro de matar, John Wick, pero no",
-   "link": "https://www.clarin.com/espectaculos/angel-guardian-rambo-duro-matar-john-wick_0_9dzi02cF9g.html",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-10T12:03:30.007703+00:00"
-  },
-  {
-   "titulo": "Dos crímenes por encargo y una promesa: \"Quedáte tranquila que a las mujeres y a los niños no les vamos a hacer nada\"",
-   "link": "https://www.clarin.com/policiales/crimenes-encargo-promesa-quedate-tranquila-mujeres-ninos-vamos-hacer_0_19VxNfy6od.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T12:03:54.235591+00:00"
-  },
-  {
-   "titulo": "Misteriosa muerte de adolescente de 15 años en Honduras: salió de casa para recoger un boleto navideño y apareció sin vida",
-   "link": "https://www.infobae.com/honduras/2026/12/10/misteriosa-muerte-de-adolescente-de-15-anos-en-honduras-salio-de-casa-para-recoger-un-boleto-navideno-y-aparecio-sin-vida/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T12:04:18.009142+00:00"
-  },
-  {
-   "titulo": "Carmen Barbieri llevó regalos a lo de Pergolini y enfrentó a Evelyn Botto: “Ella dice que compro porquerías”",
-   "link": "https://www.infobae.com/teleshow/2026/12/10/carmen-barbieri-llevo-regalos-a-lo-de-pergolini-y-enfrento-a-evelyn-botto-ella-dice-que-compro-porquerias/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-10T12:04:42.231905+00:00"
-  },
-  {
-   "titulo": "Habla la hija de Leonardo Bertulazzi: \"Mi padre no se fugó por motivos ideológicos sino prácticos\"",
-   "link": "https://www.clarin.com/policiales/habla-hija-leonardo-bertulazzi-padre-fugo-motivos-ideologicos-practicos_0_neLIST3FFk.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T12:05:06.624105+00:00"
-  },
-  {
-   "titulo": "Conciertos navideños: todas las opciones de un clásico de las fiestas",
-   "link": "https://www.clarin.com/espectaculos/conciertos-navidenos-todas-opciones-clasico-fiestas_0_qAOQjvIAHE.html",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-10T12:05:30.350650+00:00"
-  },
   {
    "titulo": "Hizo manejar a su hijo en una ruta, tenía la licencia vencida y quiso engañar a los agentes de tránsito: cuál fue la multa",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/hizo-manejar-a-su-hijo-en-una-ruta-tenia-la-licencia-vencida-y-quiso-enganar-a-los-agentes-de-transito-cual-fue-la-multa/",
@@ -11196,6 +11142,24 @@
    "link": "https://www.infobae.com/tecno/2026/12/14/microsoft-soluciona-el-fallo-de-azure-que-paralizo-vuelos-empresas-y-paises-de-todo-el-mundo/",
    "categoria": "tecnologia",
    "cuando": "2026-12-14T12:02:38.709141+00:00"
+  },
+  {
+   "titulo": "A menos de 100 días de votar gobernador, el candidato de Nacho Torres ganó por más de 30 puntos en Gaiman",
+   "link": "https://www.c5n.com/politica/a-menos-100-dias-votar-gobernador-el-candidato-nacho-torres-gano-mas-30-puntos-gaiman-n256994",
+   "categoria": "politica",
+   "cuando": "2026-12-14T12:06:35.163123+00:00"
+  },
+  {
+   "titulo": "Más de 100 organizaciones exigen acelerar las acciones contra la deforestación mundial",
+   "link": "https://www.infobae.com/honduras/2026/12/14/mas-de-100-organizaciones-exigen-acelerar-las-acciones-contra-la-deforestacion-mundial/",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T12:07:01.641631+00:00"
+  },
+  {
+   "titulo": "Venezuela se consolida como el principal comprador de la Zona Libre de Colón",
+   "link": "https://www.infobae.com/panama/2026/12/14/venezuela-se-consolida-como-el-principal-comprador-de-la-zona-libre-de-colon/",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T12:07:28.696447+00:00"
   }
  ]
 }
