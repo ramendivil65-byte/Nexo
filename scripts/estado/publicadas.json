@@ -1,48 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Estados Unidos: la suba de los alimentos y los alquileres mantuvo alta la inflación en noviembre",
-   "link": "https://www.clarin.com/mundo/estados-unidos-suba-alimentos-alquileres-mantuvo-alta-inflacion-noviembre_0_PS6A26W8DW.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T20:12:00.659469+00:00"
-  },
-  {
-   "titulo": "Max Verstappen mostró el diseño del Mercedes con el que debutará en las 24 Horas de Daytona",
-   "link": "https://www.clarin.com/deportes/max-verstappen-mostro-diseno-mercedes-debutara-24-horas-daytona_0_8bWFBKuV1k.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T20:12:24.589395+00:00"
-  },
-  {
-   "titulo": "La temporada 2 de \"El caballero de los Siete Reinos\" tiene fecha de estreno confirmada: Dunk y Egg enfrentan a \"la Viuda Roja\" el 21 de febrero de 2027",
-   "link": "https://www.clarin.com/estados-unidos/temporada-2-caballero-reinos-fecha-estreno-confirmada-dunk-egg-enfrentan-viuda-roja-21-febrero-2027_0_jxIP7PqIfL.html",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-10T20:12:48.289289+00:00"
-  },
-  {
-   "titulo": "La casa de Cañuelas, camionetas y un centro de estética: la trama de lavado detrás del cerebro de los crímenes de Pilar y Recoleta",
-   "link": "https://www.infobae.com/judiciales/2026/12/10/la-casa-de-canuelas-camionetas-y-un-centro-de-estetica-la-trama-de-lavado-detras-del-cerebro-de-los-crimenes-de-pilar-y-recoleta/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T20:13:12.138926+00:00"
-  },
-  {
-   "titulo": "Karina Milei fue a la jura de los nuevos consejeros de la Magistratura y le envió un gesto a la Justicia",
-   "link": "https://www.clarin.com/politica/karina-milei-jura-nuevos-consejeros-magistratura-envio-gesto-justicia_0_M8FlhJhl8C.html",
-   "categoria": "politica",
-   "cuando": "2026-12-10T20:13:35.645351+00:00"
-  },
-  {
-   "titulo": "Salió alcoholizado de una fiesta, robó una ambulancia recién estrenada y la estrelló contra un árbol",
-   "link": "https://www.clarin.com/policiales/salio-alcoholizado-fiesta-robo-ambulancia-recien-estrenada-estrello-arbol_0_mgZANttnx0.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T20:13:59.469708+00:00"
-  },
-  {
-   "titulo": "Mansión de Pilar: un informe de ARCA complica a los testaferros de Pablo Toviggino y los acerca a la indagatoria",
-   "link": "https://www.clarin.com/politica/mansion-pilar-informe-arca-complica-testaferros-pablo-toviggino-acerca-indagatoria_0_vN90PxCwr2.html",
-   "categoria": "politica",
-   "cuando": "2026-12-10T20:14:23.532836+00:00"
-  },
   {
    "titulo": "Por qué acusan a Darío Amodei de Anthropic de autorizar la “descarga ilegal de obras protegidas por derechos de autor”",
    "link": "https://www.infobae.com/tecno/2026/12/10/por-que-acusan-a-dario-amodei-de-anthropic-de-autorizar-la-descarga-ilegal-de-obras-protegidas-por-derechos-de-autor/",
@@ -10788,6 +10746,12 @@
    "link": "https://www.infobae.com/salud/2026/12/14/alerta-por-sarampion-ya-son-tres-los-casos-confirmados-por-el-brote-de-neuquen/",
    "categoria": "vida_sana",
    "cuando": "2026-12-14T20:11:52.923604+00:00"
+  },
+  {
+   "titulo": "El fin de una era: las leyendas del fútbol que se despidieron de sus selecciones en 2026",
+   "link": "https://www.ambito.com/deportes/el-fin-una-era-las-leyendas-del-futbol-que-se-despidieron-sus-selecciones-2026-n6355731",
+   "categoria": "deportes",
+   "cuando": "2026-12-14T20:16:44.199001+00:00"
   }
  ]
 }
