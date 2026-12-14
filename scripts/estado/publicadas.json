@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Irá a juicio la mujer que atacó a golpes a una médica en Salta y le provocó una doble fractura de maxilar",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/ira-a-juicio-la-mujer-que-ataco-a-golpes-a-una-medica-en-salta-y-le-provoco-una-doble-fractura-de-maxilar/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-10T06:21:32.045126+00:00"
-  },
   {
    "titulo": "Otro bebé intoxicado con cocaína: tiene un año y está internado en un hospital de Chaco",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/otro-bebe-intoxicado-con-cocaina-tiene-un-ano-y-esta-internado-en-un-hospital-de-chaco/",
@@ -11286,6 +11280,18 @@
    "link": "https://www.clarin.com/policiales/misiones-encontraron-hombre-menor-descampado-golpearon-entregaron-policia_0_PuaHE4BKQb.html",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-14T06:12:52.268568+00:00"
+  },
+  {
+   "titulo": "Inflación de noviembre: el dato que se conocerá esta semana y qué se proyecta para diciembre",
+   "link": "https://www.infobae.com/economia/2026/12/14/inflacion-de-noviembre-el-dato-que-se-conocera-esta-semana-y-que-se-proyecta-para-diciembre/",
+   "categoria": "economia",
+   "cuando": "2026-12-14T06:26:31.923109+00:00"
+  },
+  {
+   "titulo": "Cerró una línea de producción de acondicionadores de aire: polémica por la última placa fabricada en Tierra del Fuego",
+   "link": "https://www.infobae.com/economia/2026/12/14/cerro-una-linea-de-produccion-de-acondicionadores-de-aire-polemica-por-la-ultima-placa-fabricada-en-tierra-del-fuego/",
+   "categoria": "economia",
+   "cuando": "2026-12-14T06:26:55.329053+00:00"
   }
  ]
 }
