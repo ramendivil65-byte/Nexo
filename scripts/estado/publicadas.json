@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "Experto denuncia que pesquero chino reparado por la Armada de Chile habría provocado el mayor derrame de hidrocarburos de Sudamérica en los últimos años",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/10/experto-denuncia-que-pesquero-chino-reparado-por-la-armada-de-chile-habria-provocado-el-mayor-derrame-de-hidrocarburos-de-sudamerica-en-los-ultimos-anos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T08:02:21.939387+00:00"
-  },
   {
    "titulo": "Una niña y una monja fueron arrastradas por un río en Córdoba: desplegaron un operativo para encontrarlas",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/10/una-nina-y-una-monja-fueron-arrastradas-por-un-rio-en-cordoba-desplegaron-un-operativo-para-encontrarlas/",
@@ -11310,6 +11304,18 @@
    "link": "https://www.infobae.com/deportes/2026/12/14/prohibieron-el-ingreso-a-las-canchas-a-tres-hinchas-por-incidentes-en-el-partido-entre-colon-y-ferrocarril-midland/",
    "categoria": "deportes",
    "cuando": "2026-12-14T07:36:52.180554+00:00"
+  },
+  {
+   "titulo": "El sauna tras el ejercicio se asocia con menores niveles de colesterol LDL",
+   "link": "https://www.infobae.com/salud/2026/12/14/el-sauna-tras-el-ejercicio-se-asocia-con-menores-niveles-de-colesterol-ldl/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-14T08:06:36.945879+00:00"
+  },
+  {
+   "titulo": "Cocina consciente: cómo preparar una comida puede convertirse en una pausa para la mente",
+   "link": "https://www.infobae.com/salud/2026/12/14/cocina-consciente-como-preparar-una-comida-puede-convertirse-en-una-pausa-para-la-mente/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-14T08:07:00.078621+00:00"
   }
  ]
 }
