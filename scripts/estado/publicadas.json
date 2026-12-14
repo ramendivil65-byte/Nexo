@@ -1,12 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "Profunda tristeza: falleció una reconocida periodista deportiva argentina",
-   "link": "https://www.c5n.com/deportes/profunda-tristeza-fallecio-una-reconocida-periodista-deportiva-argentina-n256689",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T19:12:00.946192+00:00"
-  },
   {
    "titulo": "River - Central: rutas, ingresos y operativo de seguridad",
    "link": "https://www.ole.com.ar/futbol-primera/riverplate-rosariocentral-aprevide-estadiounicodelaplata-ministeriodeseguridad-clausura_0_kCN9pKGccd.html",
@@ -10848,6 +10842,12 @@
    "link": "https://www.ambito.com/politica/la-side-redujo-su-planta-desvinculo-103-agentes-y-endurecio-los-requisitos-ingreso-n6355726",
    "categoria": "politica",
    "cuando": "2026-12-14T19:12:36.826035+00:00"
+  },
+  {
+   "titulo": "Desesperada búsqueda en La Plata de un joven de 24 años que salió de su casa y no volvió",
+   "link": "https://www.0221.com.ar/la-plata/desesperada-busqueda-la-plata-un-joven-24-anos-que-salio-su-casa-y-no-volvio-n138971",
+   "categoria": "local",
+   "cuando": "2026-12-14T19:16:41.127014+00:00"
   }
  ]
 }
