@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14T00:55:36.548167+00:00",
+  "actualizado": "2026-12-14T01:01:19.071326+00:00",
   "categorias": {
     "politica": [
       {
@@ -175,9 +175,9 @@
     ],
     "deportes": [
       {
-        "titulo": "Elecciones en Independiente: Luciano Nakis aventaja a Gastón Gaudio en los primeros resultados",
+        "titulo": "Luciano Nakis ganó las elecciones y es el nuevo presidente de Independiente",
         "link": "https://www.ambito.com/deportes/elecciones-independiente-cinco-candidatos-disputan-la-presidencia-del-club-avellaneda-n6355375",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/a7faf810bd07fe87d29957cae96860b7/adjuntos/239/imagenes/043/831/0043831799/1200x675/596x288:616x308/nakis-independiente.jpeg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 21:41:00 -0300"
       },
@@ -200,7 +200,7 @@
         "link": "https://www.infobae.com/deportes/2026/12/13/independiente-celebrara-unas-elecciones-historicas-con-cinco-listas-en-la-pelea-por-la-presidencia-todo-lo-que-hay-que-saber/",
         "imagen": "https://www.infobae.com/resizer/v2/MVXX57YHBVA57HFEQLNN5QFE64.JPG?auth=671210c233a5036f8f6607cf4fc41c0dc63d5025ba473063bd0f0cb33a04052a&smart=true&width=6000&height=4000",
         "fuente": "Infobae",
-        "fecha": "Mon, 14 Dec 2026 00:49:03 +0000"
+        "fecha": "Mon, 14 Dec 2026 00:54:22 +0000"
       },
       {
         "titulo": "Tiempos de definiciones en Rosario Central: Almirón termina su contrato. ¿Sigue o no?",
@@ -208,6 +208,13 @@
         "imagen": "https://www.ole.com.ar/images/2026/12/14/cUh4U7SrA_1200x630__1.jpg",
         "fuente": "Olé",
         "fecha": "Mon, 14 Dec 2026 00:17:32 +0000"
+      },
+      {
+        "titulo": "Sonríe el Pincha: Liga de Quito no jugará la próxima Libertadores",
+        "link": "https://www.eldia.com/deportes/sonrie-el-pincha-liga-de-quito-no-jugara-la-proxima-libertadores-deportes_1797209534",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Mon, 14 Dec 2026 00:52:23 GMT"
       },
       {
         "titulo": "Luciano Nakis es el nuevo presidente de Independiente tras una elección récord",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sun, 13 Dec 2026 23:02:20 GMT"
-      },
-      {
-        "titulo": "Un ingreso clave: cuánto recibirá Estudiantes por la venta de Esteban Obregón al Puebla",
-        "link": "https://www.eldia.com/deportes/un-ingreso-clave-cuanto-recibira-estudiantes-por-la-venta-de-esteban-obregon-al-puebla-deportes_1797199417",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sun, 13 Dec 2026 22:05:17 GMT"
       },
       {
         "titulo": "La definición del fútbol ecuatoriano favoreció a Estudiantes en la carrera por el Mundial de Clubes 2029",
@@ -254,7 +254,7 @@
       {
         "titulo": "Italia venció a España y se consagró campeón del Mundial Sub-17 por primera vez en su historia",
         "link": "https://www.ambito.com/deportes/italia-vencio-espana-y-se-consagro-campeon-del-mundial-sub-17-primera-vez-su-historia-n6355425",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/7bebc8d14aa62cea42f706f6992741f8/adjuntos/239/imagenes/043/831/0043831573/1200x675/smart/italia-campeon-mundial-sub-17.jpg",
         "fuente": "Ámbito",
         "fecha": "Sun, 13 Dec 2026 17:54:03 -0300"
       }
