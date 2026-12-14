@@ -1,18 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Un mecánico lo asegura: “Si te entra agua al auto cuando llueve o al usar el aire acondicionado, esta puede ser la falla”",
-   "link": "https://tn.com.ar/autos/2026/12/09/un-mecanico-lo-asegura-si-te-entra-agua-al-auto-cuando-llueve-o-al-usar-el-aire-acondicionado-esta-puede-ser-la-falla/",
-   "categoria": "autos",
-   "cuando": "2026-12-10T00:11:48.815490+00:00"
-  },
-  {
-   "titulo": "El gol de Mbappé que causó la reacción de Haaland y el récord que el francés le sacó a Messi en la Champions League",
-   "link": "https://www.infobae.com/deportes/2026/12/10/el-gol-de-mbappe-que-causo-la-reaccion-de-haaland-y-el-record-que-el-frances-le-saco-a-messi-en-la-champions-league/",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T00:12:11.835827+00:00"
-  },
   {
    "titulo": "La Fundación Ethereum adelantó para marzo de 2027 su plan de protección contra computadoras cuánticas",
    "link": "https://www.infobae.com/tecno/2026/12/10/la-fundacion-ethereum-adelanto-para-marzo-de-2027-su-plan-de-proteccion-contra-computadoras-cuanticas/",
@@ -11532,6 +11520,24 @@
    "link": "https://www.clarin.com/economia/caputo-viajo-g20-expectativas-encuentro-bessent_0_4vEu5ZhNPI.html",
    "categoria": "economia",
    "cuando": "2026-12-14T00:12:21.874880+00:00"
+  },
+  {
+   "titulo": "Quién es IShowSpeed, el streamer que trabajó en un asilo y hoy tiene una fortuna millonaria",
+   "link": "https://www.infobae.com/tecno/2026/12/14/quien-es-ishowspeed-el-streamer-que-trabajo-en-un-asilo-y-hoy-tiene-una-fortuna-millonaria/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-14T00:16:33.013546+00:00"
+  },
+  {
+   "titulo": "Avanza en la Justicia la mayor causa contra la nueva “mafia” de las apuestas on line",
+   "link": "https://www.clarin.com/politica/avanza-justicia-mayor-causa-nueva-mafia-apuestas-on-line_0_CWtso1PQDI.html",
+   "categoria": "politica",
+   "cuando": "2026-12-14T00:16:56.137412+00:00"
+  },
+  {
+   "titulo": "Expresidente Alfonso Portillo busca por cuarta vez una diputación que el Tribunal le ha negado en tres elecciones",
+   "link": "https://www.infobae.com/guatemala/2026/12/14/expresidente-alfonso-portillo-busca-por-cuarta-vez-una-diputacion-que-el-tribunal-le-ha-negado-en-tres-elecciones/",
+   "categoria": "internacional",
+   "cuando": "2026-12-14T00:17:19.901760+00:00"
   }
  ]
 }
