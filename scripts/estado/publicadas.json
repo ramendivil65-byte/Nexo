@@ -1,18 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Google asegura que Gemini Notebook redujo en un 93% sus alucinaciones con Gemini 4, según datos propios",
-   "link": "https://www.infobae.com/tecno/2026/12/10/google-asegura-que-gemini-notebook-redujo-en-un-93-sus-alucinaciones-con-gemini-4-segun-datos-propios/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T23:51:32.666928+00:00"
-  },
-  {
-   "titulo": "Juan Sebastián Verón apuntó contra la AFA por la suspensión de la Recopa de Campeones",
-   "link": "https://www.0221.com.ar/estudiantes/juan-sebastian-veron-apunto-contra-la-afa-la-suspension-la-recopa-campeones-n138819",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T23:51:55.707460+00:00"
-  },
   {
    "titulo": "Milei confrontó con Kicillof en Pilar y vaticinó un triunfo libertario en 2027: “Vamos a pintar la provincia de violeta”",
    "link": "https://www.infobae.com/politica/2026/12/10/milei-confronto-con-kicillof-en-pilar-y-vaticino-un-triunfo-libertario-en-2027-vamos-a-pintar-la-provincia-de-violeta/",
@@ -10452,6 +10440,12 @@
    "link": "https://www.clarin.com/politica/lideres-mundiales-g20-javier-milei-defendio-reformas-estado-regular-condenar-sociedad-pobreza_0_8HdrlvUddJ.html",
    "categoria": "politica",
    "cuando": "2026-12-14T23:52:28.107835+00:00"
+  },
+  {
+   "titulo": "Fabián M. Siccardi: \"La historia oficial no alcanza para contar lo que pasó en la Patagonia\"",
+   "link": "https://www.ambito.com/espectaculos/fabian-m-siccardi-la-historia-oficial-no-alcanza-contar-lo-que-paso-la-patagonia-n6355865",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-14T23:56:23.272404+00:00"
   }
  ]
 }
