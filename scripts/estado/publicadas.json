@@ -1,18 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Scalise, el de la camiseta de Central en Newell's, ahora se ilusiona con \"la mentalidad ganadora\"",
-   "link": "https://www.ole.com.ar/rosario-central/claudioscalise-rosariocentral-newells-mentalidadganadora-river-boca-campaz_0_EGTU1u5ZDq.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-10T20:32:02.480692+00:00"
-  },
-  {
-   "titulo": "UOM: Furlán presentó en la Justicia un informe favorable a su gestión en el sindicato y pidió su sobreseimiento",
-   "link": "https://www.infobae.com/politica/2026/12/10/uom-furlan-presento-en-la-justicia-un-informe-favorable-a-su-gestion-en-el-sindicato-y-pidio-su-sobreseimiento/",
-   "categoria": "politica",
-   "cuando": "2026-12-10T20:32:25.581337+00:00"
-  },
   {
    "titulo": "Nuevo gobierno en Israel: las claves y los principales desafíos que afrontará Gadi Eisenkot",
    "link": "https://www.clarin.com/mundo/nuevo-gobierno-israel-claves-principales-desafios-afrontara-gadi-eisenkot_0_PJ4LYxbw6T.html",
@@ -10722,6 +10710,12 @@
    "link": "https://www.infobae.com/tecno/2026/12/14/alerta-en-anthropic-sube-a-incierto-el-riesgo-de-su-ia-mas-potente-ya-no-pueden-garantizar-su-control/",
    "categoria": "tecnologia",
    "cuando": "2026-12-14T20:21:29.919977+00:00"
+  },
+  {
+   "titulo": "Aduana: preocupación por la recaudación y tensiones internas en un organismo bajo presión",
+   "link": "https://www.ambito.com/politica/aduana-preocupacion-la-recaudacion-y-tensiones-internas-un-organismo-presion-n6355780",
+   "categoria": "politica",
+   "cuando": "2026-12-14T20:36:27.600801+00:00"
   }
  ]
 }
