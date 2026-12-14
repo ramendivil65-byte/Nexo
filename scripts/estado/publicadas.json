@@ -2,84 +2,6 @@
  "siguiente": 4,
  "publicadas": [
   {
-   "titulo": "Una inversión de US$1.800 millones que integra Vaca Muerta con el campo fue presentada en el RIGI",
-   "link": "https://www.clarin.com/rural/inversion-us1800-millones-integra-vaca-muerta-campo-presentada-rigi_0_412Ypkrw92.html",
-   "categoria": "economia",
-   "cuando": "2026-12-10T17:21:36.537074+00:00"
-  },
-  {
-   "titulo": "Adrián Suar habló del futuro de El Trece: la vuelta de la ficción y la contundente frase sobre Nicolás Repetto",
-   "link": "https://www.infobae.com/teleshow/2026/12/10/adrian-suar-hablo-del-futuro-de-el-trece-la-vuelta-de-la-ficcion-y-la-contundente-frase-sobre-nicolas-repetto/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-10T17:22:00.499188+00:00"
-  },
-  {
-   "titulo": "Qué son los cepillos de dientes eléctricos: cómo elegir por movimientos, funciones y repuestos",
-   "link": "https://www.infobae.com/tecno/2026/12/10/que-son-los-cepillos-de-dientes-electricos-como-elegir-por-movimientos-funciones-y-repuestos/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T17:22:24.246447+00:00"
-  },
-  {
-   "titulo": "¿Su seguro médico le niega la cobertura? Cómo apelar la decisión con éxito",
-   "link": "https://www.infobae.com/salud/2026/12/10/su-seguro-medico-le-niega-la-cobertura-como-apelar-la-decision-con-exito/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-10T17:22:48.398229+00:00"
-  },
-  {
-   "titulo": "Corrupción en la AFA: investigado por lavado de dinero, Federico Beligoy se presentó en la Justicia y se puso a disposición",
-   "link": "https://www.clarin.com/politica/corrupcion-afa-investigado-lavado-dinero-federico-beligoy-presento-justicia-puso-disposicion_0_K50qxevsB7.html",
-   "categoria": "politica",
-   "cuando": "2026-12-10T17:23:11.385606+00:00"
-  },
-  {
-   "titulo": "Intrigas, rumores y juegos de poder en la elección del nuevo secretario general de la ONU",
-   "link": "https://www.clarin.com/mundo/intrigas-rumores-juegos-poder-eleccion-nuevo-secretario-general-onu_0_EGO4yIXmjr.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T17:23:35.564792+00:00"
-  },
-  {
-   "titulo": "El FMI advirtió que la economía argentina “se ha debilitado un poco” y que hay que trabajar en el empleo y el crecimiento",
-   "link": "https://www.clarin.com/economia/fmi-advirtio-economia-argentina-debilitado-trabajar-empleo-crecimiento_0_olddNe9NoN.html",
-   "categoria": "economia",
-   "cuando": "2026-12-10T17:23:59.789200+00:00"
-  },
-  {
-   "titulo": "Subastan por una cifra millonaria la chaqueta de “Thriller” que Michael Jackson regaló a un músico",
-   "link": "https://www.clarin.com/espectaculos/subastan-cifra-millonaria-chaqueta-thriller-michael-jackson-regalo-musico_0_2hmaDzOYue.html",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-10T17:24:23.480329+00:00"
-  },
-  {
-   "titulo": "Eisenkot se somete al voto del Parlamento y espera pasar página a la era Netanyahu con una coalición heterogénea",
-   "link": "https://www.clarin.com/mundo/eisenkot-somete-voto-parlamento-espera-pasar-pagina-netanyahu-coalicion-heterogenea_0_VfcBBptPHD.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T17:24:47.978489+00:00"
-  },
-  {
-   "titulo": "El euro digital: ¿Cómo funcionará la moneda virtual con la que Europa busca despegarse de Estados Unidos?",
-   "link": "https://www.clarin.com/mundo/euro-digital-funcionara-moneda-virtual-europa-busca-despegarse-estados-unidos_0_iGX40DttAH.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T17:25:11.987956+00:00"
-  },
-  {
-   "titulo": "El estudio de Untitled Goose Game retiró el juego de Xbox como protesta contra Microsoft",
-   "link": "https://www.infobae.com/tecno/2026/12/10/el-estudio-de-untitled-goose-game-retiro-el-juego-de-xbox-como-protesta-contra-microsoft/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-10T17:25:43.883013+00:00"
-  },
-  {
-   "titulo": "Reelecciones indefinidas: Kicillof pide tratar el tema sin importar la autoría del proyecto",
-   "link": "https://www.infobae.com/politica/2026/12/10/reelecciones-indefinidas-kicillof-pide-tratar-el-tema-sin-importar-la-autoria-del-proyecto/",
-   "categoria": "politica",
-   "cuando": "2026-12-10T17:26:07.203781+00:00"
-  },
-  {
-   "titulo": "Puertos, aeropuertos y carreteras: cómo China teje su red en Centroamérica y qué riesgos esconde para la región",
-   "link": "https://www.infobae.com/nicaragua/2026/12/10/puertos-aeropuertos-y-carreteras-como-china-teje-su-red-en-centroamerica-y-que-riesgos-esconde-para-la-region/",
-   "categoria": "internacional",
-   "cuando": "2026-12-10T17:26:29.993540+00:00"
-  },
-  {
    "titulo": "La nueva función de WhatsApp para frenar estafas y alertarte por chats sospechosos",
    "link": "https://www.c5n.com/tecnologia/la-nueva-funcion-whatsapp-frenar-estafas-y-alertarte-chats-sospechosos-n256676",
    "categoria": "tecnologia",
@@ -10878,6 +10800,12 @@
    "link": "https://www.infobae.com/economia/2026/12/14/suben-las-acciones-argentinas-mientras-caen-los-bonos-y-se-eleva-el-riesgo-pais/",
    "categoria": "economia",
    "cuando": "2026-12-14T17:23:23.779462+00:00"
+  },
+  {
+   "titulo": "El Gobierno apura una ingeniería financiera para adelantar fondos de CAF y Fonplata que son clave para el pago de deuda de enero",
+   "link": "https://www.infobae.com/economia/2026/12/14/el-gobierno-apura-una-ingenieria-financiera-para-adelantar-fondos-de-caf-y-fonplata-que-son-clave-para-el-pago-de-deuda-de-enero/",
+   "categoria": "economia",
+   "cuando": "2026-12-14T17:26:44.590062+00:00"
   }
  ]
 }
