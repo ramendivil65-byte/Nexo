@@ -1,18 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Congreso: la insistencia de aliados consolidó un paquete de promoción de inversiones en las sesiones extraordinarias",
-   "link": "https://www.ambito.com/politica/congreso-la-insistencia-aliados-consolido-un-paquete-promocion-inversiones-las-sesiones-extraordinarias-n6354596",
-   "categoria": "politica",
-   "cuando": "2026-12-11T03:06:41.049824+00:00"
-  },
-  {
-   "titulo": "Lo que se dice en las mesas: Javier Milei agitó la varita mágica, pero la city no cree en hechizos y mira a Washington",
-   "link": "https://www.ambito.com/economia/lo-que-se-dice-las-mesas-javier-milei-agito-la-varita-magica-pero-la-city-no-cree-hechizos-y-mira-washington-n6354686",
-   "categoria": "economia",
-   "cuando": "2026-12-11T03:07:03.676120+00:00"
-  },
   {
    "titulo": "Una denuncia de una afiliada desbarató una banda que defraudó al PAMI por más de $13 millones con recetas falsas",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/11/una-denuncia-de-una-afiliada-desbarato-una-banda-que-defraudo-al-pami-por-mas-de-13-millones-con-recetas-falsas/",
@@ -10386,6 +10374,24 @@
    "link": "https://www.infobae.com/generacion-silver/2026/12/15/geriatras-advierten-sobre-el-rincon-mas-peligroso-del-hogar-para-las-personas-mayores/",
    "categoria": "vida_sana",
    "cuando": "2026-12-15T03:07:21.938306+00:00"
+  },
+  {
+   "titulo": "Un exjefe de la SIDE demandó a Martín Redrado por acusarlo de amenazas",
+   "link": "https://www.ambito.com/politica/un-exjefe-la-side-demando-martin-redrado-acusarlo-amenazas-n6355907",
+   "categoria": "politica",
+   "cuando": "2026-12-15T03:11:31.469814+00:00"
+  },
+  {
+   "titulo": "Condenan a 24 años de prisión a un hombre por realizar grabaciones íntimas y abusar sexualmente de su hijastra en Costa Rica",
+   "link": "https://www.infobae.com/costa-rica/2026/12/15/condenan-a-24-anos-de-prision-a-un-hombre-por-realizar-grabaciones-intimas-y-abusar-sexualmente-de-su-hijastra-en-costa-rica/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T03:11:55.583371+00:00"
+  },
+  {
+   "titulo": "El meteorólogo Sergio Jalfin sufrió un grave accidente automovilístico en Corrientes: “Sobreviví de milagro, volví a nacer”",
+   "link": "https://www.infobae.com/teleshow/2026/12/15/el-meteorologo-sergio-jalfin-sufrio-un-grave-accidente-automovilistico-en-corrientes-sobrevivi-de-milagro-volvi-a-nacer/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-15T03:12:18.627746+00:00"
   }
  ]
 }
