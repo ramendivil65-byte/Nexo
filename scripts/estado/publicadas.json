@@ -1,12 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "La confesión del periodista acusado por la muerte de un policía en Chaco: \"Jamás me di cuenta de que atropellé a una persona\"",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/11/la-confesion-del-periodista-acusado-por-la-muerte-de-un-policia-en-chaco-jamas-me-di-cuenta-de-que-atropelle-a-una-persona/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-11T05:36:31.571654+00:00"
-  },
   {
    "titulo": "Anthony Joshua vs. Tyson Fury, uno de los combates de boxeo más esperados de la última década: hora, TV y todo lo que hay que saber",
    "link": "https://www.infobae.com/deportes/2026/12/11/anthony-joshua-vs-tyson-fury-uno-de-los-combates-de-boxeo-mas-esperados-de-la-ultima-decada-hora-tv-y-todo-lo-que-hay-que-saber/",
@@ -10302,6 +10296,12 @@
    "link": "https://www.infobae.com/politica/2026/12/15/inflacion-congreso-y-mensaje-a-los-gobernadores-los-datos-de-la-agenda-politica-en-la-vision-libertaria/",
    "categoria": "politica",
    "cuando": "2026-12-15T05:21:34.163898+00:00"
+  },
+  {
+   "titulo": "Trump recibió a los líderes de las principales potencias mundiales en una cena de gala por la cumbre del G20",
+   "link": "https://www.infobae.com/america/mundo/2026/12/15/trump-recibio-a-los-lideres-de-las-principales-potencias-mundiales-en-una-cena-de-gala-por-la-cumbre-del-g20/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T05:41:39.774018+00:00"
   }
  ]
 }
