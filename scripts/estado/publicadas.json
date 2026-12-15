@@ -1,24 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Murió Don McLean, celebre cantautor estadounidense reconocido por su canción \"American Pie\"",
-   "link": "https://www.ambito.com/espectaculos/murio-don-mclean-celebre-cantautor-estadounidense-reconocido-su-cancion-american-pie-n6354784",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-11T12:56:22.706962+00:00"
-  },
-  {
-   "titulo": "Marco Lavagna, ex titular del Indec, pidió una nueva ley de estadísticas: “Evitaría comentarios y polémicas”",
-   "link": "https://www.infobae.com/economia/2026/12/11/marco-lavagna-ex-titular-del-indec-pidio-una-nueva-ley-de-estadisticas-evitaria-comentarios-y-polemicas/",
-   "categoria": "economia",
-   "cuando": "2026-12-11T12:56:46.043503+00:00"
-  },
-  {
-   "titulo": "Por Netflix: a qué hora pelean Tyson Fury y Anthony Joshua en busca del título mundial pesado",
-   "link": "https://www.c5n.com/deportes/por-netflix-que-hora-pelean-tyson-fury-y-anthony-joshua-busca-del-titulo-mundial-pesado-n256772",
-   "categoria": "deportes",
-   "cuando": "2026-12-11T13:02:16.242057+00:00"
-  },
   {
    "titulo": "Qué dijo Fer Metilli, la novia de Soy Rada, al ver el video del encuentro cercano del actor con Pampita",
    "link": "https://www.infobae.com/teleshow/2026/12/11/que-dijo-fer-metilli-la-novia-de-soy-rada-al-ver-el-video-del-encuentro-cercano-del-actor-con-pampita/",
@@ -10308,6 +10290,18 @@
    "link": "https://www.c5n.com/mundo/se-revelo-el-testamento-warren-buffett-como-sera-la-distribucion-la-fortuna-multimillonaria-n257080",
    "categoria": "internacional",
    "cuando": "2026-12-15T12:56:57.184125+00:00"
+  },
+  {
+   "titulo": "El embajador Peter Lamelas anticipó novedades del Tesoro de EEUU y dio una pista sobre Scott Bessent",
+   "link": "https://www.ambito.com/economia/el-embajador-peter-lamelas-anticipo-novedades-del-tesoro-eeuu-y-dio-una-pista-scott-bessent-n6355983",
+   "categoria": "economia",
+   "cuando": "2026-12-15T13:02:37.139998+00:00"
+  },
+  {
+   "titulo": "OpenAI presenta Skydive: así funciona la IA que opera tu computadora mientras le hablas",
+   "link": "https://www.infobae.com/tecno/2026/12/15/openai-presenta-skydive-asi-funciona-la-ia-que-opera-tu-computadora-mientras-le-hablas/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-15T13:03:01.819969+00:00"
   }
  ]
 }
