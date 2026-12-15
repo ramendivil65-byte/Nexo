@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T17:35:37.026575+00:00",
+  "actualizado": "2026-12-15T17:40:45.764841+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "\"Súper RIGI = Súper Rifa\": realizaron una intervención artística frente al Congreso en la previa del debate en el Senado",
         "link": "https://www.c5n.com/politica/super-rigi-super-rifa-realizaron-una-intervencion-artistica-frente-al-congreso-la-previa-del-debate-el-senado-n257107",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/76c381a6a7db1f0c58386e96c4776eff/adjuntos/326/imagenes/000/414/0000414575/1200x675/smart/congreso.jpeg",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 13:53:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "De cara a 2027, el Gobierno busca evitar sobresaltos: \"Nunca está de más contar con algún respaldo adicional\"",
         "link": "https://www.c5n.com/politica/de-cara-2027-el-gobierno-busca-evitar-sobresaltos-nunca-esta-mas-contar-algun-respaldo-adicional-n257101",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/51d3a779f50d2a00825dcb078eca3188/adjuntos/326/imagenes/000/382/0000382473/1200x675/smart/javier-milei-donald-trump.png",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 12:30:00 -0300"
       },
@@ -203,11 +203,11 @@
         "fecha": "Tue, 15 Dec 2026 17:22:29 +0000"
       },
       {
-        "titulo": "Tobías Andrada: el \"plus\" de jugar como hincha de River y el Súper consejo que le dio Enzo Pérez",
-        "link": "https://www.ole.com.ar/river-plate/river-plate-tobias-andrada-superclasico-consejo-enzo-perez-sentimiento-plus-hincha_0_dAjbz7DJkw.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/13/o4kY_6qNd_1200x630__1.jpg",
+        "titulo": "Guillermo Barros Schelotto no llegaría a estar en el regreso del plantel de Racing al trabajo",
+        "link": "https://www.ole.com.ar/racing/racing-barros-schelotto-tecnico_0_8Ug5ZQHnKz.html",
+        "imagen": "https://www.ole.com.ar/images/2026/11/21/iVzMnoY9n_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Tue, 15 Dec 2026 17:06:50 +0000"
+        "fecha": "Tue, 15 Dec 2026 17:26:51 +0000"
       },
       {
         "titulo": "Lionel Messi fue elegido como MVP de la MLS por tercer año consecutivo",
@@ -231,6 +231,13 @@
         "fecha": "Tue, 15 Dec 2026 14:37:15 GMT"
       },
       {
+        "titulo": "Esteban Andrada, la nueva opción de Estudiantes para reforzar el arco",
+        "link": "https://www.0221.com.ar/estudiantes/esteban-andrada-la-nueva-opcion-estudiantes-reforzar-el-arco-n139025",
+        "imagen": "https://media.0221.com.ar/p/287937704e5a6d20556303ece543d053/adjuntos/357/imagenes/100/231/0100231781/1200x630/1065x555:1085x575/esteban-andrada-monterrey-2png.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Tue, 15 Dec 2026 14:36:00 -0300"
+      },
+      {
         "titulo": "La dirigencia de Gimnasia busca saldar sus deudas: ¿cuándo cobran el plantel y los empleados?",
         "link": "https://www.0221.com.ar/gimnasia/la-dirigencia-gimnasia-busca-saldar-sus-deudas-cuando-cobran-el-plantel-y-los-empleados-n139020",
         "imagen": "https://media.0221.com.ar/p/9a0f6a50d88d2d3f595831bdc676dc38/adjuntos/357/imagenes/100/293/0100293142/1200x630/2241x1874:2261x1894/conferencia-gimnasia-anacleto-dirigencia.jpeg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/6de9ab31b4e5d390a18e4384ed89df41/adjuntos/357/imagenes/100/308/0100308488/1200x630/839x541:859x561/cristian-gallardo-san-lorenzo-2.png",
         "fuente": "0221 Deportes",
         "fecha": "Tue, 15 Dec 2026 12:24:00 -0300"
-      },
-      {
-        "titulo": "Gimnasia se despide de Pedro Silva Torrejón y avanza con la llegada de Milton Casco",
-        "link": "https://www.0221.com.ar/gimnasia/gimnasia-se-despide-pedro-silva-torrejon-y-avanza-la-llegada-milton-casco-n139008",
-        "imagen": "https://media.0221.com.ar/p/9420853b483790335e1415fb5aeaf140/adjuntos/357/imagenes/100/290/0100290454/1200x630/1707x806:1727x826/gimnasia-barracas-silva-torrejon.jpg",
-        "fuente": "0221 Deportes",
-        "fecha": "Tue, 15 Dec 2026 11:15:00 -0300"
       },
       {
         "titulo": "Adelantan el horario del Trofeo de Campeones: a qué hora se jugará la final entre River y Belgrano",
@@ -279,7 +279,7 @@
         "link": "https://www.infobae.com/sociedad/policiales/2026/12/15/detuvieron-a-una-persona-por-el-crimen-de-ramiro-el-nino-asesinado-en-san-fernando/",
         "imagen": "https://www.infobae.com/resizer/v2/56IJEDIVGBBBDODKJBTQ5S4YOI.png?auth=cc88dd67aed01826d6cf972ede5c55ecf06e6120b9659dabe4e1901df3667986&smart=true&width=1294&height=729",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 17:28:58 +0000"
+        "fecha": "Tue, 15 Dec 2026 17:34:53 +0000"
       },
       {
         "titulo": "Intentó evitar que le robaran el auto, se colgó de la puerta, los ladrones la arrastraron y chocaron contra un colectivo",
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "Un graduado de Ingeniería de la UNLP asumirá como decano en la Universidad de California",
-        "link": "https://www.0221.com.ar/la-plata/un-graduado-ingenieria-la-unlp-asumira-como-decano-la-universidad-california-n139014",
-        "imagen": "https://media.0221.com.ar/p/6c516e278f4216fb80b5aab75cb0b3ce/adjuntos/357/imagenes/100/308/0100308490/1200x630/777x455:797x475/julian-rimoli.png",
+        "titulo": "Los pedidos de los estatales en paritarias: aumento, bono de fin de año y pases a planta",
+        "link": "https://www.0221.com.ar/la-plata/los-pedidos-los-estatales-paritarias-aumento-bono-fin-ano-y-pases-planta-n139015",
+        "imagen": "https://media.0221.com.ar/p/f304fcc4ddfb1439f1ff40a5fd7e4343/adjuntos/357/imagenes/100/263/0100263131/1200x630/2031x2114:2051x2134/paritarias-estatales-10.jpg",
         "fuente": "0221",
-        "fecha": "Tue, 15 Dec 2026 12:58:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 14:30:00 -0300"
       },
       {
         "titulo": "Distinguieron a la Facultad de Ingeniería de la UNLP por su aporte a la misión Artemis II de la NASA",
@@ -849,11 +849,11 @@
         "fecha": "Tue, 15 Dec 2026 16:37:46 GMT"
       },
       {
-        "titulo": "Científicos de la UNLP desarrollaron un sistema para detectar gluten en los alimentos",
-        "link": "https://www.0221.com.ar/la-plata/cientificos-la-unlp-desarrollaron-un-sistema-detectar-gluten-los-alimentos-n139009",
-        "imagen": "",
+        "titulo": "Un graduado de Ingeniería de la UNLP asumirá como decano en la Universidad de California",
+        "link": "https://www.0221.com.ar/la-plata/un-graduado-ingenieria-la-unlp-asumira-como-decano-la-universidad-california-n139014",
+        "imagen": "https://media.0221.com.ar/p/6c516e278f4216fb80b5aab75cb0b3ce/adjuntos/357/imagenes/100/308/0100308490/1200x630/777x455:797x475/julian-rimoli.png",
         "fuente": "0221",
-        "fecha": "Tue, 15 Dec 2026 12:07:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 12:58:00 -0300"
       },
       {
         "titulo": "Distinguieron a los egresados con mejores promedios de cuatro universidades de La Plata",
@@ -877,11 +877,11 @@
         "fecha": "Tue, 15 Dec 2026 16:21:50 GMT"
       },
       {
-        "titulo": "Un incendio en una de las torres de Villa Elisa generó momentos de tensión esta madrugada",
-        "link": "https://www.0221.com.ar/policiales/un-incendio-una-las-torres-villa-elisa-genero-momentos-tension-esta-madrugada-n139001",
-        "imagen": "https://media.0221.com.ar/p/92e93b2dd1c7e38f75e180d58b315616/adjuntos/357/imagenes/100/263/0100263623/1200x630/2117x2121:2137x2141/torres-villa-elisa-5.jpg",
+        "titulo": "Científicos de la UNLP desarrollaron un sistema para detectar gluten en los alimentos",
+        "link": "https://www.0221.com.ar/la-plata/cientificos-la-unlp-desarrollaron-un-sistema-detectar-gluten-los-alimentos-n139009",
+        "imagen": "",
         "fuente": "0221",
-        "fecha": "Tue, 15 Dec 2026 09:04:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 12:07:00 -0300"
       },
       {
         "titulo": "Polémica en la facultad de Medicina de la UNLP por un proyecto para eliminar una fecha de examen parcial",
