@@ -1,30 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Guatemala firma acuerdo entre INSIVUMEH y Plan Trifinio para enfrentar la sequía con el programa Clínicas del Clima",
-   "link": "https://www.infobae.com/guatemala/2026/12/11/guatemala-firma-acuerdo-entre-insivumeh-y-plan-trifinio-para-enfrentar-la-sequia-con-el-programa-clinicas-del-clima/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T00:47:02.053575+00:00"
-  },
-  {
-   "titulo": "Pedro Rosemblat habló sobre cómo lo transformó el casamiento con Lali Espósito: “Cambia la intimidad”",
-   "link": "https://www.infobae.com/teleshow/2026/12/11/pedro-rosemblat-hablo-sobre-como-lo-transformo-el-casamiento-con-lali-esposito-cambia-la-intimidad/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-11T00:47:25.500670+00:00"
-  },
-  {
-   "titulo": "Flexibilizan el uso de fondos de descentralización en Panamá para acelerar la reconstrucción tras el terremoto",
-   "link": "https://www.infobae.com/panama/2026/12/11/flexibilizan-el-uso-de-fondos-de-descentralizacion-en-panama-para-acelerar-la-reconstruccion-tras-el-terremoto/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T00:47:48.931215+00:00"
-  },
-  {
-   "titulo": "YouTube retro: cambia la imagen de la app de Google con nuevos diseños",
-   "link": "https://www.infobae.com/tecno/2026/12/11/youtube-retro-cambia-la-imagen-de-la-app-de-google-con-nuevos-disenos/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-11T00:51:39.072022+00:00"
-  },
   {
    "titulo": "Caso Marianela Rago: la Justicia confirmó la condena a prisión perpetua contra el exnovio",
    "link": "https://www.c5n.com/sociedad/caso-marianela-rago-la-justicia-confirmo-la-condena-prision-perpetua-contra-el-exnovio-n256748",
@@ -10368,6 +10344,30 @@
    "link": "https://www.infobae.com/tecno/2026/12/15/que-es-6g-y-como-se-usara-a-diferencia-del-5g-para-transporte-y-medicina/",
    "categoria": "tecnologia",
    "cuando": "2026-12-15T00:47:17.451187+00:00"
+  },
+  {
+   "titulo": "Hackers usaron inteligencia artificial para vulnerar a la NASA y a otras 80 agencias de EEUU",
+   "link": "https://www.ambito.com/mundo/hackers-usaron-inteligencia-artificial-vulnerar-la-nasa-y-otras-80-agencias-eeuu-n6355868",
+   "categoria": "politica",
+   "cuando": "2026-12-15T00:52:05.002159+00:00"
+  },
+  {
+   "titulo": "Honduras concede extradición de Óscar Mejía Fúnez, señalado por presuntos nexos con el Cártel Jalisco Nueva Generación",
+   "link": "https://www.infobae.com/honduras/2026/12/15/honduras-concede-extradicion-de-oscar-mejia-funez-senalado-por-presuntos-nexos-con-el-cartel-jalisco-nueva-generacion/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T00:52:28.848046+00:00"
+  },
+  {
+   "titulo": "Con el riesgo país otra vez en alza, el dólar volvió a recalentarse y el blue llegó a $1.700",
+   "link": "https://www.clarin.com/economia/riesgo-pais-vez-alza-dolar-volvio-recalentarse-blue-llego-1700_0_ctAjW4aBw4.html",
+   "categoria": "economia",
+   "cuando": "2026-12-15T00:52:52.211651+00:00"
+  },
+  {
+   "titulo": "Uno por uno, los 35 presidentes y primeros ministros que se sacaron la foto de familia del G20 y qué lugares ocuparon",
+   "link": "https://www.clarin.com/mundo/35-presidentes-primeros-ministros-sacaron-foto-familia-lugares-ocuparon_0_kOYhEfleLV.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T00:53:16.253190+00:00"
   }
  ]
 }
