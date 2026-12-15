@@ -1,18 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "La UBA elegirá hoy al nuevo rector: Emiliano Yacobitti llega como el principal candidato",
-   "link": "https://www.infobae.com/politica/2026/12/11/la-uba-elegira-hoy-al-nuevo-rector-emiliano-yacobitti-llega-como-el-principal-candidato/",
-   "categoria": "politica",
-   "cuando": "2026-12-11T11:56:36.467657+00:00"
-  },
-  {
-   "titulo": "Cumbre del G20 en Miami: Xi Jinping confirmó su asistencia y Mohamed bin Salman no viajará",
-   "link": "https://www.infobae.com/america/mundo/2026/12/11/cumbre-del-g20-en-miami-xi-jinping-confirmo-su-asistencia-y-mohamed-bin-salman-no-viajara/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T11:57:00.414204+00:00"
-  },
   {
    "titulo": "Corte total en la autopista Illia: volcó un camión y el chofer tuvo que ser rescatado por los bomberos",
    "link": "https://www.c5n.com/sociedad/corte-total-la-autopista-illia-volco-un-camion-y-el-chofer-tuvo-que-ser-rescatado-bomberos-n256769",
@@ -10248,6 +10236,18 @@
    "link": "https://www.clarin.com/politica/nueva-encuesta-electoral-pronosticos-distintos-triunfos-pj-milei-empate-balotaje_0_KLiyeLnG1x.html",
    "categoria": "politica",
    "cuando": "2026-12-15T11:57:40.780732+00:00"
+  },
+  {
+   "titulo": "Despidos y FOBO: el miedo de quedar obsoletos en la era de la inteligencia artificial",
+   "link": "https://www.infobae.com/opinion/2026/12/15/despidos-y-fobo-el-miedo-de-quedar-obsoletos-en-la-era-de-la-inteligencia-artificial/",
+   "categoria": "economia",
+   "cuando": "2026-12-15T12:02:01.629065+00:00"
+  },
+  {
+   "titulo": "Procesaron y dejaron presa a “Nelly”, la viuda negra de 74 años que le propuso un falso trío a su víctima",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/15/procesaron-y-dejaron-presa-a-nelly-la-viuda-negra-de-74-anos-que-le-propuso-un-falso-trio-a-su-victima/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-15T12:02:25.573667+00:00"
   }
  ]
 }
