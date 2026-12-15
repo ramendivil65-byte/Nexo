@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T16:31:09.047692+00:00",
+  "actualizado": "2026-12-15T16:35:39.283178+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/7d5443dc04c6a1858af25bfda3c77ffb/adjuntos/326/imagenes/000/233/0000233539/1200x675/smart/audios-whatsappwebp.png",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 14:22:00 -0300"
-      },
-      {
-        "titulo": "Multan a Meta con 275 millones de euros por bloquear los \"árbitros\" de la publicidad",
-        "link": "https://www.infobae.com/tecno/2026/12/15/multan-a-meta-con-275-millones-de-euros-por-bloquear-los-arbitros-de-la-publicidad/",
-        "imagen": "https://www.infobae.com/resizer/v2/VJ3C6VK3RJC2HPRKFXKFE5HC5A.JPG?auth=b4665879f4ea522afa3671889f2367d6554d39c21d1516e0b06f7667fdfbd2a7&smart=true&width=4000&height=2666",
-        "fuente": "Infobae Tecno",
-        "fecha": "Tue, 15 Dec 2026 15:53:07 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -812,9 +812,9 @@
         "fecha": "Tue, 15 Dec 2026 09:56:48 +0000"
       },
       {
-        "titulo": "Después de comer en exceso: 5 consejos para volver al equilibrio",
-        "link": "https://www.infobae.com/salud/2026/12/15/despues-de-comer-en-exceso-5-consejos-para-volver-al-equilibrio/",
-        "imagen": "https://www.infobae.com/resizer/v2/WRZSBK3LTJGVPIBTLO3IM2CBME.png?auth=3ea6c699e5796bbe0de527eca78aeae331a3b0c23ebf4d828c64d51d03021fed&smart=true&width=2752&height=1536",
+        "titulo": "Un entrenamiento sin máquinas ni grandes espacios: la tendencia de correr escaleras crece en Alemania",
+        "link": "https://www.infobae.com/salud/2026/12/15/un-entrenamiento-sin-maquinas-ni-grandes-espacios-la-tendencia-de-correr-escaleras-crece-en-alemania/",
+        "imagen": "https://www.infobae.com/resizer/v2/EGEW6EMGNVHI3IQUSWRBNHJZDQ.png?auth=8e5a369770ea71005ab908396bc6504dd303e300d936912a05c683152b843971&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
       }
@@ -842,11 +842,11 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "Sin recolección en Berisso por una protesta de trabajadores",
-        "link": "https://www.eldia.com/la-ciudad/sin-recoleccion-en-berisso-por-una-protesta-de-trabajadores-la-ciudad_1797348720",
+        "titulo": "Más quejas por falta de agua de ABSA en los barrios de La Plata",
+        "link": "https://www.eldia.com/la-ciudad/mas-quejas-por-falta-de-agua-de-absa-en-los-barrios-de-la-plata-la-ciudad_1797350520",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 15 Dec 2026 16:03:40 GMT"
+        "fecha": "Tue, 15 Dec 2026 16:21:50 GMT"
       },
       {
         "titulo": "Científicos de la UNLP desarrollaron un sistema para detectar gluten en los alimentos",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "Una mujer fue detenida por rayarle el auto a un vecino",
-        "link": "https://www.eldia.com/informacion-general/una-mujer-fue-detenida-por-rayarle-el-auto-a-un-vecino-en-rosario-informacion-general_1797349800",
+        "titulo": "Sin recolección en Berisso por una protesta de trabajadores",
+        "link": "https://www.eldia.com/la-ciudad/sin-recoleccion-en-berisso-por-una-protesta-de-trabajadores-la-ciudad_1797348720",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 15 Dec 2026 16:18:37 GMT"
+        "fecha": "Tue, 15 Dec 2026 16:34:01 GMT"
       },
       {
         "titulo": "Un incendio en una de las torres de Villa Elisa generó momentos de tensión esta madrugada",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 12 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "Internan de urgencia a Antonito Ventura: sufrió una crisis de 40 minutos",
-        "link": "https://www.eldia.com/espectaculos/internan-de-urgencia-a-antonito-ventura-sufrio-una-crisis-de-40-minutos-espectaculos_1797349605",
+        "titulo": "Vuelven \"Las Noches de Quilmes\": descuentos, shows y feria antes de las fiestas",
+        "link": "https://www.eldia.com/quilmes/vuelven-las-noches-de-quilmes-descuentos-shows-y-feria-antes-de-las-fiestas-quilmes_1797346140",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 15 Dec 2026 15:46:48 GMT"
+        "fecha": "Tue, 15 Dec 2026 15:54:27 GMT"
       }
     ]
   }
