@@ -1,18 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "Bill Gates advierte que los ciberataques “ocurrirán todas las semanas”con el avance de la IA",
-   "link": "https://www.infobae.com/tecno/2026/12/11/bill-gates-advierte-que-los-ciberataques-ocurriran-todas-las-semanascon-el-avance-de-la-ia/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-11T12:41:33.931792+00:00"
-  },
-  {
-   "titulo": "Llega al país el Mercedes-AMG GLA 35 4MATIC: Precio y detalles",
-   "link": "https://parabrisas.perfil.com/noticias/novedades/llega-al-pais-el-mercedes-amg-gla-35-4matic-precio-y-detalles.phtml",
-   "categoria": "autos",
-   "cuando": "2026-12-11T12:42:00.166938+00:00"
-  },
   {
    "titulo": "Patricia Bullrich cuestionó la condena al argentino Giuliani en Venezuela y aseguró que es un “rehén político”",
    "link": "https://www.infobae.com/politica/2026/12/11/patricia-bullrich-cuestiono-la-condena-al-argentino-giuliani-en-venezuela-y-aseguro-que-es-un-rehen-politico/",
@@ -10320,6 +10308,12 @@
    "link": "https://www.c5n.com/ratingcero/a-que-hora-se-estrena-avengers-doomsday-la-argentina-todas-las-funciones-y-cartelera-n257064",
    "categoria": "espectaculos",
    "cuando": "2026-12-15T12:42:25.739558+00:00"
+  },
+  {
+   "titulo": "Cómo fortalecer las manos: 7 ejercicios para ganar fuerza y mejorar el agarre",
+   "link": "https://www.infobae.com/salud/2026/12/15/como-fortalecer-las-manos-7-ejercicios-para-ganar-fuerza-y-mejorar-el-agarre/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-15T12:46:34.448200+00:00"
   }
  ]
 }
