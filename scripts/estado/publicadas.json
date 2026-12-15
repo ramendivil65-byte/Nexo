@@ -1,24 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Tesla lanza el Cybercab en Miami-Dade con más de 200 vehículos y viajes a USD 5",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/11/tesla-lanza-el-cybercab-en-miami-dade-con-mas-de-200-vehiculos-y-viajes-a-usd-5/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-11T10:46:43.163947+00:00"
-  },
-  {
-   "titulo": "Con la disolución del FISU frenada por la Justicia, el Gobierno volvió a integrar su comité ejecutivo",
-   "link": "https://www.ambito.com/politica/con-la-disolucion-del-fisu-frenada-la-justicia-el-gobierno-volvio-integrar-su-comite-ejecutivo-n6354725",
-   "categoria": "politica",
-   "cuando": "2026-12-11T10:47:07.830882+00:00"
-  },
-  {
-   "titulo": "Cómo activar en el iPhone la protección que obliga a esperar una hora antes de cambiar la clave de Apple",
-   "link": "https://www.infobae.com/tecno/2026/12/11/como-activar-en-el-iphone-la-proteccion-que-obliga-a-esperar-una-hora-antes-de-cambiar-la-clave-de-apple/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-11T10:47:32.224881+00:00"
-  },
   {
    "titulo": "Lanzan un programa para acompañar a pequeños productores hacia la certificación orgánica",
    "link": "https://www.ambito.com/economia/lanzan-un-programa-acompanar-pequenos-productores-la-certificacion-organica-n6354724",
@@ -10260,6 +10242,12 @@
    "link": "https://www.c5n.com/politica/el-gobierno-declaro-como-organizaciones-terroristas-dos-las-principales-bandas-criminales-brasil-n257068",
    "categoria": "politica",
    "cuando": "2026-12-15T10:46:42.390544+00:00"
+  },
+  {
+   "titulo": "Tensión en el deporte mundial: la Unión Europea frena el regreso de Rusia y desafía al COI",
+   "link": "https://www.clarin.com/deportes/tension-deporte-mundial-union-europea-frena-regreso-rusia-desafia-coi_0_8KM4taesFO.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-15T10:51:36.290030+00:00"
   }
  ]
 }
