@@ -1,24 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "El festejo íntimo de Wanda Nara para cerrar su cumpleaños: brindis en familia y un invitado muy especial",
-   "link": "https://www.infobae.com/teleshow/2026/12/11/el-festejo-intimo-de-wanda-nara-para-cerrar-su-cumpleanos-brindis-en-familia-y-un-invitado-muy-especial/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-11T11:46:54.333789+00:00"
-  },
-  {
-   "titulo": "La brecha de precios con Argentina repunta, pero se encamina a cerrar el año con el menor promedio histórico",
-   "link": "https://www.ambito.com/uruguay/economia/la-brecha-precios-argentina-repunta-pero-se-encamina-cerrar-el-ano-el-menor-promedio-historico-n6354685",
-   "categoria": "economia",
-   "cuando": "2026-12-11T11:47:20.111824+00:00"
-  },
-  {
-   "titulo": "Venezuela condenó a 30 años de prisión al abogado argentino Germán Giuliani",
-   "link": "https://www.infobae.com/politica/2026/12/11/venezuela-condeno-a-30-anos-de-prision-al-abogado-argentino-german-giuliani/",
-   "categoria": "politica",
-   "cuando": "2026-12-11T11:51:30.666483+00:00"
-  },
   {
    "titulo": "La investigación que prepara Eisenkot sobre los ataques del 7 de octubre tiene a Netanyahu en el foco",
    "link": "https://www.infobae.com/america/mundo/2026/12/11/la-investigacion-que-prepara-eisenkot-sobre-los-ataques-del-7-de-octubre-tiene-a-netanyahu-en-el-foco/",
@@ -10224,6 +10206,30 @@
    "link": "https://www.ambito.com/el-gobierno-avanza-incluir-al-pcc-y-al-comando-vermelho-el-registro-terrorismo-n6355919",
    "categoria": "politica",
    "cuando": "2026-12-15T11:48:59.756635+00:00"
+  },
+  {
+   "titulo": "Las familias ya deben el 40% del salario a billeteras, fintech y entidades no bancarias por cuotas de préstamos y tarjetas",
+   "link": "https://www.clarin.com/economia/familias-deben-40-salario-billeteras-fintech-entidades-bancarias-cuotas-prestamos-tarjetas_0_N6GCAyCNd2.html",
+   "categoria": "economia",
+   "cuando": "2026-12-15T11:51:45.648953+00:00"
+  },
+  {
+   "titulo": "Gonzalo Montiel jugó la final desgarrado y se sacó una espina con River: \"Estaba con mucha bronca, no me la podía perder\"",
+   "link": "https://www.clarin.com/deportes/gonzalo-montiel-jugo-final-desgarrado-saco-espina-river-mucha-bronca-podia-perder_0_u2g1NCtumb.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-15T11:52:09.706354+00:00"
+  },
+  {
+   "titulo": "Duna: Parte Tres tiene más acción, igual despliegue visual, pero menos carga dramática",
+   "link": "https://www.clarin.com/espectaculos/duna-parte-accion-igual-despliegue-visual-carga-dramatica_0_33PkwjtpX9.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-15T11:52:33.785237+00:00"
+  },
+  {
+   "titulo": "El sistema público de salud británico probará IA para analizar mamografías junto a médicos",
+   "link": "https://www.infobae.com/tecno/2026/12/15/el-sistema-publico-de-salud-britanico-probara-ia-para-analizar-mamografias-junto-a-medicos/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-15T11:52:57.962374+00:00"
   }
  ]
 }
