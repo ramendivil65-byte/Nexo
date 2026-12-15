@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Javier Milei encabezó el congreso de LLA bonaerense en Pilar y prometió: \"Vamos a pintar la provincia de violeta\"",
-   "link": "https://www.clarin.com/politica/javier-milei-encabezo-congreso-lla-bonaerense-pilar-prometio-vamos-pintar-provincia-violeta_0_IK8jYmLw9r.html",
-   "categoria": "politica",
-   "cuando": "2026-12-11T02:06:29.286409+00:00"
-  },
-  {
-   "titulo": "En un trámite exprés, el Gobierno avanzó en el Senado con un acuerdo clave con Estados Unidos",
-   "link": "https://www.clarin.com/politica/tramite-expres-gobierno-avanzo-senado-acuerdo-clave-estados-unidos_0_Z0qMmeU9QC.html",
-   "categoria": "politica",
-   "cuando": "2026-12-11T02:06:53.420609+00:00"
-  },
   {
    "titulo": "Quiniela de hoy, en vivo: resultados de la Nacional y Provincial jueves 10 de diciembre",
    "link": "https://www.ambito.com/informacion-general/quiniela-hoy-vivo-resultados-la-nacional-y-provincial-jueves-10-diciembre-n6354330",
@@ -10350,6 +10338,24 @@
    "link": "https://www.infobae.com/deportes/2026/12/15/la-sorprendente-actuacion-de-rodrigo-de-paul-en-su-despedida-de-soltero-el-historico-tema-que-canto-con-una-reconocida-banda/",
    "categoria": "deportes",
    "cuando": "2026-12-15T02:06:36.391295+00:00"
+  },
+  {
+   "titulo": "Canal de Panamá renueva su flota de remolcadores híbridos e inaugura un muelle flotante",
+   "link": "https://www.infobae.com/panama/2026/12/15/canal-de-panama-renueva-su-flota-de-remolcadores-hibridos-e-inaugura-un-muelle-flotante/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T02:11:54.298544+00:00"
+  },
+  {
+   "titulo": "Gremio docente denuncia bloqueo financiero tras acción judicial vinculada a padres de familia en República Dominicana",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/15/gremio-docente-denuncia-bloqueo-financiero-tras-accion-judicial-vinculada-a-padres-de-familia-en-republica-dominicana/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T02:12:18.232854+00:00"
+  },
+  {
+   "titulo": "Los negocios privados podrán entregar remesas en Cuba",
+   "link": "https://www.infobae.com/cuba/2026/12/15/los-negocios-privados-podran-entregar-remesas-en-cuba/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T02:12:41.644855+00:00"
   }
  ]
 }
