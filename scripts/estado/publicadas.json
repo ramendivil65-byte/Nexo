@@ -1,30 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "El estrés de los padres dificulta el cumplimiento de la quimioterapia infantil en casa",
-   "link": "https://www.infobae.com/salud/2026/12/11/el-estres-de-los-padres-dificulta-el-cumplimiento-de-la-quimioterapia-infantil-en-casa/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-11T13:06:46.407415+00:00"
-  },
-  {
-   "titulo": "Los pasaportes de Harry, Meghan y ex primeros ministros británicos quedaron expuestos en una nueva brecha de seguridad",
-   "link": "https://www.clarin.com/mundo/pasaportes-harry-meghan-ex-primeros-ministros-britanicos-quedaron-expuestos-nueva-brecha-seguridad_0_OEnqsiqkPf.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T13:07:13.011697+00:00"
-  },
-  {
-   "titulo": "El petróleo cae un 5% tras el voto estadounidense por poner fin a la guerra en Medio Oriente",
-   "link": "https://www.ambito.com/uruguay/economia/el-petroleo-cae-un-5-el-voto-estadounidense-poner-fin-la-guerra-medio-oriente-n6354782",
-   "categoria": "economia",
-   "cuando": "2026-12-11T13:07:38.255714+00:00"
-  },
-  {
-   "titulo": "El dólar global se aproxima a su séptima suba semanal, con un mercado escétpico ante el comercio de IA",
-   "link": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-aproxima-su-septima-suba-semanal-un-mercado-escetpico-el-comercio-ia-n6354772",
-   "categoria": "economia",
-   "cuando": "2026-12-11T13:08:05.159067+00:00"
-  },
   {
    "titulo": "Moria Casán le da vida a El cielo de Abu, la ambiciosa apuesta animada con IA de Infobae",
    "link": "https://www.infobae.com/teleshow/2026/12/11/moria-casan-le-da-vida-a-el-cielo-de-abu-la-ambiciosa-apuesta-animada-con-ia-de-infobae/",
@@ -10302,6 +10278,18 @@
    "link": "https://www.infobae.com/deportes/2026/12/15/pochettino-en-el-ojo-de-la-tormenta-a-un-mes-de-llegar-al-manchester-united-no-dio-muestras-de-ser-el-hombre-indicado/",
    "categoria": "deportes",
    "cuando": "2026-12-15T13:07:33.713415+00:00"
+  },
+  {
+   "titulo": "Mar del Plata vs. Búzios: cuánto costará viajar a cada destino este verano",
+   "link": "https://www.infobae.com/economia/2026/12/15/mar-del-plata-vs-buzios-cuanto-costara-viajar-a-cada-destino-este-verano/",
+   "categoria": "economia",
+   "cuando": "2026-12-15T13:11:42.467810+00:00"
+  },
+  {
+   "titulo": "Navidad sin pan dulce: panaderos advierten por una baja en los pedidos y aumentos en los costos",
+   "link": "https://www.c5n.com/economia/navidad-pan-dulce-panaderos-advierten-una-baja-los-pedidos-y-aumentos-los-costos-n257082",
+   "categoria": "economia",
+   "cuando": "2026-12-15T13:12:06.286455+00:00"
   }
  ]
 }
