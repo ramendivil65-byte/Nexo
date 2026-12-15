@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 8,
  "publicadas": [
-  {
-   "titulo": "La crisis energética cubana que llevó a UNICEF a incluir a la isla entre las seis prioridades humanitarias de América Latina para 2027",
-   "link": "https://www.infobae.com/cuba/2026/12/11/la-crisis-energetica-cubana-que-llevo-a-unicef-a-incluir-a-la-isla-entre-las-seis-prioridades-humanitarias-de-america-latina-para-2027/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T04:11:40.696594+00:00"
-  },
-  {
-   "titulo": "Los tanques de combustible presuntamente destinados a Cuba fueron retirados de un estacionamiento de Miami-Dade",
-   "link": "https://www.infobae.com/cuba/2026/12/11/los-tanques-de-combustible-presuntamente-destinados-a-cuba-fueron-retirados-de-un-estacionamiento-de-miami-dade/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T04:12:05.025188+00:00"
-  },
   {
    "titulo": "Cuatro alimentos que cobran importancia después de los 60",
    "link": "https://www.infobae.com/salud/2026/12/11/cuatro-alimentos-que-cobran-importancia-despues-de-los-60/",
@@ -10368,6 +10356,12 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/15/la-version-de-la-familia-sobre-el-adolescente-que-fue-baleado-en-cordoba-salio-de-la-peluqueria-y-le-disparo/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-15T04:11:36.007077+00:00"
+  },
+  {
+   "titulo": "Nissan presentó el nuevo Skyline: tendrá un motor V6 biturbo, caja manual y tracción trasera",
+   "link": "https://parabrisas.perfil.com/noticias/autos/nissan-presento-nuevo-skyline-tendra-motor-v6-biturbo-caja-manual-traccion-trasera-nueva-generacion-2027.phtml",
+   "categoria": "autos",
+   "cuando": "2026-12-15T04:16:44.891912+00:00"
   }
  ]
 }
