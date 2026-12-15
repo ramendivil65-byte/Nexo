@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-15T12:50:58.478055+00:00",
+  "actualizado": "2026-12-15T12:55:37.052167+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "ATE anunció un paro nacional para el 21 de diciembre",
         "link": "https://www.ambito.com/politica/ate-anuncio-un-paro-nacional-el-21-diciembre-n6355946",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/22bd43f12d148a3e18664bd8c40321db/adjuntos/239/imagenes/043/834/0043834383/1200x675/smart/ate.jpeg",
         "fuente": "Ámbito",
         "fecha": "Tue, 15 Dec 2026 08:47:00 -0300"
       },
@@ -19,9 +19,9 @@
       {
         "titulo": "Susto en el aeropuerto de Nueva York: chocaron dos aviones y hubo tres heridos",
         "link": "https://www.ambito.com/mundo/susto-el-aeropuerto-nueva-york-chocaron-dos-aviones-y-hubo-tres-heridos-n6355974",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/e88b9fe3ee57780dd59316b0324e1839/adjuntos/239/imagenes/043/834/0043834542/choque-aviones-nueva-york.jpeg",
         "fuente": "Ámbito Mundo",
-        "fecha": "Tue, 15 Dec 2026 09:42:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 09:53:00 -0300"
       },
       {
         "titulo": "Habrá paro nacional de trabajadores estatales el lunes 21 de diciembre: qué servicios no funcionarán",
@@ -47,7 +47,7 @@
       {
         "titulo": "El Gobierno avanza en incluir al PCC y al Comando Vermelho en el registro de terrorismo",
         "link": "https://www.ambito.com/el-gobierno-avanza-incluir-al-pcc-y-al-comando-vermelho-el-registro-terrorismo-n6355919",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/180a9509a4dc822e88d716e3177af60a/adjuntos/239/imagenes/042/911/0042911800/1200x675/smart/comando-vermelho-detenidos-misiones.jpg",
         "fuente": "Ámbito",
         "fecha": "Tue, 15 Dec 2026 08:39:00 -0300"
       },
@@ -61,7 +61,7 @@
       {
         "titulo": "Irán detuvo a una militante ultraconservadora que defendía el uso obligatorio del hiyab",
         "link": "https://www.ambito.com/mundo/iran-detuvo-una-militante-ultraconservadora-que-defendia-el-uso-obligatorio-del-hiyab-n6355939",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/2a719541a1d49059b8a750af499a084f/adjuntos/239/imagenes/043/834/0043834315/mehri-talebi-darestani.jpeg",
         "fuente": "Ámbito Mundo",
         "fecha": "Tue, 15 Dec 2026 09:21:00 -0300"
       },
@@ -89,11 +89,11 @@
     ],
     "economia": [
       {
-        "titulo": "El petróleo baja ligeramente ante la preocupación por el excedente de oferta",
-        "link": "https://www.ambito.com/uruguay/economia/el-petroleo-baja-ligeramente-la-preocupacion-el-excedente-oferta-n6355951",
-        "imagen": "https://media.ambito.com/p/f4633e3d50ffc6273e47e155c1d4fe01/adjuntos/351/imagenes/041/463/0041463381/1200x675/smart/pozo-petrolero-petroleo.jpg",
+        "titulo": "El embajador Peter Lamelas anticipó novedades del Tesoro de EEUU y dio una pista sobre Scott Bessent",
+        "link": "https://www.ambito.com/economia/el-embajador-peter-lamelas-anticipo-novedades-del-tesoro-eeuu-y-dio-una-pista-scott-bessent-n6355983",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Tue, 15 Dec 2026 09:33:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 09:50:36 -0300"
       },
       {
         "titulo": "Euro hoy en Uruguay: precio y cotización de la divisa este martes 15 de diciembre de 2026",
@@ -124,11 +124,11 @@
         "fecha": "Mon, 14 Dec 2026 16:49:22 +0000"
       },
       {
-        "titulo": "El dólar global se mantiene firme en medio de reuniones de bancos centrales",
-        "link": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-mantiene-firme-medio-reuniones-bancos-centrales-n6355947",
-        "imagen": "https://media.ambito.com/p/2a39dcaca589a2eacab9d764127c95cd/adjuntos/351/imagenes/042/715/0042715206/1200x675/smart/dolar-billetes-2.jpg",
+        "titulo": "El petróleo baja ligeramente ante la preocupación por el excedente de oferta",
+        "link": "https://www.ambito.com/uruguay/economia/el-petroleo-baja-ligeramente-la-preocupacion-el-excedente-oferta-n6355951",
+        "imagen": "https://media.ambito.com/p/f4633e3d50ffc6273e47e155c1d4fe01/adjuntos/351/imagenes/041/463/0041463381/1200x675/smart/pozo-petrolero-petroleo.jpg",
         "fuente": "Ámbito",
-        "fecha": "Tue, 15 Dec 2026 09:32:53 -0300"
+        "fecha": "Tue, 15 Dec 2026 09:33:00 -0300"
       },
       {
         "titulo": "Euro hoy en Venezuela: precio y cotización de la divisa este martes 15 de diciembre de 2026",
@@ -159,11 +159,11 @@
         "fecha": "Mon, 14 Dec 2026 14:59:05 +0000"
       },
       {
-        "titulo": "ARCA habilitó un certificado digital de ingresos para trabajadoras de casas particulares",
-        "link": "https://www.ambito.com/arca-habilito-un-certificado-digital-ingresos-trabajadoras-casas-particulares-n6355920",
-        "imagen": "https://media.ambito.com/p/107a1a858abf1c9da22cff3d808cbe74/adjuntos/239/imagenes/043/702/0043702760/1200x675/smart/empleada-domestica-casas-particulares-limpieza.jpg",
+        "titulo": "El dólar global se mantiene firme en medio de reuniones de bancos centrales",
+        "link": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-mantiene-firme-medio-reuniones-bancos-centrales-n6355947",
+        "imagen": "https://media.ambito.com/p/2a39dcaca589a2eacab9d764127c95cd/adjuntos/351/imagenes/042/715/0042715206/1200x675/smart/dolar-billetes-2.jpg",
         "fuente": "Ámbito",
-        "fecha": "Tue, 15 Dec 2026 08:30:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 09:32:53 -0300"
       },
       {
         "titulo": "Euro hoy en Paraguay: precio y cotización de la divisa este martes 15 de diciembre de 2026",
@@ -268,11 +268,11 @@
         "fecha": "Tue, 15 Dec 2026 00:34:23 +0000"
       },
       {
-        "titulo": "Inundaciones en Clorinda: más de 2.000 familias dejaron sus casas por la crecida del río",
-        "link": "https://www.c5n.com/sociedad/inundacion-formosa-clorinda-familias-vecinos-martes-15-diciembre-2026",
-        "imagen": "https://media.c5n.com/p/2292719ece9fa9a540915137347c58ce/adjuntos/326/imagenes/000/414/0000414471/1200x675/smart/inundaciones.jpeg",
+        "titulo": "Un reconocido meteorólogo de televisión sufrió un impactante choque y se salvó de milagro: \"Estoy en shock\"",
+        "link": "https://www.c5n.com/sociedad/un-reconocido-meteorologo-television-sufrio-un-impactante-choque-y-se-milagro-estoy-shock-n257084",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 09:38:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 09:51:00 -0300"
       },
       {
         "titulo": "Murió Ramiro, el nene de 10 años que resultó baleado en medio de un ataque a tiros en San Fernando",
@@ -289,11 +289,11 @@
         "fecha": "Mon, 14 Dec 2026 21:00:16 +0000"
       },
       {
-        "titulo": "Confirmaron que el cuerpo encontrado en una playa de Brasil es de la argentina Keila Da Costa",
-        "link": "https://www.c5n.com/sociedad/confirmaron-que-el-cuerpo-encontrado-una-playa-brasil-es-keila-da-costa-n257083",
-        "imagen": "https://media.c5n.com/p/eb8d73c3e979fbdb286cbbb13f958d6e/adjuntos/326/imagenes/000/409/0000409151/1200x675/smart/keila-da-costa.png",
+        "titulo": "Inundaciones en Clorinda: más de 2.000 familias dejaron sus casas por la crecida del río",
+        "link": "https://www.c5n.com/sociedad/inundacion-formosa-clorinda-familias-vecinos-martes-15-diciembre-2026",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 09:32:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 09:38:00 -0300"
       },
       {
         "titulo": "El video del robo a un chico de 13 años en Lanús: lo interceptaron cuando volvía del colegio y lo amenazaron con un cuchillo",
@@ -310,11 +310,11 @@
         "fecha": "Mon, 14 Dec 2026 20:12:45 +0000"
       },
       {
-        "titulo": "Un jugador de Los Murciélagos denunció que una empresa de micros no lo dejó viajar con su perro guía",
-        "link": "https://www.c5n.com/sociedad/un-jugador-los-murcielagos-denuncio-que-una-empresa-micros-no-lo-dejo-viajar-su-perro-guia-n257077",
-        "imagen": "https://media.c5n.com/p/09bc276bf6f50de89f91b5944f82a4f7/adjuntos/326/videos/000/414/0000414468/1200x675/smart/nicolas-velez-jugador-los-murcielagos.jpg",
+        "titulo": "Confirmaron que el cuerpo encontrado en una playa de Brasil es de la argentina Keila Da Costa",
+        "link": "https://www.c5n.com/sociedad/confirmaron-que-el-cuerpo-encontrado-una-playa-brasil-es-keila-da-costa-n257083",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 08:48:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 09:32:00 -0300"
       },
       {
         "titulo": "Quiénes son los tres prófugos del crimen de Ramiro en San Fernando: la Justicia intenta determinar si fue un ataque narco",
@@ -331,11 +331,11 @@
         "fecha": "Mon, 14 Dec 2026 18:21:17 +0000"
       },
       {
-        "titulo": "Alerta en colectivos urbanos: anunciaron la reducción en la frecuencia en los recorridos",
-        "link": "https://www.c5n.com/sociedad/alerta-colectivos-urbanos-anunciaron-la-reduccion-la-frecuencia-los-recorridos-n257075",
-        "imagen": "https://media.c5n.com/p/1bf27f21347ae46d794c3ae87da68e66/adjuntos/326/imagenes/000/414/0000414467/1200x675/smart/saeta-colectivos.png",
+        "titulo": "Un jugador de Los Murciélagos denunció que una empresa de micros no lo dejó viajar con su perro guía",
+        "link": "https://www.c5n.com/sociedad/un-jugador-los-murcielagos-denuncio-que-una-empresa-micros-no-lo-dejo-viajar-su-perro-guia-n257077",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 08:45:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 08:48:00 -0300"
       },
       {
         "titulo": "Procesaron y dejaron presa a “Nelly”, la viuda negra de 74 años que le propuso un falso trío a su víctima",
@@ -349,14 +349,14 @@
       {
         "titulo": "Susto en el aeropuerto de Nueva York: chocaron dos aviones y hubo tres heridos",
         "link": "https://www.ambito.com/mundo/susto-el-aeropuerto-nueva-york-chocaron-dos-aviones-y-hubo-tres-heridos-n6355974",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/e88b9fe3ee57780dd59316b0324e1839/adjuntos/239/imagenes/043/834/0043834542/choque-aviones-nueva-york.jpeg",
         "fuente": "Ámbito",
-        "fecha": "Tue, 15 Dec 2026 09:42:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 09:53:00 -0300"
       },
       {
         "titulo": "Se reveló el testamento de Warren Buffett: cómo será la distribución de la fortuna multimillonaria",
         "link": "https://www.c5n.com/mundo/se-revelo-el-testamento-warren-buffett-como-sera-la-distribucion-la-fortuna-multimillonaria-n257080",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b4eaf10bf7e8c99ede00a5a695b577cc/adjuntos/326/imagenes/000/410/0000410363/1200x675/smart/warren-buffett.png",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 09:45:00 -0300"
       },
@@ -377,14 +377,14 @@
       {
         "titulo": "Irán detuvo a una militante ultraconservadora que defendía el uso obligatorio del hiyab",
         "link": "https://www.ambito.com/mundo/iran-detuvo-una-militante-ultraconservadora-que-defendia-el-uso-obligatorio-del-hiyab-n6355939",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/2a719541a1d49059b8a750af499a084f/adjuntos/239/imagenes/043/834/0043834315/mehri-talebi-darestani.jpeg",
         "fuente": "Ámbito",
         "fecha": "Tue, 15 Dec 2026 09:21:00 -0300"
       },
       {
         "titulo": "\"Por una cabeza\": el tango con el que Donald Trump y Xi Jinping ingresaron a la cena del G20",
         "link": "https://www.c5n.com/mundo/por-una-cabeza-el-tango-el-que-donald-trump-y-xi-jinping-ingresaron-la-cena-del-g20-n257069",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/39fe09a4a017370d8f4655a6538f7db4/adjuntos/326/imagenes/000/414/0000414461/1200x675/smart/trump-xi-jinping-g20.png",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 07:43:00 -0300"
       },
@@ -405,14 +405,14 @@
       {
         "titulo": "\"Por una cabeza\": el tango argentino que emocionó a Donald Trump y Xi Jinping en la cumbre del G20",
         "link": "https://www.ambito.com/mundo/por-una-cabeza-el-tango-argentino-que-emociono-donald-trump-y-xi-jinping-la-cumbre-del-g20-n6355938",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/4cbf0959cb7dc66ed57f26ce95df386b/adjuntos/239/imagenes/043/834/0043834258/trump-y-xi-jinping.jpeg",
         "fuente": "Ámbito",
         "fecha": "Tue, 15 Dec 2026 08:41:00 -0300"
       },
       {
         "titulo": "Mataron a tiros a un influencer que transmitía en vivo desde su local de gorras: quién era \"El Seras\"",
         "link": "https://www.c5n.com/mundo/mataron-tiros-un-influencer-que-transmitia-vivo-su-local-gorras-quien-era-el-seras-n257054",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/fd9c16e413838f383ed7ff512faa6e27/adjuntos/326/imagenes/000/414/0000414368/1200x675/smart/el-seras.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 14 Dec 2026 20:04:00 -0300"
       },
