@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T14:40:46.634230+00:00",
+  "actualizado": "2026-12-15T14:45:59.576404+00:00",
   "categorias": {
     "politica": [
       {
@@ -47,7 +47,7 @@
       {
         "titulo": "El Gobierno rompió el silencio por el caso PAMI en Santa Cruz: qué dijo sobre Jairo Guzmán",
         "link": "https://www.ambito.com/politica/el-gobierno-rompio-el-silencio-el-caso-pami-santa-cruz-que-dijo-jairo-guzman-n6356044",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/fe12cabd253871ac28cfac2f7657a316/adjuntos/239/imagenes/043/834/0043834895/1200x675/664x389:684x409/captura-ravier-conferencia.jpg",
         "fuente": "Ámbito",
         "fecha": "Tue, 15 Dec 2026 11:39:00 -0300"
       },
@@ -214,7 +214,7 @@
         "link": "https://www.eldia.com/deportes/boca-y-river-definen-cual-es-el-mejor-equipo-de-la-historia-deportes_1797344460",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Tue, 15 Dec 2026 14:26:41 GMT"
+        "fecha": "Tue, 15 Dec 2026 14:37:15 GMT"
       },
       {
         "titulo": "Quién es Cristian Gallardo: en Estudiantes, el primer refuerzo llega en modo apuesta",
@@ -231,6 +231,13 @@
         "fecha": "Tue, 15 Dec 2026 07:50:12 GMT"
       },
       {
+        "titulo": "Gimnasia se despide de Pedro Silva Torrejón y avanza con la llegada de Milton Casco",
+        "link": "https://www.0221.com.ar/gimnasia/gimnasia-se-despide-pedro-silva-torrejon-y-avanza-la-llegada-milton-casco-n139008",
+        "imagen": "https://media.0221.com.ar/p/9420853b483790335e1415fb5aeaf140/adjuntos/357/imagenes/100/290/0100290454/1200x630/1707x806:1727x826/gimnasia-barracas-silva-torrejon.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Tue, 15 Dec 2026 11:15:00 -0300"
+      },
+      {
         "titulo": "Gimnasia acordó con Godoy Cruz la compra de Agustín Auzmendi",
         "link": "https://www.0221.com.ar/gimnasia/gimnasia-acordo-godoy-cruz-la-compra-agustin-auzmendi-n139005",
         "imagen": "https://media.0221.com.ar/p/5cbf299f1af0f9d44277de544d8d4f5c/adjuntos/357/imagenes/100/296/0100296520/1200x630/817x415:837x435/auzmendi-gimnasia-gol-festejo.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/beda8ff9f759f178f108bacd4206b7f0/adjuntos/357/imagenes/100/274/0100274281/1200x630/1860x1771:1880x1791/estudiantes-union-fabricio-perez-festejo-gol.jpeg",
         "fuente": "0221 Deportes",
         "fecha": "Tue, 15 Dec 2026 10:17:00 -0300"
-      },
-      {
-        "titulo": "Gimnasia expectante en semana de confirmaciones y postergaciones clave para el mercado de pases",
-        "link": "https://www.0221.com.ar/gimnasia/gimnasia-expectante-semana-confirmaciones-y-postergaciones-clave-el-mercado-pases-n138999",
-        "imagen": "https://media.0221.com.ar/p/f0b66d543d94cf0f73cd188420fb5c3b/adjuntos/357/imagenes/100/265/0100265599/1200x630/1797x685:1817x705/gimnasia-aldosivi-miramon-1.jpg",
-        "fuente": "0221 Deportes",
-        "fecha": "Tue, 15 Dec 2026 09:18:00 -0300"
       },
       {
         "titulo": "El plan de Flavio Briatore que pone a prueba a Franco Colapinto y Pierre Gasly para 2027",
@@ -270,7 +270,7 @@
       {
         "titulo": "Se acerca la fecha límite para cobrar el aguinaldo: qué pasa si no se deposita",
         "link": "https://www.c5n.com/sociedad/se-acerca-la-fecha-limite-cobrar-el-aguinaldo-que-pasa-si-no-se-deposita-n257092",
-        "imagen": "https://media.c5n.com/p/6e58783c8ff463a4850c633194c11763/adjuntos/326/imagenes/000/173/0000173203/1200x675/smart/billetes-argentinos.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 10:48:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Una mujer le rayó el auto a su vecino por estacionar frente a su casa",
         "link": "https://www.c5n.com/sociedad/una-mujer-le-rayo-el-auto-su-vecino-estacionar-frente-su-casa-n257088",
-        "imagen": "https://media.c5n.com/p/3db95b7a71264e570d9be4e6b01b8945/adjuntos/326/videos/000/414/0000414561/1200x675/smart/auto-rayado-rosario.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 10:12:00 -0300"
       },
@@ -310,9 +310,9 @@
         "fecha": "Mon, 14 Dec 2026 20:12:45 +0000"
       },
       {
-        "titulo": "Descarriló el tren Rosario-Retiro y provocó importantes complicaciones de tránsito en la ciudad",
-        "link": "https://www.c5n.com/sociedad/descarrilo-el-tren-rosario-retiro-y-provoco-importantes-complicaciones-transito-la-ciudad-n257086",
-        "imagen": "https://media.c5n.com/p/36276bb0f07203db47ad2c1a136da352/adjuntos/326/imagenes/000/414/0000414477/1200x675/smart/tren-descarrilado.jpg",
+        "titulo": "Cambió la fecha del paro aeronáutico: qué pasará con los vuelos por las fiestas",
+        "link": "https://www.c5n.com/sociedad/cambio-la-fecha-del-paro-aeronautico-que-pasara-los-vuelos-las-fiestas-n257087",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 10:11:00 -0300"
       },
@@ -331,9 +331,9 @@
         "fecha": "Mon, 14 Dec 2026 18:21:17 +0000"
       },
       {
-        "titulo": "Cambió la fecha del paro aeronáutico: qué pasará con los vuelos por las fiestas",
-        "link": "https://www.c5n.com/sociedad/cambio-la-fecha-del-paro-aeronautico-que-pasara-los-vuelos-las-fiestas-n257087",
-        "imagen": "https://media.c5n.com/p/357c0b12b5cea9346aa488fa7067b502/adjuntos/326/imagenes/000/414/0000414511/paro-aeropuertos.jpg",
+        "titulo": "Descarriló el tren Rosario-Retiro y provocó importantes complicaciones de tránsito en la ciudad",
+        "link": "https://www.c5n.com/sociedad/descarrilo-el-tren-rosario-retiro-y-provoco-importantes-complicaciones-transito-la-ciudad-n257086",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 10:11:00 -0300"
       },
@@ -368,11 +368,11 @@
         "fecha": "Tue, 15 Dec 2026 11:27:49 +0000"
       },
       {
-        "titulo": "Surf City 1 concentra el 29% de las empresas turísticas de El Salvador, según la Corporación Salvadoreña de Turismo",
-        "link": "https://www.infobae.com/el-salvador/2026/12/15/surf-city-1-concentra-el-29-de-las-empresas-turisticas-de-el-salvador-segun-la-corporacion-salvadorena-de-turismo/",
-        "imagen": "https://www.infobae.com/resizer/v2/Q6KQL7ST7FA55JGNDSRPWRVUY4.jpg?auth=7175cd7e2ac060120ae464c2e7f93068b472e5fb90566db0a5961b0813fe3c92&smart=true&width=1280&height=854",
+        "titulo": "Investigadores agrícolas en Panamá buscan adaptar el cáñamo industrial al trópico",
+        "link": "https://www.infobae.com/panama/2026/12/15/investigadores-agricolas-en-panama-buscan-adaptar-el-canamo-industrial-al-tropico/",
+        "imagen": "https://www.infobae.com/resizer/v2/33EHVBTBTVDCTGPAMABGVEJC44.png?auth=56aa40fd9210a332d9671c68d5d87e9f3898f5e119d3b23e3e51a1e6b80eaab1&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 14:34:37 +0000"
+        "fecha": "Tue, 15 Dec 2026 14:35:50 +0000"
       },
       {
         "titulo": "Susto en el aeropuerto de Nueva York: chocaron dos aviones y hubo tres heridos",
@@ -396,11 +396,11 @@
         "fecha": "Tue, 15 Dec 2026 10:00:48 +0000"
       },
       {
-        "titulo": "Sin Ortega, Murillo carece de fuerza para sostener el poder y enfrentará el “cobro de facturas” del sandinismo, dice analista",
-        "link": "https://www.infobae.com/nicaragua/2026/12/15/sin-ortega-murillo-carece-de-fuerza-para-sostener-el-poder-y-enfrentara-el-cobro-de-facturas-del-sandinismo-dice-analista/",
-        "imagen": "https://www.infobae.com/resizer/v2/A56IWRRECVBRDG2R4NIF54E6ME.jpg?auth=8092ae31477a9338b71025c33224dfc6214ccbf314f3243ee57a4fbf4f4de9b2&smart=true&width=1280&height=720",
+        "titulo": "Surf City 1 concentra el 29% de las empresas turísticas de El Salvador, según la Corporación Salvadoreña de Turismo",
+        "link": "https://www.infobae.com/el-salvador/2026/12/15/surf-city-1-concentra-el-29-de-las-empresas-turisticas-de-el-salvador-segun-la-corporacion-salvadorena-de-turismo/",
+        "imagen": "https://www.infobae.com/resizer/v2/Q6KQL7ST7FA55JGNDSRPWRVUY4.jpg?auth=7175cd7e2ac060120ae464c2e7f93068b472e5fb90566db0a5961b0813fe3c92&smart=true&width=1280&height=854",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 14:33:08 +0000"
+        "fecha": "Tue, 15 Dec 2026 14:34:37 +0000"
       },
       {
         "titulo": "Tras sobrevivir a una ejecución fallida, Christa Pike reclama una evaluación psicológica independiente",
@@ -424,11 +424,11 @@
         "fecha": "Tue, 15 Dec 2026 01:57:32 +0000"
       },
       {
-        "titulo": "Condenan a 53 miembros de la clica Tiny Locos Sureños a penas de hasta 45 años en El Salvador",
-        "link": "https://www.infobae.com/el-salvador/2026/12/15/condenan-a-53-miembros-de-la-clica-tiny-locos-surenos-a-penas-de-hasta-45-anos-en-el-salvador/",
-        "imagen": "https://www.infobae.com/resizer/v2/N3VRA6AWDFEZFG36P73EZVHKCU.png?auth=bc006d727a7cf1401898ceb15f70921594d1e5bbee61f15226b566a973d3c9da&smart=true&width=2752&height=1536",
+        "titulo": "Sin Ortega, Murillo carece de fuerza para sostener el poder y enfrentará el “cobro de facturas” del sandinismo, dice analista",
+        "link": "https://www.infobae.com/nicaragua/2026/12/15/sin-ortega-murillo-carece-de-fuerza-para-sostener-el-poder-y-enfrentara-el-cobro-de-facturas-del-sandinismo-dice-analista/",
+        "imagen": "https://www.infobae.com/resizer/v2/A56IWRRECVBRDG2R4NIF54E6ME.jpg?auth=8092ae31477a9338b71025c33224dfc6214ccbf314f3243ee57a4fbf4f4de9b2&smart=true&width=1280&height=720",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 14:32:08 +0000"
+        "fecha": "Tue, 15 Dec 2026 14:33:08 +0000"
       }
     ],
     "espectaculos": [
@@ -798,13 +798,6 @@
         "fecha": "Tue, 15 Dec 2026 09:56:48 +0000"
       },
       {
-        "titulo": "Un entrenamiento sin máquinas ni grandes espacios: la tendencia de correr escaleras crece en Alemania",
-        "link": "https://www.infobae.com/salud/2026/12/15/un-entrenamiento-sin-maquinas-ni-grandes-espacios-la-tendencia-de-correr-escaleras-crece-en-alemania/",
-        "imagen": "https://www.infobae.com/resizer/v2/EGEW6EMGNVHI3IQUSWRBNHJZDQ.png?auth=8e5a369770ea71005ab908396bc6504dd303e300d936912a05c683152b843971&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
-      },
-      {
         "titulo": "Después de comer en exceso: 5 consejos para volver al equilibrio",
         "link": "https://www.infobae.com/salud/2026/12/15/despues-de-comer-en-exceso-5-consejos-para-volver-al-equilibrio/",
         "imagen": "https://www.infobae.com/resizer/v2/WRZSBK3LTJGVPIBTLO3IM2CBME.png?auth=3ea6c699e5796bbe0de527eca78aeae331a3b0c23ebf4d828c64d51d03021fed&smart=true&width=2752&height=1536",
@@ -815,6 +808,13 @@
         "titulo": "Halitosis, cuándo el mal aliento deja de ser transitorio",
         "link": "https://www.infobae.com/salud/2026/12/15/halitosis-cuando-el-mal-aliento-deja-de-ser-transitorio/",
         "imagen": "https://www.infobae.com/resizer/v2/KJFLE27G5ZBGPPVH2HB7T5F6DY.png?auth=d3879969a7f52bd4f365dbfd752e342b130c0647408e77291f6f0e658daa52a0&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
+      },
+      {
+        "titulo": "Pies y tobillos hinchados: 6 recomendaciones de especialistas para aliviar la acumulación de líquidos y prevenir las molestias",
+        "link": "https://www.infobae.com/salud/2026/12/15/pies-y-tobillos-hinchados-6-recomendaciones-de-especialistas-para-aliviar-la-acumulacion-de-liquidos-y-prevenir-las-molestias/",
+        "imagen": "https://www.infobae.com/resizer/v2/2K4THZOEV5EUHLCPLRJPLC4GRA.png?auth=71bdbd6eeb623bcfb049aac8c2ec60b732cf2655ae94d9ea2116e551d9450e46&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
       }
@@ -842,11 +842,11 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "Xuxa en Vélez: cómo conseguir entradas",
-        "link": "https://www.eldia.com/espectaculos/xuxa-en-velez-como-conseguir-entradas-espectaculos_1797343849",
+        "titulo": "Boca y River definen cuál es el mejor equipo de la historia",
+        "link": "https://www.eldia.com/deportes/boca-y-river-definen-cual-es-el-mejor-equipo-de-la-historia-deportes_1797344460",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 15 Dec 2026 14:10:49 GMT"
+        "fecha": "Tue, 15 Dec 2026 14:37:15 GMT"
       },
       {
         "titulo": "La semana sigue en La Plata con un martes de sol, calor y muy buen clima",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "En medio de los cortes de luz de Edelap, autorizan aumentos retroactivos de hasta 4%",
-        "link": "https://www.eldia.com/politica-y-economia/luz-mas-cara-la-provincia-autorizo-aumentos-retroactivos-de-hasta-4-en-la-boleta-politica-y-economia_1797342180",
+        "titulo": "De La Plata a Europa: P4D, la startup argentina que combina inteligencia artificial y talento humano",
+        "link": "https://www.eldia.com/informacion-general/de-la-plata-a-europa-p4d-la-startup-argentina-que-combina-inteligencia-artificial-y-talento-humano-informacion-general_1797343556",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 15 Dec 2026 14:17:59 GMT"
+        "fecha": "Tue, 15 Dec 2026 14:06:04 GMT"
       },
       {
         "titulo": "Un sector de la UCR de La Plata se reorganiza rumbo a 2027 con críticas a Pablo Nicoletti",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 12 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "Suben las tasas en 2027",
-        "link": "https://www.eldia.com/quilmes/suben-las-tasas-en-2027-quilmes_1797337560",
+        "titulo": "Ignacio Correas: \"Ya no sabemos a quién recurrir\"",
+        "link": "https://www.eldia.com/la-ciudad/ignacio-correas-ya-no-sabemos-a-quien-recurrir-la-ciudad_1797342626",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 15 Dec 2026 13:49:26 GMT"
+        "fecha": "Tue, 15 Dec 2026 13:50:29 GMT"
       }
     ]
   }
