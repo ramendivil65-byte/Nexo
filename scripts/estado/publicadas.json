@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "LeBron James sorprende al llegar a los Sixers y revive la ilusión de Filadelfia por un título",
-   "link": "https://www.infobae.com/deportes/2026/12/11/lebron-james-sorprende-al-llegar-a-los-sixers-y-revive-la-ilusion-de-filadelfia-por-un-titulo/",
-   "categoria": "deportes",
-   "cuando": "2026-12-11T22:31:52.870548+00:00"
-  },
   {
    "titulo": "Netflix adquiere los derechos de los Mundiales masculinos de 2030 y 2034 en Estados Unidos",
    "link": "https://www.infobae.com/estados-unidos/2026/12/11/netflix-adquiere-los-derechos-de-los-mundiales-masculinos-de-2030-y-2034-en-estados-unidos/",
@@ -10824,6 +10818,18 @@
    "link": "https://www.ole.com.ar/futbol-primera/mapa-tecnicos-primera-liga-profesional-2027-argentina_0_w6TQdAh2Xo.html",
    "categoria": "deportes",
    "cuando": "2026-12-15T22:33:13.314310+00:00"
+  },
+  {
+   "titulo": "Nvidia suspende envíos de chips de IA a China pese a que no están restringidos por EE. UU.",
+   "link": "https://www.infobae.com/tecno/2026/12/15/nvidia-suspende-envios-de-chips-de-ia-a-china-pese-a-que-no-estan-restringidos-por-ee-uu/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-15T22:36:26.788363+00:00"
+  },
+  {
+   "titulo": "Una IA detecta en biopsias una mutación clave del cáncer de endometrio y reduciría 77% los análisis de ADN",
+   "link": "https://www.infobae.com/tecno/2026/12/15/una-ia-detecta-en-biopsias-una-mutacion-clave-del-cancer-de-endometrio-y-reduciria-77-los-analisis-de-adn/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-15T22:36:51.481586+00:00"
   }
  ]
 }
