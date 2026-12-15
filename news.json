@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T17:01:22.646648+00:00",
+  "actualizado": "2026-12-15T17:05:35.720424+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,16 +26,16 @@
       {
         "titulo": "\"Súper RIGI = Súper Rifa\": realizaron una intervención artística frente al Congreso en la previa del debate en el Senado",
         "link": "https://www.c5n.com/politica/super-rigi-super-rifa-realizaron-una-intervencion-artistica-frente-al-congreso-la-previa-del-debate-el-senado-n257107",
-        "imagen": "https://media.c5n.com/p/76c381a6a7db1f0c58386e96c4776eff/adjuntos/326/imagenes/000/414/0000414575/1200x675/smart/congreso.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 13:53:00 -0300"
       },
       {
-        "titulo": "La Mesa del Diálogo Argentino reunió a 90 referentes de la sociedad y prepara una nueva etapa",
-        "link": "https://www.infobae.com/politica/2026/12/15/la-mesa-del-dialogo-argentino-reunio-a-90-referentes-y-prepara-una-nueva-etapa/",
-        "imagen": "https://www.infobae.com/resizer/v2/7LOVFKONRJFOTO42EFH2JAMMSU.jpeg?auth=e114113cad8976932e2d1e902561c96237cade03d17c482a355a14d1e964795a&smart=true&width=1280&height=720",
+        "titulo": "Gesto de distensión: el Gobierno recibirá a la cúpula de la CGT después del paro de cuatro horas del lunes",
+        "link": "https://www.infobae.com/politica/2026/12/15/gesto-de-distension-el-gobierno-recibira-a-la-cupula-de-la-cgt-despues-del-paro-de-cuatro-horas-del-lunes/",
+        "imagen": "https://www.infobae.com/resizer/v2/L5TF34OL2BCDLCLGNKHBKLMVGQ.jpg?auth=b04f0ea221e5d54b16dfd70b9e965947bd478d8ff39c397848882a866ef3c49c&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 16:53:34 +0000"
+        "fecha": "Tue, 15 Dec 2026 16:57:25 +0000"
       },
       {
         "titulo": "El gobierno analiza sancionar a su propio diputado que involucró a Santiago Caputo con la muerte del funcionario del PAMI",
@@ -73,11 +73,11 @@
         "fecha": "Tue, 15 Dec 2026 13:39:00 -0300"
       },
       {
-        "titulo": "Gesto de distensión: el Gobierno recibirá a la cúpula de la CGT después del paro de cuatro horas del lunes",
-        "link": "https://www.infobae.com/politica/2026/12/15/gesto-de-distension-el-gobierno-recibira-a-la-cupula-de-la-cgt-despues-del-paro-de-cuatro-horas-del-lunes/",
-        "imagen": "",
+        "titulo": "La Mesa del Diálogo Argentino reunió a 90 referentes de la sociedad y prepara una nueva etapa",
+        "link": "https://www.infobae.com/politica/2026/12/15/la-mesa-del-dialogo-argentino-reunio-a-90-referentes-y-prepara-una-nueva-etapa/",
+        "imagen": "https://www.infobae.com/resizer/v2/7LOVFKONRJFOTO42EFH2JAMMSU.jpeg?auth=e114113cad8976932e2d1e902561c96237cade03d17c482a355a14d1e964795a&smart=true&width=1280&height=720",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 16:41:15 +0000"
+        "fecha": "Tue, 15 Dec 2026 16:53:34 +0000"
       },
       {
         "titulo": "El Gobierno pasa la gorra: Caputo se reúne con Bessent en busca de dólares",
@@ -189,11 +189,11 @@
         "fecha": "Tue, 15 Dec 2026 14:05:33 +0000"
       },
       {
-        "titulo": "Lionel Messi ganó el MVP de la MLS por tercer año consecutivo y estableció un nuevo récord",
-        "link": "https://www.c5n.com/deportes/lionel-messi-gano-el-mvp-la-mls-tercer-ano-consecutivo-y-establecio-un-nuevo-record-n257105",
+        "titulo": "Manchester United analiza la salida de Lisandro Martínez: qué clubes buscan al argentino",
+        "link": "https://www.c5n.com/deportes/manchester-united-analiza-la-salida-lisandro-martinez-que-clubes-buscan-al-argentino-n257108",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 13:03:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 14:01:00 -0300"
       },
       {
         "titulo": "Ponzio dijo que nunca tuvo “miedo de arriesgar la idolatría” al asumir como DT de River Plate: “Los cagones no hacen historia”",
@@ -537,7 +537,7 @@
         "link": "https://www.infobae.com/tecno/2026/12/15/crean-una-guitarra-cuantica-que-convierte-las-leyes-de-la-fisica-en-musica/",
         "imagen": "https://www.infobae.com/resizer/v2/QJIC42CVLNETJLPCWVCM3Z75KY.JPG?auth=9489d29cca9aa375013452379cd7fdc0bff372ec021ab9bc08ab55d0e50286c6&smart=true&width=5184&height=3456",
         "fuente": "Infobae Tecno",
-        "fecha": "Tue, 15 Dec 2026 16:42:12 +0000"
+        "fecha": "Tue, 15 Dec 2026 17:01:25 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Cenar tarde altera el descanso y complica el control del peso: el cambio de horario y composición que puede ayudar a evitarlo",
+        "link": "https://www.infobae.com/salud/2026/12/15/cenar-tarde-altera-el-descanso-y-complica-el-control-del-peso-el-cambio-de-horario-y-composicion-que-puede-ayudar-a-evitarlo/",
+        "imagen": "https://www.infobae.com/resizer/v2/VFFZUOKKQ5GEHOCDINHPTA3O44.jpeg?auth=0bbe578764140f3fa67bf565a59cad3148029fdd8349c21fc1398a2661455bc4&smart=true&width=2720&height=1530",
+        "fuente": "Infobae Salud",
+        "fecha": "Tue, 15 Dec 2026 16:58:38 +0000"
+      },
+      {
         "titulo": "Dejar que los niños prueben el alcohol podría fomentar su consumo en la adolescencia",
         "link": "https://www.infobae.com/salud/2026/12/15/dejar-que-los-ninos-prueben-el-alcohol-podria-fomentar-su-consumo-en-la-adolescencia/",
         "imagen": "https://www.infobae.com/resizer/v2/U3K6YT5ZANEGLOVR7UJAEGGHMM.jpg?auth=e81f5885e167300f4e7c9a45dcd983ffcfb6f79e99117d719cd63d199a126887&smart=true&width=1200&height=800",
@@ -810,13 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/GTP3MBUILRHEZPGZARJTJ2OQFA.png?auth=dab690a9a63af797fb99fefd7a0fb56e7efcf7fae03bc073741b9213658e4833&smart=true&width=2485&height=1398",
         "fuente": "Infobae Salud",
         "fecha": "Tue, 15 Dec 2026 09:56:48 +0000"
-      },
-      {
-        "titulo": "Un entrenamiento sin máquinas ni grandes espacios: la tendencia de correr escaleras crece en Alemania",
-        "link": "https://www.infobae.com/salud/2026/12/15/un-entrenamiento-sin-maquinas-ni-grandes-espacios-la-tendencia-de-correr-escaleras-crece-en-alemania/",
-        "imagen": "https://www.infobae.com/resizer/v2/EGEW6EMGNVHI3IQUSWRBNHJZDQ.png?auth=8e5a369770ea71005ab908396bc6504dd303e300d936912a05c683152b843971&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
       }
     ],
     "local": [
