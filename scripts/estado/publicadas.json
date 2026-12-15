@@ -1,12 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Rusia lanzó un nuevo ataque con 16 misiles balísticos contra un puente y otras infraestructuras de Kiev",
-   "link": "https://www.infobae.com/america/mundo/2026/12/11/rusia-lanzo-un-nuevo-ataque-con-16-misiles-balisticos-contra-un-puente-y-otras-infraestructuras-de-kiev/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T04:46:40.810091+00:00"
-  },
   {
    "titulo": "El régimen de Irán amenazó a Gadi Eisenkot con que tendrá el mismo final que Netanyahu si adopta sus mismas decisiones",
    "link": "https://www.infobae.com/america/mundo/2026/12/11/el-regimen-de-iran-amenazo-a-gadi-eisenkot-con-que-tendra-el-mismo-final-que-netanyahu-si-adopta-sus-mismas-decisiones/",
@@ -10344,6 +10338,18 @@
    "link": "https://www.infobae.com/politica/2026/12/15/tension-en-la-cgt-por-el-paro-de-cuatro-horas-mas-gremios-quieren-endurecer-las-protestas/",
    "categoria": "politica",
    "cuando": "2026-12-15T04:26:21.332211+00:00"
+  },
+  {
+   "titulo": "Delcy Rodríguez anunció \"el indulto más grande de la historia\" de Venezuela y liberará 1.000 presos políticos",
+   "link": "https://www.clarin.com/mundo/delcy-rodriguez-anuncio-indulto-grande-historia-venezuela-liberara-1000-presos-politicos_0_DwBUrCphU8.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T04:51:53.950711+00:00"
+  },
+  {
+   "titulo": "Condenaron a un hombre a cadena perpetua por el femicidio de su pareja en un hotel de Balvanera",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/15/condenaron-a-un-hombre-a-cadena-perpetua-por-el-femicidio-de-su-pareja-en-un-hotel-de-balvanera/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-15T04:52:17.489617+00:00"
   }
  ]
 }
