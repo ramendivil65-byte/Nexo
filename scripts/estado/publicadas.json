@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Corte total en la autopista Illia: volcó un camión y el chofer tuvo que ser rescatado por los bomberos",
-   "link": "https://www.c5n.com/sociedad/corte-total-la-autopista-illia-volco-un-camion-y-el-chofer-tuvo-que-ser-rescatado-bomberos-n256769",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-11T12:02:15.172995+00:00"
-  },
-  {
-   "titulo": "Régimen cubano reprimió a 56 personas y ejecutó 34 detenciones arbitrarias en el marco del Día de los Derechos Humanos",
-   "link": "https://www.infobae.com/cuba/2026/12/11/regimen-cubano-reprimio-a-56-personas-y-ejecuto-34-detenciones-arbitrarias-en-el-marco-del-dia-de-los-derechos-humanos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T12:02:38.864187+00:00"
-  },
   {
    "titulo": "Menos tambos, pero también menos vacas: se aceleró la caída del rodeo lechero y hay 5% menos de animales que el año pasado",
    "link": "https://www.clarin.com/rural/tambos-vacas-acelero-caida-rodeo-lechero-5-animales-ano-pasado_0_Rp8uOkBkr2.html",
@@ -10248,6 +10236,30 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/15/procesaron-y-dejaron-presa-a-nelly-la-viuda-negra-de-74-anos-que-le-propuso-un-falso-trio-a-su-victima/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-15T12:02:25.573667+00:00"
+  },
+  {
+   "titulo": "Un incendio en una de las torres de Villa Elisa generó momentos de tensión esta madrugada",
+   "link": "https://www.0221.com.ar/policiales/un-incendio-una-las-torres-villa-elisa-genero-momentos-tension-esta-madrugada-n139001",
+   "categoria": "local",
+   "cuando": "2026-12-15T12:06:38.331986+00:00"
+  },
+  {
+   "titulo": "Hondureños serán benecifiados con 20.000 becas gratuitas en tecnológica",
+   "link": "https://www.infobae.com/honduras/2026/12/15/hondurenos-seran-benecifiados-con-20000-becas-gratuitas-en-tecnologica/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T12:07:02.800476+00:00"
+  },
+  {
+   "titulo": "Cuánto gana un profesional de ciberseguridad en Latinoamérica: los salarios pueden superar los USD 55.000 anuales",
+   "link": "https://www.infobae.com/tecno/2026/12/15/cuanto-gana-un-profesional-de-ciberseguridad-en-latinoamerica-los-salarios-pueden-superar-los-usd-55000-anuales/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-15T12:07:29.005611+00:00"
+  },
+  {
+   "titulo": "El Salvador invertirá $9.2 millones para ampliar el acceso a radioterapia en el oriente del país",
+   "link": "https://www.infobae.com/el-salvador/2026/12/15/el-salvador-invertira-92-millones-para-ampliar-el-acceso-a-radioterapia-en-el-oriente-del-pais/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T12:07:53.624507+00:00"
   }
  ]
 }
