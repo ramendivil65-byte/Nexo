@@ -1,18 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "El Concejo Deliberante de La Plata trata el Presupuesto 2027 y el pliego de licitación de los micros",
-   "link": "https://www.0221.com.ar/la-plata/el-concejo-deliberante-la-plata-trata-el-presupuesto-2027-y-el-pliego-licitacion-los-micros-n138796",
-   "categoria": "local",
-   "cuando": "2026-12-11T10:41:44.321345+00:00"
-  },
-  {
-   "titulo": "ARCA adelanta vencimientos de IVA, cigarrillos y combustibles",
-   "link": "https://www.ambito.com/economia/arca-adelanta-vencimientos-iva-cigarrillos-y-combustibles-n6354726",
-   "categoria": "economia",
-   "cuando": "2026-12-11T10:42:09.478974+00:00"
-  },
   {
    "titulo": "Tesla lanza el Cybercab en Miami-Dade con más de 200 vehículos y viajes a USD 5",
    "link": "https://www.infobae.com/estados-unidos/2026/12/11/tesla-lanza-el-cybercab-en-miami-dade-con-mas-de-200-vehiculos-y-viajes-a-usd-5/",
@@ -10266,6 +10254,12 @@
    "link": "https://www.infobae.com/economia/2026/12/15/tras-el-acuerdo-argentina-eeuu-el-gobierno-de-trump-financiara-con-usd-3500-millones-un-proyecto-de-ia-en-la-patagonia/",
    "categoria": "economia",
    "cuando": "2026-12-15T10:41:30.060576+00:00"
+  },
+  {
+   "titulo": "El Gobierno declaró como organizaciones terroristas a dos de las principales bandas criminales de Brasil",
+   "link": "https://www.c5n.com/politica/el-gobierno-declaro-como-organizaciones-terroristas-dos-las-principales-bandas-criminales-brasil-n257068",
+   "categoria": "politica",
+   "cuando": "2026-12-15T10:46:42.390544+00:00"
   }
  ]
 }
