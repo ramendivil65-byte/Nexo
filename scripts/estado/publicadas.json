@@ -1,24 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Menos tambos, pero también menos vacas: se aceleró la caída del rodeo lechero y hay 5% menos de animales que el año pasado",
-   "link": "https://www.clarin.com/rural/tambos-vacas-acelero-caida-rodeo-lechero-5-animales-ano-pasado_0_Rp8uOkBkr2.html",
-   "categoria": "economia",
-   "cuando": "2026-12-11T12:06:39.521774+00:00"
-  },
-  {
-   "titulo": "GTA 6 hace historia en The Game Awards: estos son los ocho premios que ganó",
-   "link": "https://www.infobae.com/tecno/2026/12/11/gta-6-hace-historia-en-the-game-awards-estos-son-los-ocho-premios-que-gano/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-11T12:07:02.632961+00:00"
-  },
-  {
-   "titulo": "Un informe del PRO cuestionó la política de obra pública de Milei y advirtió por el deterioro de las rutas nacionales",
-   "link": "https://www.clarin.com/politica/informe-pro-cuestiono-politica-obra-publica-milei-advirtio-deterioro-rutas-nacionales_0_ddbVo5TQ8y.html",
-   "categoria": "politica",
-   "cuando": "2026-12-11T12:07:25.961338+00:00"
-  },
   {
    "titulo": "Salarios de bancarios: cuánto cobrarán en diciembre de 2026 tras el nuevo aumento",
    "link": "https://www.ambito.com/economia/salarios-bancarios-cuanto-cobraran-diciembre-2026-el-nuevo-aumento-n6349614",
@@ -10260,6 +10242,18 @@
    "link": "https://www.infobae.com/el-salvador/2026/12/15/el-salvador-invertira-92-millones-para-ampliar-el-acceso-a-radioterapia-en-el-oriente-del-pais/",
    "categoria": "internacional",
    "cuando": "2026-12-15T12:07:53.624507+00:00"
+  },
+  {
+   "titulo": "Video: la TV paraguaya se burló de la cantidad de títulos que entrega el fútbol argentino",
+   "link": "https://www.ole.com.ar/fuera-de-juego/futbolargentino-tigosports-televisionparaguaya_0_7hxKbfZYw8.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-15T12:11:33.141911+00:00"
+  },
+  {
+   "titulo": "La carrera universitaria que Elon Musk no recomienda estudiar en 2027",
+   "link": "https://www.infobae.com/tecno/2026/12/15/la-carrera-universitaria-que-elon-musk-no-recomienda-estudiar-en-2027/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-15T12:11:57.698817+00:00"
   }
  ]
 }
