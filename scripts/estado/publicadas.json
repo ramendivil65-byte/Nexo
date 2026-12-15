@@ -1,5 +1,5 @@
 {
- "siguiente": 10,
+ "siguiente": 0,
  "publicadas": [
   {
    "titulo": "Dormir con el televisor encendido altera el sueño y puede aumentar el riesgo de obesidad",
@@ -10308,6 +10308,24 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/15/otro-robo-en-la-plata-delincuentes-ingresaron-a-una-iglesia-y-se-llevaron-varios-objetos-de-valor/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-15T08:02:16.883750+00:00"
+  },
+  {
+   "titulo": "Después de comer en exceso: 5 consejos para volver al equilibrio",
+   "link": "https://www.infobae.com/salud/2026/12/15/despues-de-comer-en-exceso-5-consejos-para-volver-al-equilibrio/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-15T09:06:19.376880+00:00"
+  },
+  {
+   "titulo": "Un dinosaurio del tamaño de un caballo pequeño y brazos diminutos desafía la idea de una evolución progresiva hacia las aves",
+   "link": "https://www.infobae.com/america/ciencia-america/2026/12/15/un-dinosaurio-del-tamano-de-un-caballo-pequeno-y-brazos-diminutos-desafia-la-idea-de-una-evolucion-progresiva-hacia-las-aves/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T09:06:43.070677+00:00"
+  },
+  {
+   "titulo": "Halitosis, cuándo el mal aliento deja de ser transitorio",
+   "link": "https://www.infobae.com/salud/2026/12/15/halitosis-cuando-el-mal-aliento-deja-de-ser-transitorio/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-15T09:07:07.361835+00:00"
   }
  ]
 }
