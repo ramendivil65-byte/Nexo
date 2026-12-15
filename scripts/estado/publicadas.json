@@ -1,30 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "\"La galerista\": cuando la realidad supera a su parodia",
-   "link": "https://www.ambito.com/espectaculos/la-galerista-cuando-la-realidad-supera-su-parodia-n6354922",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-11T16:56:35.262108+00:00"
-  },
-  {
-   "titulo": "WhatsApp permitirá enviar fotos sin perder calidad, pero esta función tendrá un costo",
-   "link": "https://www.infobae.com/tecno/2026/12/11/whatsapp-permitira-enviar-fotos-sin-perder-calidad-pero-esta-funcion-tendra-un-costo/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-11T16:56:59.313913+00:00"
-  },
-  {
-   "titulo": "León XIV ratifica el giro de Francisco sobre la familia y pide “acompañar sin condenar” a convivientes, divorciados y parejas gays",
-   "link": "https://www.clarin.com/mundo/leon-xiv-ratifica-giro-francisco-familia-pide-acompanar-condenar-convivientes-divorciados-parejas-gays_0_vxLGaeeiQT.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T16:57:22.668053+00:00"
-  },
-  {
-   "titulo": "Se viene la despedida de Carlos Tevez: de Messi a Colapinto y más estrellas, todos los invitados de un evento que promete paralizar al deporte mundial",
-   "link": "https://www.clarin.com/deportes/viene-despedida-carlos-tevez-messi-colapinto-estrellas-invitados-evento-promete-paralizar-deporte-mundial_0_3OlL0GUIsS.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-11T16:57:46.549046+00:00"
-  },
   {
    "titulo": "Plazo fijo: cuánto obtenés al invertir $250.000 en 30 y en 60 días",
    "link": "https://www.ambito.com/economia/plazo-fijo-cuanto-obtenes-al-invertir-250000-30-y-60-dias-n6354114",
@@ -10680,6 +10656,12 @@
    "link": "https://www.infobae.com/guatemala/2026/12/15/el-ministerio-publico-alerta-sobre-ciberestafas-y-como-evitarlas-ante-17-mil-amenazas-digitales-registradas-en-2026/",
    "categoria": "internacional",
    "cuando": "2026-12-15T16:58:00.402089+00:00"
+  },
+  {
+   "titulo": "\"Súper RIGI = Súper Rifa\": realizaron una intervención artística frente al Congreso en la previa del debate en el Senado",
+   "link": "https://www.c5n.com/politica/super-rigi-super-rifa-realizaron-una-intervencion-artistica-frente-al-congreso-la-previa-del-debate-el-senado-n257107",
+   "categoria": "politica",
+   "cuando": "2026-12-15T17:02:06.077657+00:00"
   }
  ]
 }
