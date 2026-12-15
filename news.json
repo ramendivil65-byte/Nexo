@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T19:01:20.734088+00:00",
+  "actualizado": "2026-12-15T19:05:37.030421+00:00",
   "categorias": {
     "politica": [
       {
@@ -35,7 +35,7 @@
         "link": "https://www.infobae.com/politica/2026/12/15/milei-le-cedio-su-lugar-a-pinedo-en-la-segunda-sesion-del-g20-cuando-donald-trump-cambio-las-reglas-de-debate-para-tratar-la-crisis-energetica/",
         "imagen": "https://www.infobae.com/resizer/v2/FZTS7S4TJZFU5G73RRBVLF64UQ.JPG?auth=e8dec0f65b98eaa38b7cc787a62845c25c16da78fe63411095333ba101fe5222&smart=true&width=7135&height=4757",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 18:57:27 +0000"
+        "fecha": "Tue, 15 Dec 2026 18:59:39 +0000"
       },
       {
         "titulo": "La Procuración dictaminó que es inconstitucional otra reelección de Gildo Insfrán: definirá la Corte Suprema",
@@ -89,11 +89,11 @@
     ],
     "economia": [
       {
-        "titulo": "Fin de la cumbre entre Luis Caputo y Scott Bessent: \"Fue una excelente reunión\"",
-        "link": "https://www.ambito.com/economia/fin-la-cumbre-luis-caputo-y-scott-bessent-fue-una-excelente-reunion-n6356159",
-        "imagen": "https://media.ambito.com/p/87557194f6c683fc495ac69dcde7846c/adjuntos/239/imagenes/042/842/0042842107/1200x675/smart/caputo-bessent.jpeg",
+        "titulo": "La inflación se desaceleró fuerte a 1,5% en noviembre y acumula un 28,3% en 2026",
+        "link": "https://www.ambito.com/economia/la-inflacion-se-desacelero-fuerte-15-noviembre-y-acumula-un-283-2026-n6356172",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Tue, 15 Dec 2026 15:40:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 16:02:38 -0300"
       },
       {
         "titulo": "Las empresas argentinas se \"copian\" de Milei y salieron a comprar sus acciones para ponerle piso a las caídas",
@@ -101,6 +101,41 @@
         "imagen": "https://www.clarin.com/img/2026/12/14/1Q26m5e_N_1200x630__1.jpg",
         "fuente": "Clarín",
         "fecha": "Tue, 15 Dec 2026 16:22:07 +0000"
+      },
+      {
+        "titulo": "INDEC: la inflación cayó al 1,5% en noviembre y fue la más baja de 2026",
+        "link": "https://www.c5n.com/economia/inflacion-indec-noviembre-15-diciembre-2026",
+        "imagen": "",
+        "fuente": "C5N",
+        "fecha": "Tue, 15 Dec 2026 16:01:00 -0300"
+      },
+      {
+        "titulo": "La inflación en noviembre fue de 1,5% y acumuló 31,9% en los últimos doce meses",
+        "link": "https://www.infobae.com/economia/2026/12/15/la-inflacion-en-noviembre-fue-de-15-y-acumulo-319-en-los-ultimos-doce-meses/",
+        "imagen": "https://www.infobae.com/resizer/v2/3WGELQUV5ZFA7CWHKO3QEI2EBI.jpg?auth=6439042540b6009e9a3b5c8eda763c88613da3e4a49feb59705778f719ee2a11&smart=true&width=1920&height=1080",
+        "fuente": "Infobae",
+        "fecha": "Tue, 15 Dec 2026 19:04:05 +0000"
+      },
+      {
+        "titulo": "La motosierra en la industria: en dos años cerraron 4.500 pymes y cayeron 116 mil empleos",
+        "link": "https://www.tiempoar.com.ar/ta_article/la-motosierra-en-la-industria-en-dos-anos-cerraron-4-500-pymes-y-cayeron-116-mil-empleos/",
+        "imagen": "",
+        "fuente": "Tiempo Argentino",
+        "fecha": "Mon, 14 Dec 2026 16:49:22 +0000"
+      },
+      {
+        "titulo": "Fin de la cumbre entre Luis Caputo y Scott Bessent: \"Fue una excelente reunión\"",
+        "link": "https://www.ambito.com/economia/fin-la-cumbre-luis-caputo-y-scott-bessent-fue-una-excelente-reunion-n6356159",
+        "imagen": "https://media.ambito.com/p/87557194f6c683fc495ac69dcde7846c/adjuntos/239/imagenes/042/842/0042842107/1200x675/smart/caputo-bessent.jpeg",
+        "fuente": "Ámbito",
+        "fecha": "Tue, 15 Dec 2026 15:40:00 -0300"
+      },
+      {
+        "titulo": "Crisis del Mercosur: Brasil cumplió su amenaza y lanzó negociaciones con Canadá para un acuerdo comercial bilateral",
+        "link": "https://www.clarin.com/economia/crisis-mercosur-brasil-cumplio-amenaza-lanzo-negociaciones-canada-acuerdo-comercial-bilateral_0_nOEbl9KgH3.html",
+        "imagen": "https://www.clarin.com/img/2026/12/08/E7GleLJog_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Tue, 15 Dec 2026 16:10:54 +0000"
       },
       {
         "titulo": "Los números de la crisis: cerraron casi 33.000 empresas desde que Javier Milei llegó al Gobierno",
@@ -117,41 +152,6 @@
         "fecha": "Tue, 15 Dec 2026 18:37:22 +0000"
       },
       {
-        "titulo": "La motosierra en la industria: en dos años cerraron 4.500 pymes y cayeron 116 mil empleos",
-        "link": "https://www.tiempoar.com.ar/ta_article/la-motosierra-en-la-industria-en-dos-anos-cerraron-4-500-pymes-y-cayeron-116-mil-empleos/",
-        "imagen": "",
-        "fuente": "Tiempo Argentino",
-        "fecha": "Mon, 14 Dec 2026 16:49:22 +0000"
-      },
-      {
-        "titulo": "Hasta qué monto el aguinaldo no paga el impuesto a las Ganancias en diciembre 2026",
-        "link": "https://www.ambito.com/economia/hasta-que-monto-el-aguinaldo-no-paga-el-impuesto-las-ganancias-diciembre-2026-n6356142",
-        "imagen": "https://media.ambito.com/p/8ee693cc45f88beb4a2b19a9654c9134/adjuntos/239/imagenes/043/526/0043526968/arca-calculo-tramite-monotributo.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Tue, 15 Dec 2026 15:22:00 -0300"
-      },
-      {
-        "titulo": "Crisis del Mercosur: Brasil cumplió su amenaza y lanzó negociaciones con Canadá para un acuerdo comercial bilateral",
-        "link": "https://www.clarin.com/economia/crisis-mercosur-brasil-cumplio-amenaza-lanzo-negociaciones-canada-acuerdo-comercial-bilateral_0_nOEbl9KgH3.html",
-        "imagen": "https://www.clarin.com/img/2026/12/08/E7GleLJog_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Tue, 15 Dec 2026 16:10:54 +0000"
-      },
-      {
-        "titulo": "YPF Full superó el millón de hamburguesas y lanza Burga Pizza, su nueva línea junto a Rodrigo De Paul",
-        "link": "https://www.c5n.com/economia/ypf-full-supero-el-millon-hamburguesas-y-lanza-burga-pizza-su-nueva-linea-junto-rodrigo-paul-n257033",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 11:24:00 -0300"
-      },
-      {
-        "titulo": "Luis Caputo se reunió con el secretario del Tesoro de EEUU, Scott Bessent: “Más tarde daremos precisiones”",
-        "link": "https://www.infobae.com/economia/2026/12/15/caputo-se-reunio-con-el-secretario-del-tesoro-de-eeuu-scott-bessent-mas-tarde-daremos-precisiones/",
-        "imagen": "https://www.infobae.com/resizer/v2/WYBGV3OQG5FSJOOPYBL3VLY4AI.png?auth=fec9a568d12e8871930d10941aa012d5d54c75dc9f81b7a8985a72b3361c42c3&smart=true&width=900&height=506",
-        "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 18:31:12 +0000"
-      },
-      {
         "titulo": "Otra vez con la soga al cuello por los vencimientos de deuda, Caputo se reúne con Scott Bessent en Miami",
         "link": "https://www.tiempoar.com.ar/ta_article/otra-vez-con-la-soga-al-cuello-por-los-vencimientos-de-deuda-caputo-se-reune-con-scott-bessent-en-miami/",
         "imagen": "",
@@ -159,11 +159,11 @@
         "fecha": "Mon, 14 Dec 2026 14:59:05 +0000"
       },
       {
-        "titulo": "Deudas, vacaciones o inversiones: en qué planifican usar el aguinaldo los argentinos en diciembre",
-        "link": "https://www.ambito.com/economia/deudas-vacaciones-o-inversiones-que-planifican-usar-el-aguinaldo-los-argentinos-diciembre-n6356037",
-        "imagen": "https://media.ambito.com/p/91df1c3b7b03e1ebf4a6b536b74b32d2/adjuntos/239/imagenes/042/546/0042546261/1200x675/smart/estrategias-aguinaldojpg.jpg",
+        "titulo": "Hasta qué monto el aguinaldo no paga el impuesto a las Ganancias en diciembre 2026",
+        "link": "https://www.ambito.com/economia/hasta-que-monto-el-aguinaldo-no-paga-el-impuesto-las-ganancias-diciembre-2026-n6356142",
+        "imagen": "https://media.ambito.com/p/8ee693cc45f88beb4a2b19a9654c9134/adjuntos/239/imagenes/043/526/0043526968/arca-calculo-tramite-monotributo.jpg",
         "fuente": "Ámbito",
-        "fecha": "Tue, 15 Dec 2026 13:48:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 15:22:00 -0300"
       },
       {
         "titulo": "Cumbre del G20: Caputo se reunió con el secretario de Energía de EE.UU. y hay expectativa por su encuentro con Scott Bessent",
@@ -175,11 +175,11 @@
     ],
     "deportes": [
       {
-        "titulo": "Lionel Messi volvió a hacer historia: ganó por tercera vez consecutiva el premio al mejor jugador de la MLS",
-        "link": "https://www.ambito.com/deportes/lionel-messi-volvio-hacer-historia-gano-tercera-vez-consecutiva-el-premio-al-mejor-jugador-la-mls-n6356127",
-        "imagen": "https://media.ambito.com/p/0421e777698512641a19842c91d68758/adjuntos/239/imagenes/043/836/0043836190/messi-mvp-mls.jpg",
+        "titulo": "El campeón del mundo con el que sueña Independiente: \"Estamos negociando para traerlo ahora\"",
+        "link": "https://www.ambito.com/deportes/el-campeon-del-mundo-el-que-suena-independiente-estamos-negociando-traerlo-ahora-n6356161",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Tue, 15 Dec 2026 15:32:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 16:01:00 -0300"
       },
       {
         "titulo": "La arquera del Palmeiras le atajó un penal a su novia y la eliminó del Campeonato Paulista: \"Nuestra relación es afuera de la cancha\"",
@@ -196,11 +196,11 @@
         "fecha": "Tue, 15 Dec 2026 15:30:00 -0300"
       },
       {
-        "titulo": "La URBA homenajeó a Pochola Silva y premió a Joaquín Tuculet en la cena de fin de año",
-        "link": "https://www.infobae.com/deportes/2026/12/15/la-urba-homenajeo-a-pochola-silva-y-premio-a-joaquin-tuculet-en-la-cena-de-fin-de-ano/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZPN2OMDICZCQRAR3AIIETLUC4Y.jpg?auth=9a48eaaf8b19bff34fdf648e17d08490dcc83f6993f70abbf0a267c997ab1577&smart=true&width=1920&height=1279",
+        "titulo": "Los tres entrenadores que tiene en carpeta la nueva dirigencia de Independiente y el campeón del mundo que Agüero quiere como refuerzo",
+        "link": "https://www.infobae.com/deportes/2026/12/15/los-tres-candidatos-a-entrenador-que-tiene-en-carpeta-la-nueva-dirigencia-de-independiente-y-el-campeon-del-mundo-que-aguero-quiere-como-refuerzo/",
+        "imagen": "https://www.infobae.com/resizer/v2/E5BFNHOGKBCW3N45A4APDGA6GI.jpg?auth=beeeaf8419549228c6f177396847cdec19416bc4fcc1075e3e56d0c1c7eab45e&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 18:53:56 +0000"
+        "fecha": "Tue, 15 Dec 2026 18:58:41 +0000"
       },
       {
         "titulo": "Cómo llega Belgrano a la final con River: tras un mes sin partidos oficiales, qué 11 perfila el Ruso Zielinski",
@@ -252,11 +252,11 @@
         "fecha": "Tue, 15 Dec 2026 14:16:00 -0300"
       },
       {
-        "titulo": "Alpine cambia de nombre y colores para la temporada 2027 de Fórmula 1",
-        "link": "https://www.ambito.com/deportes/alpine-cambia-nombre-y-colores-la-temporada-2027-formula-1-n6356104",
-        "imagen": "",
+        "titulo": "Lionel Messi volvió a hacer historia: ganó por tercera vez consecutiva el premio al mejor jugador de la MLS",
+        "link": "https://www.ambito.com/deportes/lionel-messi-volvio-hacer-historia-gano-tercera-vez-consecutiva-el-premio-al-mejor-jugador-la-mls-n6356127",
+        "imagen": "https://media.ambito.com/p/0421e777698512641a19842c91d68758/adjuntos/239/imagenes/043/836/0043836190/messi-mvp-mls.jpg",
         "fuente": "Ámbito",
-        "fecha": "Tue, 15 Dec 2026 13:49:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 15:32:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -354,11 +354,11 @@
         "fecha": "Tue, 15 Dec 2026 15:53:00 -0300"
       },
       {
-        "titulo": "Tragedia en India: explotó una mina de carbón y atrapó a más de 50 mineros",
-        "link": "https://www.c5n.com/mundo/tragedia-india-exploto-una-mina-carbon-y-atrapo-mas-50-mineros-n257093",
+        "titulo": "Crisis en el Mercosur: Brasil selló una alianza trilateral con México y Canadá sobre comercio y seguridad",
+        "link": "https://www.c5n.com/mundo/crisis-el-mercosur-brasil-sello-una-alianza-trilateral-mexico-y-canada-comercio-y-seguridad-n257123",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 12:30:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 16:01:00 -0300"
       },
       {
         "titulo": "Cómo Eisenkot podría distanciarse de Netanyahu en el enfoque de Israel hacia Irán",
@@ -368,11 +368,11 @@
         "fecha": "Tue, 15 Dec 2026 15:41:34 +0000"
       },
       {
-        "titulo": "Hallaron en el Atlántico un pulpo de aguas profundas con dos brazos reproductores: es el primer caso en su especie",
-        "link": "https://www.infobae.com/tendencias/2026/12/15/hallaron-en-el-atlantico-el-primer-pulpo-de-aguas-profundas-con-dos-brazos-reproductores/",
-        "imagen": "https://www.infobae.com/resizer/v2/KEY52QRY5FAP5AHX3O432RUEUM.png?auth=ac94591e3eace378c42f98fe083bc54bb2f2ba4089e7b43a457297f21551a386&smart=true&width=2752&height=1536",
+        "titulo": "EEUU deberá reabrir la lotería de visas 2027: cuándo podrán inscribirse los solicitantes",
+        "link": "https://www.infobae.com/estados-unidos/2026/12/15/eeuu-debera-reabrir-la-loteria-de-visas-2027-cuando-podran-inscribirse-los-solicitantes/",
+        "imagen": "https://www.infobae.com/resizer/v2/HTSBCIMW7FF7BLAXE3Z6OCGMQY.jpg?auth=517d7d06d113001ee9cdedb8870a394048237d62880a216443f8520a33c411b4&smart=true&width=4288&height=2848",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 18:57:27 +0000"
+        "fecha": "Tue, 15 Dec 2026 19:00:31 +0000"
       },
       {
         "titulo": "Un ciberataque dejó góndolas vacías y paralizó las compras online en cadena de supermercados de Australia",
@@ -382,11 +382,11 @@
         "fecha": "Tue, 15 Dec 2026 14:32:00 -0300"
       },
       {
-        "titulo": "Se reveló el testamento de Warren Buffett: cómo será la distribución de la herencia multimillonaria",
-        "link": "https://www.c5n.com/mundo/se-revelo-el-testamento-warren-buffett-como-sera-la-distribucion-la-fortuna-multimillonaria-n257080",
+        "titulo": "Tragedia en India: explotó una mina de carbón y atrapó a más de 50 mineros",
+        "link": "https://www.c5n.com/mundo/tragedia-india-exploto-una-mina-carbon-y-atrapo-mas-50-mineros-n257093",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 09:45:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 12:30:00 -0300"
       },
       {
         "titulo": "Día 2 de la cumbre del G-20: la agenda salta de Ucrania a la IA y Trump cierra la cita con Xi en una cena llena de desafíos",
@@ -396,11 +396,11 @@
         "fecha": "Tue, 15 Dec 2026 15:21:54 +0000"
       },
       {
-        "titulo": "Una empresa vinculada a un ejecutivo de Alibaba accedió a servidores con chips Nvidia restringidos para China",
-        "link": "https://www.infobae.com/tecno/2026/12/15/una-empresa-vinculada-a-un-ejecutivo-de-alibaba-accedio-a-servidores-con-chips-nvidia-restringidos-para-china/",
-        "imagen": "https://www.infobae.com/resizer/v2/24HZ6MLEENFNZBKQBQFRRWSDFY.jpg?auth=916106cae871cc8351b0d68191001cd46eea89feba2b9847291c1e96370c23cb&smart=true&width=1920&height=1280",
+        "titulo": "Hallaron en el Atlántico un pulpo de aguas profundas con dos brazos reproductores: es el primer caso en su especie",
+        "link": "https://www.infobae.com/tendencias/2026/12/15/hallaron-en-el-atlantico-el-primer-pulpo-de-aguas-profundas-con-dos-brazos-reproductores/",
+        "imagen": "https://www.infobae.com/resizer/v2/KEY52QRY5FAP5AHX3O432RUEUM.png?auth=ac94591e3eace378c42f98fe083bc54bb2f2ba4089e7b43a457297f21551a386&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 18:48:55 +0000"
+        "fecha": "Tue, 15 Dec 2026 18:57:27 +0000"
       },
       {
         "titulo": "Rusia y Ucrania concretaron el mayor intercambio de prisioneros de guerra desde el inicio del conflicto",
@@ -410,11 +410,11 @@
         "fecha": "Tue, 15 Dec 2026 14:25:00 -0300"
       },
       {
-        "titulo": "\"Por una cabeza\": el tango con el que Donald Trump y Xi Jinping ingresaron a la cena del G20",
-        "link": "https://www.c5n.com/mundo/por-una-cabeza-el-tango-el-que-donald-trump-y-xi-jinping-ingresaron-la-cena-del-g20-n257069",
+        "titulo": "Se reveló el testamento de Warren Buffett: cómo será la distribución de la herencia multimillonaria",
+        "link": "https://www.c5n.com/mundo/se-revelo-el-testamento-warren-buffett-como-sera-la-distribucion-la-fortuna-multimillonaria-n257080",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 07:43:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 09:45:00 -0300"
       },
       {
         "titulo": "Brasil, Canadá y México anuncian en la Cumbre del G20 una alianza comercial y de seguridad: \"Podemos ser un motor del multilateralismo\"",
@@ -424,11 +424,11 @@
         "fecha": "Tue, 15 Dec 2026 14:28:37 +0000"
       },
       {
-        "titulo": "DeepSeek admitió que entrenó su nuevo modelo con chips de Nvidia y de Huawei pese a los controles de Estados Unidos",
-        "link": "https://www.infobae.com/tecno/2026/12/15/deepseek-admitio-que-entreno-su-nuevo-modelo-con-chips-de-nvidia-y-de-huawei-pese-a-los-controles-de-estados-unidos/",
-        "imagen": "https://www.infobae.com/resizer/v2/7FRY2F7YEZEI7C7WAQOQXVFUWI.JPG?auth=e07685febef22a5265fd0cd7ffd9d0af5a4f1ec561f98410899730ed4fc91307&smart=true&width=4000&height=2667",
+        "titulo": "Una empresa vinculada a un ejecutivo de Alibaba accedió a servidores con chips Nvidia restringidos para China",
+        "link": "https://www.infobae.com/tecno/2026/12/15/una-empresa-vinculada-a-un-ejecutivo-de-alibaba-accedio-a-servidores-con-chips-nvidia-restringidos-para-china/",
+        "imagen": "https://www.infobae.com/resizer/v2/24HZ6MLEENFNZBKQBQFRRWSDFY.jpg?auth=916106cae871cc8351b0d68191001cd46eea89feba2b9847291c1e96370c23cb&smart=true&width=1920&height=1280",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 18:48:25 +0000"
+        "fecha": "Tue, 15 Dec 2026 18:48:55 +0000"
       }
     ],
     "espectaculos": [
@@ -533,11 +533,11 @@
         "fecha": "Sun, 13 Dec 2026 19:11:00 -0300"
       },
       {
-        "titulo": "“La IA no es inteligente, nunca se le ocurrirá nada innovador”: programador y creador de GTA",
-        "link": "https://www.infobae.com/tecno/2026/12/15/la-ia-no-es-inteligente-nunca-se-le-ocurrira-nada-innovador-programador-y-creador-de-gta/",
-        "imagen": "https://www.infobae.com/resizer/v2/P2RTXFXU4FAXTPIBBJMK5SC5BE.jpg?auth=34f2c5f4549ce06ec0832e80ae6d66e844778150aa9eabaf76f4a6f2098b8d63&smart=true&width=3840&height=2160",
+        "titulo": "Quién y por qué me llama un desconocido en WhatsApp: nueva función te dará estas respuestas",
+        "link": "https://www.infobae.com/tecno/2026/12/15/quien-y-por-que-me-llama-un-desconocido-en-whatsapp-nueva-funcion-te-dara-estas-respuestas/",
+        "imagen": "https://www.infobae.com/resizer/v2/3SKXSGLLCZDSVKE2FG7MNWIM74.png?auth=f5908dfaeaa830c701747d32384575d2e0c9b08e24deadcb20f162b6d2a0345c&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Tue, 15 Dec 2026 18:49:00 +0000"
+        "fecha": "Tue, 15 Dec 2026 19:05:28 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,13 +545,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
-      },
-      {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -568,11 +561,11 @@
         "fecha": "Sat, 12 Dec 2026 20:16:00 -0300"
       },
       {
-        "titulo": "Una empresa vinculada a un ejecutivo de Alibaba accedió a servidores con chips Nvidia restringidos para China",
-        "link": "https://www.infobae.com/tecno/2026/12/15/una-empresa-vinculada-a-un-ejecutivo-de-alibaba-accedio-a-servidores-con-chips-nvidia-restringidos-para-china/",
-        "imagen": "https://www.infobae.com/resizer/v2/24HZ6MLEENFNZBKQBQFRRWSDFY.jpg?auth=916106cae871cc8351b0d68191001cd46eea89feba2b9847291c1e96370c23cb&smart=true&width=1920&height=1280",
+        "titulo": "“La IA no es inteligente, nunca se le ocurrirá nada innovador”: programador y creador de GTA",
+        "link": "https://www.infobae.com/tecno/2026/12/15/la-ia-no-es-inteligente-nunca-se-le-ocurrira-nada-innovador-programador-y-creador-de-gta/",
+        "imagen": "https://www.infobae.com/resizer/v2/P2RTXFXU4FAXTPIBBJMK5SC5BE.jpg?auth=34f2c5f4549ce06ec0832e80ae6d66e844778150aa9eabaf76f4a6f2098b8d63&smart=true&width=3840&height=2160",
         "fuente": "Infobae Tecno",
-        "fecha": "Tue, 15 Dec 2026 18:48:55 +0000"
+        "fecha": "Tue, 15 Dec 2026 18:49:00 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -580,13 +573,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
-      },
-      {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/7d5443dc04c6a1858af25bfda3c77ffb/adjuntos/326/imagenes/000/233/0000233539/1200x675/smart/audios-whatsappwebp.png",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 14:22:00 -0300"
+      },
+      {
+        "titulo": "Una empresa vinculada a un ejecutivo de Alibaba accedió a servidores con chips Nvidia restringidos para China",
+        "link": "https://www.infobae.com/tecno/2026/12/15/una-empresa-vinculada-a-un-ejecutivo-de-alibaba-accedio-a-servidores-con-chips-nvidia-restringidos-para-china/",
+        "imagen": "https://www.infobae.com/resizer/v2/24HZ6MLEENFNZBKQBQFRRWSDFY.jpg?auth=916106cae871cc8351b0d68191001cd46eea89feba2b9847291c1e96370c23cb&smart=true&width=1920&height=1280",
+        "fuente": "Infobae Tecno",
+        "fecha": "Tue, 15 Dec 2026 18:48:55 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "Una boda, una amistad rota y una ausencia que hace ruido: ¿qué pasó entre Tini Stoessel y Lizardo Ponce?",
-        "link": "https://www.eldia.com/espectaculos/una-boda-una-amistad-rota-y-una-ausencia-que-hace-ruido-que-paso-entre-tini-stoessel-y-lizardo-ponce-espectaculos_1797360259",
+        "titulo": "Premios Impulso 2026: la platense Lis García Calderón obtuvo el mayor galardón",
+        "link": "https://www.eldia.com/deportes/premios-impulso-2026-la-platense-lis-garcia-calderon-obtuvo-el-mayor-galardon-deportes_1797360718",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 15 Dec 2026 18:44:32 GMT"
+        "fecha": "Tue, 15 Dec 2026 18:52:24 GMT"
       },
       {
         "titulo": "Un reconocido meteorólogo que trabaja en La Plata sufrió un brutal accidente vial: \"Sobreviví de milagro\"",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "River vs Belgrano por el Trofeo de Campeones: cambio de horario y venta de entradas",
-        "link": "https://www.eldia.com/deportes/river-y-belgrano-con-horario-confirmado-para-el-trofeo-de-campeones-se-enfrentaran-este-sabado-a-las-20-deportes_1797272419",
+        "titulo": "El crédito por fuera de los bancos alcanzó un récord y las cuotas consumen el 40% de los salarios",
+        "link": "https://www.eldia.com/politica-y-economia/el-credito-por-fuera-de-los-bancos-alcanzo-un-record-y-las-cuotas-consumen-el-40-de-los-salarios-politica-y-economia_1797359972",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 15 Dec 2026 18:32:27 GMT"
+        "fecha": "Tue, 15 Dec 2026 18:39:32 GMT"
       },
       {
         "titulo": "Un graduado de Ingeniería de la UNLP asumirá como decano en la Universidad de California",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 12 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "Los nuevos valores para trabajadores autónomos: ARCA publicó las escalas",
-        "link": "https://www.eldia.com/politica-y-economia/los-nuevos-valores-para-trabajadores-autonomos-arca-publico-las-escalas-politica-y-economia_1797355392",
+        "titulo": "AFA-gate: indagarán a seis imputados por la mansión de Pilar",
+        "link": "https://www.eldia.com/politica-y-economia/afa-gate-indagaran-a-seis-imputados-por-la-mansion-de-pilar-politica-y-economia_1797358899",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 15 Dec 2026 17:23:26 GMT"
+        "fecha": "Tue, 15 Dec 2026 18:21:39 GMT"
       }
     ]
   }
