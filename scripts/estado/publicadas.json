@@ -1,36 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Patricia Bullrich cuestionó la condena al argentino Giuliani en Venezuela y aseguró que es un “rehén político”",
-   "link": "https://www.infobae.com/politica/2026/12/11/patricia-bullrich-cuestiono-la-condena-al-argentino-giuliani-en-venezuela-y-aseguro-que-es-un-rehen-politico/",
-   "categoria": "politica",
-   "cuando": "2026-12-11T12:46:47.286519+00:00"
-  },
-  {
-   "titulo": "Efectivo Sí tuvo pérdidas por más de $30.000 millones y dejó de operar como agente de Bolsa",
-   "link": "https://www.infobae.com/economia/2026/12/11/efectivo-si-tuvo-perdidas-por-mas-de-30000-millones-y-dejo-de-operar-como-agente-de-bolsa/",
-   "categoria": "economia",
-   "cuando": "2026-12-11T12:47:10.310543+00:00"
-  },
-  {
-   "titulo": "Mattia Colnaghi sueña con un gran 2027 en la Fórmula 3: \"El objetivo es ganar el título\"",
-   "link": "https://www.c5n.com/deportes/mattia-colnaghi-suena-un-gran-2027-la-formula-3-el-objetivo-es-ganar-el-titulo-n256761",
-   "categoria": "deportes",
-   "cuando": "2026-12-11T12:47:33.974177+00:00"
-  },
-  {
-   "titulo": "Avant, una financiera de Estados Unidos, notificó el robo de datos de casi 11 millones de personas",
-   "link": "https://www.infobae.com/tecno/2026/12/11/avant-una-financiera-de-estados-unidos-notifico-el-robo-de-datos-de-casi-11-millones-de-personas/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-11T12:47:58.393739+00:00"
-  },
-  {
-   "titulo": "“Corría el riesgo de sobresalir del halo”: el inédito problema que impidió volver a la Fórmula 1 a un piloto estrella",
-   "link": "https://www.infobae.com/deportes/2026/12/11/corria-el-riesgo-de-sobresalir-del-halo-el-inedito-problema-que-impidio-volver-a-la-formula-1-a-un-piloto-estrella/",
-   "categoria": "deportes",
-   "cuando": "2026-12-11T12:48:22.454212+00:00"
-  },
   {
    "titulo": "Maserati presentó el Tridente Concept Car: puertas ala de gaviota, cuatro plazas y anticipo de un nuevo motor V8 Nettuno",
    "link": "https://parabrisas.perfil.com/noticias/novedades/maserati-presento-el-tridente-concept-car-puertas-ala-de-gaviota-cuatro-plazas-y-anticipo-de-un-nuevo-motor-v8-nettuno.phtml",
@@ -10314,6 +10284,42 @@
    "link": "https://www.infobae.com/salud/2026/12/15/como-fortalecer-las-manos-7-ejercicios-para-ganar-fuerza-y-mejorar-el-agarre/",
    "categoria": "vida_sana",
    "cuando": "2026-12-15T12:46:34.448200+00:00"
+  },
+  {
+   "titulo": "ATE anunció un paro general el lunes 21 y cuestiona el cese de tareas de la CGT: \"Necesitamos un paro de verdad\"",
+   "link": "https://www.clarin.com/politica/ate-anuncio-paro-general-lunes-21-cuestiona-cese-tareas-cgt-necesitamos-paro-verdad_0_crYCiX3FOl.html",
+   "categoria": "politica",
+   "cuando": "2026-12-15T12:51:55.234226+00:00"
+  },
+  {
+   "titulo": "EEUU probó nuevos sistemas de mando de defensa aérea y antimisiles en Corea del Sur mientras Kim Jong-un refuerza su plan nuclear",
+   "link": "https://www.infobae.com/america/mundo/2026/12/15/eeuu-probo-nuevos-sistemas-de-mando-de-defensa-aerea-y-antimisiles-en-corea-del-sur-mientras-kim-jong-un-refuerza-su-plan-nuclear/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T12:52:19.452461+00:00"
+  },
+  {
+   "titulo": "El petróleo baja ligeramente ante la preocupación por el excedente de oferta",
+   "link": "https://www.ambito.com/uruguay/economia/el-petroleo-baja-ligeramente-la-preocupacion-el-excedente-oferta-n6355951",
+   "categoria": "economia",
+   "cuando": "2026-12-15T12:52:43.431456+00:00"
+  },
+  {
+   "titulo": "Inundaciones en Clorinda: más de 2.000 familias dejaron sus casas por la crecida del río",
+   "link": "https://www.c5n.com/sociedad/inundacion-formosa-clorinda-familias-vecinos-martes-15-diciembre-2026",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-15T12:53:07.348735+00:00"
+  },
+  {
+   "titulo": "Donald Trump y Xi Jinping en el G20: cena para dos y el tango de la atracción y el rechazo",
+   "link": "https://www.clarin.com/mundo/donald-trump-xi-jinping-g20-cena-tango-atraccion-rechazo_0_NS7ZbWPKAD.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T12:53:31.235191+00:00"
+  },
+  {
+   "titulo": "El dólar global se mantiene firme en medio de reuniones de bancos centrales",
+   "link": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-mantiene-firme-medio-reuniones-bancos-centrales-n6355947",
+   "categoria": "economia",
+   "cuando": "2026-12-15T12:53:55.870814+00:00"
   }
  ]
 }
