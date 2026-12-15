@@ -1,36 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Personal renovó su tienda en La Plata con espacios para probar productos tecnológicos",
-   "link": "https://www.0221.com.ar/la-plata/personal-renovo-su-tienda-la-plata-espacios-probar-productos-tecnologicos-n138862",
-   "categoria": "local",
-   "cuando": "2026-12-11T22:21:46.358782+00:00"
-  },
-  {
-   "titulo": "ANDIS: el juez Ariel Lijo rechazó el pedido de sobreseimiento de Diego Spagnuolo",
-   "link": "https://www.ambito.com/politica/andis-el-juez-ariel-lijo-rechazo-el-pedido-sobreseimiento-diego-spagnuolo-n6355072",
-   "categoria": "politica",
-   "cuando": "2026-12-11T22:22:11.227211+00:00"
-  },
-  {
-   "titulo": "Sebastián Beccacece y la chance de volver a dirigir en Argentina: \"Siempre estoy abierto a escuchar\"",
-   "link": "https://www.ole.com.ar/futbol-internacional/sebastian-beccacece-dirigir-club-argentina-seleccion-ecuador_0_cMb3EYCXNb.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-11T22:22:36.339261+00:00"
-  },
-  {
-   "titulo": "¿Puede la inteligencia artificial ser clave durante el embarazo? Un estudio analizó su posible rol",
-   "link": "https://www.infobae.com/tecno/2026/12/11/puede-la-inteligencia-artificial-ser-clave-durante-el-embarazo-un-estudio-analizo-su-posible-rol/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-11T22:23:01.013799+00:00"
-  },
-  {
-   "titulo": "Max Verstappen participó de una trivia sobre estadios y desató el furor de los fanáticos de Boca Juniors: “¡Es La Bombonera!\"",
-   "link": "https://www.infobae.com/deportes/2026/12/11/max-verstappen-participo-de-una-trivia-sobre-estadios-y-desato-el-furor-de-los-fanaticos-de-boca-juniors-es-la-bombonera/",
-   "categoria": "deportes",
-   "cuando": "2026-12-11T22:26:26.189868+00:00"
-  },
   {
    "titulo": "Salieron las entradas para Duki: cómo comprarlas y cuáles son las fechas para cada provincia de Argentina",
    "link": "https://www.c5n.com/ratingcero/salieron-las-entradas-duki-como-comprarlas-y-cuales-son-las-fechas-cada-provincia-argentina-n256823",
@@ -10818,6 +10788,24 @@
    "link": "https://www.infobae.com/economia/2026/12/15/el-riesgo-pais-cayo-tras-el-encuentro-entre-caputo-con-bessent-y-las-acciones-argentinas-subieron-hasta-7-en-wall-street/",
    "categoria": "economia",
    "cuando": "2026-12-15T22:21:42.161992+00:00"
+  },
+  {
+   "titulo": "Las perlitas de Colapinto en su última visita del año a la sede de Alpine: del homenaje especial al Mono Punch al gesto con una joven",
+   "link": "https://www.infobae.com/deportes/2026/12/15/las-perlitas-de-colapinto-en-su-ultima-visita-del-ano-a-la-sede-de-alpine-del-homenaje-especial-al-mono-punch-al-gesto-con-una-joven/",
+   "categoria": "deportes",
+   "cuando": "2026-12-15T22:26:50.658530+00:00"
+  },
+  {
+   "titulo": "Caso Ángel López: renunció la jueza que había restituido al nene a su madre, imputada por su muerte",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/15/caso-angel-lopez-renuncio-la-jueza-que-habia-restituido-al-nene-a-su-madre-imputada-por-su-muerte/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-15T22:27:14.890263+00:00"
+  },
+  {
+   "titulo": "Independiente: los dos referentes que deben definir su futuro",
+   "link": "https://www.ole.com.ar/independiente/lucianonakis-ivanmarcone-rodrigorey-independiente_0_wzK3DjxuIe.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-15T22:27:38.411707+00:00"
   }
  ]
 }
