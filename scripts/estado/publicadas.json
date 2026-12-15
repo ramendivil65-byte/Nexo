@@ -1,30 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Guatemala, tercer país con más desconfianza política en América Latina: crimen organizado desbordado y una economía que contrasta con el caos",
-   "link": "https://www.infobae.com/guatemala/2026/12/11/guatemala-tercer-pais-con-mas-desconfianza-politica-en-america-latina-crimen-organizado-desbordado-y-una-economia-que-contrasta-con-el-caos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T19:02:13.676941+00:00"
-  },
-  {
-   "titulo": "El dólar avanzó por quinto día consecutivo antes de una licitación clave de deuda",
-   "link": "https://www.infobae.com/economia/2026/12/11/el-dolar-avanzo-por-quinto-dia-consecutivo-antes-de-una-licitacion-clave-de-deuda/",
-   "categoria": "economia",
-   "cuando": "2026-12-11T19:02:37.834898+00:00"
-  },
-  {
-   "titulo": "La Policía Nacional Civil captura en Guatemala al extraditable número 51 del año, miembro de la secta Lev Tahor",
-   "link": "https://www.infobae.com/guatemala/2026/12/11/la-policia-nacional-civil-captura-en-guatemala-al-extraditable-numero-51-del-ano-miembro-de-la-secta-lev-tahor/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T19:03:02.298661+00:00"
-  },
-  {
-   "titulo": "OpenAI reveló cuánta agua y electricidad consume cada consulta de ChatGPT",
-   "link": "https://www.ambito.com/tecnologia/openai-revelo-cuanta-agua-y-electricidad-consume-cada-consulta-chatgpt-n6354413",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-11T19:06:25.000335+00:00"
-  },
   {
    "titulo": "¿Una motorhome eléctrica y autónoma de Tesla? Musk confirma el Robovan y abre la puerta al modo camper",
    "link": "https://www.ambito.com/autos/una-motorhome-electrica-y-autonoma-tesla-musk-confirma-el-robovan-y-abre-la-puerta-al-modo-camper-n6354432",
@@ -10782,6 +10758,24 @@
    "link": "https://www.infobae.com/tendencias/2026/12/15/hallaron-en-el-atlantico-el-primer-pulpo-de-aguas-profundas-con-dos-brazos-reproductores/",
    "categoria": "internacional",
    "cuando": "2026-12-15T19:02:37.804420+00:00"
+  },
+  {
+   "titulo": "La inflación en noviembre fue de 1,5% y acumuló 31,9% en los últimos doce meses",
+   "link": "https://www.infobae.com/economia/2026/12/15/la-inflacion-en-noviembre-fue-de-15-y-acumulo-319-en-los-ultimos-doce-meses/",
+   "categoria": "economia",
+   "cuando": "2026-12-15T19:06:43.383740+00:00"
+  },
+  {
+   "titulo": "Los tres entrenadores que tiene en carpeta la nueva dirigencia de Independiente y el campeón del mundo que Agüero quiere como refuerzo",
+   "link": "https://www.infobae.com/deportes/2026/12/15/los-tres-candidatos-a-entrenador-que-tiene-en-carpeta-la-nueva-dirigencia-de-independiente-y-el-campeon-del-mundo-que-aguero-quiere-como-refuerzo/",
+   "categoria": "deportes",
+   "cuando": "2026-12-15T19:07:07.019435+00:00"
+  },
+  {
+   "titulo": "Quién y por qué me llama un desconocido en WhatsApp: nueva función te dará estas respuestas",
+   "link": "https://www.infobae.com/tecno/2026/12/15/quien-y-por-que-me-llama-un-desconocido-en-whatsapp-nueva-funcion-te-dara-estas-respuestas/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-15T19:07:30.902730+00:00"
   }
  ]
 }
