@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Gadi Eisenkot habló con Donald Trump en su primer contacto internacional como primer ministro de Israel",
-   "link": "https://www.ambito.com/mundo/gadi-eisenkot-hablo-donald-trump-su-primer-contacto-internacional-como-primer-ministro-israel-n6354687",
-   "categoria": "politica",
-   "cuando": "2026-12-11T00:36:27.151807+00:00"
-  },
-  {
-   "titulo": "Asesinan a una mujer con ocho meses de embarazo y madre de seis hijos en Costa Rica",
-   "link": "https://www.infobae.com/costa-rica/2026/12/11/asesinan-a-una-mujer-con-ocho-meses-de-embarazo-y-madre-de-seis-hijos-en-costa-rica/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T00:36:51.374045+00:00"
-  },
   {
    "titulo": "Matías Biscay fue presentado como director técnico de Huracán: la razón por la que se separó de Marcelo Gallardo",
    "link": "https://www.infobae.com/deportes/2026/12/11/matias-biscay-fue-presentado-como-director-tecnico-de-huracan-la-razon-por-la-que-se-separo-de-marcelo-gallardo/",
@@ -10380,6 +10368,18 @@
    "link": "https://www.ole.com.ar/futbol-primera/belgrano-river-zielinski-renovacion-trofeo-campeones_0_KhUOb6HWOZ.html",
    "categoria": "deportes",
    "cuando": "2026-12-15T00:36:12.582070+00:00"
+  },
+  {
+   "titulo": "Una IA descubrió en internet una infidelidad que su protagonista creía bien escondida",
+   "link": "https://www.infobae.com/tecno/2026/12/15/una-ia-descubrio-en-internet-una-infidelidad-que-su-protagonista-creia-bien-escondida/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-15T00:41:29.486500+00:00"
+  },
+  {
+   "titulo": "El peronismo porteño puso fecha para la elección de sus autoridades, mientras sigue la tensión por Larreta",
+   "link": "https://www.ambito.com/politica/el-peronismo-porteno-puso-fecha-la-eleccion-sus-autoridades-mientras-sigue-la-tension-larreta-n6355719",
+   "categoria": "politica",
+   "cuando": "2026-12-15T00:41:52.986304+00:00"
   }
  ]
 }
