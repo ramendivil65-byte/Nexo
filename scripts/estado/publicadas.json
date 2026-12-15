@@ -1,24 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "La guía de la final del Clausura: hora, ingresos, nuevo VAR, premio económico y a qué copas clasifica el campeón",
-   "link": "https://www.ole.com.ar/futbol-primera/river-plate-rosario-central-final-torneo-clausura_0_jP2y35Yhf7.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-11T13:21:51.554318+00:00"
-  },
-  {
-   "titulo": "Cómo funcionan las computadoras cuánticas y por qué representan una amenaza a la seguridad digital",
-   "link": "https://www.infobae.com/tecno/2026/12/11/como-funcionan-las-computadoras-cuanticas-y-por-que-representan-una-amenaza-a-la-seguridad-digital/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-11T13:22:18.087861+00:00"
-  },
-  {
-   "titulo": "El periodismo debería estar en la agenda del G20",
-   "link": "https://www.infobae.com/america/opinion/2026/12/11/el-periodismo-deberia-estar-en-la-agenda-del-g20/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T13:22:44.395605+00:00"
-  },
   {
    "titulo": "Sorpresa en el mundo de los videojuegos: Lady Gaga será parte del elenco de \"The Witcher 4\"",
    "link": "https://www.ambito.com/espectaculos/sorpresa-el-mundo-los-videojuegos-lady-gaga-sera-parte-del-elenco-the-witcher-4-n6354797",
@@ -10290,6 +10272,36 @@
    "link": "https://www.c5n.com/sociedad/cambio-la-fecha-del-paro-aeronautico-que-pasara-los-vuelos-las-fiestas-n257087",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-15T13:23:30.848442+00:00"
+  },
+  {
+   "titulo": "Tras sobrevivir a una ejecución fallida, Christa Pike reclama una evaluación psicológica independiente",
+   "link": "https://www.ambito.com/mundo/tras-sobrevivir-una-ejecucion-fallida-christa-pike-reclama-una-evaluacion-psicologica-independiente-n6355979",
+   "categoria": "politica",
+   "cuando": "2026-12-15T13:26:22.972207+00:00"
+  },
+  {
+   "titulo": "El Salvador se corona campeona invicta del Torneo UNCAF Sub-16 Femenino en casa",
+   "link": "https://www.infobae.com/el-salvador/2026/12/15/el-salvador-se-corona-campeona-invicta-del-torneo-uncaf-sub-16-femenino-en-casa/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T13:26:46.891933+00:00"
+  },
+  {
+   "titulo": "Internaron a Antonio, el hijo de Luis Ventura y Fabiana Liuzzi, tras sufrir una crisis de 40 minutos: “Comenzó con pequeños episodios”",
+   "link": "https://www.infobae.com/teleshow/2026/12/15/internaron-a-antonio-el-hijo-de-luis-ventura-y-fabiana-liuzzi-tras-sufrir-una-crisis-de-40-minutos-comenzo-con-pequenos-episodios/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-15T13:27:09.944146+00:00"
+  },
+  {
+   "titulo": "A qué hora empieza el paro nacional del 21 de diciembre y qué sectores afecta",
+   "link": "https://www.c5n.com/sociedad/a-que-hora-empieza-el-paro-nacional-del-21-diciembre-y-que-sectores-afecta-n257085",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-15T13:27:33.242685+00:00"
+  },
+  {
+   "titulo": "La Inteligencia Artificial y el regreso de la magia",
+   "link": "https://www.infobae.com/america/opinion/2026/12/15/la-inteligencia-artificial-y-el-regreso-de-la-magia/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T13:27:56.516865+00:00"
   }
  ]
 }
