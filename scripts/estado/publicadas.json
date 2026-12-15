@@ -1,30 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Maserati presentó el Tridente Concept Car: puertas ala de gaviota, cuatro plazas y anticipo de un nuevo motor V8 Nettuno",
-   "link": "https://parabrisas.perfil.com/noticias/novedades/maserati-presento-el-tridente-concept-car-puertas-ala-de-gaviota-cuatro-plazas-y-anticipo-de-un-nuevo-motor-v8-nettuno.phtml",
-   "categoria": "autos",
-   "cuando": "2026-12-11T12:51:50.774717+00:00"
-  },
-  {
-   "titulo": "Casi 1 de cada 4 jóvenes estadounidenses ha sido diagnosticado de ansiedad",
-   "link": "https://www.infobae.com/salud/2026/12/11/casi-1-de-cada-4-jovenes-estadounidenses-ha-sido-diagnosticado-de-ansiedad/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-11T12:52:14.021860+00:00"
-  },
-  {
-   "titulo": "Javier Milei inaugura en Mar del Plata un centro de formación de Capital Humano",
-   "link": "https://www.c5n.com/politica/javier-milei-mar-del-plata-centro-formacion-capital-humano-11-diciembre-2026",
-   "categoria": "politica",
-   "cuando": "2026-12-11T12:52:37.955062+00:00"
-  },
-  {
-   "titulo": "Zaire Wade, hijo de Dwyane Wade, enfrenta cargos en California por intento de asesinato y crueldad animal",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/11/zaire-wade-hijo-de-dwyane-wade-enfrenta-cargos-en-california-por-intento-de-asesinato-y-crueldad-animal/",
-   "categoria": "deportes",
-   "cuando": "2026-12-11T12:53:01.145238+00:00"
-  },
   {
    "titulo": "Murió Don McLean, celebre cantautor estadounidense reconocido por su canción \"American Pie\"",
    "link": "https://www.ambito.com/espectaculos/murio-don-mclean-celebre-cantautor-estadounidense-reconocido-su-cancion-american-pie-n6354784",
@@ -10320,6 +10296,18 @@
    "link": "https://www.ambito.com/uruguay/economia/el-dolar-global-se-mantiene-firme-medio-reuniones-bancos-centrales-n6355947",
    "categoria": "economia",
    "cuando": "2026-12-15T12:53:55.870814+00:00"
+  },
+  {
+   "titulo": "Susto en el aeropuerto de Nueva York: chocaron dos aviones y hubo tres heridos",
+   "link": "https://www.ambito.com/mundo/susto-el-aeropuerto-nueva-york-chocaron-dos-aviones-y-hubo-tres-heridos-n6355974",
+   "categoria": "politica",
+   "cuando": "2026-12-15T12:56:33.509063+00:00"
+  },
+  {
+   "titulo": "Se reveló el testamento de Warren Buffett: cómo será la distribución de la fortuna multimillonaria",
+   "link": "https://www.c5n.com/mundo/se-revelo-el-testamento-warren-buffett-como-sera-la-distribucion-la-fortuna-multimillonaria-n257080",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T12:56:57.184125+00:00"
   }
  ]
 }
