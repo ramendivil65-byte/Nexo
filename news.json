@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T09:20:48.384427+00:00",
+  "actualizado": "2026-12-15T09:25:35.299779+00:00",
   "categorias": {
     "politica": [
       {
@@ -777,9 +777,23 @@
     ],
     "vida_sana": [
       {
-        "titulo": "Un entrenamiento sin máquinas ni grandes espacios: la tendencia de correr escaleras crece en Alemania",
-        "link": "https://www.infobae.com/salud/2026/12/15/un-entrenamiento-sin-maquinas-ni-grandes-espacios-la-tendencia-de-correr-escaleras-crece-en-alemania/",
-        "imagen": "https://www.infobae.com/resizer/v2/EGEW6EMGNVHI3IQUSWRBNHJZDQ.png?auth=8e5a369770ea71005ab908396bc6504dd303e300d936912a05c683152b843971&smart=true&width=2752&height=1536",
+        "titulo": "Después de comer en exceso: 5 consejos para volver al equilibrio",
+        "link": "https://www.infobae.com/salud/2026/12/15/despues-de-comer-en-exceso-5-consejos-para-volver-al-equilibrio/",
+        "imagen": "https://www.infobae.com/resizer/v2/WRZSBK3LTJGVPIBTLO3IM2CBME.png?auth=3ea6c699e5796bbe0de527eca78aeae331a3b0c23ebf4d828c64d51d03021fed&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
+      },
+      {
+        "titulo": "Halitosis, cuándo el mal aliento deja de ser transitorio",
+        "link": "https://www.infobae.com/salud/2026/12/15/halitosis-cuando-el-mal-aliento-deja-de-ser-transitorio/",
+        "imagen": "https://www.infobae.com/resizer/v2/KJFLE27G5ZBGPPVH2HB7T5F6DY.png?auth=d3879969a7f52bd4f365dbfd752e342b130c0647408e77291f6f0e658daa52a0&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
+      },
+      {
+        "titulo": "Pies y tobillos hinchados: 6 recomendaciones de especialistas para aliviar la acumulación de líquidos y prevenir las molestias",
+        "link": "https://www.infobae.com/salud/2026/12/15/pies-y-tobillos-hinchados-6-recomendaciones-de-especialistas-para-aliviar-la-acumulacion-de-liquidos-y-prevenir-las-molestias/",
+        "imagen": "https://www.infobae.com/resizer/v2/2K4THZOEV5EUHLCPLRJPLC4GRA.png?auth=71bdbd6eeb623bcfb049aac8c2ec60b732cf2655ae94d9ea2116e551d9450e46&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
       },
@@ -798,23 +812,9 @@
         "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Después de comer en exceso: 5 consejos para volver al equilibrio",
-        "link": "https://www.infobae.com/salud/2026/12/15/despues-de-comer-en-exceso-5-consejos-para-volver-al-equilibrio/",
-        "imagen": "https://www.infobae.com/resizer/v2/WRZSBK3LTJGVPIBTLO3IM2CBME.png?auth=3ea6c699e5796bbe0de527eca78aeae331a3b0c23ebf4d828c64d51d03021fed&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "Halitosis, cuándo el mal aliento deja de ser transitorio",
-        "link": "https://www.infobae.com/salud/2026/12/15/halitosis-cuando-el-mal-aliento-deja-de-ser-transitorio/",
-        "imagen": "https://www.infobae.com/resizer/v2/KJFLE27G5ZBGPPVH2HB7T5F6DY.png?auth=d3879969a7f52bd4f365dbfd752e342b130c0647408e77291f6f0e658daa52a0&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "Pies y tobillos hinchados: 6 recomendaciones de especialistas para aliviar la acumulación de líquidos y prevenir las molestias",
-        "link": "https://www.infobae.com/salud/2026/12/15/pies-y-tobillos-hinchados-6-recomendaciones-de-especialistas-para-aliviar-la-acumulacion-de-liquidos-y-prevenir-las-molestias/",
-        "imagen": "https://www.infobae.com/resizer/v2/2K4THZOEV5EUHLCPLRJPLC4GRA.png?auth=71bdbd6eeb623bcfb049aac8c2ec60b732cf2655ae94d9ea2116e551d9450e46&smart=true&width=2752&height=1536",
+        "titulo": "Un entrenamiento sin máquinas ni grandes espacios: la tendencia de correr escaleras crece en Alemania",
+        "link": "https://www.infobae.com/salud/2026/12/15/un-entrenamiento-sin-maquinas-ni-grandes-espacios-la-tendencia-de-correr-escaleras-crece-en-alemania/",
+        "imagen": "https://www.infobae.com/resizer/v2/EGEW6EMGNVHI3IQUSWRBNHJZDQ.png?auth=8e5a369770ea71005ab908396bc6504dd303e300d936912a05c683152b843971&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Tue, 15 Dec 2026 09:00:01 +0000"
       }
