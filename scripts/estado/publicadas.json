@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "El hombre que habría fingido ser un maniquí en Guatemala no será procesado penalmente y podría recibir atención psiquiátrica",
-   "link": "https://www.infobae.com/guatemala/2026/12/11/el-hombre-que-habria-fingido-ser-un-maniqui-en-guatemala-no-sera-procesado-penalmente-y-podria-recibir-atencion-psiquiatrica/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T02:26:43.736963+00:00"
-  },
-  {
-   "titulo": "La historia detrás del video de Franco Colapinto como copiloto de avión que causó furor: “Cuidado”",
-   "link": "https://www.infobae.com/deportes/2026/12/11/la-historia-detras-del-video-de-franco-colapinto-como-copiloto-de-avion-cuidado/",
-   "categoria": "deportes",
-   "cuando": "2026-12-11T02:27:08.129907+00:00"
-  },
   {
    "titulo": "Microsoft confirma problemas con Bluetooth en Windows 11 tras última actualización",
    "link": "https://www.infobae.com/tecno/2026/12/11/microsoft-confirma-problemas-con-bluetooth-en-windows-11-tras-ultima-actualizacion/",
@@ -10338,6 +10326,18 @@
    "link": "https://www.infobae.com/guatemala/2026/12/15/guatemala-concede-el-premio-nacional-de-literatura-miguel-angel-asturias-2026-al-sacerdote-jesuita-ricardo-falla/",
    "categoria": "internacional",
    "cuando": "2026-12-15T02:16:42.920248+00:00"
+  },
+  {
+   "titulo": "Le atajó un penal a su propia novia y la eliminó del Campeonato Paulista: \"En la cancha somos oponentes\"",
+   "link": "https://www.c5n.com/deportes/le-atajo-un-penal-su-propia-novia-y-la-elimino-del-campeonato-paulista-en-la-cancha-somos-oponentes-n257062",
+   "categoria": "deportes",
+   "cuando": "2026-12-15T02:31:59.881736+00:00"
+  },
+  {
+   "titulo": "Ganar 100 dólares nunca fue tan fácil: ser el doble perfecto de Jensen Huang, CEO de Nvidia",
+   "link": "https://www.infobae.com/tecno/2026/12/15/ganar-100-dolares-nunca-fue-tan-facil-ser-el-doble-perfecto-de-jensen-huang-ceo-de-nvidia/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-15T02:32:22.987682+00:00"
   }
  ]
 }
