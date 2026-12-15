@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-15T14:55:47.208494+00:00",
+  "actualizado": "2026-12-15T15:01:34.079728+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "Cambio en la diplomacia: Javier Milei eligió al empresario Jorge O'Reilly como embajador en Chile",
         "link": "https://www.ambito.com/politica/cambio-la-diplomacia-javier-milei-eligio-al-empresario-jorge-oreilly-como-embajador-chile-n6356049",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/69a22617757e2495e409c6d54827bbcf/adjuntos/239/imagenes/043/282/0043282255/1200x675/584x355:604x375/kast-milei.jpg",
         "fuente": "Ámbito",
         "fecha": "Tue, 15 Dec 2026 11:46:00 -0300"
       },
@@ -47,7 +47,7 @@
       {
         "titulo": "El Gobierno rompió el silencio por el caso PAMI en Santa Cruz: qué dijo sobre Jairo Guzmán",
         "link": "https://www.ambito.com/politica/el-gobierno-rompio-el-silencio-el-caso-pami-santa-cruz-que-dijo-jairo-guzman-n6356044",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/fe12cabd253871ac28cfac2f7657a316/adjuntos/239/imagenes/043/834/0043834895/1200x675/664x389:684x409/captura-ravier-conferencia.jpg",
         "fuente": "Ámbito",
         "fecha": "Tue, 15 Dec 2026 11:39:00 -0300"
       },
@@ -200,7 +200,7 @@
         "link": "https://www.infobae.com/deportes/2026/12/15/se-modifico-el-horario-del-trofeo-de-campeones-entre-river-plate-y-belgrano-de-cordoba/",
         "imagen": "https://www.infobae.com/resizer/v2/D2DNRPGSEVHRDIOESDSUW6KGIA.JPG?auth=4a669e3f9d689cae91b71490a645e662ee0dd7446a91f6715d1a9f677eb9419c&smart=true&width=1576&height=887",
         "fuente": "Infobae",
-        "fecha": "Tue, 15 Dec 2026 14:54:54 +0000"
+        "fecha": "Tue, 15 Dec 2026 14:57:38 +0000"
       },
       {
         "titulo": "Los reconocimientos a Ponzio y Correa por la consagración de River en el Clausura",
@@ -208,6 +208,13 @@
         "imagen": "https://www.ole.com.ar/images/2026/12/07/zrkgnkBN4_1200x630__1.jpg",
         "fuente": "Olé",
         "fecha": "Tue, 15 Dec 2026 14:21:52 +0000"
+      },
+      {
+        "titulo": "Gimnasia se asegura a Auzmendi ¿y recompra Miramón?",
+        "link": "https://www.eldia.com/deportes/gimnasia-se-asegura-a-auzmendi-y-recompra-miramon-deportes_1797346498",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Tue, 15 Dec 2026 14:55:12 GMT"
       },
       {
         "titulo": "Boca y River definen cuál es el mejor equipo de la historia",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Tue, 15 Dec 2026 08:39:37 GMT"
-      },
-      {
-        "titulo": "Fabricio Pérez, cerca de irse a jugar a la MLS",
-        "link": "https://www.eldia.com/deportes/fabricio-perez-cerca-de-portland-timbers-la-oferta-que-rechazo-estudiantes-y-el-monto-que-pretende-deportes_1797273456",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Tue, 15 Dec 2026 07:50:12 GMT"
       },
       {
         "titulo": "Gimnasia se despide de Pedro Silva Torrejón y avanza con la llegada de Milton Casco",
@@ -440,11 +440,11 @@
         "fecha": "Tue, 15 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Tras el escándalo con La Joaqui, se filtró el exabrupto de Luck Ra sobre su vínculo con Tiago PZK",
-        "link": "https://www.c5n.com/ratingcero/tras-el-escandalo-la-joaqui-se-filtro-el-exabrupto-luck-ra-su-vinculo-tiago-pzk-n257095",
-        "imagen": "https://media.c5n.com/p/64285ea751b6fd0d073f62f699e535d7/adjuntos/326/imagenes/000/397/0000397940/1200x675/smart/la-joaqui-luck-ra-tiago.jpg",
+        "titulo": "Estreno de Avengers: Doomsday: cuál es la diferencia entre Infinity Vision y la versión normal",
+        "link": "https://www.c5n.com/ratingcero/estreno-avengers-doomsday-cual-es-la-diferencia-infinity-vision-y-la-version-normal-n257066",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 11:20:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 12:00:00 -0300"
       },
       {
         "titulo": "Duna: Parte Tres tiene más acción, igual despliegue visual, pero menos carga dramática",
@@ -468,11 +468,11 @@
         "fecha": "Tue, 15 Dec 2026 11:10:00 -0300"
       },
       {
-        "titulo": "Qué series y películas son \"indispensables\" antes de ver Avengers: Doomsday",
-        "link": "https://www.c5n.com/ratingcero/que-series-y-peliculas-son-indispensables-antes-ver-avengers-doomsday-n257065",
-        "imagen": "https://media.c5n.com/p/534891d63d065ebbcbf3cfc0fde23529/adjuntos/326/imagenes/000/414/0000414429/avengers-doomsday-1.jpg",
+        "titulo": "Tras el escándalo con La Joaqui, se filtró el exabrupto de Luck Ra sobre su vínculo con Tiago PZK",
+        "link": "https://www.c5n.com/ratingcero/tras-el-escandalo-la-joaqui-se-filtro-el-exabrupto-luck-ra-su-vinculo-tiago-pzk-n257095",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 10:30:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 11:20:00 -0300"
       },
       {
         "titulo": "Adrián Suar: “Es muy fuerte lo que va a pasar con 'Felicidades'”",
@@ -496,11 +496,11 @@
         "fecha": "Tue, 15 Dec 2026 07:00:00 -0300"
       },
       {
-        "titulo": "Pampita habló por primera vez de su vínculo con Agustín Rada tras la foto de la polémica",
-        "link": "https://www.c5n.com/ratingcero/pampita-hablo-primera-vez-su-vinculo-agustin-rada-la-foto-la-polemica-n257091",
-        "imagen": "https://media.c5n.com/p/4e9f1fd35ffd79d6909e9f132b001a43/adjuntos/326/imagenes/000/414/0000414500/1200x675/smart/pmapita-agustin-rada.jpg",
+        "titulo": "Qué series y películas son \"indispensables\" antes de ver Avengers: Doomsday",
+        "link": "https://www.c5n.com/ratingcero/que-series-y-peliculas-son-indispensables-antes-ver-avengers-doomsday-n257065",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 15 Dec 2026 10:28:00 -0300"
+        "fecha": "Tue, 15 Dec 2026 10:30:00 -0300"
       },
       {
         "titulo": "Medio y Medio ya tiene su grilla para el verano: ¿quiénes y cuándo tocan?",
