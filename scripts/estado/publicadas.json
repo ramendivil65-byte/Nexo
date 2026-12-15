@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "El dictador Daniel Ortega estaría grave en un hospital de Managua bajo estricto hermetismo oficial",
-   "link": "https://www.infobae.com/nicaragua/2026/12/11/el-dictador-daniel-ortega-estaria-grave-en-un-hospital-de-managua-bajo-estricto-hermetismo-oficial/",
-   "categoria": "internacional",
-   "cuando": "2026-12-11T21:16:39.552399+00:00"
-  },
-  {
-   "titulo": "Confirmaron qué día se les pagará el aguinaldo a los trabajadores municipales de La Plata",
-   "link": "https://www.0221.com.ar/la-plata/confirmaron-que-dia-se-les-pagara-el-aguinaldo-los-trabajadores-municipales-la-plata-n138863",
-   "categoria": "local",
-   "cuando": "2026-12-11T21:17:06.163742+00:00"
-  },
   {
    "titulo": "Honduras activa alerta internacional de Interpol contra Mario Moncada y Marco Zelaya por presunta corrupción",
    "link": "https://www.infobae.com/honduras/2026/12/11/honduras-activa-alerta-internacional-de-interpol-contra-mario-moncada-y-marco-zelaya-por-presunta-corrupcion/",
@@ -10884,6 +10872,24 @@
    "link": "https://www.c5n.com/sociedad/crimen-ramiro-quienes-son-los-tres-jovenes-graves-antecedentes-que-busca-la-policia-n257122",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-15T21:16:39.793642+00:00"
+  },
+  {
+   "titulo": "Fiyi declara el estado de desastre nacional: tras 110 años, una localidad agrícola no registró lluvias durante todo noviembre",
+   "link": "https://www.infobae.com/america/mundo/2026/12/15/fiyi-declara-el-estado-de-desastre-nacional-tras-110-anos-una-localidad-agricola-no-registro-lluvias-durante-todo-noviembre/",
+   "categoria": "internacional",
+   "cuando": "2026-12-15T21:21:34.814608+00:00"
+  },
+  {
+   "titulo": "El Banco Central realizó la mayor compra de dólares del mes y las reservas superaron los USD 50.000 millones",
+   "link": "https://www.infobae.com/economia/2026/12/15/el-banco-central-realizo-la-mayor-compra-de-dolares-del-mes-y-las-reservas-superaron-los-usd-50000-millones/",
+   "categoria": "economia",
+   "cuando": "2026-12-15T21:21:57.945617+00:00"
+  },
+  {
+   "titulo": "La increíble revelación de Santiago Espíndola sobre su festejo tras el título con River Plate: “No me reconoció nadie”",
+   "link": "https://www.infobae.com/deportes/2026/12/15/la-increible-revelacion-de-santiago-espindola-sobre-su-festejo-tras-el-titulo-con-river-plate-no-me-reconocio-nadie/",
+   "categoria": "deportes",
+   "cuando": "2026-12-15T21:22:21.813522+00:00"
   }
  ]
 }
