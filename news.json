@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T10:50:53.132741+00:00",
+  "actualizado": "2026-12-16T10:55:38.815166+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,13 +547,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -582,13 +575,6 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/97eb1e2061514d8cfaee0f30b65e5e3c/adjuntos/326/imagenes/000/409/0000409485/1200x675/smart/gta-ps5.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 20:16:00 -0300"
+      },
+      {
+        "titulo": "Microsoft rehace la app de Xbox para PC: ahora abre un 84% más rápido y usa mucho menos memoria RAM",
+        "link": "https://www.infobae.com/tecno/2026/12/16/microsoft-rehace-la-app-de-xbox-para-pc-ahora-abre-un-84-mas-rapido-y-usa-mucho-menos-memoria-ram/",
+        "imagen": "https://www.infobae.com/resizer/v2/TOPZOBE7ZIPI3FSFG2QX3P6TMI.jpg?auth=95b517f1d52870bc69de2941ab195f7ac43638997831d89cc433a9f27b42ef87&smart=true&width=3000&height=1968",
+        "fuente": "Infobae Tecno",
+        "fecha": "Wed, 16 Dec 2026 03:25:16 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "No sólo las PASO: todos los cambios que introducirá la reforma electoral si se aprueba en Diputados",
-        "link": "https://www.eldia.com/politica-y-economia/no-solo-las-paso-todos-los-cambios-que-introducira-la-reforma-electoral-si-se-aprueba-en-diputados-politica-y-economia_1797417896",
+        "titulo": "Una camioneta atropelló a dos jubilados en Quilmes Oeste",
+        "link": "https://www.eldia.com/quilmes/una-camioneta-atropello-a-dos-jubilados-en-quilmes-oeste-quilmes_1797417120",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 10:50:01 GMT"
+        "fecha": "Wed, 16 Dec 2026 10:49:02 GMT"
       },
       {
         "titulo": "Casa Pulsar lanzó una campaña solidaria en La Plata para regalar juguetes esta Navidad",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "Se desató un principio de incendio en los archivos de Tribunales en Quilmes",
-        "link": "https://www.eldia.com/quilmes/se-desato-un-principio-de-incendio-en-los-archivos-de-tribunales-en-quilmes-quilmes_1797416700",
+        "titulo": "Cuenta DNI del Banco Provincia: los descuentos de este miércoles 16 de diciembre 2026",
+        "link": "https://www.eldia.com/la-ciudad/cuenta-dni-del-banco-provincia-los-descuentos-de-este-miercoles-16-de-diciembre-2026-la-ciudad_1797417540",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 10:31:44 GMT"
+        "fecha": "Wed, 16 Dec 2026 10:44:05 GMT"
       },
       {
         "titulo": "De la mano de No Juegan con Nadie, la tarde de 0221 Play sigue a pura info y entretenimiento",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 12 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "Calor con algunas nubes en Quilmes y Berazategui",
-        "link": "https://www.eldia.com/quilmes/calor-con-algunas-nubes-en-quilmes-y-berazategui-quilmes_1797415860",
+        "titulo": "Sube la temperatura este miércoles en La Plata a días del verano: lluvias a la vista",
+        "link": "https://www.eldia.com/la-ciudad/sube-la-temperatura-este-miercoles-en-la-plata-a-dias-del-verano-lluvias-a-la-vista-la-ciudad_1797416220",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 10:25:00 GMT"
+        "fecha": "Wed, 16 Dec 2026 10:25:20 GMT"
       }
     ]
   }
