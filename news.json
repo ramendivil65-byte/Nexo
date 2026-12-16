@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T18:50:47.518637+00:00",
+  "actualizado": "2026-12-16T18:55:46.370620+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Diputados debate la suspensión de las PASO, la Ley de Soberanía y el nuevo régimen de Biocombustibles",
         "link": "https://www.c5n.com/politica/sesion-diputados-reforma-electoral-paso-ley-soberania-miercoles-16-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/19dfb330ff08aa78c348385e1064be2c/adjuntos/326/imagenes/000/404/0000404216/1200x675/smart/camara-diputados-sesion-21-10-2026-1.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 15:46:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Coimas en ANDIS: la Justicia ratificó los procesamientos de Diego Spagnuolo y sus cómplices",
         "link": "https://www.c5n.com/politica/coimas-andis-la-justicia-ratifico-los-procesamientos-diego-spagnuolo-y-sus-complices-n257234",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a100ea573006fb62cd884f395f84805b/adjuntos/326/imagenes/000/346/0000346522/1200x675/smart/diego-spagnuolo.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 15:00:00 -0300"
       },
@@ -105,7 +105,7 @@
       {
         "titulo": "Paritarias: trabajadores acordaron 28,3% de aumento y el salario inicial sube a $2.726.216,07",
         "link": "https://www.c5n.com/economia/paritarias-trabajadores-acordaron-283-aumento-y-el-salario-inicial-sube-272621607-n257243",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/d9b9c572425ff6f793e94b2577e86fbe/adjuntos/326/imagenes/000/414/0000414681/bono-fiestas-fin-ano.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 15:47:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "Alertan que el salario mínimo vital y móvil tendría que estar arriba de los $3 millones",
         "link": "https://www.c5n.com/economia/alertan-que-el-salario-minimo-vital-y-movil-tendria-que-estar-arriba-los-3-millones-n257240",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/d36b54085d386e1cb24812e3b3a5fbc4/adjuntos/326/imagenes/000/328/0000328364/1200x675/smart/salarios.png",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 15:39:00 -0300"
       },
@@ -231,6 +231,13 @@
         "fecha": "Wed, 16 Dec 2026 15:11:52 GMT"
       },
       {
+        "titulo": "Se agravó el conflicto de Facundo Farías con San Lorenzo y podría volver a Estudiantes",
+        "link": "https://www.0221.com.ar/estudiantes/se-agravo-el-conflicto-facundo-farias-san-lorenzo-y-podria-volver-estudiantes-n139093",
+        "imagen": "https://media.0221.com.ar/p/f339f5d816e93effac3811a305d3a293/adjuntos/357/imagenes/100/308/0100308626/1200x630/smart/facundo-farias-san-lorenzo.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Wed, 16 Dec 2026 15:51:00 -0300"
+      },
+      {
         "titulo": "La planificación de Estudiantes para la pretemporada: ¿cómo y dónde será?",
         "link": "https://www.0221.com.ar/estudiantes/la-planificacion-estudiantes-la-pretemporada-como-y-donde-sera-n139091",
         "imagen": "https://media.0221.com.ar/p/634a74414fcafe51fec99a0340d185bd/adjuntos/357/imagenes/100/306/0100306041/1200x630/1735x876:1755x896/estudiantes-final-copa-libertadores-2026-ultimo-entrenamiento-27-cacique-alexander-medina.jpg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/d64eaacbe37a00a41b33dcae2bf6f29b/adjuntos/357/imagenes/100/306/0100306362/1200x630/smart/estudiantes-palmeiras-final-copa-libertadores-3-benedetti.jpg",
         "fuente": "0221 Deportes",
         "fecha": "Wed, 16 Dec 2026 15:08:00 -0300"
-      },
-      {
-        "titulo": "José Sosa renovó su contrato con Estudiantes y seguirá jugando en el Pincha a los 41 años",
-        "link": "https://www.0221.com.ar/estudiantes/jose-sosa-renovo-su-contrato-estudiantes-y-seguira-jugando-el-pincha-los-41-anos-n139085",
-        "imagen": "https://media.0221.com.ar/p/e4a6a6c575bc7a8da15d0a4a576eed72/adjuntos/357/imagenes/100/303/0100303903/1200x630/1048x410:1068x430/estudiantes-independiente-rivadavia-festejo-sosa.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Wed, 16 Dec 2026 14:26:00 -0300"
       },
       {
         "titulo": "River deja Ezeiza y mudará a la Primera a un predio a un kilómetro del Monumental",
@@ -368,11 +368,11 @@
         "fecha": "Wed, 16 Dec 2026 15:27:18 +0000"
       },
       {
-        "titulo": "Brasil: un ciudadano alemán fue detenido con casi 950 nidos de hormigas silvestres valuados en USD 150.000",
-        "link": "https://www.infobae.com/america/mundo/2026/12/16/brasil-un-ciudadano-aleman-fue-detenido-con-casi-950-nidos-de-hormigas-silvestres-valuados-en-usd-150000/",
-        "imagen": "https://www.infobae.com/resizer/v2/J7DUMV3EQJCQ5O7W4FXGFJMBVA.png?auth=53a157238e7774002eff6ba98b28c81b35796135a4be5a62a354d93e702ad678&smart=true&width=1303&height=736",
+        "titulo": "Reforma presupuestaria de Nicaragua recortó USD 124,96 millones a proyectos ligados a empresas chinas",
+        "link": "https://www.infobae.com/nicaragua/2026/12/16/reforma-presupuestaria-de-nicaragua-recorto-usd-12496-millones-a-proyectos-ligados-a-empresas-chinas/",
+        "imagen": "https://www.infobae.com/resizer/v2/SZZAWFG6URDSVKG3XT4BZ7KVUM.png?auth=0bf5d5c8367d70d7f7700295808f94c4386c84fbf3be88660d21a8b3a50be289&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Wed, 16 Dec 2026 18:38:47 +0000"
+        "fecha": "Wed, 16 Dec 2026 18:50:22 +0000"
       },
       {
         "titulo": "Brasil estrena la jornada laboral de cinco días y pasa de 44 a 42 horas semanales, sin recorte salarial",
@@ -396,11 +396,11 @@
         "fecha": "Wed, 16 Dec 2026 14:37:37 +0000"
       },
       {
-        "titulo": "¿Cómo decide un conductor si acepta un viaje? La tecnología detrás de la tarifa de las apps de movilidad",
-        "link": "https://www.infobae.com/america/inhouse/2026/12/16/como-decide-un-conductor-si-acepta-un-viaje-la-tecnologia-detras-de-la-tarifa-de-las-apps-de-movilidad/",
-        "imagen": "https://www.infobae.com/resizer/v2/GHJ2CCIMJJDGTBQJ4PCUYNOWN4.jpg?auth=cb842ab442e6bd8640a7a6aba3811eec34f68def6370a79e9091a23cd966c8dd&smart=true&width=8192&height=5464",
+        "titulo": "Diciembre deja registros de hasta 42,5 °C de sensación térmica en Costa Rica",
+        "link": "https://www.infobae.com/costa-rica/2026/12/16/diciembre-deja-registros-de-hasta-425-c-de-sensacion-termica-en-costa-rica/",
+        "imagen": "https://www.infobae.com/resizer/v2/77JQJ6ZXNNDK3BCIMFU53CEATM.jpg?auth=d6c17680f4c99452d9170b75cfa12aa9bc2d7a121b941a3249019165fbd1a370&smart=true&width=1280&height=720",
         "fuente": "Infobae",
-        "fecha": "Wed, 16 Dec 2026 18:15:52 +0000"
+        "fecha": "Wed, 16 Dec 2026 18:49:59 +0000"
       },
       {
         "titulo": "Jueces de EEUU acusan al ICE de mentir y fabricar pruebas para justificar detenciones",
@@ -424,11 +424,11 @@
         "fecha": "Wed, 16 Dec 2026 14:32:34 +0000"
       },
       {
-        "titulo": "El metro de Nueva York tendrá 200 policías adicionales tras el aumento de las agresiones graves",
-        "link": "https://www.infobae.com/estados-unidos/2026/12/16/el-metro-de-nueva-york-tendra-200-policias-adicionales-tras-el-aumento-de-las-agresiones-graves/",
-        "imagen": "https://www.infobae.com/resizer/v2/S6ABWURLPVGHTFUFZYRYX7ZSIQ.JPG?auth=f50beaceec70c3d13bc09507d1d3a2f2c288c8ede6afe247367433d54f3eb3e3&smart=true&width=5112&height=3408",
+        "titulo": "El Festival de Cine de Berlín otorgará a Gus Van Sant un Oso de Oro honorífico",
+        "link": "https://www.infobae.com/cultura/2026/12/16/el-festival-de-cine-de-berlin-otorgara-a-gus-van-sant-un-oso-de-oro-honorifico/",
+        "imagen": "https://www.infobae.com/resizer/v2/MDPYVCYTCVFPNHQTF5VDWMUAZU.jpg?auth=dfd38132885060226041be113f031d33ee26f54cad5074d580976cf7e3d57ab6&smart=true&width=1920&height=1280",
         "fuente": "Infobae",
-        "fecha": "Wed, 16 Dec 2026 18:06:33 +0000"
+        "fecha": "Wed, 16 Dec 2026 18:49:39 +0000"
       }
     ],
     "espectaculos": [
@@ -440,11 +440,11 @@
         "fecha": "Wed, 16 Dec 2026 14:31:00 -0300"
       },
       {
-        "titulo": "El mensaje de la hija de Andrea del Boca por el saludo de cumpleaños: \"Le dio culpa\"",
-        "link": "https://www.c5n.com/ratingcero/el-mensaje-la-hija-andrea-del-boca-el-saludo-cumpleanos-le-dio-culpa-n257233",
-        "imagen": "https://media.c5n.com/p/1f3572b54eedef176675253c788ed246/adjuntos/326/imagenes/000/415/0000415014/1200x675/smart/andrea-del-boa-y-su-hija-anna-chiara-redes.jpg",
+        "titulo": "Nora Colosimo habló de su hermano preso por abuso sexual de cuatro menores: \"Para mí no existe\"",
+        "link": "https://www.c5n.com/ratingcero/nora-colosimo-hablo-su-hermano-preso-abuso-sexual-cuatro-menores-para-mi-no-existe-n257238",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 16 Dec 2026 15:44:00 -0300"
+        "fecha": "Wed, 16 Dec 2026 15:51:00 -0300"
       },
       {
         "titulo": "Rating del martes: MasterChef Celebrity se impuso con su gala de última oportunidad, en la que sólo un famoso logró salvarse",
@@ -468,11 +468,11 @@
         "fecha": "Wed, 16 Dec 2026 14:11:00 -0300"
       },
       {
-        "titulo": "Detuvieron a uno de los más famosos actores de cine para adultos: de qué se lo acusa",
-        "link": "https://www.c5n.com/ratingcero/detuvieron-uno-los-mas-famosos-actores-cine-adultos-que-se-lo-acusa-n257239",
-        "imagen": "https://media.c5n.com/p/3261df7a076a1275c9b8d02c1900eead/adjuntos/326/imagenes/000/415/0000415011/1200x675/smart/nacho-vidal.jpg",
+        "titulo": "El mensaje de la hija de Andrea del Boca por el saludo de cumpleaños: \"Le dio culpa\"",
+        "link": "https://www.c5n.com/ratingcero/el-mensaje-la-hija-andrea-del-boca-el-saludo-cumpleanos-le-dio-culpa-n257233",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 16 Dec 2026 15:29:00 -0300"
+        "fecha": "Wed, 16 Dec 2026 15:44:00 -0300"
       },
       {
         "titulo": "Xuxa en Vélez 2027: hoy salen las entradas para la segunda fecha, cómo comprarlas",
@@ -496,11 +496,11 @@
         "fecha": "Wed, 16 Dec 2026 14:04:00 -0300"
       },
       {
-        "titulo": "Inesperado: una conductora pidió dejar un programa por diferencias con un compañero porque \"existieron roces\"",
-        "link": "https://www.c5n.com/ratingcero/inesperado-una-conductora-pidio-dejar-un-programa-diferencias-un-companero-porque-existieron-roces-n257202",
-        "imagen": "https://media.c5n.com/p/c62bb4326d29f585f1caffd5bde12731/adjuntos/326/imagenes/000/414/0000414939/1200x675/smart/conductores-diferencias.jpeg",
+        "titulo": "Detuvieron a uno de los más famosos actores de cine para adultos: de qué se lo acusa",
+        "link": "https://www.c5n.com/ratingcero/detuvieron-uno-los-mas-famosos-actores-cine-adultos-que-se-lo-acusa-n257239",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 16 Dec 2026 15:15:00 -0300"
+        "fecha": "Wed, 16 Dec 2026 15:29:00 -0300"
       },
       {
         "titulo": "Lali y Miranda! llegan al Movistar Arena con BOM: fechas, entradas, canciones y todo sobre el show",
@@ -533,11 +533,11 @@
         "fecha": "Wed, 16 Dec 2026 12:18:00 -0300"
       },
       {
-        "titulo": "Apple y Micron fabricarán en Estados Unidos la memoria para los módems 5G de los iPhone",
-        "link": "https://www.infobae.com/tecno/2026/12/16/apple-y-micron-fabricaran-en-estados-unidos-la-memoria-para-los-modems-5g-de-los-iphone/",
-        "imagen": "https://www.infobae.com/resizer/v2/NPR6DX3OOFELPJQCTDTS2DXDLY.jpg?auth=081112fc652f80ed09f52877be281fd215a6e050957a29a064b7285b11bd094d&smart=true&width=1920&height=1351",
+        "titulo": "La IA puede adivinar la clave del celular con solo mirar las manos: un experimento con ChatGPT lo demuestra",
+        "link": "https://www.infobae.com/tecno/2026/12/16/la-ia-puede-adivinar-la-clave-del-celular-con-solo-mirar-las-manos-un-experimento-con-chatgpt-lo-demuestra/",
+        "imagen": "https://www.infobae.com/resizer/v2/Y22Q4ED6SJHUNCAA2IDVSI2YEU.jpg?auth=0b7af0def1dcb3582ae8625460c1ce3e85b0f4a45b84994f819f0f981b1f1d3c&smart=true&width=1366&height=768",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 16 Dec 2026 18:26:52 +0000"
+        "fecha": "Wed, 16 Dec 2026 18:53:47 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,13 +545,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
-      },
-      {
-        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
-        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -568,11 +561,11 @@
         "fecha": "Tue, 15 Dec 2026 23:26:00 -0300"
       },
       {
-        "titulo": "YouTube Premium suma nuevas funciones: iconos personalizados, cola de vídeos en televisores y ‘On-the-go’ en iOS",
-        "link": "https://www.infobae.com/tecno/2026/12/16/youtube-premium-suma-nuevas-funciones-iconos-personalizados-cola-de-videos-en-televisores-y-on-the-go-en-ios/",
-        "imagen": "https://www.infobae.com/resizer/v2/D7H2IC34KNCK3K3PX6GF5ODTMQ.png?auth=594e48bffbcdf001cc9d34a45f96c5d5e2d0449f7cb660dde44a60e76dde0afb&smart=true&width=1920&height=1080",
+        "titulo": "Bucaramanga vs. Santa Fe ver online gratis: Xuper TV, Fútbol Libre y Roja Directa, los peligros de las transmisiones piratas",
+        "link": "https://www.infobae.com/tecno/2026/12/16/bucaramanga-vs-santa-fe-ver-online-gratis-xuper-tv-futbol-libre-y-roja-directa-los-peligros-de-las-transmisiones-piratas/",
+        "imagen": "https://www.infobae.com/resizer/v2/OVAYTYBUCZEGROZIUOCTT6K23Y.jpg?auth=cdeddc9bf95275b69e110091a2759f3fe3c74b23037bc00aee465bb3d279a2fe&smart=true&width=4512&height=3008",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 16 Dec 2026 18:20:43 +0000"
+        "fecha": "Wed, 16 Dec 2026 18:50:40 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -580,13 +573,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
-      },
-      {
-        "titulo": "Entre nuevas narrativas y una construcción colectiva de saberes: Hablemos de Chagas festeja sus 15 años",
-        "link": "https://www.ctys.com.ar/entre-nuevas-narrativas-y-una-construccion-colectiva-de-saberes-hablemos-de-chagas-festeja-sus-15-anos/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Wed, 09 Dec 2026 15:49:36 +0000"
       },
       {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/95cccd5b1dcdc7f45b55efd13a30486f/adjuntos/326/imagenes/000/400/0000400916/1200x675/smart/fraude-whatsapp-imagen-generada-ia.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 19:11:00 -0300"
+      },
+      {
+        "titulo": "Apple y Micron fabricarán en Estados Unidos la memoria para los módems 5G de los iPhone",
+        "link": "https://www.infobae.com/tecno/2026/12/16/apple-y-micron-fabricaran-en-estados-unidos-la-memoria-para-los-modems-5g-de-los-iphone/",
+        "imagen": "https://www.infobae.com/resizer/v2/NPR6DX3OOFELPJQCTDTS2DXDLY.jpg?auth=081112fc652f80ed09f52877be281fd215a6e050957a29a064b7285b11bd094d&smart=true&width=1920&height=1351",
+        "fuente": "Infobae Tecno",
+        "fecha": "Wed, 16 Dec 2026 18:26:52 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Wed, 16 Dec 2026 14:01:00 -0300"
       },
       {
-        "titulo": "Israel mató a dos cascos azules de la ONU en Siria",
-        "link": "https://www.eldia.com/el-mundo/israel-mato-a-dos-cascos-azules-de-la-onu-en-siria-el-mundo_1797446377",
+        "titulo": "A los 55 años murió Daniel Rossi, el ex modelo argentino que supo conquistar a Madonna",
+        "link": "https://www.eldia.com/espectaculos/a-los-55-anos-murio-daniel-rossi-el-ex-modelo-argentino-que-supo-conquistar-a-madonna-espectaculos_1797447072",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 18:39:53 GMT"
+        "fecha": "Wed, 16 Dec 2026 18:54:56 GMT"
       },
       {
         "titulo": "Los bancos se suman al paro de la CGT y reducirán el horario de atención al público varias horas",
@@ -870,11 +870,11 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "La presión por el cuerpo ideal y la trampa de compensar las comidas",
-        "link": "https://www.eldia.com/marcasytendencias/la-presion-por-el-cuerpo-ideal-y-la-trampa-de-compensar-las-comidas-marcasytendencias_1797445447",
+        "titulo": "Israel mató a dos cascos azules de la ONU en Siria",
+        "link": "https://www.eldia.com/el-mundo/israel-mato-a-dos-cascos-azules-de-la-onu-en-siria-el-mundo_1797446377",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 18:24:13 GMT"
+        "fecha": "Wed, 16 Dec 2026 18:39:53 GMT"
       },
       {
         "titulo": "Vecinos de La Plata reclaman por un desborde cloacal a metros de una escuela",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "Luismi recargado: por entradas agotadas habrá una tercera fecha",
-        "link": "https://www.eldia.com/espectaculos/luismi-recargado-por-entradas-agotadas-habra-una-tercera-fecha-espectaculos_1797444895",
+        "titulo": "La presión por el cuerpo ideal y la trampa de compensar las comidas",
+        "link": "https://www.eldia.com/marcasytendencias/la-presion-por-el-cuerpo-ideal-y-la-trampa-de-compensar-las-comidas-marcasytendencias_1797445447",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 18:15:03 GMT"
+        "fecha": "Wed, 16 Dec 2026 18:24:13 GMT"
       }
     ]
   }
