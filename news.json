@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T15:31:22.599891+00:00",
+  "actualizado": "2026-12-16T15:35:38.190633+00:00",
   "categorias": {
     "politica": [
       {
@@ -24,11 +24,11 @@
         "fecha": "Wed, 16 Dec 2026 12:27:00 -0300"
       },
       {
-        "titulo": "Seguí en vivo la sesión en Diputados sobre la eliminación de las PASO y la Ley de Soberanía Nacional",
-        "link": "https://www.c5n.com/politica/segui-vivo-la-sesion-diputados-la-eliminacion-las-paso-y-la-ley-soberania-nacional-n257220",
-        "imagen": "",
+        "titulo": "Diputados debate la suspensión de las PASO, la Ley de Soberanía y el nuevo régimen de Biocombustibles",
+        "link": "https://www.c5n.com/politica/sesion-diputados-reforma-electoral-paso-ley-soberania-miercoles-16-diciembre-2026",
+        "imagen": "https://media.c5n.com/p/19dfb330ff08aa78c348385e1064be2c/adjuntos/326/imagenes/000/404/0000404216/1200x675/smart/camara-diputados-sesion-21-10-2026-1.jpg",
         "fuente": "C5N",
-        "fecha": "Wed, 16 Dec 2026 12:16:00 -0300"
+        "fecha": "Wed, 16 Dec 2026 12:29:00 -0300"
       },
       {
         "titulo": "Diputados, en vivo: hubo quórum y comenzó la sesión para debatir la suspensión de las PASO",
@@ -66,11 +66,11 @@
         "fecha": "Wed, 16 Dec 2026 12:18:00 -0300"
       },
       {
-        "titulo": "Javier Milei publicó un nuevo video generado con IA contra periodistas",
-        "link": "https://www.c5n.com/politica/javier-milei-publico-un-nuevo-video-generado-ia-contra-periodistas-n257221",
-        "imagen": "",
+        "titulo": "Seguí en vivo la sesión en Diputados sobre la eliminación de las PASO y la Ley de Soberanía Nacional",
+        "link": "https://www.c5n.com/politica/segui-vivo-la-sesion-diputados-la-eliminacion-las-paso-y-la-ley-soberania-nacional-n257220",
+        "imagen": "https://media.c5n.com/p/293070fa4f8634eb47b65e705aece490/adjuntos/326/videos/000/414/0000414965/1200x675/smart/sesion-diputados-ley-soberania-eliminacion-paso-16-diciembre-2026.jpg",
         "fuente": "C5N",
-        "fecha": "Wed, 16 Dec 2026 11:55:00 -0300"
+        "fecha": "Wed, 16 Dec 2026 12:16:00 -0300"
       },
       {
         "titulo": "Pelea por candidaturas y pedidos de renuncia: qué hay detrás del conflicto entre Gerardo Morales y Carlos Sadir",
@@ -442,7 +442,7 @@
       {
         "titulo": "Mirtha Legrand, condecorada por España con la Orden de Isabel la Católica",
         "link": "https://www.c5n.com/ratingcero/mirtha-legrand-condecorada-espana-la-orden-isabel-la-catolica-n257224",
-        "imagen": "https://media.c5n.com/p/49d10593f9e3ad4c31be751e5dea0c6b/adjuntos/326/imagenes/000/316/0000316408/1200x675/smart/legrand-mirtha.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 12:20:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Todo mal en MasterChef: Hernán de Mala Fama estalló contra Nazareno Casero por un plato",
         "link": "https://www.c5n.com/ratingcero/todo-mal-masterchef-hernan-mala-fama-estallo-contra-nazareno-casero-un-plato-n257213",
-        "imagen": "https://media.c5n.com/p/55a28eede65735ce2981b6d0514eb525/adjuntos/326/imagenes/000/414/0000414953/1200x675/smart/nazareno-caseros-hernan-mala-fama.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 10:13:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Wed, 16 Dec 2026 12:18:00 -0300"
       },
       {
-        "titulo": "Los iPhone 20 Pro y 20 Pro Max tendrían una nueva característica: Apple apostaría por materiales cerámicos",
-        "link": "https://www.infobae.com/tecno/2026/12/16/los-iphone-20-pro-y-20-pro-max-tendrian-una-nueva-caracteristica-apple-apostaria-por-materiales-ceramicos/",
-        "imagen": "https://www.infobae.com/resizer/v2/Y2BVSVO44VEKXGHMHJYFWXSGO4.png?auth=3898b6fb2b9eae404519dff3aacdb87a56a95c28e4dce754d07399000005a7f0&smart=true&width=1920&height=1080",
+        "titulo": "43.000 agentes de IA ya operan en Anthropic frente a 5.300 humanos y escriben el 90% de su código",
+        "link": "https://www.infobae.com/tecno/2026/12/16/43000-agentes-de-ia-ya-operan-en-anthropic-frente-a-5300-humanos-y-escriben-el-90-de-su-codigo/",
+        "imagen": "https://www.infobae.com/resizer/v2/NVEPWQTYMRDILLYOZIYTGANQME.JPG?auth=fdc5e23d42b840519bc51e5ce3eefc481e56ba0e8c94265c7a7d8d4a4424ae3c&smart=true&width=3000&height=2000",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 16 Dec 2026 14:56:08 +0000"
+        "fecha": "Wed, 16 Dec 2026 15:33:29 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -561,11 +568,11 @@
         "fecha": "Tue, 15 Dec 2026 23:26:00 -0300"
       },
       {
-        "titulo": "Apple empieza a limitar el uso gratuito de Siri AI y cobra por el uso intensivo",
-        "link": "https://www.infobae.com/tecno/2026/12/16/apple-empieza-a-limitar-el-uso-gratuito-de-siri-ai-y-cobra-por-el-uso-intensivo/",
-        "imagen": "https://www.infobae.com/resizer/v2/M7C42U3DNNDMJFE4U4OBTVMPVM.jpg?auth=284a85411d10a56599b5d2bb9f49013d7578b8c4a220552cd72b5833fb2675f2&smart=true&width=1920&height=1280",
+        "titulo": "Detectan un malware en 220 mil celulares de Android que permanece ‘dormido’ para atacar dos meses después",
+        "link": "https://www.infobae.com/tecno/2026/12/16/detectan-un-malware-en-220-mil-celulares-de-android-que-permanece-dormido-para-atacar-dos-meses-despues/",
+        "imagen": "https://www.infobae.com/resizer/v2/Y2HMZCWPLRD4TPSICTUIA52MQI.jpg?auth=28b391788d2abda8c4251267154b2d78465e0ce5015f8accd880e4f364790308&smart=true&width=1920&height=1314",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 16 Dec 2026 14:51:21 +0000"
+        "fecha": "Wed, 16 Dec 2026 15:31:54 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -573,6 +580,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
+      },
+      {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/95cccd5b1dcdc7f45b55efd13a30486f/adjuntos/326/imagenes/000/400/0000400916/1200x675/smart/fraude-whatsapp-imagen-generada-ia.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 19:11:00 -0300"
-      },
-      {
-        "titulo": "Google confirma que los científicos ahorran hasta 8 horas de trabajo e investigación gracias a la IA",
-        "link": "https://www.infobae.com/tecno/2026/12/16/google-confirma-que-los-cientificos-ahorran-hasta-8-horas-de-trabajo-e-investigacion-gracias-a-la-ia/",
-        "imagen": "https://www.infobae.com/resizer/v2/FCJBIL2L2RFPBCC47OMSK6MGUU.jpg?auth=15a41a5be4777ee7dc2cb0c98f93e5a7c803451d765b3fce1c0d6448b4743cc1&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 16 Dec 2026 14:48:38 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "Vecinos de La Plata reclaman por un desborde cloacal a metros de un jardín de infantes",
-        "link": "https://www.0221.com.ar/la-plata/vecinos-la-plata-reclaman-un-desborde-cloacal-metros-un-jardin-infantes-n139075",
-        "imagen": "https://media.0221.com.ar/p/2e399ebd45fe99ff9ba72dc9501bb5c9/adjuntos/357/imagenes/100/308/0100308602/1200x630/smart/portada.png",
+        "titulo": "Los bancos se suman al paro de la CGT y reducirán el horario de atención al público varias horas",
+        "link": "https://www.0221.com.ar/nacional/los-bancos-se-suman-al-paro-la-cgt-y-reduciran-el-horario-atencion-al-publico-varias-horas-n139069",
+        "imagen": "https://media.0221.com.ar/p/a234a28db9d3824b19e567cbf8c96acf/adjuntos/357/imagenes/100/139/0100139667/1200x630/smart/paro-bancario-bancarios-2webp.png",
         "fuente": "0221",
-        "fecha": "Wed, 16 Dec 2026 12:16:00 -0300"
+        "fecha": "Wed, 16 Dec 2026 12:32:00 -0300"
       },
       {
         "titulo": "Docentes y nodocentes de la UNLP anunciaron un nuevo paro de 24 horas",
@@ -849,11 +849,11 @@
         "fecha": "Wed, 16 Dec 2026 15:25:41 GMT"
       },
       {
-        "titulo": "Se rompió un caño de agua en La Plata, provocó un enorme pozo y ya causó al menos seis accidentes de tránsito",
-        "link": "https://www.0221.com.ar/la-plata/se-rompio-un-cano-agua-la-plata-provoco-un-enorme-pozo-y-ya-causo-al-menos-seis-accidentes-transito-n139072",
-        "imagen": "https://media.0221.com.ar/p/3b97f32770c9d4ecee42f3f7a528d1e5/adjuntos/357/imagenes/100/308/0100308582/1200x630/smart/portada.png",
+        "titulo": "Vecinos de La Plata reclaman por un desborde cloacal a metros de un jardín de infantes",
+        "link": "https://www.0221.com.ar/la-plata/vecinos-la-plata-reclaman-un-desborde-cloacal-metros-un-jardin-infantes-n139075",
+        "imagen": "https://media.0221.com.ar/p/2e399ebd45fe99ff9ba72dc9501bb5c9/adjuntos/357/imagenes/100/308/0100308602/1200x630/smart/portada.png",
         "fuente": "0221",
-        "fecha": "Wed, 16 Dec 2026 11:44:00 -0300"
+        "fecha": "Wed, 16 Dec 2026 12:16:00 -0300"
       },
       {
         "titulo": "Distinguieron a la Facultad de Ingeniería de la UNLP por su aporte a la misión Artemis II de la NASA",
@@ -877,11 +877,11 @@
         "fecha": "Wed, 16 Dec 2026 14:44:52 GMT"
       },
       {
-        "titulo": "Avanza la causa de las apuestas ilegales en La Plata e indagan al acusado de mover $12.800 millones",
-        "link": "https://www.0221.com.ar/policiales/avanza-la-causa-las-apuestas-ilegales-la-plata-e-indagan-al-acusado-mover-12800-millones-n139076",
-        "imagen": "https://media.0221.com.ar/p/9e7fcaa7b57207bb763bff9def8a7ff0/adjuntos/357/imagenes/100/259/0100259327/1200x630/smart/apuestas-ilegales.JPG",
+        "titulo": "Se rompió un caño de agua en La Plata, provocó un enorme pozo y ya causó al menos seis accidentes de tránsito",
+        "link": "https://www.0221.com.ar/la-plata/se-rompio-un-cano-agua-la-plata-provoco-un-enorme-pozo-y-ya-causo-al-menos-seis-accidentes-transito-n139072",
+        "imagen": "https://media.0221.com.ar/p/3b97f32770c9d4ecee42f3f7a528d1e5/adjuntos/357/imagenes/100/308/0100308582/1200x630/smart/portada.png",
         "fuente": "0221",
-        "fecha": "Wed, 16 Dec 2026 11:20:00 -0300"
+        "fecha": "Wed, 16 Dec 2026 11:44:00 -0300"
       },
       {
         "titulo": "Distinguieron a los egresados con mejores promedios de cuatro universidades de La Plata",
