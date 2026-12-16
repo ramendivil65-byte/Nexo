@@ -1,62 +1,78 @@
 {
-  "actualizado": "2026-12-16T16:30:46.285691+00:00",
+  "actualizado": "2026-12-16T23:39:50.120966+00:00",
   "merval": {
     "subas": [
       {
         "simbolo": "BMA",
-        "porcentaje": 0.84790564
+        "porcentaje": 1.90779
+      },
+      {
+        "simbolo": "TX",
+        "porcentaje": 1.067324
+      },
+      {
+        "simbolo": "BBAR",
+        "porcentaje": 0.21481743
       }
     ],
     "bajas": [
       {
+        "simbolo": "SUPV",
+        "porcentaje": -2.075474
+      },
+      {
         "simbolo": "CRESY",
-        "porcentaje": -2.031062
+        "porcentaje": -1.43369
       },
       {
         "simbolo": "YPF",
-        "porcentaje": -1.14202
-      },
-      {
-        "simbolo": "SUPV",
-        "porcentaje": -1.13208
+        "porcentaje": -1.14203
       },
       {
         "simbolo": "PAM",
-        "porcentaje": -0.79699248
+        "porcentaje": -0.91729415
       },
       {
-        "simbolo": "BBAR",
-        "porcentaje": -0.42965003
+        "simbolo": "GGAL",
+        "porcentaje": -0.50301709
       }
     ]
   },
   "dowjones": {
     "subas": [
       {
+        "simbolo": "NVDA",
+        "porcentaje": 3.40547
+      },
+      {
         "simbolo": "CAT",
-        "porcentaje": 1.53264
+        "porcentaje": 3.052035
+      },
+      {
+        "simbolo": "JPM",
+        "porcentaje": 0.55094731
+      },
+      {
+        "simbolo": "MSFT",
+        "porcentaje": 0.0023704096
       }
     ],
     "bajas": [
       {
-        "simbolo": "AAPL",
-        "porcentaje": -1.02844
+        "simbolo": "MCD",
+        "porcentaje": -1.3123
       },
       {
         "simbolo": "HD",
-        "porcentaje": -1.015619
+        "porcentaje": -0.54488945
       },
       {
-        "simbolo": "NVDA",
-        "porcentaje": -0.52004799
+        "simbolo": "AAPL",
+        "porcentaje": -0.33874065
       },
       {
-        "simbolo": "MCD",
-        "porcentaje": -0.51289006
-      },
-      {
-        "simbolo": "JPM",
-        "porcentaje": -0.43042721
+        "simbolo": "KO",
+        "porcentaje": -0.20358131
       }
     ]
   }
