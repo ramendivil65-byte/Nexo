@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T01:01:21.671400+00:00",
+  "actualizado": "2026-12-16T01:05:49.802454+00:00",
   "categorias": {
     "politica": [
       {
@@ -105,7 +105,7 @@
       {
         "titulo": "Scott Bessent confirmó el swap con Argentina y anticipó una visita al país: \"Estados Unidos está plenamente comprometido\"",
         "link": "https://www.c5n.com/economia/scott-bessent-confirmo-el-swap-argentina-y-anticipo-una-visita-al-pais-estados-unidos-esta-plenamente-comprometido-n257182",
-        "imagen": "https://media.c5n.com/p/55a1c2eddd2fae6ea37ec4752183c751/adjuntos/326/imagenes/000/414/0000414868/1200x675/smart/scott-bessent.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 21:43:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "El FMI aprobó la tercera revisión del programa con Argentina y habilitó el desembolso de u$s900 millones",
         "link": "https://www.c5n.com/economia/el-fmi-aprobo-la-tercera-revision-del-programa-argentina-y-habilito-el-desembolso-us900-millones-n256779",
-        "imagen": "https://media.c5n.com/p/3c95b9192b3133bb4b54d324870f056a/adjuntos/326/imagenes/000/349/0000349566/1200x675/smart/milei-caputo-georgieva.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 20:37:00 -0300"
       },
@@ -191,7 +191,7 @@
       {
         "titulo": "Fiesta en La Bombonera: se confirmó el tercer show musical en la despedida de Carlos Tevez",
         "link": "https://www.c5n.com/deportes/fiesta-la-bombonera-se-confirmo-el-tercer-show-musical-la-despedida-carlos-tevez-n257185",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/90dbdf69d047db67f455b4c25c1e2389/adjuntos/326/imagenes/000/397/0000397554/1200x675/smart/carlos-tevez-boca.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 21:55:00 -0300"
       },
@@ -270,7 +270,7 @@
       {
         "titulo": "Otro motín en un instituto de menores terminó con la fuga de 12 adolescentes: solo recapturaron a dos",
         "link": "https://www.c5n.com/sociedad/otro-motin-un-instituto-menores-termino-la-fuga-12-adolescentes-solo-recapturaron-dos-n257171",
-        "imagen": "https://media.c5n.com/p/8615aeefd5da0ea3e0c62e56a09de149/adjuntos/326/imagenes/000/414/0000414815/1200x675/smart/centro-detencion-menores-pablo-nogues-2.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 20:50:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Alerta de diluvio, con lluvias y ráfagas: a qué hora son las tormentas y qué dice el informe para Buenos Aires",
         "link": "https://www.c5n.com/sociedad/alerta-diluvio-lluvias-y-rafagas-que-hora-son-las-tormentas-y-que-dice-el-informe-buenos-aires-n257173",
-        "imagen": "https://media.c5n.com/p/99ba0c7ae9f8717a2ed05fb15fc3a900/adjuntos/326/imagenes/000/414/0000414803/tormentas-lluvias-bahia-blanca.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 20:34:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Indignación: denunciaron a un trabajador rural que levantó de la cola a un cachorro de puma y lo revoleó por el aire",
         "link": "https://www.c5n.com/sociedad/indignacion-denunciaron-un-trabajador-rural-que-levanto-la-cola-un-cachorro-puma-y-lo-revoleo-el-aire-n257166",
-        "imagen": "https://media.c5n.com/p/9d9a7deb99654f776c5e7f425967e390/adjuntos/326/imagenes/000/414/0000414791/1200x675/smart/maltrato-puma-cachorro.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 20:27:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Confirman qué día comienza la entrega de cajas navideñas gratis para jubilados que cobren la mínima de ANSES",
         "link": "https://www.c5n.com/sociedad/confirman-que-dia-comienza-la-entrega-cajas-navidenas-gratis-jubilados-que-cobren-la-minima-anses-n257163",
-        "imagen": "https://media.c5n.com/p/cd459859d57df0732f90e8eaf8e25a7a/adjuntos/326/imagenes/000/414/0000414776/cajas-navidenas-gratis.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 20:03:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/7d5443dc04c6a1858af25bfda3c77ffb/adjuntos/326/imagenes/000/233/0000233539/1200x675/smart/audios-whatsappwebp.png",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 14:22:00 -0300"
-      },
-      {
-        "titulo": "Un perro robot entrega paquetes a domicilio y recorre calles como cualquier humano de Rappi",
-        "link": "https://www.infobae.com/tecno/2026/12/15/un-perro-robot-entrega-paquetes-a-domicilio-y-recorre-calles-como-cualquier-humano-de-rappi/",
-        "imagen": "https://www.infobae.com/resizer/v2/CKDZ5CCK3JFPBPQ6UW54NJIBPI.png?auth=7da77add94416ccd07f801da45f9294532d4811afc38c25b23a314cf6763b5bc&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Tue, 15 Dec 2026 23:37:00 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
