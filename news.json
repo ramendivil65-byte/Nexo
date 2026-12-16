@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T10:31:04.896247+00:00",
+  "actualizado": "2026-12-16T10:35:38.057466+00:00",
   "categorias": {
     "politica": [
       {
@@ -105,7 +105,7 @@
       {
         "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 16 de diciembre",
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-16-diciembre-n257196",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/490f6d0df0475a1b2f5b8ebfa46eba9c/adjuntos/326/imagenes/000/173/0000173712/1200x675/smart/dolar-blue-billetes.png",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 07:28:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "El Gobierno celebró la renovación del swap con EEUU por u$s20.000 millones y evalúa una recompra de deuda",
         "link": "https://www.c5n.com/economia/el-gobierno-celebro-la-renovacion-del-swap-eeuu-us20000-millones-y-evalua-una-recompra-deuda-n257191",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/1bd6898526e129a9f8ebf11cc4d223ad/adjuntos/326/imagenes/000/414/0000414924/1200x675/smart/bessent-caputo.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 23:33:00 -0300"
       },
@@ -424,9 +424,9 @@
         "fecha": "Tue, 15 Dec 2026 22:47:04 +0000"
       },
       {
-        "titulo": "Keith Richards y su polémica definición sobre un clásico de The Beatles: “Es una mezcla de basura”",
-        "link": "https://www.infobae.com/entretenimiento/2026/12/16/keith-richards-y-su-polemica-definicion-sobre-un-clasico-de-the-beatles-es-una-mezcla-de-basura/",
-        "imagen": "https://www.infobae.com/resizer/v2/D4U6N72YVBADTOVUCBIWJF7WQM.png?auth=827d3ab51c5f3b018962e235be283237035f2abf4887ce1fd1eccdc61881e27e&smart=true&width=2752&height=1536",
+        "titulo": "De caminar en 4 patas a conquistar los océanos: el secreto oculto en las columnas de ballenas, manatíes y focas",
+        "link": "https://www.infobae.com/america/ciencia-america/2026/12/16/de-caminar-en-4-patas-a-conquistar-los-oceanos-el-secreto-oculto-en-las-columnas-de-ballenas-manaties-y-focas/",
+        "imagen": "https://www.infobae.com/resizer/v2/LM4233JO2FD6TFJQUZSNICXIGM.png?auth=6085139986dacede3fc837fd49eabe58d9791d352062fdfe04f70ebbc8000265&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
         "fecha": "Wed, 16 Dec 2026 09:00:01 +0000"
       }
@@ -463,7 +463,7 @@
       {
         "titulo": "Postergaron el regreso de Mirtha Legrand a la televisión: el motivo de la decisión",
         "link": "https://www.ambito.com/espectaculos/postergaron-el-regreso-mirtha-legrand-la-television-el-motivo-la-decision-n6356246",
-        "imagen": "https://media.ambito.com/p/8086b72e2daa0bd14ef8b3c03f45c2d6/adjuntos/239/imagenes/043/669/0043669000/mirtha-legrand.png",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Tue, 15 Dec 2026 18:24:00 -0300"
       },
@@ -491,7 +491,7 @@
       {
         "titulo": "Los Premios PINTI anunciaron su segunda edición y confirmaron quiénes integrarán el jurado de 2027",
         "link": "https://www.ambito.com/espectaculos/los-premios-pinti-anunciaron-su-segunda-edicion-y-confirmaron-quienes-integraran-el-jurado-2027-n6356194",
-        "imagen": "https://media.ambito.com/p/a8702631b5d010246cbb55382b6f3e53/adjuntos/239/imagenes/043/547/0043547428/1200x675/smart/premios-pinti.jpg",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Tue, 15 Dec 2026 16:50:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -575,6 +582,13 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/97eb1e2061514d8cfaee0f30b65e5e3c/adjuntos/326/imagenes/000/409/0000409485/1200x675/smart/gta-ps5.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 12 Dec 2026 20:16:00 -0300"
-      },
-      {
-        "titulo": "Microsoft rehace la app de Xbox para PC: ahora abre un 84% más rápido y usa mucho menos memoria RAM",
-        "link": "https://www.infobae.com/tecno/2026/12/16/microsoft-rehace-la-app-de-xbox-para-pc-ahora-abre-un-84-mas-rapido-y-usa-mucho-menos-memoria-ram/",
-        "imagen": "https://www.infobae.com/resizer/v2/TOPZOBE7ZIPI3FSFG2QX3P6TMI.jpg?auth=95b517f1d52870bc69de2941ab195f7ac43638997831d89cc433a9f27b42ef87&smart=true&width=3000&height=1968",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 16 Dec 2026 03:25:16 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "Calor con algunas nubes en Quilmes y Berazategui",
-        "link": "https://www.eldia.com/quilmes/calor-con-algunas-nubes-en-quilmes-y-berazategui-quilmes_1797415860",
+        "titulo": "Sube la temperatura este miércoles en La Plata a días del verano: lluvias a la vista",
+        "link": "https://www.eldia.com/la-ciudad/sube-la-temperatura-este-miercoles-en-la-plata-a-dias-del-verano-lluvias-a-la-vista-la-ciudad_1797416220",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 10:25:00 GMT"
+        "fecha": "Wed, 16 Dec 2026 10:25:20 GMT"
       },
       {
         "titulo": "De la mano de No Juegan con Nadie, la tarde de 0221 Play sigue a pura info y entretenimiento",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "Auzmendi se queda en Gimnasia: los números de su primer año en el Lobo",
-        "link": "https://www.eldia.com/deportes/gimnasia-se-asegura-a-auzmendi-y-recompra-miramon-deportes_1797346498",
+        "titulo": "Los médicos residentes bonaerenses se movilizan: ¿qué reclaman?",
+        "link": "https://www.eldia.com/politica-y-economia/los-medicos-residentes-bonaerenses-se-movilizan-que-reclaman-politica-y-economia_1797415809",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 10:16:40 GMT"
+        "fecha": "Wed, 16 Dec 2026 10:10:12 GMT"
       },
       {
         "titulo": "Conmoción en La Plata Soho: hallan muerto a un hombre recostado en el banco de una rambla",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 12 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "Gimnasia distinguió al ajedrecista Faustino Oro",
-        "link": "https://www.eldia.com/deportes/gimnasia-reconocio-a-faustino-oro-tras-obtener-el-campeonato-nacional-en-la-plata-deportes_1797368617",
+        "titulo": "Silva Torrejón, baja sensible en Gimnasia",
+        "link": "https://www.eldia.com/deportes/silva-torrejon-baja-sensible-en-gimnasia-deportes_1797397773",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 05:29:33 GMT"
+        "fecha": "Wed, 16 Dec 2026 05:37:24 GMT"
       }
     ]
   }
