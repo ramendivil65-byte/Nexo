@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T19:45:46.833533+00:00",
+  "actualizado": "2026-12-16T19:50:44.271152+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Diputados debate la suspensión de las PASO, la Ley de Soberanía y el nuevo régimen de Biocombustibles",
         "link": "https://www.c5n.com/politica/sesion-diputados-reforma-electoral-paso-ley-soberania-miercoles-16-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/19dfb330ff08aa78c348385e1064be2c/adjuntos/326/imagenes/000/404/0000404216/1200x675/smart/camara-diputados-sesion-21-10-2026-1.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 16:42:00 -0300"
       },
@@ -38,11 +38,11 @@
         "fecha": "Wed, 16 Dec 2026 19:28:47 +0000"
       },
       {
-        "titulo": "Dos décadas de juicios de lesa humanidad: ya se realizaron 382 debates y hubo 1263 condenados",
-        "link": "https://www.tiempoar.com.ar/ta_article/dos-decadas-de-juicios-de-lesa-humanidad-ya-se-realizaron-382-debates-y-hubo-1263-condenados/",
+        "titulo": "Mundo Sur cumple dos años de práctica política y debate sobre relaciones internacionales",
+        "link": "https://www.tiempoar.com.ar/ta_article/mundo-sur-cumple-dos-anos-de-practica-politica-y-debate-sobre-relaciones-internacionales/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Wed, 16 Dec 2026 18:27:50 +0000"
+        "fecha": "Wed, 16 Dec 2026 19:44:57 +0000"
       },
       {
         "titulo": "Cristian Ritondo advirtió que los votos para suspender las PASO están ajustados: \"El número está finito\"",
@@ -68,7 +68,7 @@
       {
         "titulo": "Coimas en ANDIS: la Justicia ratificó los procesamientos de Diego Spagnuolo y sus cómplices",
         "link": "https://www.c5n.com/politica/coimas-andis-la-justicia-ratifico-los-procesamientos-diego-spagnuolo-y-sus-complices-n257234",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a100ea573006fb62cd884f395f84805b/adjuntos/326/imagenes/000/346/0000346522/1200x675/smart/diego-spagnuolo.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 15:00:00 -0300"
       },
@@ -80,11 +80,11 @@
         "fecha": "Wed, 16 Dec 2026 19:26:42 +0000"
       },
       {
-        "titulo": "El reencuentro menos pensado: Milei recibió a Manuel Adorni en la Quinta de Olivos",
-        "link": "https://www.tiempoar.com.ar/ta_article/el-reencuentro-menos-pensado-milei-recibio-a-manuel-adorni-en-la-quinta-de-olivos/",
+        "titulo": "Dos décadas de juicios de lesa humanidad: ya se realizaron 382 debates y hubo 1263 condenados",
+        "link": "https://www.tiempoar.com.ar/ta_article/dos-decadas-de-juicios-de-lesa-humanidad-ya-se-realizaron-382-debates-y-hubo-1263-condenados/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Wed, 16 Dec 2026 17:44:52 +0000"
+        "fecha": "Wed, 16 Dec 2026 18:27:50 +0000"
       }
     ],
     "economia": [
@@ -210,6 +210,13 @@
         "fecha": "Wed, 16 Dec 2026 19:28:19 +0000"
       },
       {
+        "titulo": "El puesto de Gimnasia en el ranking Conmebol y su posible bombo para la Copa Sudamericana",
+        "link": "https://www.eldia.com/deportes/el-puesto-de-gimnasia-en-el-ranking-conmebol-y-su-posible-bombo-para-la-copa-sudamericana-deportes_1797450282",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Wed, 16 Dec 2026 19:44:49 GMT"
+      },
+      {
         "titulo": "José Sosa renovó su contrato y seguirá jugando un año más en Estudiantes",
         "link": "https://www.eldia.com/deportes/lapicera-en-mano-jose-sosa-a-un-paso-de-renovar-su-contrato-deportes_1797234042",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Wed, 16 Dec 2026 16:05:22 GMT"
-      },
-      {
-        "titulo": "\"Va a estar difícil contratar jugadores, vamos a tener que apelar al ingenio\": Pata Pereyra y su Gimnasia 2027",
-        "link": "https://www.eldia.com/deportes/va-a-estar-dificil-contratar-jugadores-vamos-a-tener-que-apelar-al-ingenio-pata-pereyra-y-su-gimnasia-2027-deportes_1797433902",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Wed, 16 Dec 2026 15:11:52 GMT"
       },
       {
         "titulo": "Se agravó el conflicto de Facundo Farías con San Lorenzo y podría volver a Estudiantes",
@@ -275,11 +275,11 @@
         "fecha": "Wed, 16 Dec 2026 15:36:00 -0300"
       },
       {
-        "titulo": "Motín y fuga en Pablo Nogués: pidieron la detención de tres adolescentes recapturados y ya son siete los prófugos",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/motin-y-fuga-en-pablo-nogues-pidieron-la-detencion-de-los-tres-adolescentes-recapturados-y-confirmaron-que-los-profugos-son-ocho/",
+        "titulo": "Recapturaron en Wilde a otro adolescente que se había fugado del instituto de Pablo Nogués",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/recapturaron-en-wilde-a-otro-adolescente-que-se-habia-fugado-del-instituto-de-pablo-nogues/",
         "imagen": "https://www.infobae.com/resizer/v2/2S2GTDWDIFG5XB3HTUXKKKAX3M.jpg?auth=14a19130c907b204fdc84873c69b0e3dcc964759ee4d97b1c73fb5ff947ba7f0&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 16 Dec 2026 19:33:42 +0000"
+        "fecha": "Wed, 16 Dec 2026 19:43:18 +0000"
       },
       {
         "titulo": "Un taxista intentó abusar de una pasajera en Parque Patricios y huyó con sus pertenencias: tenía pedido de captura por violación",
@@ -296,11 +296,11 @@
         "fecha": "Wed, 16 Dec 2026 15:17:00 -0300"
       },
       {
-        "titulo": "Detuvieron a una mujer de 68 años por encubrir la fuga de Leonardo Bertulazzi: ya son ocho los arrestados",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/detuvieron-a-una-mujer-de-68-anos-por-encubrir-la-fuga-de-leonardo-bertulazzi-ya-son-ocho-los-arrestados/",
-        "imagen": "https://www.infobae.com/resizer/v2/WEX4VZDRXZBGTJF4UMONPEQBAI.jpg?auth=f93eaf68e6e3cd9127064275aa2b8898c8c4768813f0dcf8c823d2b2bedde630&smart=true&width=1920&height=1080",
+        "titulo": "Investigan la muerte de un nene de 5 años en Córdoba: detuvieron a su madre y a su padrastro",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/investigan-la-muerte-de-un-nene-de-5-anos-en-cordoba-detuvieron-a-su-madre-y-a-su-padrastro/",
+        "imagen": "https://www.infobae.com/resizer/v2/U547UJIC4JEIPBERNFP57Q7N3Q.png?auth=df9be1af7caaea04e58c8705cf1dccb00b14acd2437ac99bbabb3c347c8a1d4f&smart=true&width=827&height=558",
         "fuente": "Infobae",
-        "fecha": "Wed, 16 Dec 2026 19:05:32 +0000"
+        "fecha": "Wed, 16 Dec 2026 19:42:10 +0000"
       },
       {
         "titulo": "Mató a su pareja en un hotel de Balvanera y quiso instalar un suicidio: \"El Estado la abandonó dos veces\"",
@@ -317,11 +317,11 @@
         "fecha": "Wed, 16 Dec 2026 15:14:00 -0300"
       },
       {
-        "titulo": "Cayó un joven miembro de “Los Menores” e integrante de la barra brava de Rosario Central",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/detuvieron-a-joven-miembro-de-los-menores-y-la-barra-brava-de-rosario-central/",
-        "imagen": "https://www.infobae.com/resizer/v2/IN5J3K4PYFGWTLLVMKT4IZQPMM.jpeg?auth=cc00d6bddf35dca91697f57c24e7d579760549240244d0942449f190f41f6ae4&smart=true&width=1244&height=817",
+        "titulo": "Motín y fuga en Pablo Nogués: pidieron la detención de tres adolescentes recapturados y ya son siete los prófugos",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/motin-y-fuga-en-pablo-nogues-pidieron-la-detencion-de-los-tres-adolescentes-recapturados-y-confirmaron-que-los-profugos-son-ocho/",
+        "imagen": "https://www.infobae.com/resizer/v2/2S2GTDWDIFG5XB3HTUXKKKAX3M.jpg?auth=14a19130c907b204fdc84873c69b0e3dcc964759ee4d97b1c73fb5ff947ba7f0&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 16 Dec 2026 18:24:54 +0000"
+        "fecha": "Wed, 16 Dec 2026 19:33:42 +0000"
       },
       {
         "titulo": "Se fugaron 12 adolescentes de un instituto de menores en Pablo Nogués: atraparon a tres y buscan al resto",
@@ -338,11 +338,11 @@
         "fecha": "Wed, 16 Dec 2026 11:45:56 -0300"
       },
       {
-        "titulo": "Detuvieron a dos sospechosos por amenazar de muerte y disparar contra la casa de una vecina en La Cava",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/detuvieron-a-dos-sospechosos-por-amenazar-de-muerte-y-disparar-contra-la-casa-de-una-vecina-en-la-cava/",
-        "imagen": "https://www.infobae.com/resizer/v2/CGQDMRGDENCCNECYWSGURSUTFU.png?auth=bb21557e5222097b3386832bcceba487ef7caad62606f566cc3fb554057cd56b&smart=true&width=2752&height=1536",
+        "titulo": "Detuvieron a una mujer de 68 años por encubrir la fuga de Leonardo Bertulazzi: ya son ocho los arrestados",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/16/detuvieron-a-una-mujer-de-68-anos-por-encubrir-la-fuga-de-leonardo-bertulazzi-ya-son-ocho-los-arrestados/",
+        "imagen": "https://www.infobae.com/resizer/v2/WEX4VZDRXZBGTJF4UMONPEQBAI.jpg?auth=f93eaf68e6e3cd9127064275aa2b8898c8c4768813f0dcf8c823d2b2bedde630&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 16 Dec 2026 18:08:52 +0000"
+        "fecha": "Wed, 16 Dec 2026 19:05:32 +0000"
       }
     ],
     "internacional": [
@@ -368,11 +368,11 @@
         "fecha": "Wed, 16 Dec 2026 16:51:37 +0000"
       },
       {
-        "titulo": "La manufactura aportó 12.7% del producto interno bruto de El Salvador en el primer semestre",
-        "link": "https://www.infobae.com/el-salvador/2026/12/16/la-manufactura-aporto-127-del-producto-interno-bruto-de-el-salvador-en-el-primer-semestre/",
-        "imagen": "https://www.infobae.com/resizer/v2/CB4BXEX5JNBKJMOC3RHYLWL6XY.png?auth=876e2bb949b8bf0a6203692de80b17c14b4d89db1bc978c4c002110d9967ad8a&smart=true&width=1536&height=1024",
+        "titulo": "Qué es Legoland, la red de espionaje europea que coordina operaciones secretas contra Rusia y apoya a Ucrania",
+        "link": "https://www.infobae.com/america/mundo/2026/12/16/que-es-legoland-la-red-de-espionaje-europea-que-coordina-operaciones-secretas-contra-rusia-y-apoya-a-ucrania/",
+        "imagen": "https://www.infobae.com/resizer/v2/2IGZSO2IKZAN5ASWPAQOL5YUWI.jpg?auth=3790dd81aa5660c766aad5d3ed00630fc6f1813424f130ac20f6bb1ee8831cb6&smart=true&width=1920&height=1281",
         "fuente": "Infobae",
-        "fecha": "Wed, 16 Dec 2026 19:43:30 +0000"
+        "fecha": "Wed, 16 Dec 2026 19:48:38 +0000"
       },
       {
         "titulo": "Donald Trump pasará 23 días en Florida y la Casa Blanca salió a aclarar que no son vacaciones",
@@ -396,11 +396,11 @@
         "fecha": "Wed, 16 Dec 2026 16:31:11 +0000"
       },
       {
-        "titulo": "Ecuador abrió el juicio para determinar quiénes ordenaron el asesinato del candidato presidencial Fernando Villavicencio",
-        "link": "https://www.infobae.com/america/america-latina/2026/12/16/ecuador-abrio-el-juicio-para-determinar-quienes-ordenaron-el-asesinato-del-candidato-presidencial-fernando-villavicencio/",
-        "imagen": "https://www.infobae.com/resizer/v2/GWLJGULBL5ASJONHATYUXEX5BY.JPG?auth=ab7f98be3ad88ba166ee23704f8ceebd1f4d6eccd53375fb499c2bb95f88c5d9&smart=true&width=5500&height=3667",
+        "titulo": "La ocupación femenina crece al doble del ritmo masculino en República Dominicana desde 2016",
+        "link": "https://www.infobae.com/republica-dominicana/2026/12/16/la-ocupacion-femenina-crece-al-doble-del-ritmo-masculino-en-republica-dominicana-desde-2016/",
+        "imagen": "https://www.infobae.com/resizer/v2/6ZZUYZWDBJCXNPQ7F33HTAKD2Q.jpg?auth=8ac62682575e1119a78df68fbb26923b9d6f1d72b457b3f8d3bd857fe8e90305&smart=true&width=2268&height=1460",
         "fuente": "Infobae",
-        "fecha": "Wed, 16 Dec 2026 19:33:19 +0000"
+        "fecha": "Wed, 16 Dec 2026 19:47:07 +0000"
       },
       {
         "titulo": "Brasil estrena la jornada laboral de cinco días y pasa de 44 a 42 horas semanales, sin recorte salarial",
@@ -424,11 +424,11 @@
         "fecha": "Wed, 16 Dec 2026 15:27:18 +0000"
       },
       {
-        "titulo": "El milagro navideño de Suribeth: 23 días internada tras sobrevivir al terremoto y recibió las llaves de su nueva casa en Panamá",
-        "link": "https://www.infobae.com/panama/2026/12/16/el-milagro-navideno-de-suribeth-23-dias-internada-tras-sobrevivir-al-terremoto-y-recibio-las-llaves-de-su-nueva-casa-en-panama/",
-        "imagen": "https://www.infobae.com/resizer/v2/A3BPYYHIPZCDRJAOJIZGOCOSDU.png?auth=a970b7b93345c74e2f1e1072c015a00f1d59c83160c102bacf478db5dbeb3954&smart=true&width=676&height=507",
+        "titulo": "Por qué algunos ciervos brillan bajo luz ultravioleta: un estudio encontró pistas",
+        "link": "https://www.infobae.com/america/ciencia-america/2026/12/16/por-que-algunos-ciervos-brillan-bajo-luz-ultravioleta-un-estudio-encontro-pistas/",
+        "imagen": "https://www.infobae.com/resizer/v2/HDNUYUBAFFAAZBVQG3ICAYSEKY.png?auth=2144fb55e06fdcf14b74ed2df5d5f115966c0ac2488af4224ba7105aebb118bb&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Wed, 16 Dec 2026 19:13:30 +0000"
+        "fecha": "Wed, 16 Dec 2026 19:46:29 +0000"
       }
     ],
     "espectaculos": [
@@ -533,11 +533,11 @@
         "fecha": "Wed, 16 Dec 2026 12:18:00 -0300"
       },
       {
-        "titulo": "Escritor demanda a Snowflake por entrenar su IA Arctic con casi 200.000 libros pirateados",
-        "link": "https://www.infobae.com/tecno/2026/12/16/escritor-demanda-a-snowflake-por-entrenar-su-ia-arctic-con-casi-200000-libros-pirateados/",
-        "imagen": "https://www.infobae.com/resizer/v2/KEC5BEBBR5EJ7OAEEEDAWJE6UU.JPG?auth=6acc3898e95af76dbacb09c6bf222adcfa8b16a099f1bc7d7c46c6e011efd4b9&smart=true&width=4887&height=3258",
+        "titulo": "Meta habilita “hologramas” del rostro para videollamadas de WhatsApp en sus gafas con pantalla",
+        "link": "https://www.infobae.com/tecno/2026/12/16/meta-habilita-hologramas-del-rostro-para-videollamadas-de-whatsapp-en-sus-gafas-con-pantalla/",
+        "imagen": "https://www.infobae.com/resizer/v2/GBTNW3ZMHVDY7CRWEAFR5TIAY4.png?auth=dea9d4d443d9205045c6a9a4f5cb8cfb7444d4637f0bef101933256c14d1ab3d&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 16 Dec 2026 19:37:28 +0000"
+        "fecha": "Wed, 16 Dec 2026 19:46:14 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
@@ -561,11 +568,11 @@
         "fecha": "Tue, 15 Dec 2026 23:26:00 -0300"
       },
       {
-        "titulo": "Elon Musk reaparece con Shivon Zilis tras su ruptura: fueron de la mano al G20",
-        "link": "https://www.infobae.com/tecno/2026/12/16/elon-musk-reaparece-con-shivon-zilis-tras-su-ruptura-fueron-de-la-mano-al-g20/",
-        "imagen": "https://www.infobae.com/resizer/v2/AJ7EEZ2FIFHXXDSFRLL6H6XZRE.png?auth=15095e2c5b4bb5d6942f865c3b0a7885de108a2af5f252f54a358c792a9b2685&smart=true&width=1920&height=1080",
+        "titulo": "Escritor demanda a Snowflake por entrenar su IA Arctic con casi 200.000 libros pirateados",
+        "link": "https://www.infobae.com/tecno/2026/12/16/escritor-demanda-a-snowflake-por-entrenar-su-ia-arctic-con-casi-200000-libros-pirateados/",
+        "imagen": "https://www.infobae.com/resizer/v2/KEC5BEBBR5EJ7OAEEEDAWJE6UU.JPG?auth=6acc3898e95af76dbacb09c6bf222adcfa8b16a099f1bc7d7c46c6e011efd4b9&smart=true&width=4887&height=3258",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 16 Dec 2026 19:29:54 +0000"
+        "fecha": "Wed, 16 Dec 2026 19:37:28 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
@@ -573,6 +580,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
+      },
+      {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/95cccd5b1dcdc7f45b55efd13a30486f/adjuntos/326/imagenes/000/400/0000400916/1200x675/smart/fraude-whatsapp-imagen-generada-ia.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 19:11:00 -0300"
-      },
-      {
-        "titulo": "Qué se puede hacer con Siri AI en iPhone con la última actualización iOS 27.3",
-        "link": "https://www.infobae.com/tecno/2026/12/16/que-se-puede-hacer-con-siri-ai-en-iphone-con-la-ultima-actualizacion-ios-273/",
-        "imagen": "https://www.infobae.com/resizer/v2/W7CKNYBW3JEVRLKDSTK24Y5C2M.jpg?auth=b615d0dad1e70a6d33e1a512591e1fff26e0b182eaae8c23dfda9ff2a7557e1a&smart=true&width=1920&height=1280",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 16 Dec 2026 19:24:00 +0000"
-      },
-      {
-        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
-        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Wed, 16 Dec 2026 14:01:00 -0300"
       },
       {
-        "titulo": "Cargadores de celular: cinco señales que alertan sobre incendios",
-        "link": "https://www.eldia.com/informacion-general/cargadores-de-celular-cinco-senales-que-alertan-sobre-incendios-informacion-general_1797448955",
+        "titulo": "El puesto de Gimnasia en el ranking Conmebol y su posible bombo para la Copa Sudamericana",
+        "link": "https://www.eldia.com/deportes/el-puesto-de-gimnasia-en-el-ranking-conmebol-y-su-posible-bombo-para-la-copa-sudamericana-deportes_1797450282",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 19:22:41 GMT"
+        "fecha": "Wed, 16 Dec 2026 19:44:49 GMT"
       },
       {
         "titulo": "Llega a La Plata la 37° Muestra Anual de Fotoperiodismo Argentino con eje en la libertad de expresión",
@@ -870,11 +870,11 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "Paritaria con Estatales: sin oferta de aumento y a la espera del Presupuesto 2027",
-        "link": "https://www.eldia.com/politica-y-economia/paritaria-con-estatales-sin-oferta-de-aumento-y-condicionada-al-presupuesto-politica-y-economia_1797437571",
+        "titulo": "VIDEO | Milei volvió a apuntar contra la prensa con una animación hecha con IA",
+        "link": "https://www.eldia.com/politica-y-economia/sin-golpes-pero-con-un-castillo-milei-volvio-a-apuntar-contra-la-prensa-con-una-animacion-hecha-con-ia-politica-y-economia_1797448895",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 19:20:47 GMT"
+        "fecha": "Wed, 16 Dec 2026 19:23:35 GMT"
       },
       {
         "titulo": "Los bancos se suman al paro de la CGT y reducirán el horario de atención al público varias horas",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "En Córdoba, el mínimo de un jubilado será de $1 millón y habrá bono navideño",
-        "link": "https://www.eldia.com/politica-y-economia/en-cordoba-el-minimo-de-un-jubilado-sera-de-1-millon-y-habra-bono-navideno-politica-y-economia_1797447570",
+        "titulo": "La inflación bajó al 1,5% en noviembre y fue la menor de 2026",
+        "link": "https://www.eldia.com/politica-y-economia/la-inflacion-bajo-al-1-5-en-noviembre-y-fue-la-menor-de-2026-politica-y-economia_1797448567",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 16 Dec 2026 18:59:36 GMT"
+        "fecha": "Wed, 16 Dec 2026 19:16:16 GMT"
       }
     ]
   }
