@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T20:35:54.413163+00:00",
+  "actualizado": "2026-12-17T20:41:15.777263+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Cuándo y dónde será la entrevista de Javier Milei con Pedro Rosemblat",
         "link": "https://www.c5n.com/politica/cuando-y-donde-sera-la-entrevista-javier-milei-pedro-rosemblat-n257367",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/9f925753e8d46b355867000db216e951/adjuntos/326/imagenes/000/415/0000415529/javier-milei-entrevista.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 17:33:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Presentaron en el Senado \"El peronismo que viene\": autocrítica, críticas al Gobierno y pedido de renovación",
         "link": "https://www.c5n.com/politica/presentaron-el-senado-el-peronismo-que-viene-autocritica-criticas-al-gobierno-y-pedido-renovacion-n257362",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/48604632bfa3ee79a25385ddfc4ec032/adjuntos/326/imagenes/000/415/0000415510/1200x675/smart/senado-abal-medina.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 17:07:00 -0300"
       },
@@ -105,7 +105,7 @@
       {
         "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 17 de diciembre",
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-17-diciembre-n257310",
-        "imagen": "https://media.c5n.com/p/a29092e42c5b36ba15f25145291c902a/adjuntos/326/imagenes/000/375/0000375697/1200x675/smart/dolar-blue-billetes-divisas-dolares.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 17:18:00 -0300"
       },
@@ -138,9 +138,9 @@
         "fecha": "Thu, 17 Dec 2026 19:13:49 +0000"
       },
       {
-        "titulo": "Milei y Caputo festejaron que los precios mayoristas bajaron en noviembre por primera vez tras un año y medio",
-        "link": "https://www.c5n.com/economia/milei-y-caputo-festejaron-que-los-precios-mayoristas-bajaron-noviembre-primera-vez-un-ano-y-medio-n257358",
-        "imagen": "https://media.c5n.com/p/a14bef7d16c83f5cf00bbb6684668e19/adjuntos/326/imagenes/000/415/0000415499/1200x675/smart/mayoristas.png",
+        "titulo": "Milei y Caputo festejaron que los precios mayoristas en noviembre tuvieron su registro más bajo tras un año y medio",
+        "link": "https://www.c5n.com/economia/milei-y-caputo-festejaron-que-los-precios-mayoristas-noviembre-tuvieron-su-registro-mas-un-ano-y-medio-n257358",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 16:23:00 -0300"
       },
@@ -203,11 +203,18 @@
         "fecha": "Thu, 17 Dec 2026 17:22:36 +0000"
       },
       {
-        "titulo": "Todos los detalles de la renovación de Tu Lugar en el Momumental para los socios de River en 2027",
-        "link": "https://www.ole.com.ar/river-plate/river-tulugarenelmonumental-torneoapertura-torneoclausura-riverid_0_DsJMA93L4y.html",
-        "imagen": "https://www.ole.com.ar/images/2024/08/22/WQpTL8YCg_1200x630__1.jpg",
+        "titulo": "La deuda millonaria de Banfield con Necaxa por Milton Giménez",
+        "link": "https://www.ole.com.ar/banfield/banfield-necaxa-miltongimenez-matiasmariotto-taladro-deudas-asambleaordinaria-concursodeacreedores-transferencia-losrayos-boca-penalizacion-balance-descenso-inhibiciones_0_CHx7GD2Xf5.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/17/32PReYVme_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Thu, 17 Dec 2026 20:18:27 +0000"
+        "fecha": "Thu, 17 Dec 2026 20:28:10 +0000"
+      },
+      {
+        "titulo": "Un jugador de Los Murciélagos denunció que pudo subir a un micro con su perro guía y no le tomaron el reclamo",
+        "link": "https://www.eldia.com/deportes/un-jugador-de-los-murcielagos-denuncio-que-pudo-subir-a-un-micro-con-su-perro-guia-y-no-le-tomaron-el-reclamo-deportes_1797539733",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Thu, 17 Dec 2026 20:39:37 GMT"
       },
       {
         "titulo": "Farías, por ahora, no volverá a Estudiantes",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Thu, 17 Dec 2026 18:14:50 GMT"
-      },
-      {
-        "titulo": "Los cracks confirmados para la despedida de Tevez y la sorpresa de un ex Estudiantes",
-        "link": "https://www.eldia.com/deportes/los-cracks-confirmados-para-la-despedida-de-tevez-y-la-sorpresa-de-un-ex-estudiantes-deportes_1797519265",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Thu, 17 Dec 2026 14:54:37 GMT"
       },
       {
         "titulo": "Se sorteó la fase previa de la Copa Sudamericana 2027: Estudiantes y Gimnasia esperan rival",
@@ -270,7 +270,7 @@
       {
         "titulo": "Cajas navideñas gratis para jubilados: cuándo y dónde comienza la entrega",
         "link": "https://www.c5n.com/sociedad/cajas-navidenas-gratis-jubilados-cuando-y-donde-comienza-la-entrega-n256787",
-        "imagen": "https://media.c5n.com/p/b0014f280813b77ef77b44bb5e2af543/adjuntos/326/imagenes/000/413/0000413174/1200x675/smart/cajas-navidenas-gratis.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 17:03:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Polémica en Entre Ríos: multaron a Madres de Plaza de Mayo por repintar pañuelos en Gualeguaychú",
         "link": "https://www.c5n.com/sociedad/polemica-rios-multaron-madres-plaza-mayo-repintar-panuelos-gualeguaychu-n257352",
-        "imagen": "https://media.c5n.com/p/02a880b2d2d7ac4f5796a5d3fcc1e812/adjuntos/326/imagenes/000/415/0000415492/1200x675/smart/pintadas-madres-plaza-mayo-plaza-san-martin.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 16:30:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Córdoba: mató a su padre de 63 puñaladas y por un giro en una pericia clave irá a juicio",
         "link": "https://www.c5n.com/sociedad/cordoba-mato-su-padre-63-punaladas-y-un-giro-una-pericia-clave-ira-juicio-n257347",
-        "imagen": "https://media.c5n.com/p/0601c973884a96b28e38a0e5d3a12292/adjuntos/326/imagenes/000/415/0000415478/1200x675/smart/oscar-joaquin-tavella-salvatico-policia-cordoba.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 16:10:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Más de 600 egresados recibieron sus certificados en el Centro de Formación Capital Humano de La Paternal",
         "link": "https://www.c5n.com/sociedad/mas-600-egresados-recibieron-sus-certificados-el-centro-formacion-capital-humano-la-paternal-n257338",
-        "imagen": "https://media.c5n.com/p/1b8e2c7d5540d7b644e87572260523bc/adjuntos/326/imagenes/000/415/0000415437/sandra-pettovello-1.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 13:39:00 -0300"
       },
@@ -842,11 +842,11 @@
         "fecha": "Thu, 17 Dec 2026 14:21:00 -0300"
       },
       {
-        "titulo": "Se viene el documental que cuenta el regreso a los escenarios de Celine Dion",
-        "link": "https://www.eldia.com/espectaculos/se-viene-el-documental-que-cuenta-el-regreso-a-los-escenarios-de-celine-dion-espectaculos_1797539253",
+        "titulo": "Rock, boleros y pista: un sábado para despedir el año de noche",
+        "link": "https://www.eldia.com/espectaculos/rock-boleros-y-pista-un-sabado-para-despedir-el-ano-de-noche-espectaculos_1797539264",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 20:27:33 GMT"
+        "fecha": "Thu, 17 Dec 2026 20:27:44 GMT"
       },
       {
         "titulo": "Los integrantes de Gaam Drako revelaron que sí están construyendo un muñeco de fin de año",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 17 Dec 2026 14:09:00 -0300"
       },
       {
-        "titulo": "Farías, por ahora, no volverá a Estudiantes",
-        "link": "https://www.eldia.com/deportes/farias-por-ahora-no-volvera-a-estudiantes-deportes_1797539020",
+        "titulo": "Clark Gable revive con la IA: la tecnología no deja que las estrellas descansen en paz",
+        "link": "https://www.eldia.com/espectaculos/clark-gable-revive-con-la-ia-la-tecnologia-no-deja-que-las-estrellas-descansen-en-paz-espectaculos_1797539241",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 20:23:52 GMT"
+        "fecha": "Thu, 17 Dec 2026 20:27:21 GMT"
       },
       {
         "titulo": "Se reprogramó la lectura de sentencia para La Toretto de La Plata y su amiga por la muerte de Walter Armand",
@@ -898,11 +898,11 @@
         "fecha": "Thu, 17 Dec 2026 08:07:00 -0300"
       },
       {
-        "titulo": "Revés para Maduro: rechazaron su inmunidad soberana y pidieron sentarlo en el banquillo",
-        "link": "https://www.eldia.com/el-mundo/reves-para-maduro-en-nueva-york-la-fiscalia-rechazo-su-inmunidad-soberana-y-pidio-sentarlo-en-el-banquillo-el-mundo_1797537555",
+        "titulo": "La Plata bajo alerta amarillo: fuertes tormentas y ráfagas en medio del calor agobiante",
+        "link": "https://www.eldia.com/la-ciudad/jueves-inestable-en-la-plata-calor-sofocante-y-alerta-por-tormentas-fuertes-para-esta-noche-la-ciudad_1797502692",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 20:05:28 GMT"
+        "fecha": "Thu, 17 Dec 2026 20:07:29 GMT"
       }
     ]
   }
