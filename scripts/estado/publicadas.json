@@ -1,12 +1,6 @@
 {
- "siguiente": 1,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "La divertida fiesta de cumpleaños de Salvador, el hijo de Vicky Xipolitakis: fútbol, espuma y un Messi gigante",
-   "link": "https://www.infobae.com/teleshow/2026/12/13/la-divertida-fiesta-de-cumpleanos-de-salvador-el-hijo-de-vicky-xipolitakis-futbol-espuma-y-un-messi-gigante/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-13T23:36:23.471149+00:00"
-  },
   {
    "titulo": "Escándalo: un árbitro atacó a un jugador con una lapicera y desató una batalla campal",
    "link": "https://www.infobae.com/deportes/2026/12/13/escandalo-un-arbitro-ataco-a-un-jugador-con-una-lapicera-y-desato-una-batalla-campal/",
@@ -7194,6 +7188,12 @@
    "link": "https://www.0221.com.ar/la-plata/vecinos-parque-saavedra-denuncian-que-reciben-agua-marron-y-reclaman-soluciones-urgentes-absa-n139175",
    "categoria": "local",
    "cuando": "2026-12-17T23:37:22.266702+00:00"
+  },
+  {
+   "titulo": "Racing y Boca se medirán este sábado por el Trofeo de Campeonas y la clasificación a la próxima Libertadores: todo lo que hay que saber",
+   "link": "https://www.infobae.com/deportes/2026/12/17/racing-y-boc-se-mediran-este-sabado-por-el-trofeo-de-campeonas-y-la-clasificacion-a-la-proxima-libertadores-todo-lo-que-hay-que-saber/",
+   "categoria": "deportes",
+   "cuando": "2026-12-17T23:41:35.175819+00:00"
   }
  ]
 }
