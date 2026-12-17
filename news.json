@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T16:40:51.518433+00:00",
+  "actualizado": "2026-12-17T16:45:52.495001+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,16 +26,16 @@
       {
         "titulo": "Un diputado de UP rompió una bandera británica durante el debate por la Ley de Soberania en el Congreso",
         "link": "https://www.c5n.com/politica/un-diputado-up-rompio-una-bandera-britanica-el-debate-la-ley-soberania-el-congreso-n257323",
-        "imagen": "https://media.c5n.com/p/7a21d15b813b03c3fffae693d03c0c38/adjuntos/326/imagenes/000/415/0000415343/1200x675/smart/aldo-leiva.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 11:02:00 -0300"
       },
       {
         "titulo": "El Gobierno busca habilitar sesiones en enero para apurar la Ley Malvinas y evalúa crear una Situation Room en Casa Rosada",
         "link": "https://www.infobae.com/politica/2026/12/17/el-gobierno-busca-habilitar-sesiones-en-enero-para-apurar-la-ley-malvinas-y-evalua-crear-una-situation-room-en-casa-rosada/",
-        "imagen": "https://www.infobae.com/resizer/v2/UOS3SVTXPZCHFG636S42ZLAX6U.png?auth=14866a1c8bc10fdde41ead160577934a1f1a5a5a30ec78770efb898b5b5669af&smart=true&width=2752&height=1536",
+        "imagen": "https://www.infobae.com/resizer/v2/AKMLF5YMKBHE5J26LIX7VQFS5E.jpg?auth=31491438bb584467d32749a6d04a1cae465ee260e795184ae69a108d8caeb452&smart=true&width=1600&height=893",
         "fuente": "Infobae",
-        "fecha": "Thu, 17 Dec 2026 16:23:32 +0000"
+        "fecha": "Thu, 17 Dec 2026 16:40:23 +0000"
       },
       {
         "titulo": "Trabajadores de prensa y personalidades de la cultura, contra la privatización de los medios públicos porteños",
@@ -68,7 +68,7 @@
       {
         "titulo": "Qué ocurre con las PASO en las provincias tras la suspensión a nivel nacional para 2027",
         "link": "https://www.c5n.com/politica/que-ocurre-las-paso-las-provincias-la-suspension-nivel-nacional-2027-n257317",
-        "imagen": "https://media.c5n.com/p/f92a3fd2665584b814097489b1669d68/adjuntos/326/imagenes/000/339/0000339283/1200x675/smart/urna.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 09:24:00 -0300"
       },
@@ -89,11 +89,11 @@
     ],
     "economia": [
       {
-        "titulo": "El precio del asado rompe una tendencia de casi 10 años: por qué no se esperan fuertes subas durante las fiestas",
-        "link": "https://www.ambito.com/economia/el-precio-del-asado-rompe-una-tendencia-casi-10-anos-que-no-se-esperan-fuertes-subas-las-fiestas-n6356881",
-        "imagen": "https://media.ambito.com/p/28fef9e36a706c4faae3af6fa648c161/adjuntos/239/imagenes/040/069/0040069047/1200x675/smart/asado-2jpg.jpg",
+        "titulo": "La inflación se desaceleró en todo el país: qué provincias quedaron por encima del IPC nacional",
+        "link": "https://www.ambito.com/economia/la-inflacion-se-desacelero-todo-el-pais-que-provincias-quedaron-encima-del-ipc-nacional-n6356998",
+        "imagen": "https://media.ambito.com/p/7b7754baa408c08cf387432a053253c2/adjuntos/239/imagenes/041/907/0041907031/pesos-salarios-inflacion-paritarias.jpg",
         "fuente": "Ámbito",
-        "fecha": "Thu, 17 Dec 2026 13:00:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 13:44:00 -0300"
       },
       {
         "titulo": "\"Aires de cambio\": El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
@@ -110,11 +110,11 @@
         "fecha": "Thu, 17 Dec 2026 13:09:00 -0300"
       },
       {
-        "titulo": "Los bonos argentinos suben por tercer día seguido y el riesgo país cae a su nivel más bajo en un mes",
-        "link": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/",
-        "imagen": "https://www.infobae.com/resizer/v2/7COOBICQTBD6FEYMCW2X6XE5SM.JPG?auth=fb09ed88cefd2d0d0ddfda29aeb1a36c56611a786b975261005c26b4c63cb2e7&smart=true&width=6000&height=4000",
+        "titulo": "El Gobierno volvió a tener superávit fiscal en noviembre",
+        "link": "https://www.infobae.com/economia/2026/12/17/el-gobierno-volvio-a-tener-superavit-fiscal-en-noviembre/",
+        "imagen": "https://www.infobae.com/resizer/v2/T4QBAYEBRRHS7IFAN34JKGQSVU.jpg?auth=84254b031709d1933d9a2769e86dac71587c15b5a8ca90e0ff1cc699ec43f644&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 17 Dec 2026 15:53:51 +0000"
+        "fecha": "Thu, 17 Dec 2026 16:39:17 +0000"
       },
       {
         "titulo": "Denuncian que el Banco Central omite a 2,5 millones de personas en sus registros de morosos",
@@ -124,11 +124,11 @@
         "fecha": "Thu, 17 Dec 2026 15:55:39 +0000"
       },
       {
-        "titulo": "Concluye la privatización de Aysa: el Tesoro recibe u$s340 millones y los usará para pagar vencimientos de deuda",
-        "link": "https://www.ambito.com/economia/concluye-la-privatizacion-aysa-el-tesoro-recibe-us340-millones-y-los-usara-pagar-vencimientos-deuda-n6356962",
-        "imagen": "https://media.ambito.com/p/02e6c7385ccb2e13a517a40714c42aba/adjuntos/239/imagenes/043/630/0043630196/1200x675/smart/aysa.jpg",
+        "titulo": "El precio del asado rompe una tendencia de casi 10 años: por qué no se esperan fuertes subas durante las fiestas",
+        "link": "https://www.ambito.com/economia/el-precio-del-asado-rompe-una-tendencia-casi-10-anos-que-no-se-esperan-fuertes-subas-las-fiestas-n6356881",
+        "imagen": "https://media.ambito.com/p/28fef9e36a706c4faae3af6fa648c161/adjuntos/239/imagenes/040/069/0040069047/1200x675/smart/asado-2jpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Thu, 17 Dec 2026 12:27:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 13:00:00 -0300"
       },
       {
         "titulo": "\"Trabajadores fragmentados\": tres de cada diez argentinos tienen más de un empleo para sumar más ingresos",
@@ -145,11 +145,11 @@
         "fecha": "Thu, 17 Dec 2026 12:17:00 -0300"
       },
       {
-        "titulo": "Brasil prevé ingresos récord por turismo en la próxima temporada alta: estiman más de USD 41.000 millones",
-        "link": "https://www.infobae.com/america/america-latina/2026/12/17/brasil-preve-ingresos-record-por-turismo-en-la-proxima-temporada-alta-estiman-mas-de-usd-41000-millones/",
-        "imagen": "https://www.infobae.com/resizer/v2/CZPQH4YEZBGDRADQJB2JNL4KWI.jpg?auth=7ee87f17e0098a6b0dc4dd978bac4966a2a3f92594225edf4470db77a3027a7b&smart=true&width=1888&height=1062",
+        "titulo": "Los bonos argentinos suben por tercer día seguido y el riesgo país cae a su nivel más bajo en un mes",
+        "link": "https://www.infobae.com/economia/2026/12/17/los-bonos-argentinos-suben-por-tercer-dia-seguido-y-el-riesgo-pais-cae-a-su-nivel-mas-bajo-en-un-mes/",
+        "imagen": "https://www.infobae.com/resizer/v2/7COOBICQTBD6FEYMCW2X6XE5SM.JPG?auth=fb09ed88cefd2d0d0ddfda29aeb1a36c56611a786b975261005c26b4c63cb2e7&smart=true&width=6000&height=4000",
         "fuente": "Infobae",
-        "fecha": "Thu, 17 Dec 2026 15:48:46 +0000"
+        "fecha": "Thu, 17 Dec 2026 15:53:51 +0000"
       },
       {
         "titulo": "La industria se volvió a hundir en noviembre: caída del 3% interanual",
@@ -159,11 +159,11 @@
         "fecha": "Thu, 17 Dec 2026 11:11:52 +0000"
       },
       {
-        "titulo": "Compras de Navidad y Año Nuevo: los bancos y billeteras ofrecen hasta 40% de descuento y 24 cuotas sin interés",
-        "link": "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
-        "imagen": "https://media.ambito.com/p/558b62d39b016d2c28e600be38b529bc/adjuntos/239/imagenes/043/834/0043834871/1200x675/1277x619:1297x639/compras-navidenas2.jpg",
+        "titulo": "Concluye la privatización de Aysa: el Tesoro recibe u$s340 millones y los usará para pagar vencimientos de deuda",
+        "link": "https://www.ambito.com/economia/concluye-la-privatizacion-aysa-el-tesoro-recibe-us340-millones-y-los-usara-pagar-vencimientos-deuda-n6356962",
+        "imagen": "https://media.ambito.com/p/02e6c7385ccb2e13a517a40714c42aba/adjuntos/239/imagenes/043/630/0043630196/1200x675/smart/aysa.jpg",
         "fuente": "Ámbito",
-        "fecha": "Thu, 17 Dec 2026 11:55:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 12:27:00 -0300"
       },
       {
         "titulo": "Un fallo judicial en Mar del Plata ordenó actualizarle casi 50% los haberes a un jubilado",
@@ -203,11 +203,11 @@
         "fecha": "Thu, 17 Dec 2026 16:34:40 +0000"
       },
       {
-        "titulo": "Estudiantes, cerca de concretar una venta millonaria al fútbol de Estados Unidos",
-        "link": "https://www.ole.com.ar/futbol-primera/estudiantes-venta-millonaria-futbol-major-league-soccer_0_5hRB4slxjX.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/17/vohZtEtrW_1200x630__1.jpg",
+        "titulo": "River va por la revancha ante Belgrano: quiénes son los 10 sobrevivientes de la final del Apertura",
+        "link": "https://www.ole.com.ar/river-plate/river-belgrano-trofeodecampeones-ponzio-kempes-apertura_0_WQNZUvaC3O.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/12/l-mEY9W4Z_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Thu, 17 Dec 2026 15:26:49 +0000"
+        "fecha": "Thu, 17 Dec 2026 16:26:15 +0000"
       },
       {
         "titulo": "Los cracks confirmados para la despedida de Tevez y la sorpresa de un ex Estudiantes",
@@ -268,11 +268,11 @@
         "fecha": "Thu, 17 Dec 2026 16:18:13 +0000"
       },
       {
-        "titulo": "Crimen de Ramiro Sosa en San Fernando: la Justicia ordenó la detención de los dos sospechosos",
-        "link": "https://www.c5n.com/sociedad/crimen-ramiro-sosa-san-fernando-la-justicia-ordeno-la-detencion-los-dos-sospechosos-n257327",
+        "titulo": "Más de 600 egresados recibieron sus certificados en el Centro de Formación Capital Humano de La Paternal",
+        "link": "https://www.c5n.com/sociedad/mas-600-egresados-recibieron-sus-certificados-el-centro-formacion-capital-humano-la-paternal-n257338",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 17 Dec 2026 12:41:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 13:39:00 -0300"
       },
       {
         "titulo": "Caso Propofol: Hernán Boveri y Delfina Lanusse obtuvieron la probation y no irán a juicio",
@@ -289,11 +289,11 @@
         "fecha": "Thu, 17 Dec 2026 09:01:24 +0000"
       },
       {
-        "titulo": "Video: así fue el crimen del técnico de fútbol en San Martín",
-        "link": "https://www.c5n.com/sociedad/video-asi-fue-el-crimen-del-tecnico-futbol-san-martin-n257331",
+        "titulo": "Crimen de Ramiro Sosa en San Fernando: la Justicia ordenó la detención de los dos sospechosos",
+        "link": "https://www.c5n.com/sociedad/crimen-ramiro-sosa-san-fernando-la-justicia-ordeno-la-detencion-los-dos-sospechosos-n257327",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 17 Dec 2026 12:29:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 12:41:00 -0300"
       },
       {
         "titulo": "Salvaje crimen en San Martín: un entrenador de fútbol infantil fue asesinado a puñaladas frente a su hija",
@@ -310,11 +310,11 @@
         "fecha": "Thu, 17 Dec 2026 06:02:57 +0000"
       },
       {
-        "titulo": "Crimen de Ramiro Sosa en San Fernando: se entregó el segundo sospechoso de participar en el tiroteo",
-        "link": "https://www.c5n.com/sociedad/crimen-ramiro-sosa-entrego-segundo-sospechoso-jueves-17-diciembre-2026",
+        "titulo": "Video: así fue el crimen del técnico de fútbol en San Martín",
+        "link": "https://www.c5n.com/sociedad/video-asi-fue-el-crimen-del-tecnico-futbol-san-martin-n257331",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 17 Dec 2026 11:30:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 12:29:00 -0300"
       },
       {
         "titulo": "Investigan la muerte de un hombre de 30 años en Mar del Plata",
@@ -331,11 +331,11 @@
         "fecha": "Thu, 17 Dec 2026 04:41:07 +0000"
       },
       {
-        "titulo": "San Martín: asesinaron a un entrenador de fútbol infantil tras una discusión",
-        "link": "https://www.c5n.com/sociedad/san-martin-asesinaron-un-entrenador-futbol-infantil-una-discusion-n257324",
+        "titulo": "Crimen de Ramiro Sosa en San Fernando: se entregó el segundo sospechoso de participar en el tiroteo",
+        "link": "https://www.c5n.com/sociedad/crimen-ramiro-sosa-entrego-segundo-sospechoso-jueves-17-diciembre-2026",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 17 Dec 2026 10:59:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 11:30:00 -0300"
       },
       {
         "titulo": "Quilmes puso en marcha a su policía municipal y criticó el retiro de fuerzas federales",
@@ -547,6 +547,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -587,20 +601,6 @@
         "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 23:26:00 -0300"
-      },
-      {
-        "titulo": "Meta eliminó más de 245.000 cuentas de Facebook e Instagram ligadas a centros de estafa",
-        "link": "https://www.infobae.com/tecno/2026/12/17/meta-elimino-mas-de-245000-cuentas-de-facebook-e-instagram-ligadas-a-centros-de-estafa/",
-        "imagen": "https://www.infobae.com/resizer/v2/YEBFES4FJFFG5HLKIEOJFCE2WI.JPG?auth=9fe88b4ca5a0fe9cd99b711753f17a366068747e7afd38f85ce39947417ad094&smart=true&width=6500&height=4335",
-        "fuente": "Infobae Tecno",
-        "fecha": "Thu, 17 Dec 2026 15:59:58 +0000"
-      },
-      {
-        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
-        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -691,11 +691,11 @@
     ],
     "turismo": [
       {
-        "titulo": "La isla de Europa que volvió a ser elegida como la mejor del mundo: ¿qué tiene de especial?",
-        "link": "https://argentina.viajando.travel/tips/la-isla-europa-que-volvio-ser-elegida-como-la-mejor-del-mundo-que-tiene-especial-n110676",
+        "titulo": "Caribe Mexicano invita a disfrutar de Navidad y Año Nuevo con los pies en la arena",
+        "link": "https://argentina.viajando.travel/destinos/caribe-mexicano-invita-disfrutar-navidad-y-ano-nuevo-los-pies-la-arena-n110689",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Thu, 17 Dec 2026 13:21:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 13:30:00 -0300"
       },
       {
         "titulo": "Vacaciones en Europa: España y Portugal entre capitales, pueblos medievales y paisajes costeros",
@@ -712,11 +712,11 @@
         "fecha": "Thu, 15 Jan 2026 18:38:00 -0300"
       },
       {
-        "titulo": "Francia: París celebra la Navidad 2026 con luces, mercados y espectáculos",
-        "link": "https://argentina.viajando.travel/experiencias/francia-paris-celebra-la-navidad-2026-luces-mercados-y-espectaculos-n110108",
+        "titulo": "La isla de Europa que volvió a ser elegida como la mejor del mundo: ¿qué tiene de especial?",
+        "link": "https://argentina.viajando.travel/tips/la-isla-europa-que-volvio-ser-elegida-como-la-mejor-del-mundo-que-tiene-especial-n110676",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Thu, 17 Dec 2026 13:03:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 13:21:00 -0300"
       },
       {
         "titulo": "De Seúl a Tokio: el paquete perfecto para conectar con Corea y Japón, por € 4.359",
@@ -733,11 +733,11 @@
         "fecha": "Fri, 02 Jan 2026 14:31:00 -0300"
       },
       {
-        "titulo": "Universal Orlando Resort busca llevar a Florida la espectacular Sphere de Las Vegas",
-        "link": "https://argentina.viajando.travel/tips/universal-orlando-resort-busca-llevar-florida-la-espectacular-sphere-las-vegas-n110644",
+        "titulo": "Francia: París celebra la Navidad 2026 con luces, mercados y espectáculos",
+        "link": "https://argentina.viajando.travel/experiencias/francia-paris-celebra-la-navidad-2026-luces-mercados-y-espectaculos-n110108",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Wed, 16 Dec 2026 17:32:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 13:03:00 -0300"
       },
       {
         "titulo": "China clásica: un viaje por Asia que es el nuevo elegido de los turistas argentinos",
@@ -754,11 +754,11 @@
         "fecha": "Tue, 30 Dec 2025 14:11:00 -0300"
       },
       {
-        "titulo": "Qué hacer en París: 5 experiencias imperdibles para descubrir la capital de Francia",
-        "link": "https://argentina.viajando.travel/destinos/que-hacer-paris-5-experiencias-imperdibles-descubrir-la-capital-francia-n109052",
+        "titulo": "Universal Orlando Resort busca llevar a Florida la espectacular Sphere de Las Vegas",
+        "link": "https://argentina.viajando.travel/tips/universal-orlando-resort-busca-llevar-florida-la-espectacular-sphere-las-vegas-n110644",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Tue, 15 Dec 2026 18:13:00 -0300"
+        "fecha": "Wed, 16 Dec 2026 17:32:00 -0300"
       },
       {
         "titulo": "Vacaciones: Corea al completo, un paquete turístico para descubrir un mundo",
@@ -776,6 +776,13 @@
       }
     ],
     "vida_sana": [
+      {
+        "titulo": "Playa, pileta y aire acondicionado: cómo proteger los ojos en verano",
+        "link": "https://www.infobae.com/salud/2026/12/17/playa-pileta-y-aire-acondicionado-como-proteger-los-ojos-en-verano/",
+        "imagen": "https://www.infobae.com/resizer/v2/NJVI2YHCYZEIHDXGNJUVGEI2VU.jpeg?auth=6e06d66ed28d144afa62ba9239d8ebb4f09b35666f9aff819049081f74d61be5&smart=true&width=2720&height=1530",
+        "fuente": "Infobae Salud",
+        "fecha": "Thu, 17 Dec 2026 16:40:08 +0000"
+      },
       {
         "titulo": "Nuevas guías para prevenir infartos y ACV: advierten que la aterosclerosis puede comenzar en la infancia",
         "link": "https://www.infobae.com/salud/2026/12/17/nuevas-guias-para-prevenir-infartos-y-acv-advierten-que-la-aterosclerosis-puede-comenzar-en-la-infancia/",
@@ -810,13 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/PSTK32BKQJFZVGAEMXT6J4WFI4.jpg?auth=63237468387e5b76937e0b4ac2c350d07ff2b0dc5fb44c506de3f8b442e58609&smart=true&width=1200&height=675",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 17 Dec 2026 12:30:51 +0000"
-      },
-      {
-        "titulo": "La COVID podría duplicar el riesgo de artritis reumatoide y otras enfermedades reumáticas",
-        "link": "https://www.infobae.com/salud/2026/12/17/la-covid-podria-duplicar-el-riesgo-de-artritis-reumatoide-y-otras-enfermedades-reumaticas/",
-        "imagen": "https://www.infobae.com/resizer/v2/ME3JDHLINBBNHOUO5B5DEYJLM4.jpg?auth=574c9e0980a03f8ceb86ed5d5fdc140692de5bab7afd833798f17af60221df6f&smart=true&width=1200&height=900",
-        "fuente": "Infobae Salud",
-        "fecha": "Thu, 17 Dec 2026 12:15:26 +0000"
       }
     ],
     "local": [
