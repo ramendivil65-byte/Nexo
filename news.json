@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T13:45:54.381106+00:00",
+  "actualizado": "2026-12-17T13:51:08.030744+00:00",
   "categorias": {
     "politica": [
       {
@@ -210,6 +210,13 @@
         "fecha": "Thu, 17 Dec 2026 13:24:00 +0000"
       },
       {
+        "titulo": "Escuelas Abiertas en Verano 2027: confirman las fechas de inicio en La Plata y la Provincia",
+        "link": "https://www.eldia.com/deportes/escuelas-abiertas-en-verano-2027-confirman-las-fechas-de-inicio-en-la-plata-y-la-provincia-deportes_1797515114",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Thu, 17 Dec 2026 13:46:32 GMT"
+      },
+      {
         "titulo": "Estudiantes compró a Tomás Palacios: detalles de una operación millonaria",
         "link": "https://www.eldia.com/deportes/estudiantes-se-asegura-la-continuidad-de-tomas-palacios-tras-acordar-con-inter-deportes_1797455606",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Thu, 17 Dec 2026 09:50:32 GMT"
-      },
-      {
-        "titulo": "El Pincha jugará contra Peñarol el 15 de enero",
-        "link": "https://www.eldia.com/deportes/estudiantes-jugara-ante-penarol-en-enero-durante-su-pretemporada-en-uruguay-deportes_1797451383",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Thu, 17 Dec 2026 07:43:55 GMT"
       },
       {
         "titulo": "Gimnasia volverá a la Serie Río de La Plata: ¿cuándo se juega y cómo?",
@@ -291,7 +291,7 @@
       {
         "titulo": "Se rompe el termómetro en Buenos Aires: cuándo llegará el pico de calor a los 34 grados",
         "link": "https://www.c5n.com/sociedad/se-rompe-el-termometro-buenos-aires-cuando-llegara-el-pico-calor-los-34-grados-n257309",
-        "imagen": "https://media.c5n.com/p/e1d2c5a131bf3435734d08957dd584b0/adjuntos/326/imagenes/000/408/0000408874/1200x675/smart/ola-calor.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 08:34:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Brutal choque frontal entre un micro que llevaba argentinos a Brasil y un camión: murió el conductor",
         "link": "https://www.c5n.com/sociedad/brutal-choque-frontal-un-micro-que-llevaba-argentinos-brasil-y-un-camion-murio-el-conductor-n257308",
-        "imagen": "https://media.c5n.com/p/9798d12e186ee9312ea70f17b13cc92f/adjuntos/326/imagenes/000/415/0000415318/1200x675/smart/choque-brasil.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 08:06:00 -0300"
       },
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/0b56b1481991bfd0049118d393ad7c7e/adjuntos/326/imagenes/000/414/0000414922/1200x675/smart/medium-shot-man-writing-lyrics-1.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 15 Dec 2026 23:26:00 -0300"
+      },
+      {
+        "titulo": "Microsoft y Amazon firmaron el pacto de seguridad en inteligencia artificial de Donald Trump",
+        "link": "https://www.infobae.com/tecno/2026/12/17/microsoft-y-amazon-firmaron-el-pacto-de-seguridad-en-inteligencia-artificial-de-donald-trump/",
+        "imagen": "https://www.infobae.com/resizer/v2/RSI662Z2Z5FRJCKUPM7O2L44XY.JPG?auth=1ac0067575e76944513a7e63a08623fc64d6a68cc95e72fb67cdaf4adba40b0e&smart=true&width=5394&height=3034",
+        "fuente": "Infobae Tecno",
+        "fecha": "Thu, 17 Dec 2026 13:01:34 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -812,9 +812,9 @@
         "fecha": "Thu, 17 Dec 2026 11:28:10 +0000"
       },
       {
-        "titulo": "8 síntomas que alertan sobre una rutina capilar insuficiente",
-        "link": "https://www.infobae.com/salud/2026/12/17/8-sintomas-que-alertan-sobre-una-rutina-capilar-insuficiente/",
-        "imagen": "https://www.infobae.com/resizer/v2/OY6WO7PGCNCWXEOK43DNBYLVAQ.jpg?auth=47adf43ff30054382441a13a7b2727fe25bba1ea54dc24d1b962696c444f423f&smart=true&width=2752&height=1536",
+        "titulo": "Cuál es el aderezo habitual que preocupa a los oncólogos por sus posibles riesgos",
+        "link": "https://www.infobae.com/salud/2026/12/17/cual-es-el-aderezo-habitual-que-preocupa-a-los-oncologos-por-sus-posibles-riesgos/",
+        "imagen": "https://www.infobae.com/resizer/v2/FSX2GP34NNGBXMIQ7SMRELOKLE.jpeg?auth=f8377f4893cd1c1b9fc3e10a095c4b7e3751bebe1cd8fb2a2adfd8111b77c7be&smart=true&width=2720&height=1530",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 17 Dec 2026 09:00:01 +0000"
       }
@@ -842,11 +842,11 @@
         "fecha": "Thu, 17 Dec 2026 08:07:00 -0300"
       },
       {
-        "titulo": "Incorporación del defensor central Elías Calderón al QAC",
-        "link": "https://www.eldia.com/quilmes/incorporacion-del-defensor-central-elias-calderon-al-qac-quilmes_1797514440",
+        "titulo": "Escuelas Abiertas en Verano 2027: confirman las fechas de inicio en La Plata y la Provincia",
+        "link": "https://www.eldia.com/deportes/escuelas-abiertas-en-verano-2027-confirman-las-fechas-de-inicio-en-la-plata-y-la-provincia-deportes_1797515114",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 13:37:41 GMT"
+        "fecha": "Thu, 17 Dec 2026 13:46:32 GMT"
       },
       {
         "titulo": "Tragedia vial en Camino General Belgrano: un motociclista chocó con un camión y murió",
@@ -870,11 +870,11 @@
         "fecha": "Wed, 16 Dec 2026 14:01:00 -0300"
       },
       {
-        "titulo": "Tras anunciar nuevo embarazo con Icardi, la China Suárez pidió un \"bozal legal\" contra Yanina Latorre",
-        "link": "https://www.eldia.com/espectaculos/tras-anunciar-nuevo-embarazo-con-icardi-la-china-suarez-pidio-un-bozal-legal-contra-yanina-latorre-espectaculos_1797513651",
+        "titulo": "Los atraparon cuando se llevaban una moto y tenían un punzón",
+        "link": "https://www.eldia.com/quilmes/los-atraparon-cuando-se-llevaban-una-moto-y-tenian-un-punzon-quilmes_1797514200",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 13:22:28 GMT"
+        "fecha": "Thu, 17 Dec 2026 13:33:27 GMT"
       },
       {
         "titulo": "La semana empieza a cerrar con un jueves de mucho calor en La Plata y alerta por tormentas",
@@ -898,11 +898,11 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "Holambra, el pueblo de Brasil que fue premiado por la ONU",
-        "link": "https://www.eldia.com/informacion-general/holambra-el-pueblo-de-brasil-que-fue-premiado-por-la-onu-informacion-general_1797512938",
+        "titulo": "VIDEO | ¿Quién es el diputado que destrozó una bandera de Inglaterra?",
+        "link": "https://www.eldia.com/politica-y-economia/video-quien-es-el-diputado-que-destrozo-una-bandera-de-inglaterra-politica-y-economia_1797513321",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 13:09:11 GMT"
+        "fecha": "Thu, 17 Dec 2026 13:15:28 GMT"
       }
     ]
   }
