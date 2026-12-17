@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T02:25:44.729604+00:00",
+  "actualizado": "2026-12-17T02:31:07.751102+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Informe de C5N: Neuss, Eurnekian y Román, los grupos más beneficiados por el gobierno de Javier Milei",
         "link": "https://www.c5n.com/politica/informe-c5n-neuss-eurnekian-y-roman-los-grupos-mas-beneficiados-el-gobierno-javier-milei-n257298",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/473b2d66a61571342c1bd64d0409d1f6/adjuntos/326/imagenes/000/396/0000396837/1200x675/smart/juan-y-patricio-neuss.jpeg",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 23:12:00 -0300"
       },
@@ -35,7 +35,7 @@
         "link": "https://www.infobae.com/politica/2026/12/16/diputados-en-vivo-ultimas-noticias-sobre-la-suspension-de-las-paso-la-ley-malvinas-y-la-de-biocombustibles/",
         "imagen": "https://www.infobae.com/resizer/v2/6URJITKXGJF67PZEWYCTFSGMI4.jpg?auth=068c145e6d0fded72fd060fb17ae8aa08a06b091edd4671b172605a957130f15&smart=true&width=2000&height=1333",
         "fuente": "Infobae",
-        "fecha": "Thu, 17 Dec 2026 02:18:53 +0000"
+        "fecha": "Thu, 17 Dec 2026 02:25:19 +0000"
       },
       {
         "titulo": "Cuando nadie puede ordenar solo: el mundo que deja el 2026 y la oportunidad argentina",
@@ -68,7 +68,7 @@
       {
         "titulo": "Diputados suspendió las PASO: ahora debate la ley Malvinas y luego el nuevo régimen de Biocombustibles",
         "link": "https://www.c5n.com/politica/sesion-diputados-reforma-electoral-paso-ley-soberania-miercoles-16-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/f3b55883619e1e99286fcb1509cdcc32/adjuntos/326/imagenes/000/415/0000415144/1200x675/smart/camara-diputados-aprobacion-reforma-electoral.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 20:58:00 -0300"
       },
@@ -210,6 +210,13 @@
         "fecha": "Wed, 16 Dec 2026 23:16:04 +0000"
       },
       {
+        "titulo": "Gimnasia elevó una oferta al Lille para retener a Miramón y crece el optimismo",
+        "link": "https://www.eldia.com/deportes/gimnasia-elevo-una-oferta-al-lille-para-retener-a-miramon-y-crece-el-optimismo-la-ciudad_1797469426",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Thu, 17 Dec 2026 02:23:15 GMT"
+      },
+      {
         "titulo": "El platense Etcheverry sumó a Acasuso a su equipo de trabajo para la temporada 2027",
         "link": "https://www.eldia.com/deportes/el-platense-tomas-etcheverry-sumo-a-chucho-acasuso-a-su-equipo-de-trabajo-para-la-temporada-2027-deportes_1797458823",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Wed, 16 Dec 2026 21:14:43 GMT"
-      },
-      {
-        "titulo": "Estudiantes jugará ante Peñarol en enero durante su pretemporada en Uruguay",
-        "link": "https://www.eldia.com/deportes/estudiantes-jugara-ante-penarol-en-enero-durante-su-pretemporada-en-uruguay-deportes_1797451383",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Wed, 16 Dec 2026 20:03:03 GMT"
       },
       {
         "titulo": "Argentinos Juniors fijó el precio de Tomás Molina, el delantero apuntado por Estudiantes",
@@ -533,11 +533,11 @@
         "fecha": "Wed, 16 Dec 2026 12:18:00 -0300"
       },
       {
-        "titulo": "Pasos para crear una cuenta de iCloud y cómo obtener Apple TV",
-        "link": "https://www.infobae.com/tecno/2026/12/17/pasos-para-crear-una-cuenta-de-icloud-y-como-obtener-apple-tv/",
-        "imagen": "https://www.infobae.com/resizer/v2/6XJ2CUQ4A5CFDIDHGYUNCUTF24.png?auth=bf84604f5833b5ea6a6d0b820d883f1897b91d94fe4b1d931436859eae2a6e4a&smart=true&width=1920&height=1080",
+        "titulo": "Mira Murati negó haber traicionado a Sam Altman y defendió su apuesta por una IA abierta",
+        "link": "https://www.infobae.com/tecno/2026/12/17/mira-murati-nego-haber-traicionado-a-sam-altman-y-defendio-su-apuesta-por-una-ia-abierta/",
+        "imagen": "https://www.infobae.com/resizer/v2/2VHBBIOGXNDPNNNJGMPPHI2XHE.JPG?auth=c770e84cd73328c85252e03dcaf14ca90b8518e1cdb79b1a491cba260cdef9cc&smart=true&width=3606&height=2404",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 17 Dec 2026 02:03:24 +0000"
+        "fecha": "Thu, 17 Dec 2026 02:23:36 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -568,11 +568,11 @@
         "fecha": "Tue, 15 Dec 2026 23:26:00 -0300"
       },
       {
-        "titulo": "Por qué la IA reemplazará primero a los trabajadores de atención al cliente, según Sam Altman",
-        "link": "https://www.infobae.com/tecno/2026/12/17/por-que-la-ia-reemplazara-primero-a-los-trabajadores-de-atencion-al-cliente-segun-sam-altman/",
-        "imagen": "https://www.infobae.com/resizer/v2/VFRHE73W4REWNFOJWOVHTASJX4.JPG?auth=d503a290f59eb577e82502cfcc21c24f5f06fcb4b544703054f034d1d9e1954e&smart=true&width=4284&height=2858",
+        "titulo": "Pasos para crear una cuenta de iCloud y cómo obtener Apple TV",
+        "link": "https://www.infobae.com/tecno/2026/12/17/pasos-para-crear-una-cuenta-de-icloud-y-como-obtener-apple-tv/",
+        "imagen": "https://www.infobae.com/resizer/v2/6XJ2CUQ4A5CFDIDHGYUNCUTF24.png?auth=bf84604f5833b5ea6a6d0b820d883f1897b91d94fe4b1d931436859eae2a6e4a&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 17 Dec 2026 01:59:48 +0000"
+        "fecha": "Thu, 17 Dec 2026 02:03:24 +0000"
       },
       {
         "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
