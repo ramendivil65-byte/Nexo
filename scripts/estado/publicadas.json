@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "De limpiar baños a ser imitado en San Francisco: el recorrido de Jensen Huang, el CEO de Nvidia que se volvió viral",
-   "link": "https://www.infobae.com/tecno/2026/12/13/de-limpiar-banos-a-ser-imitado-en-san-francisco-el-recorrido-de-jensen-huang-el-ceo-de-nvidia-que-se-volvio-viral/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-13T21:41:32.980906+00:00"
-  },
   {
    "titulo": "Chubut y PAE apuestan al petróleo no convencional con USD 1.200 millones de inversión y capacitación de trabajadores en Estados Unidos",
    "link": "https://www.infobae.com/economia/2026/12/13/chubut-y-pae-apuestan-al-petroleo-no-convencional-con-usd-1200-millones-de-inversion-y-capacitacion-de-trabajadores-en-estados-unidos/",
@@ -6822,6 +6816,132 @@
    "link": "https://www.c5n.com/sociedad/cuales-son-las-mejores-ciudades-vivir-argentina-segun-el-ranking-la-uba-n257373",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-17T21:47:56.660738+00:00"
+  },
+  {
+   "titulo": "Playa, pileta y aire acondicionado: cómo proteger los ojos en verano",
+   "link": "https://www.infobae.com/salud/2026/12/17/playa-pileta-y-aire-acondicionado-como-proteger-los-ojos-en-verano/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-17T21:48:52.770928+00:00"
+  },
+  {
+   "titulo": "En medio de un nuevo paro, los gremios de la UNLP se movilizan al Congreso para reclamar fondos universitarios",
+   "link": "https://www.0221.com.ar/universidad/en-medio-un-nuevo-paro-los-gremios-la-unlp-se-movilizan-al-congreso-reclamar-fondos-universitarios-n139117",
+   "categoria": "local",
+   "cuando": "2026-12-17T21:49:15.405754+00:00"
+  },
+  {
+   "titulo": "\"Te espero para una nota mano a mano en la Casa Rosada”: Milei aceptó el desafío de Pedro Rosemblat y le dará una entrevista",
+   "link": "https://www.clarin.com/politica/espero-nota-mano-mano-casa-rosada-milei-acepto-desafio-pedro-rosemblat-dara-entrevista_0_1qB4HLHOEv.html",
+   "categoria": "politica",
+   "cuando": "2026-12-17T21:49:39.449703+00:00"
+  },
+  {
+   "titulo": "¿Qué verían los extraterrestres si observaran la Tierra desde el espacio? La explicación de la NASA",
+   "link": "https://www.c5n.com/mundo/que-verian-los-extraterrestres-si-observaran-la-tierra-el-espacio-la-explicacion-la-nasa-n257330",
+   "categoria": "internacional",
+   "cuando": "2026-12-17T21:50:03.127757+00:00"
+  },
+  {
+   "titulo": "La UNINOR agradeció la aprobación de la ley de Biocombustibles",
+   "link": "https://www.ambito.com/economia/la-uninor-agradecio-la-aprobacion-la-ley-biocombustibles-n6357077",
+   "categoria": "economia",
+   "cuando": "2026-12-17T21:50:26.865176+00:00"
+  },
+  {
+   "titulo": "Estudiantes avanzó en la renovación de Alexis Castro: ¿por cuántos años firmará?",
+   "link": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-la-renovacion-alexis-castro-por-cuantos-anos-firmara-n139168",
+   "categoria": "deportes",
+   "cuando": "2026-12-17T21:50:50.942623+00:00"
+  },
+  {
+   "titulo": "Así está hoy Antonia, la hija de Vero Lozano que terminó el secundario: “Se recibió nuestra niña”",
+   "link": "https://www.infobae.com/teleshow/2026/12/17/asi-esta-hoy-antonia-la-hija-de-vero-lozano-que-termino-el-secundario-se-recibio-nuestra-nina/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-17T21:51:14.949778+00:00"
+  },
+  {
+   "titulo": "\"Duerman en Navidad\": el consejo del cofundador de Anthropic detrás de su duro pronóstico sobre la IA en 2027",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/17/duerman-en-navidad-el-consejo-del-cofundador-de-anthropic-detras-de-su-duro-pronostico-sobre-la-ia-en-2027/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-17T21:51:38.846644+00:00"
+  },
+  {
+   "titulo": "Cartel de principiante: cuánto cuesta la multa por no llevarlo en CABA y Provincia",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/17/cartel-de-principiante-cuanto-cuesta-la-multa-por-no-llevarlo-en-caba-y-provincia/",
+   "categoria": "autos",
+   "cuando": "2026-12-17T21:52:02.508451+00:00"
+  },
+  {
+   "titulo": "Robo de propofol en el Hospital Italiano: los anestesistas acordaron una suspensión de juicio a prueba",
+   "link": "https://www.clarin.com/policiales/robo-propofol-hospital-italiano-anestesistas-acordaron-suspension-juicio-prueba_0_GXOxie69tg.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-17T21:52:26.429417+00:00"
+  },
+  {
+   "titulo": "Investigadores del Conicet y la UNLP hallan los esqueletos mejor preservados del \"abuelo de los dinosaurios\"",
+   "link": "https://www.0221.com.ar/universidad/investigadores-del-conicet-y-la-unlp-hallaron-los-esqueletos-mejor-preservados-del-abuelo-los-dinosaurios-n139113",
+   "categoria": "local",
+   "cuando": "2026-12-17T21:52:48.859219+00:00"
+  },
+  {
+   "titulo": "Fracasó otra votación en la ONU: el argentino Rafael Grossi quedó tercero y asoma un mando interino",
+   "link": "https://www.c5n.com/mundo/fracaso-otra-votacion-la-onu-el-argentino-rafael-grossi-quedo-tercero-y-asoma-un-mando-interino-n257299",
+   "categoria": "internacional",
+   "cuando": "2026-12-17T21:53:11.484658+00:00"
+  },
+  {
+   "titulo": "El gremio minero paralizó una planta de litio de una firma china: intervino el Gobierno de Catamarca",
+   "link": "https://www.clarin.com/energia-y-mineria/gremio-minero-paralizo-planta-litio-firma-china-intervino-gobierno-catamarca_0_49ck3RbhNo.html",
+   "categoria": "economia",
+   "cuando": "2026-12-17T21:53:35.266532+00:00"
+  },
+  {
+   "titulo": "Se sorteó la fase previa de la Copa Libertadores: el equipo argentino que ya conoce a su rival",
+   "link": "https://www.ambito.com/deportes/se-sorteo-la-fase-previa-la-copa-libertadores-el-equipo-argentino-que-ya-conoce-su-rival-n6357058",
+   "categoria": "deportes",
+   "cuando": "2026-12-17T21:53:58.875302+00:00"
+  },
+  {
+   "titulo": "De la tesis al escenario: \"A.M.O.R.\", el musical que navega en las complejidades del romance",
+   "link": "https://www.ambito.com/espectaculos/de-la-tesis-al-escenario-amor-el-musical-que-navega-las-complejidades-del-romance-n6356543",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-17T21:54:22.881574+00:00"
+  },
+  {
+   "titulo": "Navidad y Año Nuevo: a qué hora cierran las estaciones de servicio y cuándo vuelven a atender",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/17/navidad-y-ano-nuevo-a-que-hora-cierran-las-estaciones-de-servicio-y-cuando-vuelven-a-atender/",
+   "categoria": "autos",
+   "cuando": "2026-12-17T21:54:46.863422+00:00"
+  },
+  {
+   "titulo": "Tres detenidos y más de 220 dosis de cocaína secuestradas por venta de drogas al menudeo en General Rodríguez",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/17/tres-detenidos-y-mas-de-220-dosis-de-cocaina-secuestradas-por-venta-de-drogas-al-menudeo-en-general-rodriguez/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-17T21:55:10.513780+00:00"
+  },
+  {
+   "titulo": "La Copa Libertadores tendrá nuevas reglas y la Conmebol tomó una decisión tras el caso Marcos Rojo",
+   "link": "https://www.0221.com.ar/estudiantes/la-copa-libertadores-tendra-nuevas-reglas-y-la-conmebol-tomo-una-decision-el-caso-marcos-rojo-n139163",
+   "categoria": "deportes",
+   "cuando": "2026-12-17T21:55:34.043191+00:00"
+  },
+  {
+   "titulo": "Gama Jetour en la Argentina: precios de lista de los modelos X50, X70, Dashing, T1 y T2 en diciembre 2026",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/16/gama-jetour-en-la-argentina-precios-de-lista-de-los-modelos-x50-x70-dashing-t1-y-t2-en-diciembre-2026/",
+   "categoria": "autos",
+   "cuando": "2026-12-17T21:55:57.619459+00:00"
+  },
+  {
+   "titulo": "Crimen de Ramiro Sosa en San Fernando: 18 disparos, dos tiradores detenidos y otro prófugo",
+   "link": "https://www.clarin.com/policiales/crimen-ramiro-sosa-san-fernando-18-disparos-tiradores-detenidos-profugo_0_lGVvPLzZTi.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-17T21:56:20.950191+00:00"
+  },
+  {
+   "titulo": "Escala la disputa por la fortuna de Michael Jackson y sus abogados apuntaron contra Paris",
+   "link": "https://www.ambito.com/espectaculos/escala-la-disputa-la-fortuna-michael-jackson-y-sus-abogados-apuntaron-contra-paris-n6356995",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-17T21:56:44.517417+00:00"
   }
  ]
 }
