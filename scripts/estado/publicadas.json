@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Escándalo: un árbitro atacó a un jugador con una lapicera y desató una batalla campal",
-   "link": "https://www.infobae.com/deportes/2026/12/13/escandalo-un-arbitro-ataco-a-un-jugador-con-una-lapicera-y-desato-una-batalla-campal/",
-   "categoria": "deportes",
-   "cuando": "2026-12-13T23:41:34.849771+00:00"
-  },
-  {
-   "titulo": "La definición del fútbol ecuatoriano favoreció a Estudiantes en la carrera por el Mundial de Clubes 2029",
-   "link": "https://www.0221.com.ar/estudiantes/la-definicion-del-futbol-ecuatoriano-favorecio-estudiantes-la-carrera-el-mundial-clubes-2029-n138943",
-   "categoria": "deportes",
-   "cuando": "2026-12-13T23:41:58.225472+00:00"
-  },
   {
    "titulo": "Detienen a una mujer involucrada en un supuesto crimen pasional de un transportista en Panamá",
    "link": "https://www.infobae.com/panama/2026/12/13/detienen-a-una-mujer-involucrada-en-un-supuesto-crimen-pasional-de-un-transportista-en-panama/",
@@ -7194,6 +7182,24 @@
    "link": "https://www.infobae.com/deportes/2026/12/17/racing-y-boc-se-mediran-este-sabado-por-el-trofeo-de-campeonas-y-la-clasificacion-a-la-proxima-libertadores-todo-lo-que-hay-que-saber/",
    "categoria": "deportes",
    "cuando": "2026-12-17T23:41:35.175819+00:00"
+  },
+  {
+   "titulo": "Demandan a SpaceXAI de Elon Musk por homicidio culposo",
+   "link": "https://www.infobae.com/tecno/2026/12/17/demandan-a-spacexai-de-elon-musk-por-homicidio-culposo/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-17T23:46:38.927757+00:00"
+  },
+  {
+   "titulo": "Juicio por Loan: “Acordate lo que tenés que decir”, la escucha que complica a uno de los acusados de entorpecer la investigación",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/17/juicio-por-loan-acordate-lo-que-tenes-que-decir-la-escucha-que-complica-a-uno-de-los-acusados-de-entorpecer-la-investigacion/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-17T23:47:04.766271+00:00"
+  },
+  {
+   "titulo": "Aceiteros acordó un bono anual extraordinario de $2,4 millones",
+   "link": "https://www.ambito.com/politica/aceiteros-acordo-un-bono-anual-extraordinario-24-millones-n6357200",
+   "categoria": "politica",
+   "cuando": "2026-12-17T23:47:28.360926+00:00"
   }
  ]
 }
