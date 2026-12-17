@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T20:41:15.777263+00:00",
+  "actualizado": "2026-12-17T20:45:53.693366+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Cuándo y dónde será la entrevista de Javier Milei con Pedro Rosemblat",
         "link": "https://www.c5n.com/politica/cuando-y-donde-sera-la-entrevista-javier-milei-pedro-rosemblat-n257367",
-        "imagen": "https://media.c5n.com/p/9f925753e8d46b355867000db216e951/adjuntos/326/imagenes/000/415/0000415529/javier-milei-entrevista.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 17:33:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Presentaron en el Senado \"El peronismo que viene\": autocrítica, críticas al Gobierno y pedido de renovación",
         "link": "https://www.c5n.com/politica/presentaron-el-senado-el-peronismo-que-viene-autocritica-criticas-al-gobierno-y-pedido-renovacion-n257362",
-        "imagen": "https://media.c5n.com/p/48604632bfa3ee79a25385ddfc4ec032/adjuntos/326/imagenes/000/415/0000415510/1200x675/smart/senado-abal-medina.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 17:07:00 -0300"
       },
@@ -105,7 +105,7 @@
       {
         "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 17 de diciembre",
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-17-diciembre-n257310",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a29092e42c5b36ba15f25145291c902a/adjuntos/326/imagenes/000/375/0000375697/1200x675/smart/dolar-blue-billetes-divisas-dolares.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 17:18:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "Milei y Caputo festejaron que los precios mayoristas en noviembre tuvieron su registro más bajo tras un año y medio",
         "link": "https://www.c5n.com/economia/milei-y-caputo-festejaron-que-los-precios-mayoristas-noviembre-tuvieron-su-registro-mas-un-ano-y-medio-n257358",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a14bef7d16c83f5cf00bbb6684668e19/adjuntos/326/imagenes/000/415/0000415499/1200x675/smart/mayoristas.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 16:23:00 -0300"
       },
@@ -189,11 +189,11 @@
         "fecha": "Thu, 17 Dec 2026 20:10:38 +0000"
       },
       {
-        "titulo": "El histórico cambio que anunció River para la renovación de Tu Lugar en el Monumental 2027: fechas y precios",
-        "link": "https://www.c5n.com/deportes/el-historico-cambio-que-anuncio-river-la-renovacion-tu-lugar-el-monumental-2027-fechas-y-precios-n257341",
+        "titulo": "\"Ley Rojo\": el cambio histórico que anunció Conmebol en las listas desde semis en Libertadores y Sudamericana",
+        "link": "https://www.c5n.com/deportes/ley-rojo-el-cambio-historico-que-anuncio-conmebol-las-listas-semis-libertadores-y-sudamericana-n257363",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Thu, 17 Dec 2026 14:20:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 17:38:00 -0300"
       },
       {
         "titulo": "Quisieron hacer una jugada preparada en el saque, pero terminó en un error viral: el insólito gol a los 7 segundos en la Copa de Portugal",
@@ -547,6 +547,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/437d34736a4fd9a4271afed2d6dd9866/adjuntos/326/imagenes/000/406/0000406172/1200x675/smart/inteligencia-artificial.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 12:18:00 -0300"
-      },
-      {
-        "titulo": "Esto es todo lo que recuerda ChatGPT de ti y no lo sabes: desde infidelidades hasta tratamientos médicos",
-        "link": "https://www.infobae.com/tecno/2026/12/17/esto-es-todo-lo-que-recuerda-chatgpt-de-ti-y-no-lo-sabes-desde-infidelidades-hasta-tratamientos-medicos/",
-        "imagen": "https://www.infobae.com/resizer/v2/WS6B7PJBSJGWFE4CRD7SS75D5M.JPG?auth=6d58d0aba33250f279c438db003c57f144dbd42932cfb958ed080364025e3945&smart=true&width=3000&height=2000",
-        "fuente": "Infobae Tecno",
-        "fecha": "Thu, 17 Dec 2026 19:55:48 +0000"
-      },
-      {
-        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
-        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
