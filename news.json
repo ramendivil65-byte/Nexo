@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T10:55:49.105060+00:00",
+  "actualizado": "2026-12-17T11:01:46.683220+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "El Senado debate el Presupuesto 2027 y el Gobierno espera que se convierta en ley",
         "link": "https://www.c5n.com/politica/senado-debate-presupuesto-2027-17-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/39674884ea536685ae77e9794e134ab2/adjuntos/326/imagenes/000/362/0000362415/1200x675/smart/senado.jpeg",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 07:53:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Diputados le dio media sanción a la Ley Malvinas: qué cambia en defensa y seguridad nacional",
         "link": "https://www.c5n.com/politica/diputados-aprobo-ley-malvinas-que-cambia-proyecto-soberania-nacional-16-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/fee48a4949b673cccd934cace9ae5d17/adjuntos/326/imagenes/000/415/0000415299/1200x675/smart/ley-malvinas.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 23:58:00 -0300"
       },
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "¿Qué encontraron en el supermercado Disco de La Plata que fue clausurado por la Municipalidad?",
-        "link": "https://www.0221.com.ar/la-plata/que-encontraron-el-supermercado-disco-la-plata-que-fue-clausurado-la-municipalidad-n139118",
-        "imagen": "https://media.0221.com.ar/p/f164a07ea4a722baa201741a467e4148/adjuntos/357/imagenes/100/308/0100308690/1200x630/1011x459:1031x479/alimentos-vencidos-disco.png",
+        "titulo": "La historia de Adelina de Alaye, la Madre de Plaza de Mayo que legó su archivo para combatir el olvido",
+        "link": "https://www.0221.com.ar/la-plata/la-historia-adelina-alaye-la-madre-plaza-mayo-que-lego-su-archivo-combatir-el-olvido-n139096",
+        "imagen": "https://media.0221.com.ar/p/1b152dd1b978aad89d6bb7042687ef03/adjuntos/357/imagenes/100/308/0100308639/1200x630/819x936:839x956/adelina-alaye.jpg",
         "fuente": "0221",
-        "fecha": "Thu, 17 Dec 2026 07:41:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 07:54:00 -0300"
       },
       {
         "titulo": "En medio de un nuevo paro, los gremios de la UNLP se movilizan al Congreso para reclamar fondos universitarios",
@@ -842,18 +842,18 @@
         "fecha": "Wed, 16 Dec 2026 14:01:00 -0300"
       },
       {
-        "titulo": "Ley Malvinas, con media sanción: todos los puntos del proyecto y el debate caliente en Diputados",
-        "link": "https://www.eldia.com/politica-y-economia/ley-malvinas-con-media-sancion-todos-los-puntos-del-proyecto-y-el-debate-caliente-en-diputados-politica-y-economia_1797504069",
+        "titulo": "En La Plata ya hay menos micros, las paradas se llenan de pasajeros y crece la preocupación de los usuarios",
+        "link": "https://www.eldia.com/la-ciudad/en-la-plata-ya-hay-menos-micros-las-paradas-se-llenan-de-pasajeros-y-crece-la-preocupacion-de-los-usuarios-la-ciudad_1797504946",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 10:50:38 GMT"
+        "fecha": "Thu, 17 Dec 2026 10:59:47 GMT"
       },
       {
-        "titulo": "Investigadores del Conicet y la UNLP hallan los esqueletos mejor preservados del \"abuelo de los dinosaurios\"",
-        "link": "https://www.0221.com.ar/universidad/investigadores-del-conicet-y-la-unlp-hallaron-los-esqueletos-mejor-preservados-del-abuelo-los-dinosaurios-n139113",
-        "imagen": "https://media.0221.com.ar/p/e6f1582df4e726f4697388a76194e0dc/adjuntos/357/imagenes/100/308/0100308721/1200x630/smart/portada.png",
+        "titulo": "¿Qué encontraron en el supermercado Disco de La Plata que fue clausurado por la Municipalidad?",
+        "link": "https://www.0221.com.ar/la-plata/que-encontraron-el-supermercado-disco-la-plata-que-fue-clausurado-la-municipalidad-n139118",
+        "imagen": "https://media.0221.com.ar/p/f164a07ea4a722baa201741a467e4148/adjuntos/357/imagenes/100/308/0100308690/1200x630/1011x459:1031x479/alimentos-vencidos-disco.png",
         "fuente": "0221",
-        "fecha": "Wed, 16 Dec 2026 20:50:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 07:41:00 -0300"
       },
       {
         "titulo": "Investigadores del Conicet y la UNLP hallan los esqueletos mejor preservados del \"abuelo de los dinosaurios\"",
@@ -870,18 +870,18 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "Jueves inestable en La Plata: calor sofocante y alerta por tormentas fuertes para esta noche",
-        "link": "https://www.eldia.com/la-ciudad/jueves-inestable-en-la-plata-calor-sofocante-y-alerta-por-tormentas-fuertes-para-esta-noche-la-ciudad_1797502692",
+        "titulo": "Ley Malvinas, con media sanción: todos los puntos del proyecto y el debate caliente en Diputados",
+        "link": "https://www.eldia.com/politica-y-economia/ley-malvinas-con-media-sancion-todos-los-puntos-del-proyecto-y-el-debate-caliente-en-diputados-politica-y-economia_1797504069",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 10:19:49 GMT"
+        "fecha": "Thu, 17 Dec 2026 10:50:38 GMT"
       },
       {
-        "titulo": "Clausuraron un supermercado Disco en La Plata por vender alimentos vencidos y falta de higiene",
-        "link": "https://www.0221.com.ar/la-plata/clausuraron-un-supermercado-disco-la-plata-vender-alimentos-vencidos-y-falta-higiene-n139116",
-        "imagen": "https://media.0221.com.ar/p/13a2a722c30bb56a0aeaffc03ce6ad80/adjuntos/357/imagenes/100/308/0100308682/1200x630/1067x439:1087x459/supermercado-disco.png",
+        "titulo": "Investigadores del Conicet y la UNLP hallan los esqueletos mejor preservados del \"abuelo de los dinosaurios\"",
+        "link": "https://www.0221.com.ar/universidad/investigadores-del-conicet-y-la-unlp-hallaron-los-esqueletos-mejor-preservados-del-abuelo-los-dinosaurios-n139113",
+        "imagen": "https://media.0221.com.ar/p/e6f1582df4e726f4697388a76194e0dc/adjuntos/357/imagenes/100/308/0100308721/1200x630/smart/portada.png",
         "fuente": "0221",
-        "fecha": "Wed, 16 Dec 2026 20:40:00 -0300"
+        "fecha": "Wed, 16 Dec 2026 20:50:00 -0300"
       },
       {
         "titulo": "Docentes y nodocentes de la UNLP anunciaron un nuevo paro de 24 horas",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 12 Dec 2026 20:03:00 -0300"
       },
       {
-        "titulo": "Triunfo libertario y en 2027 no habrá primarias nacionales",
-        "link": "https://www.eldia.com/politica-y-economia/video-ya-se-debate-la-suspension-de-las-paso-en-diputados-politica-y-economia_1797438822",
+        "titulo": "Jueves inestable en La Plata: calor sofocante y alerta por tormentas fuertes para esta noche",
+        "link": "https://www.eldia.com/la-ciudad/jueves-inestable-en-la-plata-calor-sofocante-y-alerta-por-tormentas-fuertes-para-esta-noche-la-ciudad_1797502692",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 08:03:59 GMT"
+        "fecha": "Thu, 17 Dec 2026 10:19:49 GMT"
       }
     ]
   }
