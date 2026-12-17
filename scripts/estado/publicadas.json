@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Chubut y PAE apuestan al petróleo no convencional con USD 1.200 millones de inversión y capacitación de trabajadores en Estados Unidos",
-   "link": "https://www.infobae.com/economia/2026/12/13/chubut-y-pae-apuestan-al-petroleo-no-convencional-con-usd-1200-millones-de-inversion-y-capacitacion-de-trabajadores-en-estados-unidos/",
-   "categoria": "economia",
-   "cuando": "2026-12-13T21:51:26.408878+00:00"
-  },
   {
    "titulo": "Agustín Canapino se consagró bicampeón de TC Pick Up en el Autódromo Roberto Mouras de La Plata",
    "link": "https://www.0221.com.ar/deportes/agustin-canapino-se-consagro-bicampeon-tc-pick-up-el-autodromo-roberto-mouras-la-plata-n138940",
@@ -6942,6 +6936,48 @@
    "link": "https://www.ambito.com/espectaculos/escala-la-disputa-la-fortuna-michael-jackson-y-sus-abogados-apuntaron-contra-paris-n6356995",
    "categoria": "espectaculos",
    "cuando": "2026-12-17T21:56:44.517417+00:00"
+  },
+  {
+   "titulo": "Esto es todo lo que recuerda ChatGPT de ti y no lo sabes: desde infidelidades hasta tratamientos médicos",
+   "link": "https://www.infobae.com/tecno/2026/12/17/esto-es-todo-lo-que-recuerda-chatgpt-de-ti-y-no-lo-sabes-desde-infidelidades-hasta-tratamientos-medicos/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-17T21:57:22.425515+00:00"
+  },
+  {
+   "titulo": "Triple crimen de Florencio Varela: procesaron con prisión preventiva a “Roger”, el presunto jefe de las torturas",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/17/triple-crimen-de-florencio-varela-procesaron-con-prision-preventiva-a-roger-el-presunto-jefe-de-las-torturas/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-17T21:57:47.083682+00:00"
+  },
+  {
+   "titulo": "Nuevas guías para prevenir infartos y ACV: advierten que la aterosclerosis puede comenzar en la infancia",
+   "link": "https://www.infobae.com/salud/2026/12/17/nuevas-guias-para-prevenir-infartos-y-acv-advierten-que-la-aterosclerosis-puede-comenzar-en-la-infancia/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-17T21:58:11.483421+00:00"
+  },
+  {
+   "titulo": "Aubasa construirá un tercer carril en la Autopista La Plata-Buenos Aires en un tramo de 20 kilómetros",
+   "link": "https://www.0221.com.ar/la-plata/aubasa-construira-un-tercer-carril-la-autopista-la-plata-buenos-aires-un-tramo-20-kilometros-n139164",
+   "categoria": "local",
+   "cuando": "2026-12-17T21:58:35.927462+00:00"
+  },
+  {
+   "titulo": "Alerta en Italia: la tasa de natalidad tocó su nivel más bajo, la población sigue envejeciendo y cae la cantidad de habitantes",
+   "link": "https://www.clarin.com/mundo/alerta-italia-tasa-natalidad-toco-nivel-poblacion-sigue-envejeciendo-cae-cantidad-habitantes_0_nERB5B3psm.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-17T21:59:00.538496+00:00"
+  },
+  {
+   "titulo": "Dólar: ingresaron u$s845 millones del FMI y las reservas tocaron máximos desde 2019",
+   "link": "https://www.ambito.com/economia/dolar-ingresaron-us845-millones-del-fmi-y-las-reservas-tocaron-maximos-2019-n6357136",
+   "categoria": "economia",
+   "cuando": "2026-12-17T21:59:25.076277+00:00"
+  },
+  {
+   "titulo": "El dueño de Guapaleta y Abuela Goye lanzó un cacerolazo contra los impuestos abusivos",
+   "link": "https://www.clarin.com/economia/dueno-guapaleta-abuela-goye-lanzo-cacerolazo-impuestos-abusivos_0_GUBjRqKX0L.html",
+   "categoria": "economia",
+   "cuando": "2026-12-17T21:59:49.081262+00:00"
   }
  ]
 }
