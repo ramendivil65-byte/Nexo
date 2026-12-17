@@ -1,24 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Autoridades dominicanas decomisan 105 cigarrillos electrónicos con presunta marihuana procedentes de Estados Unidos",
-   "link": "https://www.infobae.com/republica-dominicana/2026/12/13/autoridades-dominicanas-decomisan-105-cigarrillos-electronicos-con-presunta-marihuana-procedentes-de-estados-unidos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-13T22:12:07.475485+00:00"
-  },
-  {
-   "titulo": "\"Agencia de autos AFA\": el testaferro de Toviggino tuvo 115 vehículos entre 2022 y 2025 y solo la mitad fueron valuados en más de 4,5 mil millones de pesos",
-   "link": "https://www.clarin.com/politica/agencia-autos-afa-testaferro-toviggino-115-vehiculos-2022-2025-solo-mitad-valuados-45-mil-millones-pesos_0_aNyLEQY8PI.html",
-   "categoria": "politica",
-   "cuando": "2026-12-13T22:12:31.073797+00:00"
-  },
-  {
-   "titulo": "Brasil desempolva su proyecto faraónico: el tren de alta velocidad entre San Pablo y Rio de Janeiro",
-   "link": "https://www.clarin.com/mundo/brasil-desempolva-proyecto-faraonico-tren-alta-velocidad-san-pablo-rio-janeiro_0_AXvqWwUT72.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-13T22:12:54.258240+00:00"
-  },
   {
    "titulo": "Argentina registra la segunda mayor tasa de fraude de la región y un salto del 135% en deepfakes",
    "link": "https://www.c5n.com/tecnologia/argentina-registra-la-segunda-mayor-tasa-fraude-la-region-y-un-salto-del-135-deepfakes-n256970",
@@ -7032,6 +7014,36 @@
    "link": "https://www.infobae.com/el-salvador/2026/12/17/diputados-salvadorenos-aprobaron-usd-119-millones-adicionales-al-ramo-de-defensa-para-adquirir-equipo-militar-especializado/",
    "categoria": "internacional",
    "cuando": "2026-12-17T22:12:55.005446+00:00"
+  },
+  {
+   "titulo": "Atención Boca: confirmaron fecha y horario para la Recopa Sudamericana ante Palmeiras",
+   "link": "https://www.ambito.com/deportes/atencion-boca-confirmaron-fecha-y-horario-la-recopa-sudamericana-palmeiras-n6357140",
+   "categoria": "deportes",
+   "cuando": "2026-12-17T22:16:53.130812+00:00"
+  },
+  {
+   "titulo": "Juana Repetto enfrentó las críticas por contratar a una supuesta niñera para cuidar a sus hijos: “No me hace menos madre”",
+   "link": "https://www.infobae.com/teleshow/2026/12/17/juana-repetto-enfrento-las-criticas-por-contratar-a-una-supuesta-ninera-para-cuidar-a-sus-hijos-no-me-hace-menos-madre/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-17T22:17:16.169009+00:00"
+  },
+  {
+   "titulo": "Tras los incidentes en el Estadio Único, piden conocer qué controles realiza la Comuna en eventos masivos",
+   "link": "https://www.0221.com.ar/la-plata/tras-los-incidentes-el-estadio-unico-piden-conocer-que-controles-realiza-la-comuna-eventos-masivos-n139167",
+   "categoria": "local",
+   "cuando": "2026-12-17T22:17:39.573753+00:00"
+  },
+  {
+   "titulo": "Milei dijo que está “aniquilando la inflación” y apuntó fuerte contra Lula: “Es lo que tenemos que sacar del continente”",
+   "link": "https://www.infobae.com/politica/2026/12/17/milei-dijo-que-esta-aniquilando-la-inflacion-y-apunto-fuerte-contra-lula-es-lo-que-tenemos-que-sacar-del-continente/",
+   "categoria": "politica",
+   "cuando": "2026-12-17T22:18:04.296930+00:00"
+  },
+  {
+   "titulo": "Dalma Maradona se suma a Bailando con las Estrellas, el reality que conducirá Santiago del Moro",
+   "link": "https://www.infobae.com/teleshow/2026/12/17/dalma-maradona-se-suma-a-bailando-con-las-estrellas-el-reality-que-conducira-santiago-del-moro/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-17T22:18:27.682628+00:00"
   }
  ]
 }
