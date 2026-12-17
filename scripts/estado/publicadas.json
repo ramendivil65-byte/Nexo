@@ -1,24 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Argentina registra la segunda mayor tasa de fraude de la región y un salto del 135% en deepfakes",
-   "link": "https://www.c5n.com/tecnologia/argentina-registra-la-segunda-mayor-tasa-fraude-la-region-y-un-salto-del-135-deepfakes-n256970",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-13T22:21:35.779510+00:00"
-  },
-  {
-   "titulo": "River y los festejos familiares: el hábito de un prófugo por homicidio que le costó su captura tras casi tres años",
-   "link": "https://www.c5n.com/sociedad/river-y-los-festejos-familiares-el-habito-un-profugo-homicidio-que-le-costo-su-captura-casi-tres-anos-n256963",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-13T22:21:59.844494+00:00"
-  },
-  {
-   "titulo": "Ataque con drones en Colombia: seis militares murieron y cuatro resultaron heridos",
-   "link": "https://www.c5n.com/mundo/ataque-drones-colombia-seis-militares-murieron-y-cuatro-resultaron-heridos-n256967",
-   "categoria": "internacional",
-   "cuando": "2026-12-13T22:22:23.263036+00:00"
-  },
   {
    "titulo": "El Manchester United perdió con el último de la Premier League y continúa en zona de descenso: el gesto del final de Pochettino",
    "link": "https://www.infobae.com/deportes/2026/12/13/el-manchester-united-perdio-con-el-ultimo-de-la-premier-league-y-continua-en-zona-de-descenso-el-gesto-del-final-de-pochettino/",
@@ -7068,6 +7050,36 @@
    "link": "https://www.ole.com.ar/independiente/independiente-lucianonakis-nicolasdiez-arielholan-gustavoalvarez_0_e3rPfupTqR.html",
    "categoria": "deportes",
    "cuando": "2026-12-17T22:22:51.300642+00:00"
+  },
+  {
+   "titulo": "Por qué los hombres bailan menos que las mujeres: la respuesta gracias a la tecnología",
+   "link": "https://www.infobae.com/tecno/2026/12/17/por-que-los-hombres-bailan-menos-que-las-mujeres-la-respuesta-gracias-a-la-tecnologia/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-17T22:26:33.275380+00:00"
+  },
+  {
+   "titulo": "Los adolescentes porteños pasan casi 6 horas al día con el celular y la mayoría quiere usarlo menos",
+   "link": "https://www.c5n.com/sociedad/los-adolescentes-portenos-pasan-casi-6-horas-al-dia-el-celular-y-la-mayoria-quiere-usarlo-menos-n257390",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-17T22:26:57.561331+00:00"
+  },
+  {
+   "titulo": "Nasry Asfura asegura que Honduras comienza a proyectarse como un país de oportunidades ante la comunidad internacional",
+   "link": "https://www.infobae.com/honduras/2026/12/17/nasry-asfura-asegura-que-honduras-comienza-a-proyectarse-como-un-pais-de-oportunidades-ante-la-comunidad-internacional/",
+   "categoria": "internacional",
+   "cuando": "2026-12-17T22:27:21.750356+00:00"
+  },
+  {
+   "titulo": "Los precios mayoristas cayeron en noviembre, por primera vez en un año y medio",
+   "link": "https://www.ambito.com/economia/los-precios-mayoristas-cayeron-noviembre-primera-vez-un-ano-y-medio-n6357084",
+   "categoria": "economia",
+   "cuando": "2026-12-17T22:27:46.917080+00:00"
+  },
+  {
+   "titulo": "Costa Rica anuncia el calendario escolar 2027: las clases comenzarán el 1 de marzo y concluirán el 30 de noviembre",
+   "link": "https://www.infobae.com/costa-rica/2026/12/17/costa-rica-anuncia-el-calendario-escolar-2027-las-clases-comenzaran-el-1-de-marzo-y-concluiran-el-30-de-noviembre/",
+   "categoria": "internacional",
+   "cuando": "2026-12-17T22:28:10.386072+00:00"
   }
  ]
 }
