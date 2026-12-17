@@ -1,18 +1,6 @@
 {
- "siguiente": 1,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Agustín Canapino se consagró bicampeón de TC Pick Up en el Autódromo Roberto Mouras de La Plata",
-   "link": "https://www.0221.com.ar/deportes/agustin-canapino-se-consagro-bicampeon-tc-pick-up-el-autodromo-roberto-mouras-la-plata-n138940",
-   "categoria": "deportes",
-   "cuando": "2026-12-13T22:02:29.245524+00:00"
-  },
-  {
-   "titulo": "La Resolución 610/2026 del Ministerio de Gobierno activó un feriado antes de Navidad: cómo es el descanso",
-   "link": "https://www.c5n.com/sociedad/la-resolucion-6102026-del-ministerio-gobierno-activo-un-feriado-antes-navidad-como-es-el-descanso-n256968",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-13T22:02:52.319503+00:00"
-  },
   {
    "titulo": "De los siete títulos de Argentina a los dos de Bolivia: el panorama de las estrellas que se entregan en Sudamérica",
    "link": "https://www.ole.com.ar/futbol-primera/sudamerica-titulos-argentina-panorama-resto-paises-sudamerica_0_fK9GJzsYVk.html",
@@ -7014,6 +7002,30 @@
    "link": "https://www.0221.com.ar/universidad/un-equipo-cientificos-la-unlp-descubrio-la-antartida-una-especie-pinguino-37-millones-anos-n139150",
    "categoria": "local",
    "cuando": "2026-12-17T22:04:46.715743+00:00"
+  },
+  {
+   "titulo": "Aldo Leiva explicó por qué rompió la bandera del Reino Unido en Diputados: \"Fue un gesto contra Tatcher y sus admiradores\"",
+   "link": "https://www.ambito.com/politica/aldo-leiva-explico-que-rompio-la-bandera-del-reino-unido-diputados-fue-un-gesto-contra-tatcher-y-sus-admiradores-n6357150",
+   "categoria": "politica",
+   "cuando": "2026-12-17T22:06:34.714430+00:00"
+  },
+  {
+   "titulo": "Régimen cubano excarceló a Sulmira Martínez, presa por sus publicaciones en redes sociales: “Salí corriendo con tremenda alegría”",
+   "link": "https://www.infobae.com/cuba/2026/12/17/regimen-cubano-excarcelo-a-sulmira-martinez-presa-por-sus-publicaciones-en-redes-sociales-sali-corriendo-con-tremenda-alegria/",
+   "categoria": "internacional",
+   "cuando": "2026-12-17T22:06:58.442059+00:00"
+  },
+  {
+   "titulo": "Era titular en Boca Juniors, se fue en medio de un conflicto con el club y hoy se arrepiente: “Había muchos intereses de por medio”",
+   "link": "https://www.infobae.com/deportes/2026/12/17/era-titular-en-boca-juniors-se-fue-en-medio-de-un-conflicto-con-el-club-y-hoy-se-arrepiente-habia-muchos-intereses-de-por-medio/",
+   "categoria": "deportes",
+   "cuando": "2026-12-17T22:07:22.411726+00:00"
+  },
+  {
+   "titulo": "Google Finance llega a iPhone: app gratuita para seguir mercados y gestionar carteras con IA",
+   "link": "https://www.infobae.com/tecno/2026/12/17/google-finance-llega-a-iphone-app-gratuita-para-seguir-mercados-y-gestionar-carteras-con-ia/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-17T22:07:46.806855+00:00"
   }
  ]
 }
