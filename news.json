@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T14:55:40.263953+00:00",
+  "actualizado": "2026-12-17T15:01:27.635864+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Un diputado de UP rompió una bandera británica durante el debate por la Ley de Soberania en el Congreso",
         "link": "https://www.c5n.com/politica/un-diputado-up-rompio-una-bandera-britanica-el-debate-la-ley-soberania-el-congreso-n257323",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/7a21d15b813b03c3fffae693d03c0c38/adjuntos/326/imagenes/000/415/0000415343/1200x675/smart/aldo-leiva.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 11:02:00 -0300"
       },
@@ -35,14 +35,14 @@
         "link": "https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/",
         "imagen": "https://www.infobae.com/resizer/v2/P4ASK7FDRVELLNDWJSZEWCLV2Q.JPG?auth=443bec7d19e833d86f1e4da15693408f94601cb10480a548a52602f6151f2a64&smart=true&width=5472&height=3648",
         "fuente": "Infobae",
-        "fecha": "Thu, 17 Dec 2026 14:40:01 +0000"
+        "fecha": "Thu, 17 Dec 2026 14:54:33 +0000"
       },
       {
-        "titulo": "$Libra: El fiscal de Casación pidió la nulidad del apartamiento de la jueza Ledesma y busca que defina la Corte",
-        "link": "https://www.tiempoar.com.ar/ta_article/libra-el-fiscal-de-casacion-pidio-la-nulidad-del-apartamiento-de-la-jueza-ledesma-y-busca-que-defina-la-corte/",
+        "titulo": "En vivo: el Senado sesiona para aprobar el Presupuesto con el aumento para las universidades",
+        "link": "https://www.tiempoar.com.ar/ta_article/en-vivo-el-senado-sesiona-para-aprobar-el-presupuesto-con-el-aumento-para-las-universidades/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Thu, 17 Dec 2026 14:44:33 +0000"
+        "fecha": "Thu, 17 Dec 2026 14:56:34 +0000"
       },
       {
         "titulo": "Javier Milei cierra su gira por EEIUU con un discurso ante empresarios",
@@ -68,7 +68,7 @@
       {
         "titulo": "Qué ocurre con las PASO en las provincias tras la suspensión a nivel nacional para 2027",
         "link": "https://www.c5n.com/politica/que-ocurre-las-paso-las-provincias-la-suspension-nivel-nacional-2027-n257317",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/f92a3fd2665584b814097489b1669d68/adjuntos/326/imagenes/000/339/0000339283/1200x675/smart/urna.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 09:24:00 -0300"
       },
@@ -80,11 +80,11 @@
         "fecha": "Thu, 17 Dec 2026 14:36:32 +0000"
       },
       {
-        "titulo": "Biocombustibles: qué provincias ganaron y cuáles perdieron con el nuevo esquema de cortes",
-        "link": "https://www.tiempoar.com.ar/ta_article/biocombustibles-que-provincias-ganaron-y-cuales-perdieron-con-el-nuevo-esquema-de-cortes/",
+        "titulo": "$Libra: El fiscal de Casación pidió la nulidad del apartamiento de la jueza Ledesma y busca que defina la Corte",
+        "link": "https://www.tiempoar.com.ar/ta_article/libra-el-fiscal-de-casacion-pidio-la-nulidad-del-apartamiento-de-la-jueza-ledesma-y-busca-que-defina-la-corte/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Thu, 17 Dec 2026 12:18:04 +0000"
+        "fecha": "Thu, 17 Dec 2026 14:44:33 +0000"
       }
     ],
     "economia": [
@@ -175,11 +175,11 @@
     ],
     "deportes": [
       {
-        "titulo": "Las maniobras más extremas de Franco Colapinto en 2026 y el apodo que le puso la Fórmula 1",
-        "link": "https://www.ambito.com/deportes/las-maniobras-mas-extremas-franco-colapinto-2026-y-el-apodo-que-le-puso-la-formula-1-n6356915",
-        "imagen": "https://media.ambito.com/p/5e3f1e796e89a9d2c79570cba15bce70/adjuntos/239/imagenes/043/840/0043840134/1200x675/943x498:963x518/franco-colapinto1.jpg",
+        "titulo": "Alpine cambia de nombre y colores para la temporada 2027 de Fórmula 1",
+        "link": "https://www.ambito.com/deportes/alpine-cambia-nombre-y-colores-la-temporada-2027-formula-1-n6356104",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Thu, 17 Dec 2026 11:13:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 11:55:00 -0300"
       },
       {
         "titulo": "La despedida de Carlos Tevez transformó un hotel en Casa Apache: el epicentro de un festejo que terminará con el partido en la Bombonera",
@@ -203,11 +203,18 @@
         "fecha": "Thu, 17 Dec 2026 14:29:57 +0000"
       },
       {
-        "titulo": "Con River y Boca protagonistas, cuáles son los jugadores más valiosos del fútbol argentino",
-        "link": "https://www.ole.com.ar/futbol-primera/river-boca-jugadores-valiosos-futbol-argentino-caros-tomasaranda-thiagoalmada-transfermarkt_0_7FWiAwgTGs.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/17/ZTKwzLj5E_1200x630__1.jpg",
+        "titulo": "¿Quién aparece como principal candidato para sustituir a Kudelka en Newell's?",
+        "link": "https://www.ole.com.ar/newells-old-boys/newells-busca-dt-candidatos-berizzo-vojvoda_0_cnRdQgG9TY.html",
+        "imagen": "https://www.ole.com.ar/images/2025/08/12/e52dKgyRO_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Thu, 17 Dec 2026 14:21:23 +0000"
+        "fecha": "Thu, 17 Dec 2026 14:49:42 +0000"
+      },
+      {
+        "titulo": "Los cracks confirmados para la despedida de Tevez y la sorpresa de un ex Estudiantes",
+        "link": "https://www.eldia.com/deportes/los-cracks-confirmados-para-la-despedida-de-tevez-y-la-sorpresa-de-un-ex-estudiantes-deportes_1797519265",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Thu, 17 Dec 2026 14:54:37 GMT"
       },
       {
         "titulo": "Tenía el mejor promedio de goles por minutos jugados pero no sigue: Franco Torres, afuera de Gimnasia",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Thu, 17 Dec 2026 13:51:14 GMT"
-      },
-      {
-        "titulo": "Escuelas Abiertas en Verano 2027: confirman la fecha de inicio en La Plata y la Provincia",
-        "link": "https://www.eldia.com/deportes/escuelas-abiertas-en-verano-2027-confirman-las-fechas-de-inicio-en-la-plata-y-la-provincia-deportes_1797515114",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Thu, 17 Dec 2026 14:40:38 GMT"
       },
       {
         "titulo": "Sortean la fase previa de la Copa Sudamericana y hay expectativa por los rivales de Gimnasia y Estudiantes",
@@ -252,11 +252,11 @@
         "fecha": "Thu, 17 Dec 2026 09:21:00 -0300"
       },
       {
-        "titulo": "Simeone, en la cuerda floja: Atlético de Madrid ya tiene dos candidatos para reemplazarlo",
-        "link": "https://www.ambito.com/deportes/simeone-la-cuerda-floja-atletico-madrid-ya-tiene-dos-candidatos-reemplazarlo-n6356863",
-        "imagen": "",
+        "titulo": "Las maniobras más extremas de Franco Colapinto en 2026 y el apodo que le puso la Fórmula 1",
+        "link": "https://www.ambito.com/deportes/las-maniobras-mas-extremas-franco-colapinto-2026-y-el-apodo-que-le-puso-la-formula-1-n6356915",
+        "imagen": "https://media.ambito.com/p/5e3f1e796e89a9d2c79570cba15bce70/adjuntos/239/imagenes/043/840/0043840134/1200x675/943x498:963x518/franco-colapinto1.jpg",
         "fuente": "Ámbito",
-        "fecha": "Thu, 17 Dec 2026 10:26:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 11:13:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -270,7 +270,7 @@
       {
         "titulo": "Crimen de Ramiro Sosa en San Fernando: se entregó el segundo sospechoso de participar en el tiroteo",
         "link": "https://www.c5n.com/sociedad/crimen-ramiro-sosa-entrego-segundo-sospechoso-jueves-17-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2d7e5e9687a9f1fdc9b638ccd1eb61f5/adjuntos/326/imagenes/000/415/0000415315/1200x675/smart/captura-ramiro.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 11:30:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "San Martín: asesinaron a un entrenador de fútbol infantil tras una discusión",
         "link": "https://www.c5n.com/sociedad/san-martin-asesinaron-un-entrenador-futbol-infantil-una-discusion-n257324",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/bfc608fea91108f0e4dc094cc1f96858/adjuntos/326/imagenes/000/415/0000415345/1200x675/smart/ataque-san-martin.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 10:59:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Se conoció cuándo cobrarán el aguinaldo docentes, jubilados y estatales de la provincia de Buenos Aires",
         "link": "https://www.c5n.com/sociedad/se-conocio-cuando-cobraran-el-aguinaldo-docentes-jubilados-y-estatales-la-provincia-buenos-aires-n257325",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c0b68ffaaff97f0d3c4e59a48defe089/adjuntos/326/imagenes/000/415/0000415346/1200x675/smart/instituto-prevision-social-provincia-buenos-aires-ips.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 10:55:05 -0300"
       },
@@ -547,11 +547,11 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
+        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
         "imagen": "",
         "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
       },
       {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
@@ -582,11 +582,11 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "titulo": "Entre nuevas narrativas y una construcción colectiva de saberes: Hablemos de Chagas festeja sus 15 años",
+        "link": "https://www.ctys.com.ar/entre-nuevas-narrativas-y-una-construccion-colectiva-de-saberes-hablemos-de-chagas-festeja-sus-15-anos/",
         "imagen": "",
         "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+        "fecha": "Wed, 09 Dec 2026 15:49:36 +0000"
       },
       {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
@@ -612,11 +612,11 @@
         "fecha": "Thu, 17 Dec 2026 12:55:53 GMT"
       },
       {
-        "titulo": "Cartel de principiante: cuánto cuesta la multa por no llevarlo en CABA y Provincia",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/17/cartel-de-principiante-cuanto-cuesta-la-multa-por-no-llevarlo-en-caba-y-provincia/",
-        "imagen": "https://tn.com.ar/resizer/v2/42XBULWXLFDVBJVLQWQOFZUVHQ.jpg?auth=0de35d5c473fd0187b20d44ef9f1c04fe872d75c8f2c861a298db3b175904157",
+        "titulo": "Semáforo amarillo y rojo: cómo funcionan las cámaras y cuándo te pueden hacer una fotomulta",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/17/semaforo-amarillo-y-rojo-como-funcionan-las-camaras-y-cuando-te-pueden-hacer-una-fotomulta/",
+        "imagen": "https://tn.com.ar/resizer/v2/H5VM7M2DZVHXNPYGFAWVVQMAQM.png?auth=93c90fa57e1643d74c4653cedb9ede388a27cd80f8d60237a886b51662e87a71",
         "fuente": "TN Autos",
-        "fecha": "2026-12-17T10:40:54-03:00"
+        "fecha": "2026-12-17T11:54:45-03:00"
       },
       {
         "titulo": "Nuevo Audi A3 Mild Hybrid: qué cambia en su mecánica, interior y equipamiento de serie",
@@ -626,6 +626,20 @@
         "fecha": "Thu, 17 Dec 2026 12:37:53 GMT"
       },
       {
+        "titulo": "Cartel de principiante: cuánto cuesta la multa por no llevarlo en CABA y Provincia",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/17/cartel-de-principiante-cuanto-cuesta-la-multa-por-no-llevarlo-en-caba-y-provincia/",
+        "imagen": "https://tn.com.ar/resizer/v2/42XBULWXLFDVBJVLQWQOFZUVHQ.jpg?auth=0de35d5c473fd0187b20d44ef9f1c04fe872d75c8f2c861a298db3b175904157",
+        "fuente": "TN Autos",
+        "fecha": "2026-12-17T10:40:54-03:00"
+      },
+      {
+        "titulo": "La nueva generación de la Chevrolet S10 será la Colorado estadounidense y ya tendría fecha",
+        "link": "https://parabrisas.perfil.com/noticias/autos/la-nueva-generacion-chevrolet-s10-sera-colorado-estadounidense-tendria-fecha-enero-2029-brasil-argentina.phtml",
+        "imagen": "https://fotos.perfil.com/2026/08/03/trim/540/304/chevrolet-colorado-2296216.jpg",
+        "fuente": "Parabrisas",
+        "fecha": "Thu, 17 Dec 2026 03:01:00 GMT"
+      },
+      {
         "titulo": "Navidad y Año Nuevo: a qué hora cierran las estaciones de servicio y cuándo vuelven a atender",
         "link": "https://tn.com.ar/autos/novedades/2026/12/17/navidad-y-ano-nuevo-a-que-hora-cierran-las-estaciones-de-servicio-y-cuando-vuelven-a-atender/",
         "imagen": "https://tn.com.ar/resizer/v2/GQDZ553MKFCEPEN2Y73J6DLN3I.jpeg?auth=cea251b07149274cf978d8796d7bc200ca23a752515ca09329bae8741226e5c0",
@@ -633,9 +647,9 @@
         "fecha": "2026-12-17T09:13:22-03:00"
       },
       {
-        "titulo": "La nueva generación de la Chevrolet S10 será la Colorado estadounidense y ya tendría fecha",
-        "link": "https://parabrisas.perfil.com/noticias/autos/la-nueva-generacion-chevrolet-s10-sera-colorado-estadounidense-tendria-fecha-enero-2029-brasil-argentina.phtml",
-        "imagen": "https://fotos.perfil.com/2026/08/03/trim/540/304/chevrolet-colorado-2296216.jpg",
+        "titulo": "El ACA anunció un nuevo nombramiento: Florencia Storch será la directora de Relaciones Institucionales",
+        "link": "https://parabrisas.perfil.com/noticias/autos/el-aca-anuncio-un-nuevo-nombramiento-florencia-storch-sera-la-directora-de-relaciones-institucionales.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/17/trim/540/304/florencia-storch-2377535.jpg",
         "fuente": "Parabrisas",
         "fecha": "Thu, 17 Dec 2026 03:01:00 GMT"
       },
@@ -647,11 +661,11 @@
         "fecha": "2026-12-16T10:59:24-03:00"
       },
       {
-        "titulo": "El ACA anunció un nuevo nombramiento: Florencia Storch será la directora de Relaciones Institucionales",
-        "link": "https://parabrisas.perfil.com/noticias/autos/el-aca-anuncio-un-nuevo-nombramiento-florencia-storch-sera-la-directora-de-relaciones-institucionales.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/17/trim/540/304/florencia-storch-2377535.jpg",
+        "titulo": "El Renault Clio llegó a las 17 millones de unidades vendidas",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/el-renault-clio-llego-a-las-17-millones-de-unidades-vendidas.phtml",
+        "imagen": "https://fotos.perfil.com/2025/09/09/trim/540/304/renault-clio-2095679.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Thu, 17 Dec 2026 03:01:00 GMT"
+        "fecha": "Wed, 16 Dec 2026 14:00:07 GMT"
       },
       {
         "titulo": "Una línea o una equis: qué significan los carteles de estacionamiento y cuándo te pueden llevar el auto",
@@ -661,20 +675,6 @@
         "fecha": "2026-12-16T08:16:28-03:00"
       },
       {
-        "titulo": "El Renault Clio llegó a las 17 millones de unidades vendidas",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/el-renault-clio-llego-a-las-17-millones-de-unidades-vendidas.phtml",
-        "imagen": "https://fotos.perfil.com/2025/09/09/trim/540/304/renault-clio-2095679.jpg",
-        "fuente": "Parabrisas",
-        "fecha": "Wed, 16 Dec 2026 14:00:07 GMT"
-      },
-      {
-        "titulo": "David Vázquez, mecánico: “Si sos de los que apaga el aire acondicionado para ahorrar nafta, es un error; provocás justo lo contrario”",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/15/david-vazquez-mecanico-si-sos-de-los-que-apaga-el-aire-acondicionado-para-ahorrar-nafta-es-un-error/",
-        "imagen": "https://tn.com.ar/resizer/v2/QLYPWJEQYRANTPE3CAWHK3RDCI.png?auth=d885dffd8f59aa2462f272f601d67e646c56af5b0819ae3e36bf34cd3e1b577b",
-        "fuente": "TN Autos",
-        "fecha": "2026-12-15T19:23:52-03:00"
-      },
-      {
         "titulo": "Nuevo Deepal S05 en Argentina: Así es el nuevo SUV",
         "link": "https://parabrisas.perfil.com/noticias/novedades/nuevo-deepal-s05-en-argentina-asi-es-el-nuevo-suv.phtml",
         "imagen": "https://fotos.perfil.com/2026/12/16/trim/540/304/nuevo-deepal-s05-en-argentina-asi-es-el-nuevo-suv-2377213.jpg",
@@ -682,11 +682,11 @@
         "fecha": "Wed, 16 Dec 2026 13:50:13 GMT"
       },
       {
-        "titulo": "Carlos Moltir, mecánico: “Si tu motor hace alguno de estos 5 ruidos, apagalo y no le des otra vuelta a la cuadra ni intentes llegar andando al taller”",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/13/carlos-moltir-mecanico-si-tu-motor-hace-alguno-de-estos-5-ruidos-apagalo-y-no-le-des-otra-vuelta-a-la-cuadra/",
-        "imagen": "https://tn.com.ar/resizer/v2/6CXBELAKEVBKZK7JCKJT7AM4EI.png?auth=1cd3b2fbe6348ca4904f8cc29bccfce54c3296b36c8763d0dad9641cebae9355",
+        "titulo": "David Vázquez, mecánico: “Si sos de los que apaga el aire acondicionado para ahorrar nafta, es un error; provocás justo lo contrario”",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/15/david-vazquez-mecanico-si-sos-de-los-que-apaga-el-aire-acondicionado-para-ahorrar-nafta-es-un-error/",
+        "imagen": "https://tn.com.ar/resizer/v2/QLYPWJEQYRANTPE3CAWHK3RDCI.png?auth=d885dffd8f59aa2462f272f601d67e646c56af5b0819ae3e36bf34cd3e1b577b",
         "fuente": "TN Autos",
-        "fecha": "2026-12-13T23:49:53-03:00"
+        "fecha": "2026-12-15T19:23:52-03:00"
       }
     ],
     "turismo": [
@@ -842,11 +842,11 @@
         "fecha": "Thu, 17 Dec 2026 08:07:00 -0300"
       },
       {
-        "titulo": "El Tren Roca y el Universitario ya se pueden pagar con tarjetas, celulares NFC y QR",
-        "link": "https://www.eldia.com/la-ciudad/el-tren-roca-y-el-universitario-ya-se-pueden-pagar-con-tarjetas-celulares-nfc-y-qr-la-ciudad_1797517351",
+        "titulo": "Tenía el mejor promedio de goles por minutos jugados pero no sigue: Franco Torres, afuera de Gimnasia",
+        "link": "https://www.eldia.com/deportes/tenia-el-mejor-promedio-de-goles-por-minutos-jugados-pero-no-sigue-franco-torres-afuera-de-gimnasia-deportes_1797518094",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 14:22:36 GMT"
+        "fecha": "Thu, 17 Dec 2026 14:35:06 GMT"
       },
       {
         "titulo": "¿A qué hora se esperan las tormentas anunciadas para La Plata y la región?",
@@ -870,11 +870,11 @@
         "fecha": "Wed, 16 Dec 2026 14:01:00 -0300"
       },
       {
-        "titulo": "Haaland, de tener la de Boca a la River: el delantero del City recibió un regalo \"millonario\"",
-        "link": "https://www.eldia.com/deportes/haaland-de-tener-la-de-boca-a-la-river-el-delantero-del-city-recibio-un-regalo-millonario-deportes_1797515471",
+        "titulo": "Un micro en el que viajaban argentinos a Brasil chocó con un camión: al menos dos muertos y varios heridos",
+        "link": "https://www.eldia.com/policiales/un-micro-en-el-que-viajaban-argentinos-a-brasil-choco-con-un-camion-al-menos-dos-muertos-y-varios-heridos-policiales_1797516741",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 13:51:14 GMT"
+        "fecha": "Thu, 17 Dec 2026 14:23:22 GMT"
       },
       {
         "titulo": "Elevaron a amarillo el alerta por las tormentas que llegan a La Plata",
@@ -898,11 +898,11 @@
         "fecha": "Mon, 14 Dec 2026 13:01:00 -0300"
       },
       {
-        "titulo": "Escuelas Abiertas en Verano 2027: confirman la fecha de inicio en La Plata y la Provincia",
-        "link": "https://www.eldia.com/deportes/escuelas-abiertas-en-verano-2027-confirman-las-fechas-de-inicio-en-la-plata-y-la-provincia-deportes_1797515114",
+        "titulo": "Ausentismo y caída de la natalidad, los retos de la educación para 2027",
+        "link": "https://www.eldia.com/informacion-general/ausentismo-y-caida-de-la-natalidad-los-retos-de-la-educacion-para-2027-informacion-general_1797515260",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 14:40:38 GMT"
+        "fecha": "Thu, 17 Dec 2026 13:47:44 GMT"
       }
     ]
   }
