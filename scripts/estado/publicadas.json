@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 8,
  "publicadas": [
-  {
-   "titulo": "¿A qué hora podrían llegar las tormentas a La Plata y cómo seguirá el clima durante la semana?",
-   "link": "https://www.0221.com.ar/la-plata/a-que-hora-podrian-llegar-las-tormentas-la-plata-y-como-seguira-el-clima-la-semana-n138942",
-   "categoria": "local",
-   "cuando": "2026-12-13T23:06:41.444660+00:00"
-  },
-  {
-   "titulo": "El gobernador de Chubut llamó por altavoz a Diego Santilli en medio de un evento para pedirle \"acelerar el RIGI\"",
-   "link": "https://www.clarin.com/politica/gobernador-chubut-llamo-altavoz-diego-santilli-medio-evento-pedirle-acelerar-rigi_0_wlkuQVj1uF.html",
-   "categoria": "politica",
-   "cuando": "2026-12-13T23:11:45.131521+00:00"
-  },
   {
    "titulo": "Campaña solidaria busca reunir donaciones para entregar 100 canastas para ancianos vulnerables en Cuba",
    "link": "https://www.infobae.com/cuba/2026/12/13/campana-solidaria-busca-reunir-donaciones-para-entregar-100-canastas-para-ancianos-vulnerables-en-cuba/",
@@ -7176,6 +7164,18 @@
    "link": "https://www.c5n.com/sociedad/habra-multas-tomar-mate-al-manejar-la-ruta-2-la-explicacion-del-gobierno-bonaerense-n257399",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-17T23:06:30.327502+00:00"
+  },
+  {
+   "titulo": "La tentadora oferta que rechazó Mauro Icardi tras enterarse de que la China Suárez está embarazada",
+   "link": "https://www.infobae.com/deportes/2026/12/17/la-tentadora-oferta-que-rechazo-mauro-icardi-tras-enterarse-de-que-la-china-suarez-esta-embarazada/",
+   "categoria": "deportes",
+   "cuando": "2026-12-17T23:12:04.040201+00:00"
+  },
+  {
+   "titulo": "Pulso Motor by Parabrisas: todo sobre el mercado automotor y sus protagonistas en +Perfil",
+   "link": "https://parabrisas.perfil.com/noticias/autos/pulso-motor-by-parabrisas-todo-sobre-el-mercado-automotor-y-sus-protagonistas-en-perfil.phtml",
+   "categoria": "autos",
+   "cuando": "2026-12-17T23:12:27.899932+00:00"
   }
  ]
 }
