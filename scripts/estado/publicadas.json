@@ -1,24 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "Detienen a una mujer involucrada en un supuesto crimen pasional de un transportista en Panamá",
-   "link": "https://www.infobae.com/panama/2026/12/13/detienen-a-una-mujer-involucrada-en-un-supuesto-crimen-pasional-de-un-transportista-en-panama/",
-   "categoria": "internacional",
-   "cuando": "2026-12-13T23:46:51.198548+00:00"
-  },
-  {
-   "titulo": "La despedida de Gastón Ávila de Rosario Central",
-   "link": "https://www.ole.com.ar/rosario-central/gastonavila-rosariocentral-ajax-paisesbajos_0_9dWujmtBwc.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-13T23:47:14.692563+00:00"
-  },
-  {
-   "titulo": "Finca fronteriza de Costa Rica registró 4.217 bovinos donde las autoridades no hallaron ninguno",
-   "link": "https://www.infobae.com/costa-rica/2026/12/13/finca-fronteriza-de-costa-rica-registro-4217-bovinos-donde-las-autoridades-no-hallaron-ninguno/",
-   "categoria": "internacional",
-   "cuando": "2026-12-13T23:47:38.518779+00:00"
-  },
   {
    "titulo": "Drones con inteligencia artificial vigilarán las rutas bonaerenses en verano para detectar infracciones",
    "link": "https://www.c5n.com/sociedad/drones-inteligencia-artificial-vigilaran-las-rutas-bonaerenses-verano-detectar-infracciones-n256978",
@@ -7200,6 +7182,18 @@
    "link": "https://www.ambito.com/politica/aceiteros-acordo-un-bono-anual-extraordinario-24-millones-n6357200",
    "categoria": "politica",
    "cuando": "2026-12-17T23:47:28.360926+00:00"
+  },
+  {
+   "titulo": "Risas, buena onda y sorpresa en la balanza: así fue el pesaje entre Brian Sarmiento y Emiliano Vecchio",
+   "link": "https://www.c5n.com/deportes/risas-buena-onda-y-sorpresa-la-balanza-asi-fue-el-pesaje-brian-sarmiento-y-emiliano-vecchio-n257410",
+   "categoria": "deportes",
+   "cuando": "2026-12-17T23:51:56.789326+00:00"
+  },
+  {
+   "titulo": "Tras el operativo en Disco, clausuraron un supermercado Coto en La Plata por irregularidades",
+   "link": "https://www.0221.com.ar/tras-el-operativo-disco-clausuraron-un-supermercado-coto-la-plata-irregularidades-n139178",
+   "categoria": "local",
+   "cuando": "2026-12-17T23:52:21.157035+00:00"
   }
  ]
 }
