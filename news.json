@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T18:40:53.311611+00:00",
+  "actualizado": "2026-12-17T18:46:12.419637+00:00",
   "categorias": {
     "politica": [
       {
@@ -24,9 +24,9 @@
         "fecha": "Thu, 17 Dec 2026 15:12:00 -0300"
       },
       {
-        "titulo": "\"Te espero en vivo\": Javier Milei aceptó el mano a mano con Pedro Rosemblat y será en Casa Rosada",
+        "titulo": "\"Te espero en vivo\": javier Milei aceptó el mano a mano con Pedro Rosemblat y será en Casa Rosada",
         "link": "https://www.c5n.com/politica/te-espero-vivo-javier-milei-acepto-el-mano-mano-pedro-rosemblat-y-sera-casa-rosada-n257345",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/4915a0f99a491356d628ff54c6e58b4a/adjuntos/326/imagenes/000/415/0000415471/1200x675/smart/javier-milei-pedro-rosemblat.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 14:44:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Un diputado de UP rompió una bandera británica durante el debate por la Ley de Soberania en el Congreso",
         "link": "https://www.c5n.com/politica/un-diputado-up-rompio-una-bandera-britanica-el-debate-la-ley-soberania-el-congreso-n257323",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/7a21d15b813b03c3fffae693d03c0c38/adjuntos/326/imagenes/000/415/0000415343/1200x675/smart/aldo-leiva.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 11:02:00 -0300"
       },
@@ -231,6 +231,13 @@
         "fecha": "Thu, 17 Dec 2026 14:35:06 GMT"
       },
       {
+        "titulo": "Video: Santiago Núñez no descartó dejar Estudiantes en este mercado de pases",
+        "link": "https://www.0221.com.ar/estudiantes/video-santiago-nunez-no-descarto-dejar-estudiantes-este-mercado-pases-n139152",
+        "imagen": "https://media.0221.com.ar/p/4c01db6fd8793748d685326b40a4f28b/adjuntos/357/imagenes/100/220/0100220612/1200x630/smart/estudiantes-belgrano-santiago-nunezjpg.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Thu, 17 Dec 2026 15:42:00 -0300"
+      },
+      {
         "titulo": "San Lorenzo saldó su deuda y Facundo Farías no regresará a Estudiantes",
         "link": "https://www.0221.com.ar/estudiantes/san-lorenzo-saldo-su-deuda-y-facundo-farias-no-regresara-estudiantes-n139142",
         "imagen": "https://media.0221.com.ar/p/790a4affecf2483d3b9710b2e3e04c15/adjuntos/357/imagenes/100/308/0100308745/1200x630/955x577:975x597/facundo-farias-san-lorenzo-entrenamiento.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/07ffc413d317ff9c76e48d8112e4cbe6/adjuntos/357/imagenes/100/308/0100308732/1200x630/993x404:1013x424/sorteo-copa-sudamericana-2027-gimnasia-estudiantes.png",
         "fuente": "0221 Deportes",
         "fecha": "Thu, 17 Dec 2026 10:46:00 -0300"
-      },
-      {
-        "titulo": "Gimnasia volverá a la Serie Río de La Plata: ¿cuándo se juega y cómo?",
-        "link": "https://www.0221.com.ar/gimnasia/gimnasia-volvera-la-serie-rio-la-plata-cuando-se-juega-y-como-n139129",
-        "imagen": "https://media.0221.com.ar/p/d448e5a57b739a0a639864d6dc3862f5/adjuntos/357/imagenes/100/200/0100200176/1200x630/smart/serie-rio-la-platajpeg.jpeg",
-        "fuente": "0221 Deportes",
-        "fecha": "Thu, 17 Dec 2026 09:39:00 -0300"
       },
       {
         "titulo": "Polémica por un gesto de Cristiano Ronaldo hacia un empleado de seguridad: la reacción del trabajador",
@@ -442,7 +442,7 @@
       {
         "titulo": "Tras el sorpresivo anuncio, la China Suárez y Mauro Icardi publicaron nuevas fotos del embarazo",
         "link": "https://www.c5n.com/ratingcero/tras-el-sorpresivo-anuncio-la-china-suarez-y-mauro-icardi-publicaron-nuevas-fotos-del-embarazo-n257339",
-        "imagen": "https://media.c5n.com/p/a904d526195542361f1647986949b648/adjuntos/326/imagenes/000/415/0000415425/1200x675/smart/china-suarez-mauro-icardi.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 14:06:00 -0300"
       },
@@ -456,9 +456,9 @@
       {
         "titulo": "Pancita incipiente: la inédita foto que publicó Mauro Icardi de la China Suárez tras anunciar su embarazo",
         "link": "https://www.infobae.com/teleshow/2026/12/17/pancita-incipiente-la-inedita-foto-que-publico-mauro-icardi-de-la-china-suarez-tras-anunciar-su-embarazo/",
-        "imagen": "https://www.infobae.com/resizer/v2/S3CNQNIKZZCINBQFPKUVB6G26Y.jpg?auth=feb702b3d06a5d207933ec789665280dde9852e03663ad0aea8f97d4c26d8171&smart=true&width=979&height=1740",
+        "imagen": "https://www.infobae.com/resizer/v2/RB4IWBURKFGSXMJISLDFRPGLKQ.jpg?auth=954943fa7624dbcebda05b84d527cedbf1ceccd101677b7d332658f73a7690e8&smart=true&width=1920&height=1120",
         "fuente": "Infobae",
-        "fecha": "Thu, 17 Dec 2026 18:36:07 +0000"
+        "fecha": "Thu, 17 Dec 2026 18:40:39 +0000"
       },
       {
         "titulo": "Escala la disputa por la fortuna de Michael Jackson y sus abogados apuntaron contra Paris",
@@ -470,7 +470,7 @@
       {
         "titulo": "Luto en la televisión: murió un reconocido periodista y analista político tras una larga enfermedad",
         "link": "https://www.c5n.com/ratingcero/luto-la-television-murio-un-reconocido-periodista-y-analista-politico-una-larga-enfermedad-n257319",
-        "imagen": "https://media.c5n.com/p/ab7c13c4a8f9c2b47d8e93b2be77f7bf/adjuntos/326/imagenes/000/415/0000415337/1200x675/smart/luto-periodismo-17-12-26.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 10:11:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "\"Mal ambiente laboral. Pésimo\": la declaración de Nazareno Casero tras la pelea con Mala Fama en MasterChef",
         "link": "https://www.c5n.com/ratingcero/mal-ambiente-laboral-pesimo-la-declaracion-nazareno-casero-la-pelea-mala-fama-masterchef-n257318",
-        "imagen": "https://media.c5n.com/p/54420c6e0878639588411447c6958984/adjuntos/326/imagenes/000/415/0000415336/1200x675/smart/mala-fama-nazareno-casero.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 10:00:00 -0300"
       },
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/437d34736a4fd9a4271afed2d6dd9866/adjuntos/326/imagenes/000/406/0000406172/1200x675/smart/inteligencia-artificial.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 16 Dec 2026 12:18:00 -0300"
+      },
+      {
+        "titulo": "Booking avisó que pasaportes y fotos de usuarios estarían expuestas tras un ciberataque",
+        "link": "https://www.infobae.com/tecno/2026/12/17/booking-aviso-que-pasaportes-y-fotos-de-usuarios-estarian-expuestas-tras-un-ciberataque/",
+        "imagen": "https://www.infobae.com/resizer/v2/GGCJS7K4ZJFMTDEJ3UA64OF76Y.JPG?auth=07017d8472ee618aa5b651470cf81920d1b2b224ea2f159881bee581e1d209be&smart=true&width=3000&height=2000",
+        "fuente": "Infobae Tecno",
+        "fecha": "Thu, 17 Dec 2026 18:09:42 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Thu, 17 Dec 2026 14:21:00 -0300"
       },
       {
-        "titulo": "El verano arranca con fuertes tormentas en territorio bonaerense",
-        "link": "https://www.eldia.com/informacion-general/el-verano-arranca-con-fuertes-tormentas-en-territorio-bonaerense-informacion-general_1797532523",
+        "titulo": "Escándalo de la “propofest”: los médicos del Hospital Italiano obtuvieron una probation por dos años",
+        "link": "https://www.eldia.com/policiales/escandalo-de-la-propofest-los-medicos-del-hospital-italiano-obtuvieron-una-probation-por-dos-anos-policiales_1797532780",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 18:35:23 GMT"
+        "fecha": "Thu, 17 Dec 2026 18:41:04 GMT"
       },
       {
         "titulo": "Se reprogramó la lectura de sentencia para La Toretto de La Plata y su amiga por la muerte de Walter Armand",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 17 Dec 2026 14:09:00 -0300"
       },
       {
-        "titulo": "Efecto Rojo: la Conmebol prohibió los cambios de lista en semifinales y final de la Libertadores",
-        "link": "https://www.eldia.com/deportes/efecto-marcos-rojo-la-conmebol-prohibio-los-cambios-de-lista-en-semifinales-y-final-de-la-libertadores-deportes_1797531233",
+        "titulo": "Rusia recluta latinoamericanos con falsos empleos para ir a la guerra",
+        "link": "https://www.eldia.com/informacion-general/rusia-recluta-latinoamericanos-con-falsos-empleos-para-ir-a-la-guerra-informacion-general_1797532070",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 18:14:50 GMT"
+        "fecha": "Thu, 17 Dec 2026 18:28:02 GMT"
       },
       {
         "titulo": "El acusado de intentar matar a Sofia Tunno en La Plata consiguió el arresto domiciliario",
@@ -898,11 +898,11 @@
         "fecha": "Thu, 17 Dec 2026 08:07:00 -0300"
       },
       {
-        "titulo": "Por qué hay cada vez menos estadounidenses",
-        "link": "https://www.eldia.com/el-mundo/por-que-hay-cada-vez-menos-estadounidenses-el-mundo_1797528131",
+        "titulo": "La paritaria docente, sin sorpresas: tampoco hubo oferta de aumento",
+        "link": "https://www.eldia.com/politica-y-economia/la-paritaria-docente-sin-sorpresas-tampoco-hubo-oferta-de-aumento-politica-y-economia_1797530405",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 17:22:24 GMT"
+        "fecha": "Thu, 17 Dec 2026 18:01:42 GMT"
       }
     ]
   }
