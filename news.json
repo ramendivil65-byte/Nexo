@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T09:05:34.315001+00:00",
+  "actualizado": "2026-12-17T09:11:13.643166+00:00",
   "categorias": {
     "politica": [
       {
@@ -368,9 +368,9 @@
         "fecha": "Wed, 16 Dec 2026 23:33:30 +0000"
       },
       {
-        "titulo": "La Unión Europea cambia las reglas del juego: los plásticos reciclados podrán venderse como productos",
-        "link": "https://www.infobae.com/america/mundo/2026/12/17/la-union-europea-cambia-las-reglas-del-juego-los-plasticos-reciclados-podran-venderse-como-productos/",
-        "imagen": "https://www.infobae.com/resizer/v2/7GWW3ATI7NAA3IEMB3K2WR44U4.png?auth=3a9664fb430dd8a55d800448ea4e3f02c9492cd36c41cfa6979e8cebfabfb16c&smart=true&width=2752&height=1536",
+        "titulo": "Dazzle, la leona marina que perdió la vista y aprendió a nadar gracias al cariño de sus cuidadores",
+        "link": "https://www.infobae.com/america/mundo/2026/12/17/dazzle-la-leona-marina-que-perdio-la-vista-y-aprendio-a-nadar-gracias-al-carino-de-sus-cuidadores/",
+        "imagen": "https://www.infobae.com/resizer/v2/LDDS26V7RVHCDM2BI3SAXXSZUU.jpg?auth=fb2b5ffda5024e91700503c9c4643fa2fee791e21ab4f468ad826b5a83a3b485&smart=true&width=1400&height=700",
         "fuente": "Infobae",
         "fecha": "Thu, 17 Dec 2026 09:00:01 +0000"
       },
@@ -396,9 +396,9 @@
         "fecha": "Wed, 16 Dec 2026 23:19:38 +0000"
       },
       {
-        "titulo": "Dazzle, la leona marina que perdió la vista y aprendió a nadar gracias al cariño de sus cuidadores",
-        "link": "https://www.infobae.com/america/mundo/2026/12/17/dazzle-la-leona-marina-que-perdio-la-vista-y-aprendio-a-nadar-gracias-al-carino-de-sus-cuidadores/",
-        "imagen": "https://www.infobae.com/resizer/v2/LDDS26V7RVHCDM2BI3SAXXSZUU.jpg?auth=fb2b5ffda5024e91700503c9c4643fa2fee791e21ab4f468ad826b5a83a3b485&smart=true&width=1400&height=700",
+        "titulo": "La Unión Europea cambia las reglas del juego: los plásticos reciclados podrán venderse como productos",
+        "link": "https://www.infobae.com/america/mundo/2026/12/17/la-union-europea-cambia-las-reglas-del-juego-los-plasticos-reciclados-podran-venderse-como-productos/",
+        "imagen": "https://www.infobae.com/resizer/v2/7GWW3ATI7NAA3IEMB3K2WR44U4.png?auth=3a9664fb430dd8a55d800448ea4e3f02c9492cd36c41cfa6979e8cebfabfb16c&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
         "fecha": "Thu, 17 Dec 2026 09:00:01 +0000"
       },
@@ -547,13 +547,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -582,13 +575,6 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/95cccd5b1dcdc7f45b55efd13a30486f/adjuntos/326/imagenes/000/400/0000400916/1200x675/smart/fraude-whatsapp-imagen-generada-ia.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 19:11:00 -0300"
+      },
+      {
+        "titulo": "OpenAI asegura que resolvió la conjetura de Beal, un problema matemático de 1 millón de dólares",
+        "link": "https://www.infobae.com/tecno/2026/12/17/openai-asegura-que-resolvio-la-conjetura-de-beal-un-problema-matematico-de-1-millon-de-dolares/",
+        "imagen": "https://www.infobae.com/resizer/v2/SSQAV5ZJX5D5BIWCNGT7X3ACMU.JPG?auth=875d3884a0a040a6f208512313635789df1cfc283031b73d28dd0bd1cddc2b75&smart=true&width=3000&height=2000",
+        "fuente": "Infobae Tecno",
+        "fecha": "Thu, 17 Dec 2026 02:57:12 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -777,16 +777,16 @@
     ],
     "vida_sana": [
       {
-        "titulo": "Por qué el mal aliento persiste incluso tras cepillarse los dientes, según los odontólogos",
-        "link": "https://www.infobae.com/salud/2026/12/17/por-que-el-mal-aliento-persiste-incluso-tras-cepillarse-los-dientes-segun-los-odontologos/",
-        "imagen": "https://www.infobae.com/resizer/v2/I2LSAYGVPRGODN2QQMF32VD3LY.png?auth=b850c5baffb6a6eb41b69f0a4dbfcf65a523253864983364e51b5e1bdd31fc67&smart=true&width=2752&height=1536",
+        "titulo": "Cuál es el aderezo habitual que preocupa a los oncólogos por sus posibles riesgos",
+        "link": "https://www.infobae.com/salud/2026/12/17/cual-es-el-aderezo-habitual-que-preocupa-a-los-oncologos-por-sus-posibles-riesgos/",
+        "imagen": "https://www.infobae.com/resizer/v2/FSX2GP34NNGBXMIQ7SMRELOKLE.jpeg?auth=f8377f4893cd1c1b9fc3e10a095c4b7e3751bebe1cd8fb2a2adfd8111b77c7be&smart=true&width=2720&height=1530",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 17 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Cuál es el aderezo habitual que preocupa a los oncólogos por sus posibles riesgos",
-        "link": "https://www.infobae.com/salud/2026/12/17/cual-es-el-aderezo-habitual-que-preocupa-a-los-oncologos-por-sus-posibles-riesgos/",
-        "imagen": "https://www.infobae.com/resizer/v2/FSX2GP34NNGBXMIQ7SMRELOKLE.jpeg?auth=f8377f4893cd1c1b9fc3e10a095c4b7e3751bebe1cd8fb2a2adfd8111b77c7be&smart=true&width=2720&height=1530",
+        "titulo": "Por qué el mal aliento persiste incluso tras cepillarse los dientes, según los odontólogos",
+        "link": "https://www.infobae.com/salud/2026/12/17/por-que-el-mal-aliento-persiste-incluso-tras-cepillarse-los-dientes-segun-los-odontologos/",
+        "imagen": "https://www.infobae.com/resizer/v2/I2LSAYGVPRGODN2QQMF32VD3LY.png?auth=b850c5baffb6a6eb41b69f0a4dbfcf65a523253864983364e51b5e1bdd31fc67&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 17 Dec 2026 09:00:01 +0000"
       },
@@ -805,16 +805,16 @@
         "fecha": "Thu, 17 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "Crianza en la era de las pantallas: de la falta de tiempo emocional al desafío de recuperar el diálogo",
-        "link": "https://www.infobae.com/salud/2026/12/17/crianza-en-la-era-de-las-pantallas-de-la-falta-de-tiempo-emocional-al-desafio-de-recuperar-el-dialogo/",
-        "imagen": "https://www.infobae.com/resizer/v2/4KFQWV7GDVEKTEAGNPPDBYKDIE.jpg?auth=78f93870cf2cc35d80633aa1408b3d0ba77a563f14b7416d2390ceb0a8522ac2&smart=true&width=1920&height=1076",
+        "titulo": "10 ejercicios en 10 minutos: cómo entrenar la fuerza en casa sin equipamiento",
+        "link": "https://www.infobae.com/salud/2026/12/17/10-ejercicios-en-10-minutos-como-entrenar-la-fuerza-en-casa-sin-equipamiento/",
+        "imagen": "https://www.infobae.com/resizer/v2/IEONWDRCYRH5HKSSEKLLPHEUKM.png?auth=4a0b07602d0a89e3c97985cdba6a14134d6ebf735445dbc0e713504645a03eb3&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 17 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "10 ejercicios en 10 minutos: cómo entrenar la fuerza en casa sin equipamiento",
-        "link": "https://www.infobae.com/salud/2026/12/17/10-ejercicios-en-10-minutos-como-entrenar-la-fuerza-en-casa-sin-equipamiento/",
-        "imagen": "https://www.infobae.com/resizer/v2/IEONWDRCYRH5HKSSEKLLPHEUKM.png?auth=4a0b07602d0a89e3c97985cdba6a14134d6ebf735445dbc0e713504645a03eb3&smart=true&width=2752&height=1536",
+        "titulo": "Crianza en la era de las pantallas: de la falta de tiempo emocional al desafío de recuperar el diálogo",
+        "link": "https://www.infobae.com/salud/2026/12/17/crianza-en-la-era-de-las-pantallas-de-la-falta-de-tiempo-emocional-al-desafio-de-recuperar-el-dialogo/",
+        "imagen": "https://www.infobae.com/resizer/v2/4KFQWV7GDVEKTEAGNPPDBYKDIE.jpg?auth=78f93870cf2cc35d80633aa1408b3d0ba77a563f14b7416d2390ceb0a8522ac2&smart=true&width=1920&height=1076",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 17 Dec 2026 05:00:00 +0000"
       }
