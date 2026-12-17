@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T21:35:42.443230+00:00",
+  "actualizado": "2026-12-17T21:40:52.772438+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "Conmebol confirmó las fechas de la Recopa Sudamericana 2027 entre Boca y Palmeiras",
         "link": "https://www.c5n.com/deportes/conmebol-confirmo-las-fechas-la-recopa-sudamericana-2027-boca-y-palmeiras-n257378",
-        "imagen": "https://media.c5n.com/p/671b3e58dfc9e039fef82c133e4e7315/adjuntos/326/imagenes/000/415/0000415585/recopa-boca-palmeiras.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 18:12:00 -0300"
       },
@@ -210,6 +210,13 @@
         "fecha": "Thu, 17 Dec 2026 20:47:09 +0000"
       },
       {
+        "titulo": "Básquet: Gimnasia vuelve a las canchas, en Mar del Plata",
+        "link": "https://www.eldia.com/deportes/basquet-gimnasia-vuelve-a-las-canchas-en-mar-del-plata-deportes_1797543020",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Thu, 17 Dec 2026 21:30:28 GMT"
+      },
+      {
         "titulo": "Gimnasia busca central: ¿Lisandro Magallán es opción?",
         "link": "https://www.eldia.com/deportes/gimnasia-busca-central-lisandro-magallan-es-opcion-deportes_1797542397",
         "imagen": "",
@@ -224,11 +231,18 @@
         "fecha": "Thu, 17 Dec 2026 20:39:37 GMT"
       },
       {
-        "titulo": "Farías, por ahora, no volverá a Estudiantes",
-        "link": "https://www.eldia.com/deportes/farias-por-ahora-no-volvera-a-estudiantes-deportes_1797539020",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Thu, 17 Dec 2026 20:23:52 GMT"
+        "titulo": "Estudiantes avanzó en la renovación de Alexis Castro: ¿por cuántos años firmará?",
+        "link": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-la-renovacion-alexis-castro-por-cuantos-anos-firmara-n139168",
+        "imagen": "https://media.0221.com.ar/p/317b28619a134b89eb59b7bff2ac2c3d/adjuntos/357/imagenes/100/271/0100271516/1200x630/1846x1464:1866x1484/estudiantes-central-cordoba-castro-festejo-gol.jpeg",
+        "fuente": "0221 Deportes",
+        "fecha": "Thu, 17 Dec 2026 18:31:00 -0300"
+      },
+      {
+        "titulo": "La Copa Libertadores tendrá nuevas reglas y la Conmebol tomó una decisión tras el caso Marcos Rojo",
+        "link": "https://www.0221.com.ar/estudiantes/la-copa-libertadores-tendra-nuevas-reglas-y-la-conmebol-tomo-una-decision-el-caso-marcos-rojo-n139163",
+        "imagen": "https://media.0221.com.ar/p/0dedfff3c3da65d2db7fb24cc0e31918/adjuntos/357/imagenes/100/301/0100301011/1200x630/901x388:921x408/estudiantes-flamengo-marcos-rojo.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Thu, 17 Dec 2026 18:29:00 -0300"
       },
       {
         "titulo": "Se sorteó la fase previa de la Copa Sudamericana 2027: Estudiantes y Gimnasia esperan rival",
@@ -236,20 +250,6 @@
         "imagen": "",
         "fuente": "0221 Deportes",
         "fecha": "Thu, 17 Dec 2026 16:34:00 -0300"
-      },
-      {
-        "titulo": "Estudiantes fue confirmado para la Serie Río de la Plata 2027 y volverá a jugar en Uruguay",
-        "link": "https://www.0221.com.ar/estudiantes/estudiantes-fue-confirmado-la-serie-rio-la-plata-2027-y-volvera-jugar-uruguay-n139153",
-        "imagen": "https://media.0221.com.ar/p/a48d20d32203041901112dbf17f54c60/adjuntos/357/imagenes/100/278/0100278662/1200x630/700x679:720x699/estudiantes-uno-banderin-corner.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Thu, 17 Dec 2026 16:13:00 -0300"
-      },
-      {
-        "titulo": "Estudiantes le puso precio a Tiago Palacios ante el interés de Boca y Panathinaikos",
-        "link": "https://www.0221.com.ar/estudiantes/estudiantes-le-puso-precio-tiago-palacios-el-interes-boca-y-panathinaikos-n139157",
-        "imagen": "https://media.0221.com.ar/p/13a6305be6aafd3f2041266813a94048/adjuntos/357/imagenes/100/270/0100270828/1200x630/smart/estudiantes-gimnasia-mendoza-palacios-festejo-gol.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Thu, 17 Dec 2026 15:48:00 -0300"
       },
       {
         "titulo": "Se sorteó la fase previa de la Copa Libertadores: el equipo argentino que ya conoce a su rival",
@@ -270,7 +270,7 @@
       {
         "titulo": "Orinó frente a la casa de un bombero en Lanús y terminó baleado en el pecho: está muy grave",
         "link": "https://www.c5n.com/sociedad/orino-frente-la-casa-un-bombero-lanus-y-termino-baleado-el-pecho-esta-muy-grave-n257379",
-        "imagen": "https://media.c5n.com/p/9f8d964c349f8c196f81bfae6ad61413/adjuntos/326/imagenes/000/415/0000415599/1200x675/smart/villa-fiorito-casa-bombero.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 18:21:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Cuáles son las mejores ciudades para vivir en Argentina, según el ranking de la UBA",
         "link": "https://www.c5n.com/sociedad/cuales-son-las-mejores-ciudades-vivir-argentina-segun-el-ranking-la-uba-n257373",
-        "imagen": "https://media.c5n.com/p/0cc3134824bd6c85f22d1d8df45eabdf/adjuntos/326/imagenes/000/383/0000383435/1200x675/smart/ciudad-autonoma-buenos-aires.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 18:06:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "A qué hora empieza este viernes 18 de diciembre la entrega de cajas navideñas gratis para jubilados de ANSES",
         "link": "https://www.c5n.com/sociedad/a-que-hora-empieza-este-viernes-18-diciembre-la-entrega-cajas-navidenas-gratis-jubilados-anses-n257371",
-        "imagen": "https://media.c5n.com/p/5205d87297fe6568cfed246d9ddf90c4/adjuntos/326/imagenes/000/415/0000415555/cajas-navidenas-jubilados.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 17:49:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Cajas navideñas gratis para jubilados: cuándo y dónde comienza la entrega",
         "link": "https://www.c5n.com/sociedad/cajas-navidenas-gratis-jubilados-cuando-y-donde-comienza-la-entrega-n256787",
-        "imagen": "https://media.c5n.com/p/b0014f280813b77ef77b44bb5e2af543/adjuntos/326/imagenes/000/413/0000413174/1200x675/smart/cajas-navidenas-gratis.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 17:03:00 -0300"
       },
@@ -368,11 +368,11 @@
         "fecha": "Thu, 17 Dec 2026 19:10:10 +0000"
       },
       {
-        "titulo": "Diputados salvadoreños aprobaron USD 11.9 millones adicionales al ramo de Defensa para adquirir equipo militar especializado",
-        "link": "https://www.infobae.com/el-salvador/2026/12/17/diputados-salvadorenos-aprobaron-usd-119-millones-adicionales-al-ramo-de-defensa-para-adquirir-equipo-militar-especializado/",
-        "imagen": "https://www.infobae.com/resizer/v2/WV5PRTJ3K6ROZJC4M2JHPLJRBE.jpg?auth=756a8baca42846ca8a3a1ffcb2211016b891a31d34b6701746f36ca163808d45&smart=true&width=800&height=533",
+        "titulo": "Régimen cubano excarceló a Sulmira Martínez, presa por sus publicaciones en redes sociales: “Salí corriendo con tremenda alegría”",
+        "link": "https://www.infobae.com/cuba/2026/12/17/regimen-cubano-excarcelo-a-sulmira-martinez-presa-por-sus-publicaciones-en-redes-sociales-sali-corriendo-con-tremenda-alegria/",
+        "imagen": "https://www.infobae.com/resizer/v2/D3A37OXA2VG5ZCQNWKCFLCKVBQ.jpg?auth=e730889430809bc1022a9ff546ee33e0b3b33d30c8beaf0b5a1e54006ec5b3b9&smart=true&width=790&height=450",
         "fuente": "Infobae",
-        "fecha": "Thu, 17 Dec 2026 21:20:17 +0000"
+        "fecha": "Thu, 17 Dec 2026 21:32:56 +0000"
       },
       {
         "titulo": "Chile: renunció el ministro de Trabajo en medio de un nivel de desempleo récord en cinco años",
@@ -396,11 +396,11 @@
         "fecha": "Thu, 17 Dec 2026 18:01:28 +0000"
       },
       {
-        "titulo": "En Panamá detienen a sospechoso de comercializar armas y explosivos para grupos delincuenciales",
-        "link": "https://www.infobae.com/panama/2026/12/17/en-panama-detienen-a-sospechoso-de-comercializar-armas-y-explosivos-para-grupos-delincuenciales/",
-        "imagen": "https://www.infobae.com/resizer/v2/J4KA6D72FJH7NERYNX6PNKL3PU.png?auth=90a6fe8590754e03d9e11726e281fd518d2e35918c60e0624a57ffbb686edee5&smart=true&width=2752&height=1536",
+        "titulo": "Diputados salvadoreños aprobaron USD 11.9 millones adicionales al ramo de Defensa para adquirir equipo militar especializado",
+        "link": "https://www.infobae.com/el-salvador/2026/12/17/diputados-salvadorenos-aprobaron-usd-119-millones-adicionales-al-ramo-de-defensa-para-adquirir-equipo-militar-especializado/",
+        "imagen": "https://www.infobae.com/resizer/v2/WV5PRTJ3K6ROZJC4M2JHPLJRBE.jpg?auth=756a8baca42846ca8a3a1ffcb2211016b891a31d34b6701746f36ca163808d45&smart=true&width=800&height=533",
         "fuente": "Infobae",
-        "fecha": "Thu, 17 Dec 2026 21:18:41 +0000"
+        "fecha": "Thu, 17 Dec 2026 21:20:17 +0000"
       },
       {
         "titulo": "Cuestionan al secretario de comercio de Donald Trump por el presunto desvío de chips de Nvidia hacia China",
@@ -424,11 +424,11 @@
         "fecha": "Thu, 17 Dec 2026 17:18:57 +0000"
       },
       {
-        "titulo": "Las energías renovables recuperan el 53.9% de la generación eléctrica de Centroamérica durante 2024, según informe",
-        "link": "https://www.infobae.com/el-salvador/2026/12/17/las-energias-renovables-recuperan-el-539-de-la-generacion-electrica-de-centroamerica-durante-2024-segun-informe/",
-        "imagen": "https://www.infobae.com/resizer/v2/CF7RQL4RZJDQNENKZ3WW662HBY.png?auth=28247c1bd31296eff110ccabc24c0d9280c65d98a03c4a19420bdbc73023fa83&smart=true&width=2752&height=1536",
+        "titulo": "En Panamá detienen a sospechoso de comercializar armas y explosivos para grupos delincuenciales",
+        "link": "https://www.infobae.com/panama/2026/12/17/en-panama-detienen-a-sospechoso-de-comercializar-armas-y-explosivos-para-grupos-delincuenciales/",
+        "imagen": "https://www.infobae.com/resizer/v2/J4KA6D72FJH7NERYNX6PNKL3PU.png?auth=90a6fe8590754e03d9e11726e281fd518d2e35918c60e0624a57ffbb686edee5&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Thu, 17 Dec 2026 21:17:19 +0000"
+        "fecha": "Thu, 17 Dec 2026 21:18:41 +0000"
       }
     ],
     "espectaculos": [
@@ -842,11 +842,11 @@
         "fecha": "Thu, 17 Dec 2026 14:21:00 -0300"
       },
       {
-        "titulo": "Gimnasia busca central: ¿Lisandro Magallán es opción?",
-        "link": "https://www.eldia.com/deportes/gimnasia-busca-central-lisandro-magallan-es-opcion-deportes_1797542397",
+        "titulo": "Básquet: Gimnasia vuelve a las canchas, en Mar del Plata",
+        "link": "https://www.eldia.com/deportes/basquet-gimnasia-vuelve-a-las-canchas-en-mar-del-plata-deportes_1797543020",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 21:19:57 GMT"
+        "fecha": "Thu, 17 Dec 2026 21:30:28 GMT"
       },
       {
         "titulo": "Una escuela especial de La Plata busca padrinos para sostener la atención de 110 chicos con discapacidad",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 17 Dec 2026 14:09:00 -0300"
       },
       {
-        "titulo": "El grupo Gaam Drako anunció su regreso a los trabajos con un gran muñeco para 2027",
-        "link": "https://www.eldia.com/la-ciudad/el-grupo-gaam-drako-anuncio-su-regreso-a-los-trabajos-con-un-gran-muneco-para-2027-la-ciudad_1797542158",
+        "titulo": "La Plata bajo alerta amarillo: fuertes tormentas y ráfagas en medio del calor agobiante",
+        "link": "https://www.eldia.com/la-ciudad/jueves-inestable-en-la-plata-calor-sofocante-y-alerta-por-tormentas-fuertes-para-esta-noche-la-ciudad_1797502692",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 21:15:58 GMT"
+        "fecha": "Thu, 17 Dec 2026 21:16:17 GMT"
       },
       {
         "titulo": "Los integrantes de Gaam Drako revelaron que sí están construyendo un muñeco de fin de año",
@@ -898,11 +898,11 @@
         "fecha": "Thu, 17 Dec 2026 08:07:00 -0300"
       },
       {
-        "titulo": "Rock, boleros y pista: un sábado para despedir el año de noche",
-        "link": "https://www.eldia.com/espectaculos/rock-boleros-y-pista-un-sabado-para-despedir-el-ano-de-noche-espectaculos_1797539264",
+        "titulo": "VIDEO | Un camión chocó a cuatro autos estacionados en 17 y 56 y se dio a la fuga",
+        "link": "https://www.eldia.com/policiales/indignacion-en-la-plata-un-camion-choco-a-cuatro-autos-estacionados-en-17-y-56-y-se-dio-a-la-fuga-policiales_1797541631",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 17 Dec 2026 20:27:44 GMT"
+        "fecha": "Thu, 17 Dec 2026 21:09:24 GMT"
       }
     ]
   }
