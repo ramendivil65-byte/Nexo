@@ -1,18 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "De los siete títulos de Argentina a los dos de Bolivia: el panorama de las estrellas que se entregan en Sudamérica",
-   "link": "https://www.ole.com.ar/futbol-primera/sudamerica-titulos-argentina-panorama-resto-paises-sudamerica_0_fK9GJzsYVk.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-13T22:06:26.756183+00:00"
-  },
-  {
-   "titulo": "Mauricio Macri mantiene abierta la negociación con Milei, pero deja jugar a Lacunza y dilata un acuerdo para marzo",
-   "link": "https://www.clarin.com/politica/mauricio-macri-mantiene-abierta-negociacion-milei-deja-jugar-lacunza-dilata-acuerdo-marzo_0_S0sEu8uouy.html",
-   "categoria": "politica",
-   "cuando": "2026-12-13T22:11:43.677594+00:00"
-  },
   {
    "titulo": "Autoridades dominicanas decomisan 105 cigarrillos electrónicos con presunta marihuana procedentes de Estados Unidos",
    "link": "https://www.infobae.com/republica-dominicana/2026/12/13/autoridades-dominicanas-decomisan-105-cigarrillos-electronicos-con-presunta-marihuana-procedentes-de-estados-unidos/",
@@ -7026,6 +7014,24 @@
    "link": "https://www.infobae.com/tecno/2026/12/17/google-finance-llega-a-iphone-app-gratuita-para-seguir-mercados-y-gestionar-carteras-con-ia/",
    "categoria": "tecnologia",
    "cuando": "2026-12-17T22:07:46.806855+00:00"
+  },
+  {
+   "titulo": "“Dale, paisano, fuerza, no te vayas”: la frase que le dijo el detenido al entrenador de fútbol tras atacarlo a puñaladas",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/17/dale-paisano-fuerza-no-te-vayas-la-frase-que-le-dijo-el-detenido-al-entrenador-de-futbol-tras-atacarlo-a-punaladas/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-17T22:12:07.902540+00:00"
+  },
+  {
+   "titulo": "El Gobierno coordina con Paraguay la prevención de enfermedades ante las inundaciones que provocó El Niño",
+   "link": "https://www.infobae.com/politica/2026/12/17/el-gobierno-coordina-con-paraguay-la-prevencion-de-enfermedades-ante-las-inundaciones-que-provoco-el-nino/",
+   "categoria": "politica",
+   "cuando": "2026-12-17T22:12:30.933742+00:00"
+  },
+  {
+   "titulo": "Diputados salvadoreños aprobaron USD 11.9 millones adicionales al ramo de Defensa para adquirir equipo militar especializado",
+   "link": "https://www.infobae.com/el-salvador/2026/12/17/diputados-salvadorenos-aprobaron-usd-119-millones-adicionales-al-ramo-de-defensa-para-adquirir-equipo-militar-especializado/",
+   "categoria": "internacional",
+   "cuando": "2026-12-17T22:12:55.005446+00:00"
   }
  ]
 }
