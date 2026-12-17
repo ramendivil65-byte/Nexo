@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T12:10:57.821036+00:00",
+  "actualizado": "2026-12-17T12:15:49.960079+00:00",
   "categorias": {
     "politica": [
       {
@@ -175,11 +175,11 @@
     ],
     "deportes": [
       {
-        "titulo": "Atlético Mineiro se mete en la pelea por Tagliafico y complica los planes de River e Independiente",
-        "link": "https://www.ambito.com/deportes/atletico-mineiro-se-mete-la-pelea-tagliafico-y-complica-los-planes-river-e-independiente-n6356823",
-        "imagen": "",
+        "titulo": "Crean un programa para que jóvenes talentos se alojen y entrenen en el CeNARD",
+        "link": "https://www.ambito.com/deportes/crean-un-programa-que-jovenes-talentos-se-alojen-y-entrenen-el-cenard-n6356798",
+        "imagen": "https://media.ambito.com/p/bdaa26dce7b9f8d6f8a18cb754aee183/adjuntos/239/imagenes/038/071/0038071317/1200x675/smart/cenard.jpg",
         "fuente": "Ámbito",
-        "fecha": "Thu, 17 Dec 2026 08:59:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 09:11:00 -0300"
       },
       {
         "titulo": "Manu Ginóbili con Clarín: por qué nunca vio documentales de la Generación Dorada, la comparación con La Scaloneta y su definición como \"un tipo normal\"",
@@ -252,11 +252,11 @@
         "fecha": "Wed, 16 Dec 2026 19:46:00 -0300"
       },
       {
-        "titulo": "Arruabarrena cruzó a Di Carlo por la importancia de los títulos: \"Cada uno tira agua para su molino\"",
-        "link": "https://www.ambito.com/deportes/arruabarrena-cruzo-di-carlo-la-importancia-los-titulos-cada-uno-tira-agua-su-molino-n6356806",
+        "titulo": "Atlético Mineiro se mete en la pelea por Tagliafico y complica los planes de River e Independiente",
+        "link": "https://www.ambito.com/deportes/atletico-mineiro-se-mete-la-pelea-tagliafico-y-complica-los-planes-river-e-independiente-n6356823",
         "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Thu, 17 Dec 2026 08:37:00 -0300"
+        "fecha": "Thu, 17 Dec 2026 08:59:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -270,7 +270,7 @@
       {
         "titulo": "Se rompe el termómetro en Buenos Aires: cuándo llegará el pico de calor a los 34 grados",
         "link": "https://www.c5n.com/sociedad/se-rompe-el-termometro-buenos-aires-cuando-llegara-el-pico-calor-los-34-grados-n257309",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/e1d2c5a131bf3435734d08957dd584b0/adjuntos/326/imagenes/000/408/0000408874/1200x675/smart/ola-calor.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 08:34:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Brutal choque frontal entre un micro que llevaba argentinos a Brasil y un camión: murió el conductor",
         "link": "https://www.c5n.com/sociedad/brutal-choque-frontal-un-micro-que-llevaba-argentinos-brasil-y-un-camion-murio-el-conductor-n257308",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/9798d12e186ee9312ea70f17b13cc92f/adjuntos/326/imagenes/000/415/0000415318/1200x675/smart/choque-brasil.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 08:06:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Sorpresivo medida de fuerza de subtes este jueves 17 de diciembre: cómo funcionan las líneas",
         "link": "https://www.c5n.com/sociedad/subte-linea-a-medida-fuerza-abren-molinetes-17-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/6e6bad403ec8b5fbae9b7a0b6422fa36/adjuntos/326/imagenes/000/415/0000415316/1200x675/smart/subte-a.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 07:43:00 -0300"
       },
@@ -547,13 +547,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "El CEO de Anthropic Dario Amodei es persona del año, según la revista Time",
         "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-dario-amodei-es-persona-del-ano-segun-la-revista-time-n6354396",
         "imagen": "https://media.ambito.com/p/e4e2a2dea7f885cb9aaa9e247e5dad65/adjuntos/239/imagenes/043/825/0043825905/1200x675/822x358:842x378/dario-amodei.png",
@@ -582,13 +575,6 @@
         "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Las principales de Big Tech y la NSA piden acelerar la migración a la criptografía poscuántica por hallazgos de la IA",
         "link": "https://www.ambito.com/tecnologia/las-principales-big-tech-y-la-nsa-piden-acelerar-la-migracion-la-criptografia-poscuantica-hallazgos-la-ia-n6352055",
         "imagen": "https://media.ambito.com/p/89bb73263d260cbad79c8a68cdd77763/adjuntos/239/imagenes/043/812/0043812557/1200x675/963x145:983x165/criptografia-y-empresas.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/95cccd5b1dcdc7f45b55efd13a30486f/adjuntos/326/imagenes/000/400/0000400916/1200x675/smart/fraude-whatsapp-imagen-generada-ia.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 13 Dec 2026 19:11:00 -0300"
+      },
+      {
+        "titulo": "Multan a TikTok con 1.910 millones de euros por su modelo adictivo y perjudicial",
+        "link": "https://www.infobae.com/tecno/2026/12/17/multan-a-tiktok-con-1910-millones-de-euros-por-su-modelo-adictivo-y-perjudicial/",
+        "imagen": "https://www.infobae.com/resizer/v2/ITM65K2XABHDRIAC2JTVWVCEBY.JPG?auth=960277d55f64ad322340d6cae1718f074797c5edb92631f6fe7037a8a218c1bd&smart=true&width=2832&height=1888",
+        "fuente": "Infobae Tecno",
+        "fecha": "Thu, 17 Dec 2026 11:54:25 +0000"
+      },
+      {
+        "titulo": "Estudios con una proteína en células madre inspiran nuevas alternativas para curar heridas",
+        "link": "https://www.agenciacyta.org.ar/2026/11/estudios-con-una-proteina-en-celulas-madre-inspiran-nuevas-alternativas-para-curar-heridas/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 06 Nov 2026 12:49:07 +0000"
       }
     ],
     "autos": [
@@ -612,11 +612,11 @@
         "fecha": "Thu, 17 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Gama Jetour en la Argentina: precios de lista de los modelos X50, X70, Dashing, T1 y T2 en diciembre 2026",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/16/gama-jetour-en-la-argentina-precios-de-lista-de-los-modelos-x50-x70-dashing-t1-y-t2-en-diciembre-2026/",
-        "imagen": "https://tn.com.ar/resizer/v2/G3PE32IQXNAO3M5P7DHQ3WQHBE.jpg?auth=59314a6257f103d2d526f1b12537b19cf2256d84ecc5d1ddf341bdc5e430ac58",
+        "titulo": "Navidad y Año Nuevo: a qué hora cierran las estaciones de servicio y cuándo vuelven a atender",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/17/navidad-y-ano-nuevo-a-que-hora-cierran-las-estaciones-de-servicio-y-cuando-vuelven-a-atender/",
+        "imagen": "https://tn.com.ar/resizer/v2/GQDZ553MKFCEPEN2Y73J6DLN3I.jpeg?auth=cea251b07149274cf978d8796d7bc200ca23a752515ca09329bae8741226e5c0",
         "fuente": "TN Autos",
-        "fecha": "2026-12-16T10:59:24-03:00"
+        "fecha": "2026-12-17T09:13:22-03:00"
       },
       {
         "titulo": "El ACA anunció un nuevo nombramiento: Florencia Storch será la directora de Relaciones Institucionales",
@@ -626,11 +626,11 @@
         "fecha": "Thu, 17 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Una línea o una equis: qué significan los carteles de estacionamiento y cuándo te pueden llevar el auto",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/16/una-linea-o-una-equis-que-significan-los-carteles-de-estacionamiento-y-cuando-te-pueden-llevar-el-auto/",
-        "imagen": "https://tn.com.ar/resizer/v2/3A74QIK2EFCCJM3TBGTJZHL6IY.jpeg?auth=41397761319647058c76769a7a24f759896c4676f1d5a07b7afd2154134e6e14",
+        "titulo": "Gama Jetour en la Argentina: precios de lista de los modelos X50, X70, Dashing, T1 y T2 en diciembre 2026",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/16/gama-jetour-en-la-argentina-precios-de-lista-de-los-modelos-x50-x70-dashing-t1-y-t2-en-diciembre-2026/",
+        "imagen": "https://tn.com.ar/resizer/v2/G3PE32IQXNAO3M5P7DHQ3WQHBE.jpg?auth=59314a6257f103d2d526f1b12537b19cf2256d84ecc5d1ddf341bdc5e430ac58",
         "fuente": "TN Autos",
-        "fecha": "2026-12-16T08:16:28-03:00"
+        "fecha": "2026-12-16T10:59:24-03:00"
       },
       {
         "titulo": "El Renault Clio llegó a las 17 millones de unidades vendidas",
@@ -640,11 +640,11 @@
         "fecha": "Wed, 16 Dec 2026 14:00:07 GMT"
       },
       {
-        "titulo": "David Vázquez, mecánico: “Si sos de los que apaga el aire acondicionado para ahorrar nafta, es un error; provocás justo lo contrario”",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/15/david-vazquez-mecanico-si-sos-de-los-que-apaga-el-aire-acondicionado-para-ahorrar-nafta-es-un-error/",
-        "imagen": "https://tn.com.ar/resizer/v2/QLYPWJEQYRANTPE3CAWHK3RDCI.png?auth=d885dffd8f59aa2462f272f601d67e646c56af5b0819ae3e36bf34cd3e1b577b",
+        "titulo": "Una línea o una equis: qué significan los carteles de estacionamiento y cuándo te pueden llevar el auto",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/16/una-linea-o-una-equis-que-significan-los-carteles-de-estacionamiento-y-cuando-te-pueden-llevar-el-auto/",
+        "imagen": "https://tn.com.ar/resizer/v2/3A74QIK2EFCCJM3TBGTJZHL6IY.jpeg?auth=41397761319647058c76769a7a24f759896c4676f1d5a07b7afd2154134e6e14",
         "fuente": "TN Autos",
-        "fecha": "2026-12-15T19:23:52-03:00"
+        "fecha": "2026-12-16T08:16:28-03:00"
       },
       {
         "titulo": "Nuevo Deepal S05 en Argentina: Así es el nuevo SUV",
@@ -654,11 +654,11 @@
         "fecha": "Wed, 16 Dec 2026 13:50:13 GMT"
       },
       {
-        "titulo": "Carlos Moltir, mecánico: “Si tu motor hace alguno de estos 5 ruidos, apagalo y no le des otra vuelta a la cuadra ni intentes llegar andando al taller”",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/13/carlos-moltir-mecanico-si-tu-motor-hace-alguno-de-estos-5-ruidos-apagalo-y-no-le-des-otra-vuelta-a-la-cuadra/",
-        "imagen": "https://tn.com.ar/resizer/v2/6CXBELAKEVBKZK7JCKJT7AM4EI.png?auth=1cd3b2fbe6348ca4904f8cc29bccfce54c3296b36c8763d0dad9641cebae9355",
+        "titulo": "David Vázquez, mecánico: “Si sos de los que apaga el aire acondicionado para ahorrar nafta, es un error; provocás justo lo contrario”",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/15/david-vazquez-mecanico-si-sos-de-los-que-apaga-el-aire-acondicionado-para-ahorrar-nafta-es-un-error/",
+        "imagen": "https://tn.com.ar/resizer/v2/QLYPWJEQYRANTPE3CAWHK3RDCI.png?auth=d885dffd8f59aa2462f272f601d67e646c56af5b0819ae3e36bf34cd3e1b577b",
         "fuente": "TN Autos",
-        "fecha": "2026-12-13T23:49:53-03:00"
+        "fecha": "2026-12-15T19:23:52-03:00"
       },
       {
         "titulo": "BYD prepara una nueva pick-up más chica que la Mako: ya está en pruebas y apunta contra la Fiat Strada",
@@ -668,11 +668,11 @@
         "fecha": "Wed, 16 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "La infracción de tránsito que se paga tres veces: multa, quita de puntos y acarreo por modificar el caño de escape",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/15/la-infraccion-de-transito-que-se-paga-tres-veces-multa-quita-de-puntos-y-acarreo-por-modificar-el-cano-de-escape/",
-        "imagen": "https://tn.com.ar/resizer/v2/XD72YYJL7NH3TAWNZRW5WDGMXY.jpeg?auth=985fdc5af28ce4d1f1a5762ff2567d59fae2c9bf293bf80a88f47cdb303e2e78",
+        "titulo": "Carlos Moltir, mecánico: “Si tu motor hace alguno de estos 5 ruidos, apagalo y no le des otra vuelta a la cuadra ni intentes llegar andando al taller”",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/13/carlos-moltir-mecanico-si-tu-motor-hace-alguno-de-estos-5-ruidos-apagalo-y-no-le-des-otra-vuelta-a-la-cuadra/",
+        "imagen": "https://tn.com.ar/resizer/v2/6CXBELAKEVBKZK7JCKJT7AM4EI.png?auth=1cd3b2fbe6348ca4904f8cc29bccfce54c3296b36c8763d0dad9641cebae9355",
         "fuente": "TN Autos",
-        "fecha": "2026-12-15T11:26:00-03:00"
+        "fecha": "2026-12-13T23:49:53-03:00"
       },
       {
         "titulo": "Ford prepara una pick-up mediana más barata: se llamará Frontline y competirá con las camionetas chinas",
@@ -682,11 +682,11 @@
         "fecha": "Wed, 16 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "La única provincia argentina que te multa por manejar con ojotas, crocs o pantuflas: cuánto cuesta la infracción",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/15/la-unica-provincia-argentina-que-te-multa-por-manejar-con-ojotas-crocs-o-pantuflas-cuanto-cuesta-la-infraccion/",
-        "imagen": "https://tn.com.ar/resizer/v2/X5QHD77MRVDSTMIZJOWGIAU7GI.jpg?auth=1e062200cce50491eec25aad20bf49e5eebac33f805f9608af51ce2ab0696f61",
+        "titulo": "La infracción de tránsito que se paga tres veces: multa, quita de puntos y acarreo por modificar el caño de escape",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/15/la-infraccion-de-transito-que-se-paga-tres-veces-multa-quita-de-puntos-y-acarreo-por-modificar-el-cano-de-escape/",
+        "imagen": "https://tn.com.ar/resizer/v2/XD72YYJL7NH3TAWNZRW5WDGMXY.jpeg?auth=985fdc5af28ce4d1f1a5762ff2567d59fae2c9bf293bf80a88f47cdb303e2e78",
         "fuente": "TN Autos",
-        "fecha": "2026-12-15T10:35:11-03:00"
+        "fecha": "2026-12-15T11:26:00-03:00"
       }
     ],
     "turismo": [
@@ -805,16 +805,16 @@
         "fecha": "Thu, 17 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "10 ejercicios en 10 minutos: cómo entrenar la fuerza en casa sin equipamiento",
-        "link": "https://www.infobae.com/salud/2026/12/17/10-ejercicios-en-10-minutos-como-entrenar-la-fuerza-en-casa-sin-equipamiento/",
-        "imagen": "https://www.infobae.com/resizer/v2/IEONWDRCYRH5HKSSEKLLPHEUKM.png?auth=4a0b07602d0a89e3c97985cdba6a14134d6ebf735445dbc0e713504645a03eb3&smart=true&width=2752&height=1536",
+        "titulo": "Crianza en la era de las pantallas: de la falta de tiempo emocional al desafío de recuperar el diálogo",
+        "link": "https://www.infobae.com/salud/2026/12/17/crianza-en-la-era-de-las-pantallas-de-la-falta-de-tiempo-emocional-al-desafio-de-recuperar-el-dialogo/",
+        "imagen": "https://www.infobae.com/resizer/v2/4KFQWV7GDVEKTEAGNPPDBYKDIE.jpg?auth=78f93870cf2cc35d80633aa1408b3d0ba77a563f14b7416d2390ceb0a8522ac2&smart=true&width=1920&height=1076",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 17 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "Crianza en la era de las pantallas: de la falta de tiempo emocional al desafío de recuperar el diálogo",
-        "link": "https://www.infobae.com/salud/2026/12/17/crianza-en-la-era-de-las-pantallas-de-la-falta-de-tiempo-emocional-al-desafio-de-recuperar-el-dialogo/",
-        "imagen": "https://www.infobae.com/resizer/v2/4KFQWV7GDVEKTEAGNPPDBYKDIE.jpg?auth=78f93870cf2cc35d80633aa1408b3d0ba77a563f14b7416d2390ceb0a8522ac2&smart=true&width=1920&height=1076",
+        "titulo": "10 ejercicios en 10 minutos: cómo entrenar la fuerza en casa sin equipamiento",
+        "link": "https://www.infobae.com/salud/2026/12/17/10-ejercicios-en-10-minutos-como-entrenar-la-fuerza-en-casa-sin-equipamiento/",
+        "imagen": "https://www.infobae.com/resizer/v2/IEONWDRCYRH5HKSSEKLLPHEUKM.png?auth=4a0b07602d0a89e3c97985cdba6a14134d6ebf735445dbc0e713504645a03eb3&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 17 Dec 2026 05:00:00 +0000"
       }
