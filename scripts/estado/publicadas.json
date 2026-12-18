@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Tiempos de definiciones en Rosario Central: Almirón termina su contrato. ¿Sigue o no?",
-   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-renovacion-belloso-contrato-fin-ano-entrenador_0_JRs5hkEf9q.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-14T00:36:38.033589+00:00"
-  },
   {
    "titulo": "Chubut: el frente del gobernador Ignacio Torres se impuso por amplio margen en las elecciones en Gaiman",
    "link": "https://www.ambito.com/ambito-nacional/chubut-el-frente-del-gobernador-ignacio-torres-se-impuso-amplio-margen-las-elecciones-gaiman-n6355457",
@@ -7260,6 +7254,24 @@
    "link": "https://www.c5n.com/deportes/boca-busca-blindar-sus-joyas-el-interes-europa-quienes-son-los-juveniles-que-quiere-retener-n257416",
    "categoria": "deportes",
    "cuando": "2026-12-18T00:37:36.167689+00:00"
+  },
+  {
+   "titulo": "Informe de C5N: revelan vínculos de Peter Thiel con la compra de tierras y permisos en zonas de frontera",
+   "link": "https://www.c5n.com/politica/informe-c5n-revelan-vinculos-peter-thiel-la-compra-tierras-y-permisos-zonas-frontera-n257419",
+   "categoria": "politica",
+   "cuando": "2026-12-18T00:41:44.934685+00:00"
+  },
+  {
+   "titulo": "Dólar, inflación, salarios y actividad: las claves del proyecto de Presupuesto 2027 que aprobó el Senado",
+   "link": "https://www.infobae.com/economia/2026/12/18/dolar-inflacion-salarios-y-actividad-las-claves-del-proyecto-de-presupuesto-2027-que-aprobo-el-senado/",
+   "categoria": "economia",
+   "cuando": "2026-12-18T00:42:08.105606+00:00"
+  },
+  {
+   "titulo": "El Senado aprobó con cambios el Presupuesto 2027, que vuelve a Diputados",
+   "link": "https://www.c5n.com/politica/el-senado-aprobo-general-el-presupuesto-2027-n257415",
+   "categoria": "politica",
+   "cuando": "2026-12-18T00:42:31.505650+00:00"
   }
  ]
 }
