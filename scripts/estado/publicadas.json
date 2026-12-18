@@ -1,24 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Apareció sano y salvo en La Plata el joven de 24 años que era buscado por su familia",
-   "link": "https://www.0221.com.ar/la-plata/aparecio-sano-y-la-plata-el-joven-24-anos-que-era-buscado-su-familia-n138971",
-   "categoria": "local",
-   "cuando": "2026-12-14T20:46:49.185878+00:00"
-  },
-  {
-   "titulo": "Consumo masivo: crecen las compras en autoservicios, mientras caen más de 10% en supermercados",
-   "link": "https://www.ambito.com/economia/consumo-masivo-crecen-las-compras-autoservicios-mientras-caen-mas-10-supermercados-n6355695",
-   "categoria": "economia",
-   "cuando": "2026-12-14T20:47:12.838678+00:00"
-  },
-  {
-   "titulo": "River prepara la final ante Belgrano con una baja de peso: la confesión de Montiel y el 11 que evalúa Ponzio",
-   "link": "https://www.ole.com.ar/river-plate/river-montiel-giovanni-gonzalez-ponzio-belgrano-estadio-kempes-trofeo-campeones_0_yfZhT7X2y6.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-14T20:47:37.519742+00:00"
-  },
   {
    "titulo": "Edith Hermida habló de la crisis familiar que atravesó tras el abandono del padre de su hija: “Ella sufrió”",
    "link": "https://www.infobae.com/teleshow/2026/12/14/edith-hermida-hablo-de-la-crisis-familiar-que-atraveso-tras-el-abandono-del-padre-de-su-hija-ella-sufrio/",
@@ -6102,6 +6084,36 @@
    "link": "https://www.infobae.com/politica/2026/12/18/milei-hablara-por-cadena-nacional-el-martes-que-viene-y-ya-definio-cuando-sera-la-entrevista-con-rosemblat/",
    "categoria": "politica",
    "cuando": "2026-12-18T20:48:09.530463+00:00"
+  },
+  {
+   "titulo": "Una jubilada de 75 años, la novena detenida acusada de colaborar con la fuga de Leonardo Bertulazzi",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/18/una-jubilada-de-75-anos-la-novena-detenida-acusada-de-colaborar-con-la-fuga-de-leonardo-bertulazzi/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T20:51:44.101776+00:00"
+  },
+  {
+   "titulo": "7 pequeños cambios que le ayudarán a tener un sueño más reparador",
+   "link": "https://www.infobae.com/salud/2026/12/18/7-pequenos-cambios-que-le-ayudaran-a-tener-un-sueno-mas-reparador/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-18T20:52:07.711706+00:00"
+  },
+  {
+   "titulo": "El oficialismo busca sancionar el Presupuesto 2027 y el Super RIGI en Diputados el martes",
+   "link": "https://www.infobae.com/politica/2026/12/18/el-oficialismo-busca-sancionar-el-presupuesto-2027-y-el-super-rigi-en-diputados-el-martes/",
+   "categoria": "politica",
+   "cuando": "2026-12-18T20:52:30.648888+00:00"
+  },
+  {
+   "titulo": "Jorge \"Corcho\" Rodríguez presentó el \"Libro de Oro del Teatro Colón\" en homenaje a su madre",
+   "link": "https://www.c5n.com/sociedad/jorge-corcho-rodriguez-presento-el-libro-oro-del-teatro-colon-homenaje-su-madre-n257492",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T20:52:54.877719+00:00"
+  },
+  {
+   "titulo": "Tras el incidente en YPF, investigan paquetes sospechosos en el Correo Argentino de Esteban Echeverría",
+   "link": "https://www.c5n.com/sociedad/tras-el-incidente-ypf-investigan-paquetes-sospechosos-el-correo-argentino-esteban-echeverria-n257490",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T20:53:18.762329+00:00"
   }
  ]
 }
