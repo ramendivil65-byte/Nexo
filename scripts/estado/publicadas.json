@@ -1,60 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Ingresos Brutos: la Comisión Arbitral fijó los vencimientos de 2027 y pone en vigor la reforma del Convenio Multilateral",
-   "link": "https://www.ambito.com/economia/ingresos-brutos-la-comision-arbitral-fijo-los-vencimientos-2027-y-pone-vigor-la-reforma-del-convenio-multilateral-n6355504",
-   "categoria": "economia",
-   "cuando": "2026-12-14T12:36:51.127387+00:00"
-  },
-  {
-   "titulo": "Licencia de conducir en Provincia de Buenos Aires: cuánto cuesta diciembre 2026 y qué requisitos piden",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/14/licencia-de-conducir-en-provincia-de-buenos-aires-cuanto-cuesta-diciembre-2026-y-que-requisitos-piden/",
-   "categoria": "autos",
-   "cuando": "2026-12-14T12:37:14.043530+00:00"
-  },
-  {
-   "titulo": "Díaz-Canel advierte que 2027 será tan difícil para Cuba como este año y urgió a acelerar 176 reformas económicas",
-   "link": "https://www.infobae.com/cuba/2026/12/14/diaz-canel-advierte-que-2027-sera-tan-dificil-para-cuba-como-este-ano-y-urgio-a-acelerar-176-reformas-economicas/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T12:37:38.141384+00:00"
-  },
-  {
-   "titulo": "Los supermercados mayoristas cambian su modelo de negocio: se reinventan con nuevos formatos y suman otros rubros",
-   "link": "https://www.clarin.com/economia/supermercados-mayoristas-cambian-modelo-negocio-reinventan-nuevos-formatos-suman-rubros_0_hQjg0nU7uE.html",
-   "categoria": "economia",
-   "cuando": "2026-12-14T12:38:01.508277+00:00"
-  },
-  {
-   "titulo": "Un canal ruso difunde llamados a preparar una resistencia armada en Cuba ante una eventual escalada con Estados Unidos",
-   "link": "https://www.infobae.com/cuba/2026/12/14/un-canal-ruso-difunde-llamados-a-preparar-una-resistencia-armada-en-cuba-ante-una-eventual-escalada-con-estados-unidos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T12:38:24.926891+00:00"
-  },
-  {
-   "titulo": "Yo, Svalbard y las últimas semillas del mundo",
-   "link": "https://www.clarin.com/new-york-times-international-weekly/svalbard-ultimas-semillas-mundo_0_gx6M34qCWs.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T12:38:48.464913+00:00"
-  },
-  {
-   "titulo": "Bolivia será sede de la cumbre de Urupabol con una agenda centrada en la integración comercial por la hidrovía",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/14/bolivia-sera-sede-de-la-cumbre-de-urupabol-con-una-agenda-centrada-en-la-integracion-comercial-por-la-hidrovia/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T12:39:11.943747+00:00"
-  },
-  {
-   "titulo": "Arranca la cumbre del G20 en Miami con Rusia y China presentes, y la gran ausencia de Ucrania: \"Sean respetuosos con Putin\", pide Trump",
-   "link": "https://www.clarin.com/mundo/arranca-cumbre-g20-miami-rusia-china-presentes-gran-ausencia-ucrania-respetuosos-putin-pide-trump_0_CHL8Bs7BjV.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T12:39:34.972061+00:00"
-  },
-  {
-   "titulo": "Qué tiene que funcionar en un negocio antes de escalar",
-   "link": "https://www.infobae.com/opinion/2026/12/14/que-tiene-que-funcionar-en-un-negocio-antes-de-escalar/",
-   "categoria": "economia",
-   "cuando": "2026-12-14T12:41:38.135638+00:00"
-  },
   {
    "titulo": "Netflix apuesta por una potente serie sobre el caso sin resolver de JonBenét Ramsey",
    "link": "https://www.ambito.com/espectaculos/netflix-apuesta-una-potente-serie-el-caso-resolver-jonbenet-ramsey-n6355547",
@@ -6738,6 +6684,24 @@
    "link": "https://www.infobae.com/tecno/2026/12/18/newsweek-demando-a-openai-por-usar-millones-de-articulos-periodisticos-para-entrenar-chatgpt-sin-pagar/",
    "categoria": "tecnologia",
    "cuando": "2026-12-18T12:37:43.636230+00:00"
+  },
+  {
+   "titulo": "Se fugó tras una salida transitoria en San Juan y cayó un año después",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/18/se-fugo-tras-una-salida-transitoria-en-san-juan-y-cayo-un-ano-despues/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T12:41:51.709382+00:00"
+  },
+  {
+   "titulo": "Casi la mitad de las personas con enfermedad inflamatoria intestinal sufren dolor a diario, según un estudio",
+   "link": "https://www.infobae.com/salud/2026/12/18/casi-la-mitad-de-las-personas-con-enfermedad-inflamatoria-intestinal-sufren-dolor-a-diario-segun-un-estudio/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-18T12:42:15.461803+00:00"
+  },
+  {
+   "titulo": "El PRO apoyó leyes clave para LLA y ratificó su alianza parlamentaria, pero Macri mantiene una doble estrategia de cara a las elecciones",
+   "link": "https://www.infobae.com/politica/2026/12/18/el-pro-apoyo-leyes-clave-para-lla-y-ratifico-su-alianza-parlamentaria-pero-macri-mantiene-una-doble-estrategia-de-cara-a-las-elecciones/",
+   "categoria": "politica",
+   "cuando": "2026-12-18T12:42:38.666117+00:00"
   }
  ]
 }
