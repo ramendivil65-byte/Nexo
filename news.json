@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T16:20:52.999008+00:00",
+  "actualizado": "2026-12-18T16:25:43.969485+00:00",
   "categorias": {
     "politica": [
       {
@@ -105,7 +105,7 @@
       {
         "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 18 de diciembre",
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-18-diciembre-n257441",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/deb78e936cd3bb582e5cab29a0e2a965/adjuntos/326/imagenes/000/304/0000304058/1200x675/smart/dolar-blue-billetes-divisas-dolares.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 13:02:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "Súper RIGI: uno por uno, los cambios que propuso el Senado",
         "link": "https://www.c5n.com/economia/super-rigi-uno-uno-los-cambios-que-propuso-el-senado-n257442",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/40a4ecdbde0af0b8b6e21cd9561e4968/adjuntos/326/imagenes/000/285/0000285997/1200x675/smart/rigi-png.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 10:04:00 -0300"
       },
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Navidad y Año Nuevo: las recomendaciones de un psicólogo para evitar discusiones en la mesa familiar",
+        "link": "https://www.infobae.com/salud/2026/12/18/navidad-y-ano-nuevo-las-recomendaciones-de-un-psicologo-para-evitar-discusiones-en-la-mesa-familiar/",
+        "imagen": "https://www.infobae.com/resizer/v2/Q5HDQWDBXRAI7PLDOIWJ4LOKYQ.png?auth=a58b22dd62b3102460a127054aa3fe211008915ee9180f60eadcf3d2d73a6d11&smart=true&width=1408&height=768",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 18 Dec 2026 16:21:04 +0000"
+      },
+      {
         "titulo": "7 pequeños cambios que le ayudarán a tener un sueño más reparador",
         "link": "https://www.infobae.com/salud/2026/12/18/7-pequenos-cambios-que-le-ayudaran-a-tener-un-sueno-mas-reparador/",
         "imagen": "https://www.infobae.com/resizer/v2/2VSNQH3AFBGSLHGIKCRXRU5CUM.jpg?auth=1acacb198a0e9ebd18407472e0f4ee99d80ccb0b57d69e2b032354be7786ce65&smart=true&width=1200&height=675",
@@ -810,13 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/RQKA6LEGEVFK3JGY24OSSUTSUA.png?auth=776fc56fca48003ba2d63291b9750716ea696608a1429b542f177a44bac9fbeb&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 18 Dec 2026 14:00:34 +0000"
-      },
-      {
-        "titulo": "Casi la mitad de las personas con enfermedad inflamatoria intestinal sufren dolor a diario, según un estudio",
-        "link": "https://www.infobae.com/salud/2026/12/18/casi-la-mitad-de-las-personas-con-enfermedad-inflamatoria-intestinal-sufren-dolor-a-diario-segun-un-estudio/",
-        "imagen": "https://www.infobae.com/resizer/v2/7CYWYRW5JVD4VOLG4BSTKTVNWE.jpg?auth=5219e48e9cd2418782a5c283773a7813c83fdb53e1c4a67c9d88b1a22e404c3f&smart=true&width=1200&height=675",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 18 Dec 2026 12:30:37 +0000"
       }
     ],
     "local": [
@@ -842,11 +842,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Córdoba: hallaron muerto a un adolescente en el Río Suquía y advierten sobre los riesgos de las crecidas por El Niño",
-        "link": "https://www.eldia.com/informacion-general/cordoba-hallaron-muerto-a-un-adolescente-en-el-rio-suquia-y-advierten-sobre-los-riesgos-de-las-crecidas-por-el-nino-informacion-general_1797609121",
+        "titulo": "Quilmes: Un portón eléctrico atrapó a un motociclista y terminó en el hospital",
+        "link": "https://www.eldia.com/quilmes/quilmes-un-porton-electrico-atrapo-a-un-motociclista-y-termino-en-el-hospital-quilmes_1797599820",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 15:52:05 GMT"
+        "fecha": "Fri, 18 Dec 2026 16:22:11 GMT"
       },
       {
         "titulo": "Todos los descuentos de los supermercados de El Nene en La Plata y la región, antes de Navidad",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "¡Bombazo! River va por un multicampeón con Boca y Estudiantes",
-        "link": "https://www.eldia.com/deportes/bombazo-river-va-por-un-multicampeon-con-boca-y-estudiantes-deportes_1797606860",
+        "titulo": "Drama en La Plata: es electrodependiente y Edelap la dejó sin luz durante 12 horas",
+        "link": "https://www.eldia.com/la-ciudad/drama-en-la-plata-es-electrodependiente-y-edelap-la-dejo-sin-luz-durante-12-horas-la-ciudad_1797607958",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 15:14:28 GMT"
+        "fecha": "Fri, 18 Dec 2026 15:39:11 GMT"
       },
       {
         "titulo": "La herencia de Ricardo Barreda en La Plata registra dos testamentos y ningún heredero",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 08:58:00 -0300"
       },
       {
-        "titulo": "IPS cuándo cobro: confirman la fecha de pago de haberes de diciembre 2026",
-        "link": "https://www.eldia.com/la-ciudad/ips-cuando-cobro-confirman-la-fecha-de-pago-de-haberes-de-diciembre-2026-la-ciudad_1797605207",
+        "titulo": "Afirman que Estados Unidos planea una intervención militar en Cuba",
+        "link": "https://www.eldia.com/el-mundo/afirman-que-estados-unidos-planea-una-intervencion-militar-en-cuba-el-mundo_1797605528",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 14:46:47 GMT"
+        "fecha": "Fri, 18 Dec 2026 14:52:08 GMT"
       }
     ]
   }
