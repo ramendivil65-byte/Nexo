@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T17:35:38.332341+00:00",
+  "actualizado": "2026-12-18T17:40:53.524189+00:00",
   "categorias": {
     "politica": [
       {
@@ -35,14 +35,14 @@
         "link": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-el-gobierno-convoco-a-ate-y-a-la-anac-tras-la-amenaza-de-afectar-mas-de-100-vuelos-durante-las-fiestas/",
         "imagen": "https://www.infobae.com/resizer/v2/NHTSOL23NBE65GMEOTW7A2W2W4.jpg?auth=9a9616a72fbd2fdc8d2fa308e26f1212ca92337d535674fea7139cf89781db56&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 17:18:39 +0000"
+        "fecha": "Fri, 18 Dec 2026 17:33:02 +0000"
       },
       {
-        "titulo": "La Legislatura bonaerense aprobó el Presupuesto y la Ley Impositiva de Kicillof en una madrugada frenética",
-        "link": "https://www.tiempoar.com.ar/ta_article/legislatura-bonaerense-kicillof/",
+        "titulo": "Madres de Plaza de Mayo de Gualeguaychú denuncian persecución por pintar pañuelos en homenaje a detenidos-desaparecidos",
+        "link": "https://www.tiempoar.com.ar/ta_article/madres-gualeguaychu-desaparecidos/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Fri, 18 Dec 2026 17:01:38 +0000"
+        "fecha": "Fri, 18 Dec 2026 17:40:25 +0000"
       },
       {
         "titulo": "Dante Gebel mide su convocatoria en Vélez mientras demora una definición sobre 2027",
@@ -80,11 +80,11 @@
         "fecha": "Fri, 18 Dec 2026 16:53:17 +0000"
       },
       {
-        "titulo": "Rechazan un nuevo avance del negocio gastronómico en los parques porteños",
-        "link": "https://www.tiempoar.com.ar/ta_article/gastronomico-parque-porteno-rechazo/",
+        "titulo": "La Legislatura bonaerense aprobó el Presupuesto y la Ley Impositiva de Kicillof en una madrugada frenética",
+        "link": "https://www.tiempoar.com.ar/ta_article/legislatura-bonaerense-kicillof/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
-        "fecha": "Fri, 18 Dec 2026 12:24:23 +0000"
+        "fecha": "Fri, 18 Dec 2026 17:01:38 +0000"
       }
     ],
     "economia": [
@@ -270,7 +270,7 @@
       {
         "titulo": "Aparecieron con vida los turistas que eran intensamente buscados en El Chaltén",
         "link": "https://www.c5n.com/sociedad/aparecieron-vida-los-turistas-que-eran-intensamente-buscados-el-chalten-n257463",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2839c614a927fe63ec8ae02b1cbf7077/adjuntos/326/imagenes/000/416/0000416041/1200x675/smart/chalten-desaparecidos-18-12-26.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 14:32:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Mapa de El Niño: se incrementan las lluvias y temporales en Argentina, Uruguay y Paraguay en el inicio de 2027",
         "link": "https://www.c5n.com/sociedad/mapa-el-nino-se-incrementan-las-lluvias-y-temporales-argentina-uruguay-y-paraguay-el-inicio-2027-n257460",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/24ecebb0f51c9193819e07b161278827/adjuntos/326/imagenes/000/409/0000409781/lluvias.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 14:22:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "El Servicio Meteorológico Nacional emitió una alerta roja por fuertes lluvias en tres provincias para el fin de semana",
         "link": "https://www.c5n.com/sociedad/el-servicio-meteorologico-nacional-emitio-una-alerta-roja-fuertes-lluvias-tres-provincias-el-fin-semana-n257457",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ff12f9f9d42f5303d2ef181baa28b93d/adjuntos/326/imagenes/000/173/0000173045/1200x675/smart/clima-lluvias-pronostico-alerta-tormentas.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 13:56:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Tragedia en Córdoba: un alumno entró armado a la escuela, disparó varias veces y se mató",
         "link": "https://www.c5n.com/sociedad/tragedia-cordoba-un-alumno-entro-armado-la-escuela-disparo-varias-veces-y-se-mato-n257455",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c71c84b2ff56ed68e3d3f76e2db2f37d/adjuntos/326/imagenes/000/416/0000416051/1200x675/smart/escuela-cordoba-cruz-del-eje.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 13:08:00 -0300"
       },
@@ -368,11 +368,11 @@
         "fecha": "Fri, 18 Dec 2026 13:39:55 +0000"
       },
       {
-        "titulo": "Endurecimiento migratorio en EE. UU. dispara el retorno y transforma la economía de Centroamérica, revela la CEPAL",
-        "link": "https://www.infobae.com/el-salvador/2026/12/18/endurecimiento-migratorio-en-ee-uu-dispara-el-retorno-y-transforma-la-economia-de-centroamerica-revela-la-cepal/",
-        "imagen": "https://www.infobae.com/resizer/v2/2J4W43TY2VDVTNZ2J3IKD4AQW4.png?auth=7a159e9bbabffcb3ef961b82fa4522f500ae2bbe874e315403ee8f5d43b7ff2f&smart=true&width=2752&height=1536",
+        "titulo": "Lara acusó al Gobierno de “represalia” política por la reducción de fondos para la vicepresidencia de Bolivia",
+        "link": "https://www.infobae.com/america/america-latina/2026/12/18/lara-acuso-al-gobierno-de-represalia-politica-por-la-reduccion-de-fondos-para-la-vicepresidencia-de-bolivia/",
+        "imagen": "https://www.infobae.com/resizer/v2/AXQ325THTBFWDF3TYBYV6AKVGY.JPG?auth=c621d4bcafe77915ea7d46b051b3601438ed5f74baac683b4c5aaaf21960b806&smart=true&width=3194&height=2126",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 17:06:09 +0000"
+        "fecha": "Fri, 18 Dec 2026 17:34:54 +0000"
       },
       {
         "titulo": "Luigi Mangione recibirá cadena perpetua por el asesinato del CEO de United Healthcare",
@@ -396,11 +396,11 @@
         "fecha": "Fri, 18 Dec 2026 13:24:26 +0000"
       },
       {
-        "titulo": "Empresas salvadoreñas suman 307 tokens para financiarse fuera de la banca tradicional",
-        "link": "https://www.infobae.com/economia/finanzas-y-negocios/2026/12/18/empresas-salvadorenas-suman-307-tokens-para-financiarse-fuera-de-la-banca-tradicional/",
-        "imagen": "https://www.infobae.com/resizer/v2/VUXVOKSPEZEC3IP4GQB3SESOHQ.png?auth=9af7c22c7128931a7f5d4087d4e41ea3fb66927b3b9c41f93c933aab19d58c57&smart=true&width=1536&height=1024",
+        "titulo": "Endurecimiento migratorio en EE. UU. dispara el retorno y transforma la economía de Centroamérica, revela la CEPAL",
+        "link": "https://www.infobae.com/el-salvador/2026/12/18/endurecimiento-migratorio-en-ee-uu-dispara-el-retorno-y-transforma-la-economia-de-centroamerica-revela-la-cepal/",
+        "imagen": "https://www.infobae.com/resizer/v2/2J4W43TY2VDVTNZ2J3IKD4AQW4.png?auth=7a159e9bbabffcb3ef961b82fa4522f500ae2bbe874e315403ee8f5d43b7ff2f&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 16:59:19 +0000"
+        "fecha": "Fri, 18 Dec 2026 17:06:09 +0000"
       },
       {
         "titulo": "José Antonio Kast enfrenta su cuarto cambio de gabinete desde su asunción con un giro a la política tradicional",
@@ -424,11 +424,11 @@
         "fecha": "Fri, 18 Dec 2026 13:12:04 +0000"
       },
       {
-        "titulo": "Los apagones en Cuba que convirtieron la noche en un territorio de miedo para los jóvenes habaneros",
-        "link": "https://www.infobae.com/cuba/2026/12/18/los-apagones-en-cuba-que-convirtieron-la-noche-en-un-territorio-de-miedo-para-los-jovenes-habaneros/",
-        "imagen": "https://www.infobae.com/resizer/v2/OA2GFR5GXVFVHCE6RANLBM4JVI.png?auth=1ee086d3c1d8bdf9517a12836ff758a14563b0630228247f26d442d5589c2d8f&smart=true&width=1175&height=663",
+        "titulo": "Empresas salvadoreñas suman 307 tokens para financiarse fuera de la banca tradicional",
+        "link": "https://www.infobae.com/economia/finanzas-y-negocios/2026/12/18/empresas-salvadorenas-suman-307-tokens-para-financiarse-fuera-de-la-banca-tradicional/",
+        "imagen": "https://www.infobae.com/resizer/v2/VUXVOKSPEZEC3IP4GQB3SESOHQ.png?auth=9af7c22c7128931a7f5d4087d4e41ea3fb66927b3b9c41f93c933aab19d58c57&smart=true&width=1536&height=1024",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 16:57:55 +0000"
+        "fecha": "Fri, 18 Dec 2026 16:59:19 +0000"
       }
     ],
     "espectaculos": [
