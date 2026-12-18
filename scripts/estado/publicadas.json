@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Los candidatos de Nakis para ser el primer entrenador de su gestión en Independiente",
-   "link": "https://www.ole.com.ar/independiente/independiente-nakis-entrenadores-candidatos-milito-nico-holan_0_4UPG7keLHD.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-14T21:32:20.592483+00:00"
-  },
   {
    "titulo": "Estreno de Avengers: Doomsday: cuánto salen las entradas y cómo comprarlas",
    "link": "https://www.c5n.com/ratingcero/estreno-avengers-doomsday-cuanto-salen-las-entradas-y-como-comprarlas-n257027",
@@ -6000,6 +5994,72 @@
    "link": "https://www.c5n.com/sociedad/tras-el-incidente-ypf-investigan-paquetes-sospechosos-el-correo-argentino-esteban-echeverria-n257490",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-18T20:53:18.762329+00:00"
+  },
+  {
+   "titulo": "Las estaciones de servicio estarán obligadas a informar los aumentos de combustibles o serán multadas",
+   "link": "https://www.0221.com.ar/la-plata/las-estaciones-servicio-estaran-obligadas-informar-los-aumentos-combustibles-o-seran-multadas-n139196",
+   "categoria": "local",
+   "cuando": "2026-12-18T21:36:46.187465+00:00"
+  },
+  {
+   "titulo": "Misiones también adelantó su cronograma electoral y elegirá autoridades provinciales el domingo 4 de abril",
+   "link": "https://www.infobae.com/politica/2026/12/18/misiones-tambien-adelanto-su-cronograma-electoral-y-elegira-autoridades-provinciales-el-domingo-4-de-abril/",
+   "categoria": "politica",
+   "cuando": "2026-12-18T21:37:09.179001+00:00"
+  },
+  {
+   "titulo": "Mientras su economía de derrumba, Cuba abraza la revolución de la energía solar",
+   "link": "https://www.clarin.com/mundo/economia-derrumba-cuba-abraza-revolucion-energia-solar_0_l0VS2acb47.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T21:37:33.420546+00:00"
+  },
+  {
+   "titulo": "Desempleo en máximos desde la pandemia: los 5 centros urbanos más afectados y dónde ya supera el 13%",
+   "link": "https://www.ambito.com/economia/desempleo-maximos-la-pandemia-los-5-centros-urbanos-mas-afectados-y-donde-ya-supera-el-13-n6357582",
+   "categoria": "economia",
+   "cuando": "2026-12-18T21:37:57.272277+00:00"
+  },
+  {
+   "titulo": "El presidente de Belgrano reveló el mensaje que le envió el Cuti Romero sobre un posible retorno al club: “Se me eriza la piel”",
+   "link": "https://www.infobae.com/deportes/2026/12/18/el-presidente-de-belgrano-revelo-el-mensaje-que-le-envio-el-cuti-romero-sobre-un-posible-retorno-al-club-se-me-eriza-la-piel/",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T21:38:21.095451+00:00"
+  },
+  {
+   "titulo": "Párense de Manos IV EN VIVO: shows, peleas, resultados y minuto a minuto de la velada de boxeo amateur",
+   "link": "https://www.c5n.com/ratingcero/parense-manos-iv-vivo-shows-peleas-resultados-y-minuto-minuto-la-velada-boxeo-amateur-n257470",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T21:38:45.108226+00:00"
+  },
+  {
+   "titulo": "El mensaje intimidatorio que apareció en los dos paquetes explosivos hallados en YPF y Correo Argentino",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/18/el-mensaje-intimidatorio-que-aparecio-en-los-dos-paquetes-explosivos-hallados-en-ypf-y-correo-argentino/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T21:39:09.220694+00:00"
+  },
+  {
+   "titulo": "Arruabarrena piensa a futuro: quiénes son los cinco juveniles que harán la pretemporada del Boca multicampeón",
+   "link": "https://www.clarin.com/deportes/arruabarrena-piensa-futuro-juveniles-haran-pretemporada-boca-multicampeon_0_Ly9Sb0sory.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T21:39:32.103975+00:00"
+  },
+  {
+   "titulo": "Nora Colosimo habló del embarazo de La China Suárez y reveló cómo se enteraron las hijas de Wanda Nara",
+   "link": "https://www.c5n.com/ratingcero/nora-colosimo-hablo-del-embarazo-la-china-suarez-y-revelo-como-se-enteraron-las-hijas-wanda-nara-n257493",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T21:39:55.279549+00:00"
+  },
+  {
+   "titulo": "\"Esta vida no me llena\": una ex Gran Hermano se aleja de los medios y regresa a su profesión",
+   "link": "https://www.c5n.com/ratingcero/esta-vida-no-me-llena-una-ex-gran-hermano-se-aleja-los-medios-y-regresa-su-profesion-n257484",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T21:40:19.432009+00:00"
+  },
+  {
+   "titulo": "Bersuit lanzó una versión en vivo de \"Vuelos\" y renovó su compromiso con Abuelas de Plaza de Mayo",
+   "link": "https://www.clarin.com/espectaculos/bersuit-lanzo-version-vivo-vuelos-renovo-compromiso-abuelas-plaza-mayo_0_rqiLnvIhRK.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T21:40:42.929711+00:00"
   }
  ]
 }
