@@ -1,36 +1,6 @@
 {
- "siguiente": 1,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Adriana Salgueiro habló del cáncer de piel que tuvo por tomar sol y que cambió su vida: “Soy una adicta recuperada”",
-   "link": "https://www.infobae.com/teleshow/2026/12/14/adriana-salgueiro-hablo-del-cancer-de-piel-que-tuvo-por-tomar-sol-y-que-cambio-su-vida-soy-una-adicta-recuperada/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-14T12:02:13.613951+00:00"
-  },
-  {
-   "titulo": "Microsoft soluciona el fallo de Azure que paralizó vuelos, empresas y países de todo el mundo",
-   "link": "https://www.infobae.com/tecno/2026/12/14/microsoft-soluciona-el-fallo-de-azure-que-paralizo-vuelos-empresas-y-paises-de-todo-el-mundo/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-14T12:02:38.709141+00:00"
-  },
-  {
-   "titulo": "A menos de 100 días de votar gobernador, el candidato de Nacho Torres ganó por más de 30 puntos en Gaiman",
-   "link": "https://www.c5n.com/politica/a-menos-100-dias-votar-gobernador-el-candidato-nacho-torres-gano-mas-30-puntos-gaiman-n256994",
-   "categoria": "politica",
-   "cuando": "2026-12-14T12:06:35.163123+00:00"
-  },
-  {
-   "titulo": "Más de 100 organizaciones exigen acelerar las acciones contra la deforestación mundial",
-   "link": "https://www.infobae.com/honduras/2026/12/14/mas-de-100-organizaciones-exigen-acelerar-las-acciones-contra-la-deforestacion-mundial/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T12:07:01.641631+00:00"
-  },
-  {
-   "titulo": "Venezuela se consolida como el principal comprador de la Zona Libre de Colón",
-   "link": "https://www.infobae.com/panama/2026/12/14/venezuela-se-consolida-como-el-principal-comprador-de-la-zona-libre-de-colon/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T12:07:28.696447+00:00"
-  },
   {
    "titulo": "En qué gastarán los argentinos el aguinaldo: pagar deudas quedó por encima de las vacaciones",
    "link": "https://www.infobae.com/economia/2026/12/14/en-que-gastaran-los-argentinos-el-aguinaldo-pagar-deudas-quedo-por-encima-de-las-vacaciones/",
@@ -6570,6 +6540,84 @@
    "link": "https://www.0221.com.ar/la-plata/la-plata-tendra-menos-micros-el-horario-verano-y-la-reduccion-frecuencias-llegara-al-30-n139160",
    "categoria": "local",
    "cuando": "2026-12-18T12:07:57.027912+00:00"
+  },
+  {
+   "titulo": "De las palomas mensajeras a los medicamentos: qué elimina la ley Hojarasca",
+   "link": "https://www.ambito.com/politica/de-las-palomas-mensajeras-los-medicamentos-que-elimina-la-ley-hojarasca-n6357271",
+   "categoria": "politica",
+   "cuando": "2026-12-18T12:08:38.728836+00:00"
+  },
+  {
+   "titulo": "Canal de Panamá entrega USD 3,726 millones en aportes directos al Tesoro Nacional",
+   "link": "https://www.infobae.com/panama/2026/12/18/canal-de-panama-entrega-usd-3726-millones-en-aportes-directos-al-tesoro-nacional/",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T12:09:01.999942+00:00"
+  },
+  {
+   "titulo": "El Central suspendió a un banco investigado por la ruta del dólar blue y el Galicia se hará cargo de sus depósitos",
+   "link": "https://www.clarin.com/economia/central-suspendio-banco-investigado-ruta-dolar-blue-galicia-hara-cargo-depositos_0_46nB5iggk3.html",
+   "categoria": "economia",
+   "cuando": "2026-12-18T12:09:27.955789+00:00"
+  },
+  {
+   "titulo": "Continúa la crisis en Ferrari: anunció una nueva salida y el jefe interino lanzó una advertencia para Hamilton y Leclerc",
+   "link": "https://www.infobae.com/deportes/2026/12/18/continua-la-crisis-en-ferrari-anuncio-una-nueva-salida-y-el-jefe-interino-lanzo-una-advertencia-para-hamilton-y-leclerc/",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T12:09:52.345073+00:00"
+  },
+  {
+   "titulo": "BOM debutó con 31 canciones y entradas agotadas: así fue el histórico show de Lali Espósito y Miranda!",
+   "link": "https://www.c5n.com/ratingcero/bom-debuto-31-canciones-y-entradas-agotadas-asi-fue-el-historico-show-lali-esposito-y-miranda-n257432",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T12:10:16.046224+00:00"
+  },
+  {
+   "titulo": "Gemini Notebook estrena resúmenes de audio inmersivos con música y múltiples voces",
+   "link": "https://www.c5n.com/tecnologia/gemini-notebook-estrena-resumenes-audio-inmersivos-musica-y-multiples-voces-n257430",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-18T12:10:40.109706+00:00"
+  },
+  {
+   "titulo": "Estaba siendo juzgado en los tribunales de Morón, hizo un acting y se tiró por la ventana de un segundo piso para escapar",
+   "link": "https://www.clarin.com/policiales/juzgado-tribunales-moron-hizo-acting-tiro-ventana-segundo-piso-escapar_0_M7Kl3uWIeD.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T12:11:04.087073+00:00"
+  },
+  {
+   "titulo": "Un medicamento común para el asma se vincula a un mayor riesgo de insomnio y pesadillas en preescolares",
+   "link": "https://www.infobae.com/salud/2026/12/18/un-medicamento-comun-para-el-asma-se-vincula-a-un-mayor-riesgo-de-insomnio-y-pesadillas-en-preescolares/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-18T12:11:28.009167+00:00"
+  },
+  {
+   "titulo": "Orquesta, walking tour, ferias y mucho más en la agenda cultural de La Plata para este fin de semana",
+   "link": "https://www.0221.com.ar/que-hago/orquesta-walking-tour-ferias-y-mucho-mas-la-agenda-cultural-la-plata-este-fin-semana-n139143",
+   "categoria": "local",
+   "cuando": "2026-12-18T12:11:51.745995+00:00"
+  },
+  {
+   "titulo": "A 25 años del Corralito: cuando Domingo Cavallo era mi cliente",
+   "link": "https://www.ambito.com/politica/a-25-anos-del-corralito-cuando-domingo-cavallo-era-mi-cliente-n6355004",
+   "categoria": "politica",
+   "cuando": "2026-12-18T12:12:15.146084+00:00"
+  },
+  {
+   "titulo": "Afirman que algunos líderes de Cuba pidieron ayuda a Estados Unidos para salir del país",
+   "link": "https://www.clarin.com/mundo/afirman-lideres-cuba-pidieron-ayuda-estados-unidos-salir-pais_0_llHzSHUtVz.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T12:12:39.428453+00:00"
+  },
+  {
+   "titulo": "La industria metalúrgica volvió a caer en noviembre y acumula un desplome del 4,7% en 2026",
+   "link": "https://www.ambito.com/economia/la-industria-metalurgica-volvio-caer-noviembre-y-acumula-un-desplome-del-47-2026-n6357278",
+   "categoria": "economia",
+   "cuando": "2026-12-18T12:13:03.769251+00:00"
+  },
+  {
+   "titulo": "La ONU le entregará un premio póstumo a David Bowie el día en que cumpliría 80 años",
+   "link": "https://www.c5n.com/ratingcero/la-onu-le-entregara-un-premio-postumo-david-bowie-el-dia-que-cumpliria-80-anos-n257428",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T12:13:27.451655+00:00"
   }
  ]
 }
