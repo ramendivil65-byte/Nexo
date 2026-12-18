@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T10:31:10.456922+00:00",
+  "actualizado": "2026-12-18T10:35:38.885097+00:00",
   "categorias": {
     "politica": [
       {
@@ -31,11 +31,11 @@
         "fecha": "Fri, 18 Dec 2026 01:32:00 -0300"
       },
       {
-        "titulo": "Donald Trump designó como asistente política a una experta en comunicación que trabajó para el gobierno de Milei",
-        "link": "https://www.infobae.com/politica/2026/12/18/donald-trump-designo-como-asistente-politica-a-una-experta-en-comunicacion-que-trabajo-para-el-gobierno-de-milei/",
-        "imagen": "https://www.infobae.com/resizer/v2/536J4MXSGZB3PAOINWUK7OZIEY.png?auth=880cf857d30912856f0eb1e4e90d2936f37f3f157243dc288c603f2825ca4d28&smart=true&width=801&height=538",
+        "titulo": "El plan de los Milei para 2027: de \"pintar el país\" a ponerle “apenas un poco de violeta” a las provincias",
+        "link": "https://www.infobae.com/politica/2026/12/18/el-plan-de-los-milei-para-2027-de-pintar-el-pais-a-ponerle-apenas-un-poco-de-violeta-a-las-provincias/",
+        "imagen": "https://www.infobae.com/resizer/v2/W5IS3S5FVVAXNIR74YBWF65JZE.JPG?auth=b7d2b6f2f8d27c69c00d265e773085578cbb3a6bd3584bc5b7608ae6da6a8b23&smart=true&width=2756&height=1866",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 09:05:34 +0000"
+        "fecha": "Fri, 18 Dec 2026 10:32:22 +0000"
       },
       {
         "titulo": "Con Bullrich hablando de «consenso» y «diálogo», el gobierno logró la sanción del Presupuesto",
@@ -73,11 +73,11 @@
         "fecha": "Fri, 18 Dec 2026 01:05:00 -0300"
       },
       {
-        "titulo": "Kicillof aprobó el Presupuesto y la Ley Fiscal, pero no consiguió los votos para el endeudamiento",
-        "link": "https://www.infobae.com/politica/2026/12/18/kicillof-logro-aprobar-en-diputados-el-presupuesto-y-la-ley-fiscal-y-ahora-define-el-senado/",
-        "imagen": "https://www.infobae.com/resizer/v2/AA2EHNIXI5FJNPCCPAH7ABW2B4.jpg?auth=ef29793f424e43393358cc3a1ff08067420c9ffd8694334d0b518491053f9015&smart=true&width=1920&height=1080",
+        "titulo": "Donald Trump designó como asistente política a una experta en comunicación que trabajó para el gobierno de Milei",
+        "link": "https://www.infobae.com/politica/2026/12/18/donald-trump-designo-como-asistente-politica-a-una-experta-en-comunicacion-que-trabajo-para-el-gobierno-de-milei/",
+        "imagen": "https://www.infobae.com/resizer/v2/536J4MXSGZB3PAOINWUK7OZIEY.png?auth=880cf857d30912856f0eb1e4e90d2936f37f3f157243dc288c603f2825ca4d28&smart=true&width=801&height=538",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 07:22:06 +0000"
+        "fecha": "Fri, 18 Dec 2026 09:05:34 +0000"
       },
       {
         "titulo": "Sobre fin de año, Jorge Macri avanza con el cierre de más cursos y despidos en otra secundaria",
@@ -424,9 +424,9 @@
         "fecha": "Thu, 17 Dec 2026 20:56:02 +0000"
       },
       {
-        "titulo": "Creían que era un pariente de los cocodrilos, pero sería un ancestro de las aves: qué reveló un fósil de más de 100 años",
-        "link": "https://www.infobae.com/america/ciencia-america/2026/12/18/creian-que-era-un-pariente-de-los-cocodrilos-pero-seria-un-ancestro-de-las-aves-que-revelo-un-fosil-de-mas-de-100-anos/",
-        "imagen": "https://www.infobae.com/resizer/v2/ET5JYM7H6JBDRNKTVINQLJGWHE.jpg?auth=e9ade9ca6aa209927fbc2a241c801d562410ace8d139e69ef1af0ff6dc90675a&smart=true&width=2400&height=1200",
+        "titulo": "Parecen iguales, pero son dos géneros distintos: las ranas que “engañaron” a los científicos por más de un siglo",
+        "link": "https://www.infobae.com/america/medio-ambiente/2026/12/18/parecen-iguales-pero-son-dos-generos-distintos-las-ranas-que-enganaron-a-los-cientificos-por-mas-de-un-siglo/",
+        "imagen": "https://www.infobae.com/resizer/v2/7U46TQMK3RC6NJV3DAIINGFIME.png?auth=5af068ceae530daa657ab94394d8ee155f4fa2557aecb27e6425b6a3c1329ef9&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
         "fecha": "Fri, 18 Dec 2026 09:00:01 +0000"
       }
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Dientes sensibles: cuándo una molestia cotidiana requiere una consulta odontológica",
+        "link": "https://www.infobae.com/salud/2026/12/18/dientes-sensibles-cuando-una-molestia-cotidiana-requiere-una-consulta-odontologica/",
+        "imagen": "https://www.infobae.com/resizer/v2/YRIBVRTDB5A2TCFEMZ7R6FPSCM.png?auth=5ef8dcfac165f0eb10cdabb49a68ff593d41abf4560486b3826c985ae1dd0fd8&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 18 Dec 2026 09:00:01 +0000"
+      },
+      {
         "titulo": "Cómo detectar en las etiquetas los azúcares ocultos en los productos, según expertos",
         "link": "https://www.infobae.com/salud/2026/12/18/como-detectar-en-las-etiquetas-los-azucares-ocultos-en-los-productos-segun-expertos/",
         "imagen": "https://www.infobae.com/resizer/v2/XYBQRCSHXFFKPF5TNYDTL3IWCA.png?auth=03d4c034c853454435ddb993c83a1725fd3710be1aad80cd81cb81f0705619b7&smart=true&width=2752&height=1536",
@@ -794,13 +801,6 @@
         "titulo": "5 aditivos perjudiciales que conviene identificar en los alimentos ultraprocesados",
         "link": "https://www.infobae.com/salud/ciencia/2026/12/18/5-aditivos-perjudiciales-que-conviene-identificar-en-los-alimentos-ultraprocesados/",
         "imagen": "https://www.infobae.com/resizer/v2/BZLP5Z7BK5ASDJNKFA23DIEMYE.png?auth=77bbcb92426be758c2c2d1585908450ebfde59583e76022812487f6a7cfc925f&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 18 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "Dientes sensibles: cuándo una molestia cotidiana requiere una consulta odontológica",
-        "link": "https://www.infobae.com/salud/2026/12/18/dientes-sensibles-cuando-una-molestia-cotidiana-requiere-una-consulta-odontologica/",
-        "imagen": "https://www.infobae.com/resizer/v2/YRIBVRTDB5A2TCFEMZ7R6FPSCM.png?auth=5ef8dcfac165f0eb10cdabb49a68ff593d41abf4560486b3826c985ae1dd0fd8&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 18 Dec 2026 09:00:01 +0000"
       },
@@ -842,11 +842,11 @@
         "fecha": "Thu, 17 Dec 2026 14:21:00 -0300"
       },
       {
-        "titulo": "ANSES: quiénes cobran hoy viernes 18 de diciembre",
-        "link": "https://www.eldia.com/la-ciudad/anses-quienes-cobran-hoy-viernes-18-de-diciembre-la-ciudad_1797589084",
+        "titulo": "Después de la lluvia, salió el Sol en La Plata: cómo sigue el tiempo este viernes y el fin de semana",
+        "link": "https://www.eldia.com/la-ciudad/despues-de-la-lluvia-salio-el-sol-en-la-plata-como-sigue-el-tiempo-este-viernes-y-el-fin-de-semana-la-ciudad_1797589856",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 10:18:04 GMT"
+        "fecha": "Fri, 18 Dec 2026 10:31:09 GMT"
       },
       {
         "titulo": "Tras el operativo en Disco, clausuraron un supermercado Coto en La Plata por irregularidades",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 17 Dec 2026 14:09:00 -0300"
       },
       {
-        "titulo": "El plan renovación sigue en marcha: ahora, Castro",
-        "link": "https://www.eldia.com/deportes/estudiantes-acelera-por-la-continuidad-de-alexis-castro-deportes_1797548141",
+        "titulo": "ANSES: quiénes cobran hoy viernes 18 de diciembre",
+        "link": "https://www.eldia.com/la-ciudad/anses-quienes-cobran-hoy-viernes-18-de-diciembre-la-ciudad_1797589084",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 07:46:48 GMT"
+        "fecha": "Fri, 18 Dec 2026 10:18:04 GMT"
       },
       {
         "titulo": "Vecinos de Parque Saavedra denuncian que reciben agua marrón y reclaman soluciones urgentes a ABSA",
@@ -898,11 +898,11 @@
         "fecha": "Thu, 17 Dec 2026 08:07:00 -0300"
       },
       {
-        "titulo": "Efecto Rojo y cambios en la Copa Libertadores",
-        "link": "https://www.eldia.com/deportes/efecto-marcos-rojo-la-conmebol-prohibio-los-cambios-de-lista-en-semifinales-y-final-de-la-libertadores-deportes_1797531233",
+        "titulo": "El plan renovación sigue en marcha: ahora, Castro",
+        "link": "https://www.eldia.com/deportes/estudiantes-acelera-por-la-continuidad-de-alexis-castro-deportes_1797548141",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 07:41:12 GMT"
+        "fecha": "Fri, 18 Dec 2026 07:46:48 GMT"
       }
     ]
   }
