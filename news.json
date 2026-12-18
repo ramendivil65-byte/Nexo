@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T19:45:56.305812+00:00",
+  "actualizado": "2026-12-18T19:50:51.225274+00:00",
   "categorias": {
     "politica": [
       {
@@ -114,7 +114,7 @@
         "link": "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/",
         "imagen": "https://www.infobae.com/resizer/v2/NLOFEIEDHRFXRIW4XHJS53IY4E.jpg?auth=e536e3fce61807b6be78a83525e3f1fbb5d86dc2f0c82cb605d8eb930926eab5&smart=true&width=880&height=512",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 19:26:16 +0000"
+        "fecha": "Fri, 18 Dec 2026 19:42:08 +0000"
       },
       {
         "titulo": "Pese a las garantías de Bessent, el riesgo país baja lentamente y el dólar no para de subir",
@@ -124,7 +124,7 @@
         "fecha": "Fri, 18 Dec 2026 18:48:14 +0000"
       },
       {
-        "titulo": "El desempleo saltó a 8,3% en el tercer trimestre y tocó un nuevo máximo desde la pandemia",
+        "titulo": "El desempleo saltó a 8,3% en el tercer trimestre y afectó a 1,9 millones de argentinos",
         "link": "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526",
         "imagen": "https://media.ambito.com/p/a648a06171f16e5b7aa69d96f45a06d2/adjuntos/239/imagenes/042/860/0042860345/empleo-desempleo-despido.jpg",
         "fuente": "Ámbito",
@@ -191,16 +191,16 @@
       {
         "titulo": "Dolor en el periodismo deportivo: murió Néstor López, ex editor de Deportes, docente y escritor",
         "link": "https://www.c5n.com/deportes/dolor-el-periodismo-deportivo-murio-nestor-lopez-ex-editor-deportes-docente-y-escritor-n257471",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b09b72b5b52aecdea2155628621046e1/adjuntos/326/imagenes/000/416/0000416136/1200x675/smart/el-periodista-nestor-lopez.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 16:34:00 -0300"
       },
       {
-        "titulo": "El álbum de fotos de las vacaciones en Mendoza de una leyenda del fútbol que llegó al país para jugar en la despedida de Carlos Tevez",
-        "link": "https://www.infobae.com/deportes/2026/12/18/el-album-de-fotos-de-las-vacaciones-en-mendoza-de-una-leyenda-del-futbol-que-llego-al-pais-para-jugar-en-la-despedida-de-carlos-tevez/",
-        "imagen": "https://www.infobae.com/resizer/v2/7GAAIIM65RE3DDJ6QY2OOTHYLE.jpg?auth=525d878958ce09629ff7a4d03d225e3399fd976fe6cbe16c2cabdfa7021fad8d&smart=true&width=1920&height=1080",
+        "titulo": "La final inédita entre FAS e Inter Santa Tecla en San Salvador: todo lo que hay que saber antes del 19 de diciembre",
+        "link": "https://www.infobae.com/el-salvador/2026/12/18/la-final-inedita-entre-fas-e-inter-santa-tecla-en-san-salvador-todo-lo-que-hay-que-saber-antes-del-19-de-diciembre/",
+        "imagen": "https://www.infobae.com/resizer/v2/5LAL3SOFOFD2PAULQ6NI2K4UI4.jpg?auth=e20bbae20f97d3dfbfeaeb2aee727e4717428180a637be7a168a932789a80f50&smart=true&width=1440&height=960",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 19:29:37 +0000"
+        "fecha": "Fri, 18 Dec 2026 19:43:00 +0000"
       },
       {
         "titulo": "¿Lluvia en el Kempes? Qué dice el pronóstico del clima para la final entre Belgrano y River por el Trofeo de Campeones",
@@ -231,6 +231,13 @@
         "fecha": "Fri, 18 Dec 2026 15:14:28 GMT"
       },
       {
+        "titulo": "¿Cuáles son los delanteros con los que Estudiantes sueña en el mercado de pases?",
+        "link": "https://www.0221.com.ar/estudiantes/cuales-son-los-delanteros-los-que-estudiantes-suena-el-mercado-pases-n139208",
+        "imagen": "https://media.0221.com.ar/p/17022e541e84f6582835a28e9f67612d/adjuntos/357/imagenes/100/308/0100308923/1200x630/907x760:927x780/rodrigo-auzmendi-mercado-pases-estudiantes.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Fri, 18 Dec 2026 16:15:00 -0300"
+      },
+      {
         "titulo": "Pese al interés de Boca, Estudiantes aún no recibió ofertas por Tiago Palacios",
         "link": "https://www.0221.com.ar/estudiantes/pese-al-interes-boca-estudiantes-aun-no-recibio-ofertas-tiago-palacios-n139205",
         "imagen": "https://media.0221.com.ar/p/6568a9478d24a3c9f74eb57eba318945/adjuntos/357/imagenes/100/306/0100306418/1200x630/1920x903:1940x923/estudiantes-palmeiras-tiago-palacios.jpg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/93af3b67db59119f33b4984994975b8d/adjuntos/357/imagenes/100/203/0100203367/1200x630/2060x1509:2080x1529/seleccion-argentina-qatar-2022jpg.jpg",
         "fuente": "0221 Deportes",
         "fecha": "Fri, 18 Dec 2026 13:16:00 -0300"
-      },
-      {
-        "titulo": "Estudiantes va por un delantero uruguayo que es dirigido por Eduardo Domínguez",
-        "link": "https://www.0221.com.ar/estudiantes-va-un-delantero-uruguayo-que-es-dirigido-eduardo-dominguez-n139197",
-        "imagen": "https://media.0221.com.ar/p/e30b81b03eedb6dc2e4bf45f5791dd7a/adjuntos/357/imagenes/100/308/0100308908/1200x630/1005x555:1025x575/thiago-borbas-delantero-uruguayo-estudiantes.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Fri, 18 Dec 2026 12:33:00 -0300"
       },
       {
         "titulo": "Tevez festejó en el Obelisco en la previa de su partido despedida en la Bombonera",
@@ -440,11 +440,11 @@
         "fecha": "Fri, 18 Dec 2026 15:05:00 -0300"
       },
       {
-        "titulo": "La China Suárez dio su primera entrevista embarazada, mostró su pancita y habló de sus planes a futuro",
-        "link": "https://www.c5n.com/ratingcero/la-china-suarez-dio-su-primera-entrevista-embarazada-mostro-su-pancita-y-hablo-sus-planes-futuro-n257468",
-        "imagen": "https://media.c5n.com/p/c9d2e2b25cece75de676fd2aab565828/adjuntos/326/imagenes/000/416/0000416089/1200x675/smart/china-y-su-pancita.png",
+        "titulo": "Párense de Manos IV EN VIVO: shows, peleas, resultados y minuto a minuto de la velada de boxeo amateur",
+        "link": "https://www.c5n.com/ratingcero/parense-manos-iv-vivo-shows-peleas-resultados-y-minuto-minuto-la-velada-boxeo-amateur-n257470",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 18 Dec 2026 16:03:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 16:49:00 -0300"
       },
       {
         "titulo": "Shiloh Jolie, la hija de Brad Pitt y Angelina Jolie, pidió privacidad en su primera declaración pública: \"Agradecería que me dejaran en paz\"",
@@ -468,11 +468,11 @@
         "fecha": "Fri, 18 Dec 2026 15:00:00 -0300"
       },
       {
-        "titulo": "A qué hora es la pelea Luli González vs. Cami Mayan en Párense de Manos IV",
-        "link": "https://www.c5n.com/ratingcero/a-que-hora-es-la-pelea-luli-gonzalez-vs-cami-mayan-parense-manos-iv-n257397",
-        "imagen": "https://media.c5n.com/p/b49286530eb94bb13709e1dcac20d13f/adjuntos/326/imagenes/000/415/0000415716/luli-gonzalez-cami-mayan.jpg",
+        "titulo": "La China Suárez dio su primera entrevista embarazada, mostró su pancita y habló de sus planes a futuro",
+        "link": "https://www.c5n.com/ratingcero/la-china-suarez-dio-su-primera-entrevista-embarazada-mostro-su-pancita-y-hablo-sus-planes-futuro-n257468",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 18 Dec 2026 15:00:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 16:03:00 -0300"
       },
       {
         "titulo": "Murió Michael Durrell, el actor de Beverly Hills, 90210 y Matlock, a los 87 años",
@@ -496,11 +496,11 @@
         "fecha": "Fri, 18 Dec 2026 12:52:00 -0300"
       },
       {
-        "titulo": "Shelao vs. Andoni Párense de Manos IV: a qué hora y cómo ver en vivo",
-        "link": "https://www.c5n.com/ratingcero/shelao-vs-andoni-parense-manos-iv-que-hora-y-como-ver-vivo-n257396",
-        "imagen": "https://media.c5n.com/p/b2adfeaf8dff89df15125eb48eae7b8d/adjuntos/326/imagenes/000/415/0000415695/shelao-andoni-parense-manos.jpg",
+        "titulo": "A qué hora es la pelea Luli González vs. Cami Mayan en Párense de Manos IV",
+        "link": "https://www.c5n.com/ratingcero/a-que-hora-es-la-pelea-luli-gonzalez-vs-cami-mayan-parense-manos-iv-n257397",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 18 Dec 2026 12:30:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 15:00:00 -0300"
       },
       {
         "titulo": "Ni un recital de Lali ni uno de Miranda!: cómo fue la fiesta de BOM, que convirtió al Movistar Arena en una discoteca",
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "Emitieron un aviso por tormentas fuertes y advierten por la posible caída de granizo en La Plata",
-        "link": "https://www.0221.com.ar/la-plata/emitieron-un-aviso-tormentas-fuertes-y-advierten-la-posible-caida-granizo-la-plata-n139212",
-        "imagen": "https://media.0221.com.ar/p/494789aee35d6ad0020d40233361bc6e/adjuntos/357/imagenes/100/210/0100210320/1200x630/2924x1401:2944x1421/clima-lluvias-tormentas-3jpg.jpg",
+        "titulo": "Los comercios de La Plata preparan una maratón de descuentos antes de Navidad",
+        "link": "https://www.0221.com.ar/la-plata/los-comercios-la-plata-preparan-una-maraton-descuentos-antes-navidad-n139210",
+        "imagen": "https://media.0221.com.ar/p/780c2b4226e7964e4ed455974d33407d/adjuntos/357/imagenes/100/135/0100135523/1200x630/smart/compras-navidenas-navidad-19jpg.jpg",
         "fuente": "0221",
-        "fecha": "Fri, 18 Dec 2026 16:27:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 16:41:00 -0300"
       },
       {
         "titulo": "Alarma por un derrame de amoníaco en la facultad de Ciencias Exactas: la advertencia del Consejo de químicos",
@@ -849,11 +849,11 @@
         "fecha": "Fri, 18 Dec 2026 19:36:49 GMT"
       },
       {
-        "titulo": "La NBA Basketball School llega a La Plata con un programa de entrenamiento para los clubes locales",
-        "link": "https://www.0221.com.ar/la-plata/la-nba-basketball-school-llega-la-plata-un-programa-entrenamiento-los-clubes-locales-n139204",
-        "imagen": "https://media.0221.com.ar/p/4413bdbaa8223c260096b243b1a48d3f/adjuntos/357/imagenes/100/308/0100308920/1200x630/909x439:929x459/unnamed-5.jpg",
+        "titulo": "Emitieron un aviso por tormentas fuertes y advierten por la posible caída de granizo en La Plata",
+        "link": "https://www.0221.com.ar/la-plata/emitieron-un-aviso-tormentas-fuertes-y-advierten-la-posible-caida-granizo-la-plata-n139212",
+        "imagen": "https://media.0221.com.ar/p/494789aee35d6ad0020d40233361bc6e/adjuntos/357/imagenes/100/210/0100210320/1200x630/2924x1401:2944x1421/clima-lluvias-tormentas-3jpg.jpg",
         "fuente": "0221",
-        "fecha": "Fri, 18 Dec 2026 15:36:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 16:27:00 -0300"
       },
       {
         "titulo": "Un equipo de científicos de la UNLP descubrió en la Antártida una especie de pingüino de 37 millones de años",
@@ -877,11 +877,11 @@
         "fecha": "Fri, 18 Dec 2026 18:56:49 GMT"
       },
       {
-        "titulo": "Avanza la expropiación del predio del Olga Vázquez para cederlo a una entidad solidaria",
-        "link": "https://www.0221.com.ar/la-plata/avanza-la-expropiacion-del-predio-del-olga-vazquez-cederlo-una-entidad-solidaria-n139206",
-        "imagen": "https://media.0221.com.ar/p/fe90b0899a65f6e3a4d451594f0b7951/adjuntos/357/imagenes/100/308/0100308924/1200x630/940x373:960x393/olga-vazquez.png",
+        "titulo": "La NBA Basketball School llega a La Plata con un programa de entrenamiento para los clubes locales",
+        "link": "https://www.0221.com.ar/la-plata/la-nba-basketball-school-llega-la-plata-un-programa-entrenamiento-los-clubes-locales-n139204",
+        "imagen": "https://media.0221.com.ar/p/4413bdbaa8223c260096b243b1a48d3f/adjuntos/357/imagenes/100/308/0100308920/1200x630/909x439:929x459/unnamed-5.jpg",
         "fuente": "0221",
-        "fecha": "Fri, 18 Dec 2026 14:58:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 15:36:00 -0300"
       },
       {
         "titulo": "La UNLP terminó las obras de su primer centro de salud en Berisso para atender a los vecinos",
