@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T19:10:53.957827+00:00",
+  "actualizado": "2026-12-18T19:15:54.304045+00:00",
   "categorias": {
     "politica": [
       {
@@ -38,6 +38,13 @@
         "fecha": "Fri, 18 Dec 2026 18:38:39 +0000"
       },
       {
+        "titulo": "Madres de Plaza de Mayo de Gualeguaychú denuncian persecución por pintar pañuelos en homenaje a detenidos-desaparecidos",
+        "link": "https://www.tiempoar.com.ar/ta_article/madres-gualeguaychu-desaparecidos/",
+        "imagen": "",
+        "fuente": "Tiempo Argentino",
+        "fecha": "Fri, 18 Dec 2026 17:40:25 +0000"
+      },
+      {
         "titulo": "El Gobierno \"respeta\" la decisión de la Justicia sobre la tobillera electrónica a Cristina Kirchner: qué dicen en Casa Rosada",
         "link": "https://www.ambito.com/politica/el-gobierno-respeta-la-decision-la-justicia-la-tobillera-electronica-cristina-kirchner-que-dicen-casa-rosada-n6357476",
         "imagen": "https://media.ambito.com/p/b39d5aabe3c8e7b13e827923b68ee841/adjuntos/239/imagenes/041/183/0041183685/javier-milei-cristina-fernandez-kirchner.jpg",
@@ -73,27 +80,20 @@
         "fecha": "Fri, 18 Dec 2026 18:36:56 +0000"
       },
       {
-        "titulo": "Camaristas de Casación denunciaron amenazas de muerte luego de sacarle la tobillera a Cristina Kirchner",
-        "link": "https://www.ambito.com/politica/camaristas-casacion-denunciaron-amenazas-muerte-luego-sacarle-la-tobillera-cristina-kirchner-n6357477",
-        "imagen": "https://media.ambito.com/p/3fc33fa91b49b2a6d09b049ae310e8a6/adjuntos/239/imagenes/043/081/0043081955/1200x675/629x175:649x195/cristina-kirchner-san-jose-1111.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Fri, 18 Dec 2026 14:49:00 -0300"
-      },
-      {
-        "titulo": "A 43 años del regreso de la democracia, hay 506 militares presos por la represión ilegal",
-        "link": "https://www.clarin.com/politica/43-anos-regreso-democracia-506-militares-presos-represion-ilegal_0_jUQjM7aFyg.html",
-        "imagen": "https://www.clarin.com/img/2026/12/18/V7BAXUxSz_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Fri, 18 Dec 2026 13:47:49 +0000"
+        "titulo": "La Legislatura bonaerense aprobó el Presupuesto y la Ley Impositiva de Kicillof en una madrugada frenética",
+        "link": "https://www.tiempoar.com.ar/ta_article/legislatura-bonaerense-kicillof/",
+        "imagen": "",
+        "fuente": "Tiempo Argentino",
+        "fecha": "Fri, 18 Dec 2026 17:01:38 +0000"
       }
     ],
     "economia": [
       {
-        "titulo": "El desempleo saltó a 8,3% en el tercer trimestre y tocó un nuevo máximo desde la pandemia",
-        "link": "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526",
-        "imagen": "https://media.ambito.com/p/a648a06171f16e5b7aa69d96f45a06d2/adjuntos/239/imagenes/042/860/0042860345/empleo-desempleo-despido.jpg",
+        "titulo": "El superávit comercial volvió a superar los u$s3.000 millones en noviembre, pese a caída mensual en las exportaciones",
+        "link": "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530",
+        "imagen": "https://media.ambito.com/p/21b367598c0f9cc0401a6e611dfa2b50/adjuntos/239/imagenes/041/089/0041089149/exportaciones-importaciones-comercio-barcojpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 18 Dec 2026 16:08:41 -0300"
+        "fecha": "Fri, 18 Dec 2026 16:14:00 -0300"
       },
       {
         "titulo": "Uno de los sectores claves de la industria volvió a caer en noviembre y acumula una baja de 4,7% en el año",
@@ -110,11 +110,11 @@
         "fecha": "Fri, 18 Dec 2026 13:02:00 -0300"
       },
       {
-        "titulo": "Nuevas boyas, sistemas de identificación automático y conectividad satelital: el plan tecnológico de la Vía Navegable Troncal",
-        "link": "https://www.infobae.com/economia/2026/12/18/nuevas-boyas-sistemas-de-identificacion-automatico-y-conectividad-satelital-el-plan-tecnologico-de-la-via-navegable-troncal/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZRTXIVU43JAOFP5UDUZNZJXDII.jpg?auth=43a63fd91fa745c34ed735d192b4f8e1d1b0ea3ce104d10a727cea29560f6251&smart=true&width=1000&height=562",
+        "titulo": "Aumentó la desocupación al 8,3% en el tercer trimestre de 2026 y afectó a 1,84 millones de personas",
+        "link": "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/",
+        "imagen": "https://www.infobae.com/resizer/v2/NLOFEIEDHRFXRIW4XHJS53IY4E.jpg?auth=e536e3fce61807b6be78a83525e3f1fbb5d86dc2f0c82cb605d8eb930926eab5&smart=true&width=880&height=512",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 18:29:46 +0000"
+        "fecha": "Fri, 18 Dec 2026 19:09:22 +0000"
       },
       {
         "titulo": "Pese a las garantías de Bessent, el riesgo país baja lentamente y el dólar no para de subir",
@@ -124,11 +124,11 @@
         "fecha": "Fri, 18 Dec 2026 18:48:14 +0000"
       },
       {
-        "titulo": "Carlos Melconian criticó la situación del empleo y los salarios: \"El pescado está sin vender todavía\"",
-        "link": "https://www.ambito.com/economia/carlos-melconian-critico-la-situacion-del-empleo-y-los-salarios-el-pescado-esta-vender-todavia-n6357451",
-        "imagen": "https://media.ambito.com/p/547a5cdbda697d85dc7072a4bf267ff7/adjuntos/239/imagenes/043/322/0043322187/carlos-melconian.jpg",
+        "titulo": "El desempleo saltó a 8,3% en el tercer trimestre y tocó un nuevo máximo desde la pandemia",
+        "link": "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526",
+        "imagen": "https://media.ambito.com/p/a648a06171f16e5b7aa69d96f45a06d2/adjuntos/239/imagenes/042/860/0042860345/empleo-desempleo-despido.jpg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 18 Dec 2026 13:51:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 16:08:41 -0300"
       },
       {
         "titulo": "Euro hoy en Venezuela: precio y cotización de la divisa este viernes 18 de diciembre de 2026",
@@ -145,11 +145,11 @@
         "fecha": "Fri, 18 Dec 2026 10:04:00 -0300"
       },
       {
-        "titulo": "El mega proyecto que une el gas de Vaca Muerta con el campo: BID Invest y CFI dieron detalles del crédito inédito a Pampa Energía",
-        "link": "https://www.infobae.com/economia/2026/12/18/el-mega-proyecto-que-une-el-gas-de-vaca-muerta-con-el-campo-argentino-bid-y-cfi-dieron-detalles-del-credito-inedito-a-pampa-energia/",
-        "imagen": "https://www.infobae.com/resizer/v2/MXAIWZAP4NB5XEJ44B5UR77YNE.jpg?auth=09243b57985b1c07f3cbfaf7d6c89859190d44b449b7ff487d1d946ed0720efe&smart=true&width=4000&height=2252",
+        "titulo": "Nuevas boyas, sistemas de identificación automático y conectividad satelital: el plan tecnológico de la Vía Navegable Troncal",
+        "link": "https://www.infobae.com/economia/2026/12/18/nuevas-boyas-sistemas-de-identificacion-automatico-y-conectividad-satelital-el-plan-tecnologico-de-la-via-navegable-troncal/",
+        "imagen": "https://www.infobae.com/resizer/v2/ZRTXIVU43JAOFP5UDUZNZJXDII.jpg?auth=43a63fd91fa745c34ed735d192b4f8e1d1b0ea3ce104d10a727cea29560f6251&smart=true&width=1000&height=562",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 18:10:19 +0000"
+        "fecha": "Fri, 18 Dec 2026 18:29:46 +0000"
       },
       {
         "titulo": "El 53% de los argentinos usará el aguinaldo para pagar deudas y solo el 1% para ahorro",
@@ -159,11 +159,11 @@
         "fecha": "Fri, 18 Dec 2026 00:07:30 +0000"
       },
       {
-        "titulo": "Se derrumbó 17% el ingreso disponible de los hogares desde el inicio del gobierno de Javier Milei",
-        "link": "https://www.ambito.com/economia/se-derrumbo-17-el-ingreso-disponible-los-hogares-el-inicio-del-gobierno-javier-milei-n6357405",
-        "imagen": "https://media.ambito.com/p/06a7a7c6d0e3029f9cf1adeb22568ae9/adjuntos/239/imagenes/041/907/0041907331/pesos-salarios-paritarias-inflacion.jpg",
+        "titulo": "Carlos Melconian criticó la situación del empleo y los salarios: \"El pescado está sin vender todavía\"",
+        "link": "https://www.ambito.com/economia/carlos-melconian-critico-la-situacion-del-empleo-y-los-salarios-el-pescado-esta-vender-todavia-n6357451",
+        "imagen": "https://media.ambito.com/p/547a5cdbda697d85dc7072a4bf267ff7/adjuntos/239/imagenes/043/322/0043322187/carlos-melconian.jpg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 18 Dec 2026 12:09:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 13:51:00 -0300"
       },
       {
         "titulo": "Euro hoy en Uruguay: precio y cotización de la divisa este viernes 18 de diciembre de 2026",
