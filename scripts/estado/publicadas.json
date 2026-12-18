@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Marcos de Bake Off mostró cuánto cuesta hacer un kilo de milanesas en Noruega: “¿Les pareció caro o barato?”",
-   "link": "https://www.infobae.com/teleshow/2026/12/14/marcos-de-bake-off-mostro-cuanto-cuesta-hacer-un-kilo-de-milanesas-en-noruega-les-parecio-caro-o-barato/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-14T00:26:29.811424+00:00"
-  },
   {
    "titulo": "Tiempos de definiciones en Rosario Central: Almirón termina su contrato. ¿Sigue o no?",
    "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-renovacion-belloso-contrato-fin-ano-entrenador_0_JRs5hkEf9q.html",
@@ -7212,6 +7206,36 @@
    "link": "https://www.infobae.com/teleshow/2026/12/18/el-cambio-de-look-de-rodrigo-de-paul-a-dos-dias-de-su-casamiento-con-tini-stoessel/",
    "categoria": "espectaculos",
    "cuando": "2026-12-18T00:28:40.650544+00:00"
+  },
+  {
+   "titulo": "Manuel Magro, mecánico: “Muchos vuelven de la costa preocupados por no lavar el auto, pero el verdadero problema no es estético sino mecánico”",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/17/manuel-magro-mecanico-muchos-vuelven-de-la-costa-preocupados-por-no-lavar-el-auto-pero-el-verdadero-problema-no-es-estetico/",
+   "categoria": "autos",
+   "cuando": "2026-12-18T00:32:00.660648+00:00"
+  },
+  {
+   "titulo": "En 2027, vuelve la elección del menos malo",
+   "link": "https://www.clarin.com/politica/2027-vuelve-eleccion-malo_0_AuBXKVDLQy.html",
+   "categoria": "politica",
+   "cuando": "2026-12-18T00:32:24.344504+00:00"
+  },
+  {
+   "titulo": "De James Bond a los Juegos Olímpicos: la historia de Beretta, el fabricante de armas más antiguo del mundo que cumple 500 años",
+   "link": "https://www.clarin.com/mundo/james-bond-juegos-olimpicos-historia-beretta-fabricante-armas-antiguo-mundo-cumple-500-anos_0_LU2OeST8iU.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T00:32:47.118835+00:00"
+  },
+  {
+   "titulo": "La baja del petróleo fue clave para desinflar el índice mayorista y darle margen a Milei para festejar",
+   "link": "https://www.clarin.com/economia/baja-petroleo-clave-desinflar-indice-mayorista-darle-margen-milei-festejar_0_Wu9efznkPz.html",
+   "categoria": "economia",
+   "cuando": "2026-12-18T00:33:10.529234+00:00"
+  },
+  {
+   "titulo": "La fecha clave para Felipe Massa en su lucha para que le reconozcan el título de la Fórmula 1 de 2008: “Hubo una conspiración”",
+   "link": "https://www.infobae.com/deportes/2026/12/18/la-fecha-clave-para-felipe-massa-en-su-lucha-para-que-le-reconozcan-el-titulo-de-la-formula-1-de-2008-hubo-una-conspiracion/",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T00:33:33.233107+00:00"
   }
  ]
 }
