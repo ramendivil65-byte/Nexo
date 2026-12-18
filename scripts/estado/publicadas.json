@@ -1,30 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Panameños agotan todos los boletos para el concierto de Shakira en el Rommel Fernández",
-   "link": "https://www.infobae.com/panama/2026/12/14/panamenos-agotan-todos-los-boletos-para-el-concierto-de-shakira-en-el-rommel-fernandez/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T22:21:53.000152+00:00"
-  },
-  {
-   "titulo": "Dos gigantes financieros anuncian una alianza para acelerar la transformación digital",
-   "link": "https://www.infobae.com/economia/2026/12/14/dos-gigantes-financieros-anuncian-una-alianza-para-acelerar-la-transformacion-digital/",
-   "categoria": "economia",
-   "cuando": "2026-12-14T22:22:16.821197+00:00"
-  },
-  {
-   "titulo": "Un club de Primera confirmó a Mariano Andújar como director deportivo",
-   "link": "https://www.ole.com.ar/futbol-primera/mariano-andujar-confirmado-director-deportivo-talleres-cordoba-felippe_0_7bMOLedc09.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-14T22:22:40.716687+00:00"
-  },
-  {
-   "titulo": "Costa Rica: ¿Cuáles fueron las claves que permitieron localizar y detener a alias “Diablo” tras 10 años prófugo?",
-   "link": "https://www.infobae.com/costa-rica/2026/12/14/costa-rica-cuales-fueron-las-claves-que-permitieron-localizar-y-detener-a-alias-diablo-tras-10-anos-profugo/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T22:23:05.291885+00:00"
-  },
   {
    "titulo": "“Me solté un segundo antes del choque”: habló la mujer que se colgó de su auto para evitar que se lo robaran en Temperley",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/14/me-solte-un-segundo-antes-del-choque-hablo-la-mujer-que-se-colgo-de-su-auto-para-evitar-que-se-lo-robaran-en-temperley/",
@@ -6042,6 +6018,42 @@
    "link": "https://www.c5n.com/ratingcero/a-que-hora-pelean-momo-y-maurito-parense-manos-iv-n257391",
    "categoria": "espectaculos",
    "cuando": "2026-12-18T22:22:53.798833+00:00"
+  },
+  {
+   "titulo": "Corrupción en Santa Cruz: la Justicia investiga si alguien instigó la muerte de Krueger y encontraron manchas de sangre en el departamento",
+   "link": "https://www.clarin.com/politica/corrupcion-santa-cruz-justicia-investiga-alguien-instigo-muerte-krueger-encontraron-manchas-sangre-departamento_0_8smtyyZxmr.html",
+   "categoria": "politica",
+   "cuando": "2026-12-18T22:26:42.559009+00:00"
+  },
+  {
+   "titulo": "Qué regalarle a un hombre en Navidad según sus pasatiempos",
+   "link": "https://www.infobae.com/america/inhouse/2026/12/18/que-regalarle-a-un-hombre-en-navidad-segun-sus-pasatiempos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T22:27:05.687056+00:00"
+  },
+  {
+   "titulo": "El superávit comercial récord: acumula US$ 27.876 millones en lo que va del año y dio un salto del 146% contra el 2025",
+   "link": "https://www.clarin.com/economia/pese-noviembre-volvieron-crecer-importaciones-superavit-comercial-afloja-alcanzo-us-3259-millones_0_iR12GuofzE.html",
+   "categoria": "economia",
+   "cuando": "2026-12-18T22:27:29.562745+00:00"
+  },
+  {
+   "titulo": "River busca concretar los fichajes de Nicolás Tagliafico, Cristian Medina y Alex Arce: cómo están las negociaciones",
+   "link": "https://www.ambito.com/deportes/river-busca-concretar-los-fichajes-nicolas-tagliafico-cristian-medina-y-alex-arce-como-estan-las-negociaciones-n6357579",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T22:27:53.566799+00:00"
+  },
+  {
+   "titulo": "La UTEP anunció que se unirá al cese de actividades de la CGT y cortará rutas para complicar el tránsito",
+   "link": "https://www.clarin.com/politica/utep-juan-grabois-anuncio-unira-cese-actividades-cgt-cortara-rutas-complicar-transito_0_EWlfSFezEL.html",
+   "categoria": "politica",
+   "cuando": "2026-12-18T22:28:16.862051+00:00"
+  },
+  {
+   "titulo": "Auzmendi intimó por una deuda de San Lorenzo y podría generarse un gran lío si queda libre",
+   "link": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-rodrigo-auzmendi-intimo-reclamo-libre-pase-queretaro-banfield-estudiantes_0_CIfiyJL5oK.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T22:28:41.300447+00:00"
   }
  ]
 }
