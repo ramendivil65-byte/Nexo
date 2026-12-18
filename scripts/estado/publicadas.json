@@ -1,12 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "Provincia de Buenos Aires lanza Constructiva, un programa para sumar mujeres y diversidades al trabajo en infraestructura",
-   "link": "https://www.ambito.com/economia/provincia-lanza-constructiva-un-programa-sumar-mujeres-y-diversidades-al-trabajo-infraestructura-n6355505",
-   "categoria": "economia",
-   "cuando": "2026-12-14T11:56:47.217624+00:00"
-  },
   {
    "titulo": "Adriana Salgueiro habló del cáncer de piel que tuvo por tomar sol y que cambió su vida: “Soy una adicta recuperada”",
    "link": "https://www.infobae.com/teleshow/2026/12/14/adriana-salgueiro-hablo-del-cancer-de-piel-que-tuvo-por-tomar-sol-y-que-cambio-su-vida-soy-una-adicta-recuperada/",
@@ -6486,6 +6480,96 @@
    "link": "https://www.ambito.com/politica/senado-el-aplazamiento-del-acuerdo-los-eeuu-el-gobierno-va-el-super-rigi-n6357190",
    "categoria": "politica",
    "cuando": "2026-12-18T00:47:41.155913+00:00"
+  },
+  {
+   "titulo": "Una colombiana ocultó láminas de cocaína en su maleta y fue arrestada en el aeropuerto de Punta Cana",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/18/una-colombiana-oculto-laminas-de-cocaina-en-su-maleta-y-fue-arrestada-en-el-aeropuerto-de-punta-cana/",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T12:02:27.884568+00:00"
+  },
+  {
+   "titulo": "El Banco de Japón subió la tasa a su nivel más alto en 31 años y se fortalece el yen",
+   "link": "https://www.ambito.com/economia/el-banco-japon-subio-la-tasa-su-nivel-mas-alto-31-anos-y-se-fortalece-el-yen-n6357273",
+   "categoria": "economia",
+   "cuando": "2026-12-18T12:02:51.742082+00:00"
+  },
+  {
+   "titulo": "\"La mejor Navidad de nuestras vidas\": la AFA recordó la conquista de la Selección argentina en Qatar 2022",
+   "link": "https://www.c5n.com/deportes/la-mejor-navidad-nuestras-vidas-la-afa-recordo-la-conquista-la-seleccion-argentina-qatar-2022-n257436",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T12:03:14.973850+00:00"
+  },
+  {
+   "titulo": "Cazzu anunció su regreso al Movistar Arena con el tour despedida de Latinaje: cuándo y cómo sacar las entradas",
+   "link": "https://www.clarin.com/espectaculos/cazzu-anuncio-regreso-movistar-arena-tour-despedida-latinaje-sacar-entradas_0_uDEYoAtaua.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T12:03:38.359627+00:00"
+  },
+  {
+   "titulo": "Daniela Amodei, de Anthropic, se convierte en la mujer más rica de Estados Unidos que construyó su propia fortuna",
+   "link": "https://www.infobae.com/tecno/2026/12/18/daniela-amodei-de-anthropic-se-convierte-en-la-mujer-mas-rica-de-estados-unidos-que-construyo-su-propia-fortuna/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-18T12:04:01.915618+00:00"
+  },
+  {
+   "titulo": "Juicio a dos policías por atropellar a un hombre al que fueron a detener y terminó muerto: se conoce el fallo",
+   "link": "https://www.clarin.com/policiales/juicio-policias-atropellar-hombre-detener-termino-muerto-conoce-fallo_0_dSbk6HuYkt.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T12:04:26.175800+00:00"
+  },
+  {
+   "titulo": "El impacto de la IA en las matemáticas fue elegido por la revista Science como el avance científico de 2026",
+   "link": "https://www.infobae.com/america/ciencia-america/2026/12/18/el-impacto-de-la-ia-en-las-matematicas-fue-elegido-por-la-revista-science-como-el-avance-cientifico-del-ano-2026/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-18T12:04:49.088452+00:00"
+  },
+  {
+   "titulo": "Jairo Straccia presenta en La Plata su libro sobre Mercado Libre y la historia de Marcos Galperin",
+   "link": "https://www.0221.com.ar/que-hago/jairo-straccia-presenta-la-plata-su-libro-mercado-libre-y-la-historia-marcos-galperin-n139115",
+   "categoria": "local",
+   "cuando": "2026-12-18T12:05:12.974936+00:00"
+  },
+  {
+   "titulo": "EEUU desclasificó nuevos archivos sobre ovnis: un correo reveló la supuesta recuperación de un cuerpo extraterrestre",
+   "link": "https://www.ambito.com/mundo/eeuu-desclasifico-nuevos-archivos-ovnis-un-correo-revelo-la-supuesta-recuperacion-un-cuerpo-extraterrestre-n6357275",
+   "categoria": "politica",
+   "cuando": "2026-12-18T12:05:36.481892+00:00"
+  },
+  {
+   "titulo": "Panorama Internacional: Donald Trump y la fiesta “olvidable” del G20 en Miami",
+   "link": "https://www.clarin.com/opinion/panorama-internacional-donald-trump-fiesta-olvidable-g20-miami_0_WJhMPoxSGe.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T12:05:59.507509+00:00"
+  },
+  {
+   "titulo": "ANSES: quiénes cobran sus beneficios hoy, viernes 18 de diciembre",
+   "link": "https://www.c5n.com/economia/anses-quienes-cobran-sus-beneficios-hoy-viernes-18-diciembre-n257405",
+   "categoria": "economia",
+   "cuando": "2026-12-18T12:06:23.779747+00:00"
+  },
+  {
+   "titulo": "La respuesta de Carlos Tévez sobre la chance de ser técnico de Boca en el futuro: \"Uno sueña con dirigir, pero...\"",
+   "link": "https://www.ambito.com/deportes/la-respuesta-carlos-tevez-la-chance-ser-tecnico-boca-el-futuro-uno-suena-dirigir-pero-n6357218",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T12:06:46.191884+00:00"
+  },
+  {
+   "titulo": "Se estrenó el documental del Mundial 2026 con la voz de Guillermo Francella: dónde verlo",
+   "link": "https://www.c5n.com/ratingcero/se-estreno-el-documental-del-mundial-2026-la-voz-guillermo-francella-donde-verlo-n257435",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T12:07:10.717486+00:00"
+  },
+  {
+   "titulo": "Después de la lluvia, La Plata termina la semana con un viernes de sol, calor y humedad",
+   "link": "https://www.0221.com.ar/la-plata/despues-la-lluvia-la-plata-termina-la-semana-un-viernes-sol-calor-y-humedad-n139183",
+   "categoria": "local",
+   "cuando": "2026-12-18T12:07:33.839111+00:00"
+  },
+  {
+   "titulo": "La Plata tendrá menos micros por el horario de verano y la reducción de frecuencias llegará al 30%",
+   "link": "https://www.0221.com.ar/la-plata/la-plata-tendra-menos-micros-el-horario-verano-y-la-reduccion-frecuencias-llegara-al-30-n139160",
+   "categoria": "local",
+   "cuando": "2026-12-18T12:07:57.027912+00:00"
   }
  ]
 }
