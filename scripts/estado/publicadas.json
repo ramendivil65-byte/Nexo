@@ -1,24 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Cambios en los desalojos: qué tienen que saber propietarios e inquilinos sobre la nueva ley de la Propiedad Privada",
-   "link": "https://www.infobae.com/economia/2026/12/14/cambios-en-los-desalojos-que-tienen-que-saber-propietarios-e-inquilinos-sobre-la-nueva-ley-de-la-propiedad-privada/",
-   "categoria": "economia",
-   "cuando": "2026-12-14T12:16:36.694164+00:00"
-  },
-  {
-   "titulo": "Corea del Sur lanzó una IA gratuita para toda su población con modelos propios",
-   "link": "https://www.infobae.com/tecno/2026/12/14/corea-del-sur-lanzo-una-ia-gratuita-para-toda-su-poblacion-con-modelos-propios/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-14T12:17:00.807523+00:00"
-  },
-  {
-   "titulo": "La cifra de biodiversidad de Centroamérica que convierte al istmo en uno de los territorios más singulares del planeta",
-   "link": "https://www.infobae.com/el-salvador/2026/12/14/la-cifra-de-biodiversidad-de-centroamerica-que-convierte-al-istmo-en-uno-de-los-territorios-mas-singulares-del-planeta/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T12:17:25.454906+00:00"
-  },
   {
    "titulo": "SpaceX de Elon Musk planea levantar un muro de 20 metros alrededor de su centro de datos para reducir el ruido",
    "link": "https://www.infobae.com/tecno/2026/12/14/spacex-de-elon-musk-planea-levantar-un-muro-de-20-metros-alrededor-de-su-centro-de-datos-para-reducir-el-ruido/",
@@ -6630,6 +6612,54 @@
    "link": "https://www.clarin.com/espectaculos/geddy-lee-habla-nueva-visita-rush-seguimos-banda-culto-grande-mundo_0_6PMNTwbFJs.html",
    "categoria": "espectaculos",
    "cuando": "2026-12-18T12:17:17.814231+00:00"
+  },
+  {
+   "titulo": "Retiran juguetes infantiles con chatbots de IA por contenido sexual y consejos peligrosos",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/18/amazon-walmart-y-ebay-retiran-juguetes-infantiles-con-chatbots-de-ia-por-contenido-sexual-y-consejos-peligrosos/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-18T12:17:51.098819+00:00"
+  },
+  {
+   "titulo": "Detectaron un paquete con explosivos en la sede central de YPF",
+   "link": "https://www.c5n.com/sociedad/detectaron-un-paquete-explosivos-la-sede-central-ypf-n257438",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T12:18:15.878576+00:00"
+  },
+  {
+   "titulo": "Los expertos reclaman una mejor atención médica para policías y bomberos con conmociones cerebrales",
+   "link": "https://www.infobae.com/salud/2026/12/18/los-expertos-reclaman-una-mejor-atencion-medica-para-policias-y-bomberos-con-conmociones-cerebrales/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-18T12:18:40.551257+00:00"
+  },
+  {
+   "titulo": "Traspié de Milei con Trump: el Senado dilata la aprobación del acuerdo comercial con Estados Unidos",
+   "link": "https://www.clarin.com/politica/traspie-milei-trump-senado-dilata-aprobacion-acuerdo-comercial-estados-unidos_0_cDO4yRZhKc.html",
+   "categoria": "politica",
+   "cuando": "2026-12-18T12:19:03.979753+00:00"
+  },
+  {
+   "titulo": "Investigadores avanzan en nuevos hallazgos sobre cuatro especies de serpientes acuáticas en Panamá",
+   "link": "https://www.infobae.com/panama/2026/12/18/investigadores-avanzan-en-nuevos-hallazgos-sobre-cuatro-especies-de-serpientes-acuaticas-en-panama/",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T12:19:27.405911+00:00"
+  },
+  {
+   "titulo": "En medio de la crisis textil, Carlos Del Santo asumió la presidencia de la Fundación Pro Tejer",
+   "link": "https://www.clarin.com/economia/medio-crisis-textil-carlos-santo-asumio-presidencia-fundacion-pro-tejer_0_cJG74okmYf.html",
+   "categoria": "economia",
+   "cuando": "2026-12-18T12:19:50.667837+00:00"
+  },
+  {
+   "titulo": "Chacho Garabal: el multifacético director que estrena un musical sobre ludopatía bendecido por el Papa",
+   "link": "https://www.clarin.com/espectaculos/chacho-garabal-multifacetico-director-estrena-musical-ludopatia-bendecido-papa_0_jLtd3s6mYO.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T12:20:13.754600+00:00"
+  },
+  {
+   "titulo": "Avanza un nuevo frente frío que trae tormentas intensas y granizo: cuándo deja de llover",
+   "link": "https://www.c5n.com/sociedad/avanza-un-nuevo-frente-frio-que-trae-tormentas-intensas-y-granizo-cuando-deja-llover-n257434",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T12:20:37.162054+00:00"
   }
  ]
 }
