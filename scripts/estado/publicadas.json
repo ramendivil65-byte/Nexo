@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "El Gobierno declaró terroristas a la Mara Salvatrucha, al Comando Vermelho y al PCC de Brasil, y otros cinco grupos criminales",
-   "link": "https://www.infobae.com/politica/2026/12/14/el-gobierno-incluira-en-el-registro-de-terroristas-a-la-mara-salvatrucha-la-hermandad-musulmana-de-sudan-y-cuatro-grupos-narco/",
-   "categoria": "politica",
-   "cuando": "2026-12-14T13:02:21.975956+00:00"
-  },
-  {
-   "titulo": "Astérix regresa a su aldea en el álbum 42: un personaje misterioso con capa oscura, una aventura inédita y una fecha marcada en 2027",
-   "link": "https://www.infobae.com/cultura/2026/12/14/asterix-regresa-a-su-aldea-en-el-album-42-un-personaje-misterioso-con-capa-oscura-una-aventura-inedita-y-una-fecha-marcada-en-2027/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T13:02:45.666643+00:00"
-  },
   {
    "titulo": "El dólar global sube ligeramente antes de una serie de decisiones clave en bancos centrales",
    "link": "https://www.ambito.com/uruguay/economia/el-dolar-global-sube-ligeramente-antes-una-serie-decisiones-clave-bancos-centrales-n6355546",
@@ -6714,6 +6702,18 @@
    "link": "https://www.ole.com.ar/boca-juniors/carlostevez-ole-libertadores-riquelme-boca-superclasico-seleccion-diegomaradona-bombonera_0_vd55iHJ1MT.html",
    "categoria": "deportes",
    "cuando": "2026-12-18T13:03:56.341777+00:00"
+  },
+  {
+   "titulo": "Furor y polémica por Orgullo y prejuicio en Netflix: ¿vale o no la pena verla?",
+   "link": "https://www.ambito.com/espectaculos/furor-y-polemica-orgullo-y-prejuicio-netflix-vale-o-no-la-pena-verla-n6356662",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T13:06:39.019896+00:00"
+  },
+  {
+   "titulo": "“Menos Brutos”: un empresario pyme convocó a juntar 100.000 firmas y a un cacerolazo contra los 4 peores impuestos",
+   "link": "https://www.infobae.com/economia/2026/12/18/menos-brutos-un-empresario-pyme-convoco-a-juntar-mas-de-100000-firmas-y-a-un-cacerolazo-contra-los-4-peores-impuestos/",
+   "categoria": "economia",
+   "cuando": "2026-12-18T13:07:03.080364+00:00"
   }
  ]
 }
