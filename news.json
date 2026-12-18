@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T22:05:50.206709+00:00",
+  "actualizado": "2026-12-18T22:10:53.299413+00:00",
   "categorias": {
     "politica": [
       {
@@ -105,7 +105,7 @@
       {
         "titulo": "El Banco Central superó su meta máxima de compras tras sumar más de u$s17.000 millones en 2026",
         "link": "https://www.c5n.com/economia/el-banco-central-supero-su-meta-maxima-compras-sumar-mas-us17000-millones-2026-n257491",
-        "imagen": "https://media.c5n.com/p/882b1cf8474b70030c4ca236b7e0b9fe/adjuntos/326/imagenes/000/030/0000030160/1200x675/smart/bcra-banco-central-republica-argentina.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 17:58:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 18 de diciembre",
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-18-diciembre-n257441",
-        "imagen": "https://media.c5n.com/p/deb78e936cd3bb582e5cab29a0e2a965/adjuntos/326/imagenes/000/304/0000304058/1200x675/smart/dolar-blue-billetes-divisas-dolares.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 17:14:00 -0300"
       },
@@ -159,7 +159,7 @@
         "fecha": "Fri, 18 Dec 2026 18:48:14 +0000"
       },
       {
-        "titulo": "El superávit comercial volvió a superar los u$s3.000 millones en noviembre, pese a caída mensual en las exportaciones",
+        "titulo": "El superávit comercial volvió a superar los u$s3.000 millones en noviembre, apoyado en efecto precio",
         "link": "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530",
         "imagen": "https://media.ambito.com/p/21b367598c0f9cc0401a6e611dfa2b50/adjuntos/239/imagenes/041/089/0041089149/exportaciones-importaciones-comercio-barcojpg.jpg",
         "fuente": "Ámbito",
@@ -231,6 +231,13 @@
         "fecha": "Fri, 18 Dec 2026 18:54:22 GMT"
       },
       {
+        "titulo": "Los Tilos despidió el año con un divertido videoclip y chicanas a sus rivales del rugby",
+        "link": "https://www.0221.com.ar/deportes/los-tilos-despidio-el-ano-un-divertido-videoclip-y-chicanas-sus-rivales-del-rugby-n139218",
+        "imagen": "https://media.0221.com.ar/p/ff01c05f1c30b8498be0e79ec479ddb0/adjuntos/357/imagenes/100/308/0100308947/1200x630/smart/captura.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Fri, 18 Dec 2026 19:03:00 -0300"
+      },
+      {
         "titulo": "Milton Casco vuelve al país dispuesto a escuchar propuestas para su regreso a Gimnasia",
         "link": "https://www.0221.com.ar/gimnasia/milton-casco-prepara-su-regreso-gimnasia-que-falta-n139215",
         "imagen": "https://media.0221.com.ar/p/c0a0ee882782005fa0cb976dc23ec9d5/adjuntos/357/imagenes/100/289/0100289709/1200x630/1112x457:1132x477/milton-casco-atletico-nacional.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/f07b30458536f7c7e64862ca8406a547/adjuntos/357/imagenes/100/292/0100292011/1200x630/smart/augusto-max-gimnasia-barracas-central-1.png",
         "fuente": "0221 Deportes",
         "fecha": "Fri, 18 Dec 2026 17:06:00 -0300"
-      },
-      {
-        "titulo": "¿Cuáles son los delanteros con los que Estudiantes sueña en el mercado de pases?",
-        "link": "https://www.0221.com.ar/estudiantes/cuales-son-los-delanteros-los-que-estudiantes-suena-el-mercado-pases-n139208",
-        "imagen": "https://media.0221.com.ar/p/17022e541e84f6582835a28e9f67612d/adjuntos/357/imagenes/100/308/0100308923/1200x630/907x760:927x780/rodrigo-auzmendi-mercado-pases-estudiantes.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Fri, 18 Dec 2026 16:15:00 -0300"
       },
       {
         "titulo": "Tevez festejó en el Obelisco en la previa de su partido despedida en la Bombonera",
@@ -440,11 +440,11 @@
         "fecha": "Fri, 18 Dec 2026 17:51:00 -0300"
       },
       {
-        "titulo": "A qué hora pelean Momo y Maurito en Párense de Manos IV",
-        "link": "https://www.c5n.com/ratingcero/a-que-hora-pelean-momo-y-maurito-parense-manos-iv-n257391",
+        "titulo": "La desopilante reacción de Wanda Nara al ver el insólito regalo de Maxi López por su cumpleaños: \"Saquen eso\"",
+        "link": "https://www.c5n.com/ratingcero/la-desopilante-reaccion-wanda-nara-al-ver-el-insolito-regalo-maxi-lopez-su-cumpleanos-saquen-eso-n257499",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 18 Dec 2026 19:00:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 19:08:46 -0300"
       },
       {
         "titulo": "Bersuit lanzó una versión en vivo de \"Vuelos\" y renovó su compromiso con Abuelas de Plaza de Mayo",
@@ -468,11 +468,11 @@
         "fecha": "Fri, 18 Dec 2026 15:05:00 -0300"
       },
       {
-        "titulo": "Las teorías que surgieron sobre Avengers: Doomsday en medio de las malas críticas",
-        "link": "https://www.c5n.com/ratingcero/las-teorias-que-surgieron-avengers-doomsday-medio-las-malas-criticas-n257500",
+        "titulo": "A qué hora pelean Momo y Maurito en Párense de Manos IV",
+        "link": "https://www.c5n.com/ratingcero/a-que-hora-pelean-momo-y-maurito-parense-manos-iv-n257391",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 18 Dec 2026 18:48:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 19:00:00 -0300"
       },
       {
         "titulo": "Shiloh Jolie, la hija de Brad Pitt y Angelina Jolie, pidió privacidad en su primera declaración pública: \"Agradecería que me dejaran en paz\"",
@@ -496,11 +496,11 @@
         "fecha": "Fri, 18 Dec 2026 15:00:00 -0300"
       },
       {
-        "titulo": "Párense de Manos IV EN VIVO: shows, peleas, resultados y minuto a minuto de la velada de boxeo amateur",
-        "link": "https://www.c5n.com/ratingcero/parense-manos-iv-vivo-shows-peleas-resultados-y-minuto-minuto-la-velada-boxeo-amateur-n257470",
+        "titulo": "Las teorías que surgieron sobre Avengers: Doomsday en medio de las malas críticas",
+        "link": "https://www.c5n.com/ratingcero/las-teorias-que-surgieron-avengers-doomsday-medio-las-malas-criticas-n257500",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 18 Dec 2026 18:29:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 18:48:00 -0300"
       },
       {
         "titulo": "Murió Michael Durrell, el actor de Beverly Hills, 90210 y Matlock, a los 87 años",
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "La Plata recuperó un servicio diario de micros a un pueblo turístico y poco explotado",
-        "link": "https://www.0221.com.ar/la-plata/la-plata-recupero-un-servicio-diario-micros-un-pueblo-turistico-y-poco-explotado-n139209",
-        "imagen": "https://media.0221.com.ar/p/ecac983cf3f5484b4dca10f84820c832/adjuntos/357/imagenes/100/308/0100308925/1200x630/smart/micro-larga-distancia-expreso.jpg",
+        "titulo": "Los Tilos despidió el año con un divertido videoclip y chicanas a sus rivales del rugby",
+        "link": "https://www.0221.com.ar/deportes/los-tilos-despidio-el-ano-un-divertido-videoclip-y-chicanas-sus-rivales-del-rugby-n139218",
+        "imagen": "https://media.0221.com.ar/p/ff01c05f1c30b8498be0e79ec479ddb0/adjuntos/357/imagenes/100/308/0100308947/1200x630/smart/captura.jpg",
         "fuente": "0221",
-        "fecha": "Fri, 18 Dec 2026 18:14:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 19:03:00 -0300"
       },
       {
         "titulo": "Alarma por un derrame de amoníaco en la facultad de Ciencias Exactas: la advertencia del Consejo de químicos",
@@ -849,11 +849,11 @@
         "fecha": "Fri, 18 Dec 2026 21:44:35 GMT"
       },
       {
-        "titulo": "Las estaciones de servicio estarán obligadas a informar los aumentos de combustibles o serán multadas",
-        "link": "https://www.0221.com.ar/la-plata/las-estaciones-servicio-estaran-obligadas-informar-los-aumentos-combustibles-o-seran-multadas-n139196",
-        "imagen": "https://media.0221.com.ar/p/ba6cefa4a0b7fcd2305e591f8cc11693/adjuntos/357/imagenes/100/224/0100224322/1200x630/smart/surtidores-combustibles-ypf-1jpg.jpg",
+        "titulo": "La Plata recuperó un servicio diario de micros a un pueblo turístico y poco explotado",
+        "link": "https://www.0221.com.ar/la-plata/la-plata-recupero-un-servicio-diario-micros-un-pueblo-turistico-y-poco-explotado-n139209",
+        "imagen": "https://media.0221.com.ar/p/ecac983cf3f5484b4dca10f84820c832/adjuntos/357/imagenes/100/308/0100308925/1200x630/smart/micro-larga-distancia-expreso.jpg",
         "fuente": "0221",
-        "fecha": "Fri, 18 Dec 2026 17:47:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 18:14:00 -0300"
       },
       {
         "titulo": "Un equipo de científicos de la UNLP descubrió en la Antártida una especie de pingüino de 37 millones de años",
@@ -877,11 +877,11 @@
         "fecha": "Fri, 18 Dec 2026 21:27:32 GMT"
       },
       {
-        "titulo": "El desempleo nacional subió al 8,3%, pero cayó 0,2% en el Gran La Plata",
-        "link": "https://www.0221.com.ar/nacional/el-desempleo-nacional-subio-al-83-pero-cayo-02-el-gran-la-plata-n139219",
-        "imagen": "",
+        "titulo": "Las estaciones de servicio estarán obligadas a informar los aumentos de combustibles o serán multadas",
+        "link": "https://www.0221.com.ar/la-plata/las-estaciones-servicio-estaran-obligadas-informar-los-aumentos-combustibles-o-seran-multadas-n139196",
+        "imagen": "https://media.0221.com.ar/p/ba6cefa4a0b7fcd2305e591f8cc11693/adjuntos/357/imagenes/100/224/0100224322/1200x630/smart/surtidores-combustibles-ypf-1jpg.jpg",
         "fuente": "0221",
-        "fecha": "Fri, 18 Dec 2026 17:14:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 17:47:00 -0300"
       },
       {
         "titulo": "La UNLP terminó las obras de su primer centro de salud en Berisso para atender a los vecinos",
