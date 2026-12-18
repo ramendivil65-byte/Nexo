@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 8,
  "publicadas": [
-  {
-   "titulo": "Los precios oficiales de la pick-up más vendida del país: cuánto cuesta la Toyota Hilux a fines de diciembre de 2026",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/14/los-precios-oficiales-de-la-pick-up-mas-vendida-del-pais-cuanto-cuesta-la-toyota-hilux-a-fines-de-diciembre-de-2026/",
-   "categoria": "autos",
-   "cuando": "2026-12-14T13:46:41.243719+00:00"
-  },
   {
    "titulo": "La abuela del nene baleado en San Fernando contó cómo fue el momento del ataque",
    "link": "https://www.c5n.com/sociedad/la-abuela-del-nene-baleado-san-fernando-conto-como-fue-el-momento-del-ataque-n257002",
@@ -6702,6 +6696,24 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/18/como-es-el-explosivo-hallado-en-el-edificio-de-ypf-y-que-se-sabe-del-sospechoso/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-18T13:47:28.233981+00:00"
+  },
+  {
+   "titulo": "A 4 años de la Copa del Mundo: el recuerdo de la final de la Selección argentina contra Francia",
+   "link": "https://www.ambito.com/deportes/a-4-anos-la-copa-del-mundo-el-recuerdo-la-final-la-seleccion-argentina-contra-francia-n6357332",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T13:51:39.801462+00:00"
+  },
+  {
+   "titulo": "El íntimo festejo familiar de Constantino López por sus 16 años y el emotivo mensaje de Wanda Nara",
+   "link": "https://www.infobae.com/teleshow/2026/12/18/el-intimo-festejo-familiar-de-constantino-lopez-por-sus-16-anos-y-el-emotivo-mensaje-de-wanda-nara/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T13:52:02.754412+00:00"
+  },
+  {
+   "titulo": "Nissan invertirá 1.400 millones de dólares en Estados Unidos para fabricar el nuevo Xterra, la próxima Frontier y modelos híbridos",
+   "link": "https://parabrisas.perfil.com/noticias/novedades/nissan-invertira-1400-millones-de-dolares-en-estados-unidos-para-fabricar-el-nuevo-xterra-la-proxima-frontier-y-modelos-hibridos.phtml",
+   "categoria": "autos",
+   "cuando": "2026-12-18T13:52:26.996805+00:00"
   }
  ]
 }
