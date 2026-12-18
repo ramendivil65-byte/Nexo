@@ -1,24 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Lindsey Vonn pasó por una nueva operación por células cancerosas y despidió su año más difícil: “¿Podría 2027 simplemente empezar ya?”",
-   "link": "https://www.infobae.com/deportes/2026/12/14/lindsey-vonn-paso-por-una-nueva-operacion-por-celulas-cancerosas-y-despidio-su-ano-mas-dificil-podria-2027-simplemente-empezar-ya/",
-   "categoria": "deportes",
-   "cuando": "2026-12-14T14:16:46.465808+00:00"
-  },
-  {
-   "titulo": "Cómo será “Este Verano”, el ciclo que contará desde adentro la temporada de Punta del Este",
-   "link": "https://www.infobae.com/teleshow/2026/12/14/como-sera-este-verano-el-ciclo-que-contara-desde-adentro-la-temporada-de-punta-del-este/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-14T14:17:12.866511+00:00"
-  },
-  {
-   "titulo": "“Burlate de las Malvinas”: el cruce que sacudió la final de la Freestyle World Cup entre Argentina y México",
-   "link": "https://www.infobae.com/teleshow/2026/12/14/burlate-de-las-malvinas-el-cruce-que-sacudio-la-final-de-la-freestyle-world-cup-entre-argentina-y-mexico/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-14T14:17:37.712670+00:00"
-  },
   {
    "titulo": "Cura fue imputado por abuso sexual en Uruguay: la denuncia de su ayudante que investiga la Justicia",
    "link": "https://www.infobae.com/america/america-latina/2026/12/14/cura-fue-imputado-por-abuso-sexual-en-uruguay-la-denuncia-de-su-ayudante-que-investiga-la-justicia/",
@@ -6678,6 +6660,24 @@
    "link": "https://www.infobae.com/salud/2026/12/18/el-uso-excesivo-del-celular-vinculado-a-un-mayor-riesgo-de-dolores-intensos-de-espalda-y-cabeza/",
    "categoria": "vida_sana",
    "cuando": "2026-12-18T14:17:42.098177+00:00"
+  },
+  {
+   "titulo": "Paro aeronáutico: ATE amenazó con afectar más de 100 vuelos durante las Fiestas y publicó una lista de servicios afectados",
+   "link": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/",
+   "categoria": "politica",
+   "cuando": "2026-12-18T14:22:01.039990+00:00"
+  },
+  {
+   "titulo": "Criptomonedas: el precio de Bitcoin para este día",
+   "link": "https://www.infobae.com/tecno/2026/12/18/criptomonedas-el-precio-de-bitcoin-para-este-dia/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-18T14:22:25.354655+00:00"
+  },
+  {
+   "titulo": "Criptomonedas: cuál es el valor de ethereum este viernes",
+   "link": "https://www.infobae.com/tecno/2026/12/18/criptomonedas-cual-es-el-valor-de-ethereum-este-viernesbr/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-18T14:22:49.431733+00:00"
   }
  ]
 }
