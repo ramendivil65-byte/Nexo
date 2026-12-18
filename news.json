@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T10:20:49.192427+00:00",
+  "actualizado": "2026-12-18T10:25:38.148445+00:00",
   "categorias": {
     "politica": [
       {
@@ -291,7 +291,7 @@
       {
         "titulo": "Alerta de diluvio en el AMBA, con lluvias, ráfagas y granizo: a qué hora son las tormentas más fuertes",
         "link": "https://www.c5n.com/sociedad/alerta-diluvio-el-amba-lluvias-rafagas-y-granizo-que-hora-son-las-tormentas-mas-fuertes-n257421",
-        "imagen": "https://media.c5n.com/p/a8507b080b6bee4d821e022495258f70/adjuntos/326/imagenes/000/415/0000415909/tormentas-amba.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 22:09:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Paro de la CGT el lunes 21 de diciembre: cómo funcionarán los colectivos, subtes y trenes",
         "link": "https://www.c5n.com/sociedad/paro-la-cgt-el-lunes-21-diciembre-como-funcionaran-los-colectivos-subtes-y-trenes-n257418",
-        "imagen": "https://media.c5n.com/p/2b2dda729f867f9a499454c173298a77/adjuntos/326/imagenes/000/415/0000415895/1200x675/smart/colectivos-subte-y-tren.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 21:49:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Condenaron a prisión perpetua a la \"descuartizadora de Guaymallén\", por el crimen de su inquilino",
         "link": "https://www.c5n.com/sociedad/condenaron-prision-perpetua-la-descuartizadora-guaymallen-el-crimen-su-inquilino-n257407",
-        "imagen": "https://media.c5n.com/p/1a8dd253617056ccaea7ce739945a54f/adjuntos/326/imagenes/000/415/0000415890/1200x675/smart/adriana-suarez.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 21:28:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/6f0e5fbc8ab491ea1cf6e15889e35073/adjuntos/326/imagenes/000/415/0000415340/1200x675/smart/tiktok-celular-redes-sociales.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 10:28:00 -0300"
-      },
-      {
-        "titulo": "Por qué Amazon reservó 70 lanzamientos de un cohete y qué tiene que ver con Elon Musk",
-        "link": "https://www.infobae.com/tecno/2026/12/18/por-que-amazon-reservo-70-lanzamientos-de-un-cohete-y-que-tiene-que-ver-con-elon-musk/",
-        "imagen": "https://www.infobae.com/resizer/v2/4KVXRVYIMZCD3FVG7U5Y5TR5SE.jpg?auth=2e62f947205e861bcd3a23c14699e044a06bbfa6a3e843019801b135da03c95c&smart=true&width=2000&height=1125",
-        "fuente": "Infobae Tecno",
-        "fecha": "Fri, 18 Dec 2026 02:28:37 +0000"
-      },
-      {
-        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
-        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -777,20 +777,6 @@
     ],
     "vida_sana": [
       {
-        "titulo": "Cómo detectar en las etiquetas los azúcares ocultos en los productos, según expertos",
-        "link": "https://www.infobae.com/salud/2026/12/18/como-detectar-en-las-etiquetas-los-azucares-ocultos-en-los-productos-segun-expertos/",
-        "imagen": "https://www.infobae.com/resizer/v2/XYBQRCSHXFFKPF5TNYDTL3IWCA.png?auth=03d4c034c853454435ddb993c83a1725fd3710be1aad80cd81cb81f0705619b7&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 18 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "Cuál es el condimento que puede ayudar a proteger el cerebro ante el Alzhéimer, según un neurólogo",
-        "link": "https://www.infobae.com/salud/2026/12/18/cual-es-el-condimento-que-puede-ayudar-a-proteger-el-cerebro-ante-el-alzheimer-segun-un-neurologo/",
-        "imagen": "https://www.infobae.com/resizer/v2/7PRZWPJX3ZHPTOYJ6E3YGBZQCE.jpg?auth=76f674ba7a14526bf71a1c80a63fcf5a23eb94e79d26d7cf7f36fd07bab9bb12&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 18 Dec 2026 09:00:01 +0000"
-      },
-      {
         "titulo": "5 aditivos perjudiciales que conviene identificar en los alimentos ultraprocesados",
         "link": "https://www.infobae.com/salud/ciencia/2026/12/18/5-aditivos-perjudiciales-que-conviene-identificar-en-los-alimentos-ultraprocesados/",
         "imagen": "https://www.infobae.com/resizer/v2/BZLP5Z7BK5ASDJNKFA23DIEMYE.png?auth=77bbcb92426be758c2c2d1585908450ebfde59583e76022812487f6a7cfc925f&smart=true&width=2752&height=1536",
@@ -801,6 +787,20 @@
         "titulo": "Dientes sensibles: cuándo una molestia cotidiana requiere una consulta odontológica",
         "link": "https://www.infobae.com/salud/2026/12/18/dientes-sensibles-cuando-una-molestia-cotidiana-requiere-una-consulta-odontologica/",
         "imagen": "https://www.infobae.com/resizer/v2/YRIBVRTDB5A2TCFEMZ7R6FPSCM.png?auth=5ef8dcfac165f0eb10cdabb49a68ff593d41abf4560486b3826c985ae1dd0fd8&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 18 Dec 2026 09:00:01 +0000"
+      },
+      {
+        "titulo": "Cómo detectar en las etiquetas los azúcares ocultos en los productos, según expertos",
+        "link": "https://www.infobae.com/salud/2026/12/18/como-detectar-en-las-etiquetas-los-azucares-ocultos-en-los-productos-segun-expertos/",
+        "imagen": "https://www.infobae.com/resizer/v2/XYBQRCSHXFFKPF5TNYDTL3IWCA.png?auth=03d4c034c853454435ddb993c83a1725fd3710be1aad80cd81cb81f0705619b7&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 18 Dec 2026 09:00:01 +0000"
+      },
+      {
+        "titulo": "Cuál es el condimento que puede ayudar a proteger el cerebro ante el Alzhéimer, según un neurólogo",
+        "link": "https://www.infobae.com/salud/2026/12/18/cual-es-el-condimento-que-puede-ayudar-a-proteger-el-cerebro-ante-el-alzheimer-segun-un-neurologo/",
+        "imagen": "https://www.infobae.com/resizer/v2/7PRZWPJX3ZHPTOYJ6E3YGBZQCE.jpg?auth=76f674ba7a14526bf71a1c80a63fcf5a23eb94e79d26d7cf7f36fd07bab9bb12&smart=true&width=1920&height=1080",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 18 Dec 2026 09:00:01 +0000"
       },
