@@ -1,18 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "En busca de una nueva señal de respaldo, Luis Caputo se reunirá con Scott Bessent",
-   "link": "https://www.c5n.com/economia/en-busca-una-nueva-senal-respaldo-luis-caputo-se-reunira-scott-bessent-n257004",
-   "categoria": "economia",
-   "cuando": "2026-12-14T14:26:42.200165+00:00"
-  },
-  {
-   "titulo": "Otra detención golpea a la cúpula judicial de Bolivia: quién es Carlos Spencer y por qué está preso",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/14/otra-detencion-golpea-a-la-cupula-judicial-de-bolivia-quien-es-carlos-spencer-y-por-que-esta-preso/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T14:27:05.507080+00:00"
-  },
   {
    "titulo": "Una pancarta con fuegos artificiales nunca antes vista en un partido de fútbol causó furor en Europa",
    "link": "https://www.infobae.com/deportes/2026/12/14/una-pancarta-con-fuegos-artificiales-nunca-antes-vista-en-un-partido-de-futbol-causo-furor-en-europa/",
@@ -6672,6 +6660,48 @@
    "link": "https://www.clarin.com/espectaculos/recital-lali-miranda-fiesta-bom-convirtio-movistar-arena-discoteca_0_mPDAFr0LHg.html",
    "categoria": "espectaculos",
    "cuando": "2026-12-18T14:27:14.772685+00:00"
+  },
+  {
+   "titulo": "Intento de atentado contra YPF: enviaron un paquete bomba al edificio de la petrolera en Puerto Madero y lograron desactivarlo",
+   "link": "https://www.clarin.com/sociedad/atentado-ypf-enviaron-paquete-bomba-casa-matriz-petrolera-puerto-madero_0_hT2ErAVKhd.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T14:31:54.659282+00:00"
+  },
+  {
+   "titulo": "Malvinas: excombatientes defendieron al diputado que rompió la bandera del Reino Unido",
+   "link": "https://www.ambito.com/politica/malvinas-excombatientes-defendieron-al-diputado-que-rompio-la-bandera-del-reino-unido-n6357343",
+   "categoria": "politica",
+   "cuando": "2026-12-18T14:32:18.077345+00:00"
+  },
+  {
+   "titulo": "Honduras prepara una fiscalía especializada contra el lavado de activos y el terrorismo con respaldo de Estados Unidos",
+   "link": "https://www.infobae.com/honduras/2026/12/18/honduras-prepara-una-fiscalia-especializada-contra-el-lavado-de-activos-y-el-terrorismo-con-respaldo-de-estados-unidos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T14:32:42.467929+00:00"
+  },
+  {
+   "titulo": "River quiere a un ex Boca para reforzar el plantel en 2027: \"Van a fondo por él\"",
+   "link": "https://www.c5n.com/deportes/river-quiere-un-ex-boca-reforzar-el-plantel-2027-van-fondo-el-n257446",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T14:33:08.036566+00:00"
+  },
+  {
+   "titulo": "A 43 años del regreso de la democracia, hay 506 militares presos por la represión ilegal",
+   "link": "https://www.clarin.com/politica/43-anos-regreso-democracia-506-militares-presos-represion-ilegal_0_jUQjM7aFyg.html",
+   "categoria": "politica",
+   "cuando": "2026-12-18T14:33:31.606270+00:00"
+  },
+  {
+   "titulo": "Guerra santa, traiciones y un mesías traidor: todo lo que necesitas saber antes de ver ‘Duna: Parte 3’, el cierre de la épica trilogía",
+   "link": "https://www.infobae.com/cultura/2026/12/18/guerra-santa-traiciones-y-un-mesias-traidor-todo-lo-que-necesitas-saber-antes-de-ver-duna-parte-3-el-cierre-de-la-epica-trilogia/",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T14:33:54.553827+00:00"
+  },
+  {
+   "titulo": "La decisión que tomó Boca Juniors con Jagger Herrera tras su gran aparición en Primera",
+   "link": "https://www.infobae.com/deportes/2026/12/18/la-decision-que-tomo-boca-juniors-con-jagger-herrera-tras-su-gran-aparicion-en-primera/",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T14:34:17.163923+00:00"
   }
  ]
 }
