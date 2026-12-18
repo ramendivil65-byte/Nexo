@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "El fin de una era: las leyendas del fútbol que se despidieron de sus selecciones en 2026",
-   "link": "https://www.ambito.com/deportes/el-fin-una-era-las-leyendas-del-futbol-que-se-despidieron-sus-selecciones-2026-n6355731",
-   "categoria": "deportes",
-   "cuando": "2026-12-14T20:16:44.199001+00:00"
-  },
   {
    "titulo": "Alerta en Anthropic: sube a “incierto” el riesgo de su IA más potente, ya no pueden garantizar su control",
    "link": "https://www.infobae.com/tecno/2026/12/14/alerta-en-anthropic-sube-a-incierto-el-riesgo-de-su-ia-mas-potente-ya-no-pueden-garantizar-su-control/",
@@ -5724,6 +5718,156 @@
    "link": "https://www.infobae.com/deportes/2026/12/18/la-decision-que-tomo-boca-juniors-con-jagger-herrera-tras-su-gran-aparicion-en-primera/",
    "categoria": "deportes",
    "cuando": "2026-12-18T14:34:17.163923+00:00"
+  },
+  {
+   "titulo": "Chano habló de la noche que casi muere a causa de un balazo: \"Tengo recuerdos de mi mamá en el piso rezando\"",
+   "link": "https://www.infobae.com/teleshow/2026/12/18/chano-hablo-de-la-noche-que-casi-muere-a-causa-de-un-balazo-tengo-recuerdos-de-mi-mama-en-el-piso-rezando/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T20:17:11.111744+00:00"
+  },
+  {
+   "titulo": "¿Te apareció un peluche en tu WhatsApp? Qué es Muse y cómo desactivar el asistente de Meta",
+   "link": "https://www.c5n.com/tecnologia/te-aparecio-un-peluche-tu-whatsapp-que-es-muse-y-como-desactivar-el-asistente-meta-n257449",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-18T20:17:35.781563+00:00"
+  },
+  {
+   "titulo": "Nuevo Fiat Pulse: crecerá en dimensiones y cambiaría de segmento para competir más arriba",
+   "link": "https://parabrisas.perfil.com/noticias/autos/nuevo-fiat-pulse-crecera-dimensiones-cambiaria-segmento-competir-mas-arriba-grizzly.phtml",
+   "categoria": "autos",
+   "cuando": "2026-12-18T20:17:59.834038+00:00"
+  },
+  {
+   "titulo": "Los audios que dejaron en descubierto al \"secretario narco\": \"La calidad histórica del producto y el pegue en diez dólares no existe\"",
+   "link": "https://www.clarin.com/policiales/audios-dejaron-descubierto-secretario-narco-calidad-historica-producto-pegue-dolares-existe_0_rMhTtMtY5R.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T20:18:24.243205+00:00"
+  },
+  {
+   "titulo": "La nueva tecnología que busca recuperar hígados que hoy se descartan y ampliar los trasplantes en Argentina",
+   "link": "https://www.infobae.com/salud/2026/12/18/la-nueva-tecnologia-que-busca-recuperar-higados-que-hoy-se-descartan-y-ampliar-los-trasplantes-en-argentina/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-18T20:18:48.017059+00:00"
+  },
+  {
+   "titulo": "Organizan una fiesta navideña en La Plata y repartirán más de 1.500 juguetes",
+   "link": "https://www.0221.com.ar/la-plata/organizan-una-fiesta-navidena-la-plata-y-repartiran-mas-1500-juguetes-n139214",
+   "categoria": "local",
+   "cuando": "2026-12-18T20:19:12.579283+00:00"
+  },
+  {
+   "titulo": "El Gobierno convocó a ATE a una audiencia para garantizar servicios mínimos durante el paro en aeropuertos",
+   "link": "https://www.ambito.com/politica/el-gobierno-convoco-ate-una-audiencia-garantizar-servicios-minimos-el-paro-aeropuertos-n6357515",
+   "categoria": "politica",
+   "cuando": "2026-12-18T20:19:36.497305+00:00"
+  },
+  {
+   "titulo": "Un grupo de arqueólogos encontró en Italia un pozo negro que les permitirá reconstruir la vida en la antigua Roma",
+   "link": "https://www.ambito.com/mundo/un-grupo-arqueologos-encontro-italia-un-pozo-negro-que-les-permitira-reconstruir-la-vida-la-antigua-roma-n6357481",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T20:20:01.057988+00:00"
+  },
+  {
+   "titulo": "\"La primera vez en 7 años\": avanza a toda marcha la comercialización de trigo, con un salto en los precios del 13% en plena cosecha",
+   "link": "https://www.clarin.com/rural/primera-vez-7-anos-avanza-toda-marcha-comercializacion-trigo-salto-precios-13-plena-cosecha_0_ccaJJfOBmB.html",
+   "categoria": "economia",
+   "cuando": "2026-12-18T20:20:24.606786+00:00"
+  },
+  {
+   "titulo": "La imagen que publicó Cóccaro para despedirse de Newell's",
+   "link": "https://www.ole.com.ar/newells-old-boys/matiascoccaro-newells-uruguay-instagram-eduardoberizzo_0_aj4YnGUXkE.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T20:20:49.010022+00:00"
+  },
+  {
+   "titulo": "La muestra Mafalda Inmersiva fue seleccionada para participar del Festival de Cannes",
+   "link": "https://www.infobae.com/teleshow/2026/12/18/mafalda-lleva-la-experiencia-inmersiva-de-buenos-aires-al-festival-de-cannes/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T20:21:12.274150+00:00"
+  },
+  {
+   "titulo": "Cómo es \"la estafa del código de seis dígitos\" que roba cuentas de WhatsApp",
+   "link": "https://www.c5n.com/tecnologia/como-es-la-estafa-del-codigo-seis-digitos-que-roba-cuentas-whatsapp-n257448",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-18T20:21:36.022185+00:00"
+  },
+  {
+   "titulo": "La costumbre en los semáforos que desgasta el embrague y puede terminar en una reparación costosa",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/18/la-costumbre-en-los-semaforos-que-desgasta-el-embrague-y-puede-terminar-en-una-reparacion-costosa/",
+   "categoria": "autos",
+   "cuando": "2026-12-18T20:21:59.655298+00:00"
+  },
+  {
+   "titulo": "Como funcionará el nuevo sistema online para transferir un auto o moto desde enero del 2027",
+   "link": "https://www.c5n.com/sociedad/como-funcionara-el-nuevo-sistema-online-transferir-un-auto-o-moto-enero-del-2027-n257473",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T20:22:23.603316+00:00"
+  },
+  {
+   "titulo": "Los comercios de La Plata preparan una maratón de descuentos antes de Navidad",
+   "link": "https://www.0221.com.ar/la-plata/los-comercios-la-plata-preparan-una-maraton-descuentos-antes-navidad-n139210",
+   "categoria": "local",
+   "cuando": "2026-12-18T20:22:47.937712+00:00"
+  },
+  {
+   "titulo": "El Gobierno \"respeta\" la decisión de la Justicia sobre la tobillera electrónica a Cristina Kirchner: qué dicen en Casa Rosada",
+   "link": "https://www.ambito.com/politica/el-gobierno-respeta-la-decision-la-justicia-la-tobillera-electronica-cristina-kirchner-que-dicen-casa-rosada-n6357476",
+   "categoria": "politica",
+   "cuando": "2026-12-18T20:23:12.137482+00:00"
+  },
+  {
+   "titulo": "Más poderosa que cualquier país europeo: así es la flota aérea de 250 cazas que unen los países nórdicos frente a Rusia",
+   "link": "https://www.clarin.com/mundo/poderosa-cualquier-pais-europeo-flota-aerea-250-cazas-unen-paises-nordicos-frente-rusia_0_nOUUn9SEny.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T20:23:35.687940+00:00"
+  },
+  {
+   "titulo": "El Banco Central superó su meta máxima de compra de dólares tras sumar más de USD 17.000 millones en 2026",
+   "link": "https://www.infobae.com/economia/2026/12/18/el-banco-central-supero-su-meta-maxima-de-compra-de-dolares-tras-sumar-mas-de-usd-17000-millones-en-2026/",
+   "categoria": "economia",
+   "cuando": "2026-12-18T20:23:59.310440+00:00"
+  },
+  {
+   "titulo": "¿Cuáles son los delanteros con los que Estudiantes sueña en el mercado de pases?",
+   "link": "https://www.0221.com.ar/estudiantes/cuales-son-los-delanteros-los-que-estudiantes-suena-el-mercado-pases-n139208",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T20:24:22.831485+00:00"
+  },
+  {
+   "titulo": "Shiloh Jolie, la hija de Brad Pitt y Angelina Jolie, pidió privacidad en su primera declaración pública: \"Agradecería que me dejaran en paz\"",
+   "link": "https://www.clarin.com/espectaculos/shiloh-jolie-hija-brad-pitt-angelina-jolie-pidio-privacidad-primera-declaracion-publica-agradeceria-dejaran-paz_0_2hPydIBhmL.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T20:24:46.854318+00:00"
+  },
+  {
+   "titulo": "Registro de celulares en México: las líneas con terminación 9 tienen hasta el 31 de diciembre 2026",
+   "link": "https://www.infobae.com/tecno/2026/12/18/registro-de-celulares-en-mexico-las-lineas-con-terminacion-9-tienen-hasta-el-31-de-diciembre-2026-para-vincularse/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-18T20:25:11.926135+00:00"
+  },
+  {
+   "titulo": "Jeep Avenger en Argentina: cuánto cuesta en diciembre y qué ofrece el SUV híbrido",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/18/jeep-avenger-en-argentina-cuanto-cuesta-en-diciembre-y-que-ofrece-el-suv-hibrido/",
+   "categoria": "autos",
+   "cuando": "2026-12-18T20:25:35.655854+00:00"
+  },
+  {
+   "titulo": "Paro de aeronáuticos: cómo saber si tu vuelo estará afectado por la medida de fuerza",
+   "link": "https://www.c5n.com/sociedad/paro-aeronauticos-como-saber-si-tu-vuelo-estara-afectado-la-medida-fuerza-n257459",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T20:26:00.455789+00:00"
+  },
+  {
+   "titulo": "Emitieron un aviso por tormentas fuertes y advierten por la posible caída de granizo en La Plata",
+   "link": "https://www.0221.com.ar/la-plata/emitieron-un-aviso-tormentas-fuertes-y-advierten-la-posible-caida-granizo-la-plata-n139212",
+   "categoria": "local",
+   "cuando": "2026-12-18T20:26:23.633622+00:00"
+  },
+  {
+   "titulo": "EEUU evalúa una posible intervención militar en Cuba: qué se sabe sobre los planes del Donald Trump",
+   "link": "https://www.ambito.com/mundo/eeuu-evalua-una-posible-intervencion-militar-cuba-que-se-sabe-los-planes-del-donald-trump-n6357421",
+   "categoria": "politica",
+   "cuando": "2026-12-18T20:26:50.047085+00:00"
   }
  ]
 }
