@@ -1,12 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Aduana: preocupación por la recaudación y tensiones internas en un organismo bajo presión",
-   "link": "https://www.ambito.com/politica/aduana-preocupacion-la-recaudacion-y-tensiones-internas-un-organismo-presion-n6355780",
-   "categoria": "politica",
-   "cuando": "2026-12-14T20:36:27.600801+00:00"
-  },
   {
    "titulo": "Tras despedir a Sebastián Saja, Diego Milito confirmó dos cambios en la dirigencia de Racing",
    "link": "https://www.ambito.com/deportes/tras-despedir-sebastian-saja-diego-milito-confirmo-dos-cambios-la-dirigencia-racing-n6355789",
@@ -6048,6 +6042,24 @@
    "link": "https://www.clarin.com/politica/municipios-modernizan-paginas-web-40-permite-completar-tramites-online_0_P49FeymMUo.html",
    "categoria": "politica",
    "cuando": "2026-12-18T20:40:10.900921+00:00"
+  },
+  {
+   "titulo": "El salsero dominicano Johny García falleció tras un accidente de tránsito en la autopista Las Américas",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/18/el-salsero-dominicano-johny-garcia-fallecio-tras-un-accidente-de-transito-en-la-autopista-las-americas/",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T20:40:41.516413+00:00"
+  },
+  {
+   "titulo": "Tras un nuevo récord exportador, noviembre cerró con un superávit comercial de 3.259 millones de dólares",
+   "link": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/",
+   "categoria": "economia",
+   "cuando": "2026-12-18T20:41:05.086122+00:00"
+  },
+  {
+   "titulo": "“Despedida de año con el maestro”: el encuentro de varios campeones del mundo del 86 con Carlos Salvador Bilardo",
+   "link": "https://www.infobae.com/deportes/2026/12/18/despedida-de-ano-con-el-maestro-el-encuentro-de-varios-campeones-del-mundo-del-86-con-carlos-salvador-bilardo/",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T20:41:29.308276+00:00"
   }
  ]
 }
