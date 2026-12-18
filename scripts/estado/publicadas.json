@@ -1,24 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Las imágenes de cuerpos muy musculados puede distorsionar la percepción corporal de los hombres jóvenes",
-   "link": "https://www.infobae.com/salud/2026/12/14/las-imagenes-de-cuerpos-muy-musculados-puede-distorsionar-la-percepcion-corporal-de-los-hombres-jovenes/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-14T13:36:35.235898+00:00"
-  },
-  {
-   "titulo": "Patricia Bullrich advirtió sobre el riesgo de terminar \"como Macri\" y pidió escuchar a la sociedad",
-   "link": "https://www.ambito.com/politica/patricia-bullrich-advirtio-el-riesgo-terminar-como-macri-y-pidio-escuchar-la-sociedad-n6355574",
-   "categoria": "politica",
-   "cuando": "2026-12-14T13:36:58.980892+00:00"
-  },
-  {
-   "titulo": "Plazo fijo: cuánto pagan los principales bancos por depósitos de $1 millón a 30 días",
-   "link": "https://www.infobae.com/economia/2026/12/14/plazo-fijo-cuanto-pagan-los-principales-bancos-por-depositos-de-1-millon-a-30-dias/",
-   "categoria": "economia",
-   "cuando": "2026-12-14T13:37:22.259041+00:00"
-  },
   {
    "titulo": "Aguinaldo de diciembre 2026: casos especiales que generan confusión y cómo calcularlos",
    "link": "https://www.ambito.com/economia/aguinaldo-diciembre-2026-casos-especiales-que-generan-confusion-y-como-calcularlos-n6355588",
@@ -6690,6 +6672,24 @@
    "link": "https://www.infobae.com/deportes/2026/12/18/las-perlitas-de-la-cena-de-gala-por-la-despedida-de-tevez-de-la-emocion-de-caniggia-por-maradona-a-la-amenaza-de-schiavi-a-messi/",
    "categoria": "deportes",
    "cuando": "2026-12-18T13:36:31.315111+00:00"
+  },
+  {
+   "titulo": "Audi presentó el nuevo RS 5 Sedán en Argentina",
+   "link": "https://parabrisas.perfil.com/noticias/novedades/audi-presento-el-nuevo-rs-5-sedan-en-argentina.phtml",
+   "categoria": "autos",
+   "cuando": "2026-12-18T13:41:44.700465+00:00"
+  },
+  {
+   "titulo": "Córdoba: hallaron sin vida al joven que había desaparecido en el río Suquía",
+   "link": "https://www.c5n.com/sociedad/cordoba-hallaron-vida-al-joven-que-habia-desaparecido-el-rio-suquia-n257444",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T13:42:08.700223+00:00"
+  },
+  {
+   "titulo": "Escalofriante: un sereno denunció que fue perseguido por \"una figura oscura\" y terminó en el hospital",
+   "link": "https://www.c5n.com/sociedad/escalofriante-un-sereno-denuncio-que-fue-perseguido-una-figura-oscura-y-termino-el-hospital-n257439",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T13:42:31.941224+00:00"
   }
  ]
 }
