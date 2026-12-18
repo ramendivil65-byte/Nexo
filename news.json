@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T19:25:42.013425+00:00",
+  "actualizado": "2026-12-18T19:31:15.693212+00:00",
   "categorias": {
     "politica": [
       {
@@ -93,7 +93,7 @@
         "link": "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530",
         "imagen": "https://media.ambito.com/p/21b367598c0f9cc0401a6e611dfa2b50/adjuntos/239/imagenes/041/089/0041089149/exportaciones-importaciones-comercio-barcojpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 18 Dec 2026 16:14:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 16:30:00 -0300"
       },
       {
         "titulo": "\"La primera vez en 7 años\": avanza a toda marcha la comercialización de trigo, con un salto en los precios del 13% en plena cosecha",
@@ -105,7 +105,7 @@
       {
         "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 18 de diciembre",
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-18-diciembre-n257441",
-        "imagen": "https://media.c5n.com/p/deb78e936cd3bb582e5cab29a0e2a965/adjuntos/326/imagenes/000/304/0000304058/1200x675/smart/dolar-blue-billetes-divisas-dolares.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 13:02:00 -0300"
       },
@@ -114,7 +114,7 @@
         "link": "https://www.infobae.com/economia/2026/12/18/aumento-la-desocupacion-al-83-en-el-tercer-trimestre-de-2026-y-afecto-a-184-millones-de-personas/",
         "imagen": "https://www.infobae.com/resizer/v2/NLOFEIEDHRFXRIW4XHJS53IY4E.jpg?auth=e536e3fce61807b6be78a83525e3f1fbb5d86dc2f0c82cb605d8eb930926eab5&smart=true&width=880&height=512",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 19:23:25 +0000"
+        "fecha": "Fri, 18 Dec 2026 19:26:16 +0000"
       },
       {
         "titulo": "Pese a las garantías de Bessent, el riesgo país baja lentamente y el dólar no para de subir",
@@ -128,7 +128,7 @@
         "link": "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526",
         "imagen": "https://media.ambito.com/p/a648a06171f16e5b7aa69d96f45a06d2/adjuntos/239/imagenes/042/860/0042860345/empleo-desempleo-despido.jpg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 18 Dec 2026 16:08:41 -0300"
+        "fecha": "Fri, 18 Dec 2026 16:08:00 -0300"
       },
       {
         "titulo": "Con el empuje de las buenas noticias para el Gobierno, el riesgo país perfora los 800 puntos básicos por primera vez desde octubre",
@@ -140,7 +140,7 @@
       {
         "titulo": "Súper RIGI: uno por uno, los cambios que propuso el Senado",
         "link": "https://www.c5n.com/economia/super-rigi-uno-uno-los-cambios-que-propuso-el-senado-n257442",
-        "imagen": "https://media.c5n.com/p/40a4ecdbde0af0b8b6e21cd9561e4968/adjuntos/326/imagenes/000/285/0000285997/1200x675/smart/rigi-png.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 10:04:00 -0300"
       },
@@ -268,9 +268,30 @@
         "fecha": "Fri, 18 Dec 2026 15:29:43 +0000"
       },
       {
+        "titulo": "Llega el fenómeno astronómico más espectacular del 2027: qué es y dónde se podrá ver el \"anillo de fuego\" en Argentina",
+        "link": "https://www.c5n.com/sociedad/llega-el-fenomeno-astronomico-mas-espectacular-del-2027-que-es-y-donde-se-podra-ver-el-anillo-fuego-argentina-n257479",
+        "imagen": "https://media.c5n.com/p/01471b0b1c2d2a321f9cfa5b2dfea8d5/adjuntos/326/imagenes/000/416/0000416113/1200x675/smart/annular_see_ground1-copyjpg.png",
+        "fuente": "C5N",
+        "fecha": "Fri, 18 Dec 2026 16:23:00 -0300"
+      },
+      {
+        "titulo": "Tras el explosivo hallado en el edificio de YPF, investigan otros tres paquetes sospechosos en la planta de Correo Argentino",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/18/tras-el-explosivo-hallado-en-el-edificio-de-ypf-investigan-otros-tres-paquetes-sospechosos-en-la-planta-de-correo-argentino/",
+        "imagen": "https://www.infobae.com/resizer/v2/HHBQRMVJSBAI7PCFHGNTLNAUAI.png?auth=dba86957bf4b25995c2b7a407c33b4ff85150a02752789dff4b81ca5048d8cfc&smart=true&width=984&height=636",
+        "fuente": "Infobae",
+        "fecha": "Fri, 18 Dec 2026 19:25:29 +0000"
+      },
+      {
+        "titulo": "Intento de atentado contra YPF: enviaron un paquete bomba al edificio de la petrolera en Puerto Madero y lograron desactivarlo",
+        "link": "https://www.clarin.com/sociedad/atentado-ypf-enviaron-paquete-bomba-casa-matriz-petrolera-puerto-madero_0_hT2ErAVKhd.html",
+        "imagen": "https://www.clarin.com/img/2026/12/18/d-qSWbnM3_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Fri, 18 Dec 2026 11:40:59 +0000"
+      },
+      {
         "titulo": "Como funcionará el nuevo sistema online para transferir un auto o moto desde enero del 2027",
         "link": "https://www.c5n.com/sociedad/como-funcionara-el-nuevo-sistema-online-transferir-un-auto-o-moto-enero-del-2027-n257473",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a97148684179ca953a659fc900159488/adjuntos/326/imagenes/000/176/0000176782/1200x675/smart/auto.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 15:57:00 -0300"
       },
@@ -282,16 +303,16 @@
         "fecha": "Fri, 18 Dec 2026 19:11:39 +0000"
       },
       {
-        "titulo": "Intento de atentado contra YPF: enviaron un paquete bomba al edificio de la petrolera en Puerto Madero y lograron desactivarlo",
-        "link": "https://www.clarin.com/sociedad/atentado-ypf-enviaron-paquete-bomba-casa-matriz-petrolera-puerto-madero_0_hT2ErAVKhd.html",
-        "imagen": "https://www.clarin.com/img/2026/12/18/d-qSWbnM3_1200x630__1.jpg",
+        "titulo": "Prisión perpetua para los policías que fueron a detener a un hombre y terminaron matándolo",
+        "link": "https://www.clarin.com/policiales/juicio-policias-atropellar-hombre-detener-termino-muerto-conoce-fallo_0_dSbk6HuYkt.html",
+        "imagen": "https://www.clarin.com/img/2024/11/18/_EohFnLDT_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Fri, 18 Dec 2026 11:40:59 +0000"
+        "fecha": "Fri, 18 Dec 2026 09:01:42 +0000"
       },
       {
         "titulo": "Paro de aeronáuticos: cómo saber si tu vuelo estará afectado por la medida de fuerza",
         "link": "https://www.c5n.com/sociedad/paro-aeronauticos-como-saber-si-tu-vuelo-estara-afectado-la-medida-fuerza-n257459",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2ed2231dac45c57800ec149f02c6f9d6/adjuntos/326/imagenes/000/416/0000416057/1200x675/smart/partidas-aviones.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 14:47:00 -0300"
       },
@@ -303,16 +324,16 @@
         "fecha": "Fri, 18 Dec 2026 17:25:20 +0000"
       },
       {
-        "titulo": "Prisión perpetua para los policías que fueron a detener a un hombre y terminaron matándolo",
-        "link": "https://www.clarin.com/policiales/juicio-policias-atropellar-hombre-detener-termino-muerto-conoce-fallo_0_dSbk6HuYkt.html",
-        "imagen": "https://www.clarin.com/img/2024/11/18/_EohFnLDT_1200x630__1.jpg",
+        "titulo": "Estaba siendo juzgado en los tribunales de Morón, hizo un acting y se tiró por la ventana de un segundo piso para escapar",
+        "link": "https://www.clarin.com/policiales/juzgado-tribunales-moron-hizo-acting-tiro-ventana-segundo-piso-escapar_0_M7Kl3uWIeD.html",
+        "imagen": "https://www.clarin.com/img/2026/12/18/0uNEWmi2R_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Fri, 18 Dec 2026 09:01:42 +0000"
+        "fecha": "Fri, 18 Dec 2026 07:04:56 +0000"
       },
       {
         "titulo": "Aparecieron con vida los turistas que eran intensamente buscados en El Chaltén",
         "link": "https://www.c5n.com/sociedad/aparecieron-vida-los-turistas-que-eran-intensamente-buscados-el-chalten-n257463",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2839c614a927fe63ec8ae02b1cbf7077/adjuntos/326/imagenes/000/416/0000416041/1200x675/smart/chalten-desaparecidos-18-12-26.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 14:32:00 -0300"
       },
@@ -322,27 +343,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/R2T654HFAJEGZMCXXMNLWQ2CY4.jpg?auth=1e60892857d4e3297e2ac06d5e141444e8aedc0ee76b562c1355c113c22d8fc8&smart=true&width=1920&height=1277",
         "fuente": "Infobae",
         "fecha": "Fri, 18 Dec 2026 17:21:07 +0000"
-      },
-      {
-        "titulo": "Estaba siendo juzgado en los tribunales de Morón, hizo un acting y se tiró por la ventana de un segundo piso para escapar",
-        "link": "https://www.clarin.com/policiales/juzgado-tribunales-moron-hizo-acting-tiro-ventana-segundo-piso-escapar_0_M7Kl3uWIeD.html",
-        "imagen": "https://www.clarin.com/img/2026/12/18/0uNEWmi2R_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Fri, 18 Dec 2026 07:04:56 +0000"
-      },
-      {
-        "titulo": "Mapa de El Niño: se incrementan las lluvias y temporales en Argentina, Uruguay y Paraguay en el inicio de 2027",
-        "link": "https://www.c5n.com/sociedad/mapa-el-nino-se-incrementan-las-lluvias-y-temporales-argentina-uruguay-y-paraguay-el-inicio-2027-n257460",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Fri, 18 Dec 2026 14:22:00 -0300"
-      },
-      {
-        "titulo": "Tragedia en Córdoba: un alumno de 17 años ingresó armado a una escuela, disparó varias veces y se quitó la vida",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/18/tragedia-en-cordoba-un-alumno-de-17-anos-ingreso-armado-a-una-escuela-disparo-varias-veces-y-se-quito-la-vida/",
-        "imagen": "https://www.infobae.com/resizer/v2/GYZDVL7Y3RAO3G4QYRZTLCMJ7E.png?auth=ed395f055a31ca275a76790014645ade2c5de3a8da789687c83bf88336cfd14b&smart=true&width=1193&height=621",
-        "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 16:59:04 +0000"
       }
     ],
     "internacional": [
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/c9f169102c5839e90683cd6cc39626d6/adjuntos/326/imagenes/000/415/0000415992/1200x675/smart/gemini-notebook.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 23:39:00 -0300"
+      },
+      {
+        "titulo": "Estos son los juegos de trenes y Navidad que trae Steam: regala un juego y expansiones",
+        "link": "https://www.infobae.com/tecno/2026/12/18/estos-son-los-juegos-de-trenes-y-navidad-que-trae-steam-regala-un-juego-y-expansiones/",
+        "imagen": "https://www.infobae.com/resizer/v2/UNABTG6VF5DK7N7MN7ULJLGBXI.jpg?auth=9d109c25f704d1e0b9c92fb6718d73124049d6b8feb612509b37c23c74acfb97&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 18 Dec 2026 18:56:25 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Ingreso 2027: casi 35 mil estudiantes ya se anotaron en la UNLP",
-        "link": "https://www.eldia.com/la-ciudad/cerca-de-35-mil-estudiantes-ya-se-preinscribieron-en-la-unlp-para-2027-fuerte-crecimiento-de-las-tecnicaturas-la-ciudad_1797620243",
+        "titulo": "Los rostros del desastre que deja El Niño en Latinoamérica",
+        "link": "https://www.eldia.com/opinion/los-rostros-del-desastre-que-deja-el-nino-en-latinoamerica-opinion_1797622124",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 19:01:32 GMT"
+        "fecha": "Fri, 18 Dec 2026 19:28:48 GMT"
       },
       {
         "titulo": "Avanza la expropiación del predio del Olga Vázquez para cederlo a una entidad solidaria",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "Quién es el delantero uruguayo que busca Estudiantes",
-        "link": "https://www.eldia.com/deportes/quien-es-el-delantero-uruguayo-que-busca-estudiantes-deportes_1797620059",
+        "titulo": "Ingreso 2027: casi 35 mil estudiantes ya se anotaron en la UNLP",
+        "link": "https://www.eldia.com/la-ciudad/cerca-de-35-mil-estudiantes-ya-se-preinscribieron-en-la-unlp-para-2027-fuerte-crecimiento-de-las-tecnicaturas-la-ciudad_1797620243",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 18:54:22 GMT"
+        "fecha": "Fri, 18 Dec 2026 19:01:32 GMT"
       },
       {
         "titulo": "Una paciente oncológica de La Plata reclama a IOMA la medicación que necesita para su tratamiento",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 08:58:00 -0300"
       },
       {
-        "titulo": "Ranelagh: rompieron ventana de auto para robar mochila",
-        "link": "https://www.eldia.com/quilmes/ranelagh-rompieron-ventana-de-auto-para-robar-mochila-quilmes_1797617220",
+        "titulo": "Quién es el delantero uruguayo que busca Estudiantes",
+        "link": "https://www.eldia.com/deportes/quien-es-el-delantero-uruguayo-que-busca-estudiantes-deportes_1797620059",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 18:13:41 GMT"
+        "fecha": "Fri, 18 Dec 2026 18:54:22 GMT"
       }
     ]
   }
