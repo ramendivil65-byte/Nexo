@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T11:46:00.088649+00:00",
+  "actualizado": "2026-12-18T11:51:06.595322+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "\"La mejor Navidad de nuestras vidas\": la AFA recordó la conquista de la Selección argentina en Qatar 2022",
         "link": "https://www.c5n.com/deportes/la-mejor-navidad-nuestras-vidas-la-afa-recordo-la-conquista-la-seleccion-argentina-qatar-2022-n257436",
-        "imagen": "https://media.c5n.com/p/9e240851802270acbadd66287cc19230/adjuntos/326/imagenes/000/162/0000162671/1200x675/smart/seleccion-argentina-mundial-qatar-2022.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 08:25:00 -0300"
       },
@@ -279,7 +279,7 @@
         "link": "https://www.infobae.com/sociedad/policiales/2026/12/18/desactivaron-un-paquete-con-explosivos-en-el-edificio-central-de-ypf/",
         "imagen": "https://www.infobae.com/resizer/v2/JQI4EBQ22ZBZZNJ6GYMSKHNTYY.png?auth=9453cb01bc516e1f0a08bc85f18e6b2855a9774cc5f788e4d3520476d2e4da8a&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 11:42:04 +0000"
+        "fecha": "Fri, 18 Dec 2026 11:49:22 +0000"
       },
       {
         "titulo": "Estaba siendo juzgado en los tribunales de Morón, hizo un acting y se tiró por la ventana de un segundo piso para escapar",
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/6f0e5fbc8ab491ea1cf6e15889e35073/adjuntos/326/imagenes/000/415/0000415340/1200x675/smart/tiktok-celular-redes-sociales.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 10:28:00 -0300"
+      },
+      {
+        "titulo": "Retiran juguetes infantiles con chatbots de IA por contenido sexual y consejos peligrosos",
+        "link": "https://www.infobae.com/estados-unidos/2026/12/18/amazon-walmart-y-ebay-retiran-juguetes-infantiles-con-chatbots-de-ia-por-contenido-sexual-y-consejos-peligrosos/",
+        "imagen": "https://www.infobae.com/resizer/v2/E2VKP4QXDJAHDIAE6DA22VUGPA.jpg?auth=d2af369b4834bd17b39a08b1355159d8889783f0c0fd188926adf5744467ddad&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 18 Dec 2026 11:34:44 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -846,7 +846,7 @@
         "link": "https://www.eldia.com/informacion-general/dia-internacional-del-migrante-el-origen-de-la-fecha-los-motivos-que-impulsan-a-millones-de-personas-a-dejar-sus-paises-informacion-general_1797593198",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 11:28:21 GMT"
+        "fecha": "Fri, 18 Dec 2026 11:47:32 GMT"
       },
       {
         "titulo": "La Plata tendrá menos micros por el horario de verano y la reducción de frecuencias llegará al 30%",
