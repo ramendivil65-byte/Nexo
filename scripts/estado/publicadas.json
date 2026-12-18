@@ -1,18 +1,6 @@
 {
- "siguiente": 8,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Edelap anunció cortes de luz en dos zonas de La Plata y Ensenada por obras en la red",
-   "link": "https://www.0221.com.ar/la-plata/edelap-anuncio-cortes-luz-dos-zonas-la-plata-y-ensenada-obras-la-red-n138952",
-   "categoria": "local",
-   "cuando": "2026-12-14T13:56:40.829602+00:00"
-  },
-  {
-   "titulo": "Qué pasó con la actividad económica en octubre tras la caída en recesión técnica del tercer trimestre",
-   "link": "https://www.infobae.com/economia/2026/12/14/que-paso-con-la-actividad-economica-en-octubre-tras-la-caida-en-recesion-tecnica-del-tercer-trimestre/",
-   "categoria": "economia",
-   "cuando": "2026-12-14T13:57:04.251058+00:00"
-  },
   {
    "titulo": "La avivada del Beto Alonso, el gol de Alzamendi y las historias poco conocidas: a 40 años de River campeón de la Copa Intercontinental",
    "link": "https://www.infobae.com/deportes/2026/12/14/la-avivada-del-beto-alonso-el-gol-de-alzamendi-y-las-historias-poco-conocidas-a-40-anos-de-river-campeon-de-la-copa-intercontinental/",
@@ -6684,6 +6672,18 @@
    "link": "https://parabrisas.perfil.com/noticias/novedades/nissan-invertira-1400-millones-de-dolares-en-estados-unidos-para-fabricar-el-nuevo-xterra-la-proxima-frontier-y-modelos-hibridos.phtml",
    "categoria": "autos",
    "cuando": "2026-12-18T13:52:26.996805+00:00"
+  },
+  {
+   "titulo": "PAMI Santa Cruz: dos nuevas denuncias en Comodoro Py ponen bajo la lupa a funcionarios del Gobierno",
+   "link": "https://www.ambito.com/politica/pami-santa-cruz-dos-nuevas-denuncias-comodoro-py-ponen-la-lupa-funcionarios-del-gobierno-n6357358",
+   "categoria": "politica",
+   "cuando": "2026-12-18T14:02:23.425992+00:00"
+  },
+  {
+   "titulo": "Japón avanza con su mayor rearme desde la Segunda Guerra Mundial: invertirá u$s400.000 millones",
+   "link": "https://www.ambito.com/mundo/japon-avanza-su-mayor-rearme-la-segunda-guerra-mundial-invertira-us400000-millones-n6357298",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T14:02:48.040881+00:00"
   }
  ]
 }
