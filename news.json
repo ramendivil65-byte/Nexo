@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T20:50:52.256225+00:00",
+  "actualizado": "2026-12-18T20:55:44.255160+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Javier Milei anunció la última cadena nacional del año con balance de gestión: cuándo será y de qué hablará",
         "link": "https://www.c5n.com/politica/javier-milei-anuncio-la-ultima-cadena-nacional-del-ano-balance-gestion-cuando-sera-y-que-hablara-n257488",
-        "imagen": "https://media.c5n.com/p/ab97c7af6a81c4dc648ff19ac767d676/adjuntos/326/imagenes/000/392/0000392745/1200x675/smart/javier-milei-cadena-nacional-30-07-26.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 17:27:12 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Javier Milei cambió su agenda y confirmó el día y horario de la entrevista con Pedro Rosemblat",
         "link": "https://www.c5n.com/politica/javier-milei-cambio-su-agenda-y-confirmo-el-dia-y-horario-la-entrevista-pedro-rosemblat-n257487",
-        "imagen": "https://media.c5n.com/p/9f925753e8d46b355867000db216e951/adjuntos/326/imagenes/000/415/0000415529/javier-milei-entrevista.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 17:10:00 -0300"
       },
@@ -231,6 +231,13 @@
         "fecha": "Fri, 18 Dec 2026 15:14:28 GMT"
       },
       {
+        "titulo": "Milton Casco vuelve al país dispuesto a escuchar propuestas para su regreso a Gimnasia",
+        "link": "https://www.0221.com.ar/gimnasia/milton-casco-prepara-su-regreso-gimnasia-que-falta-n139215",
+        "imagen": "https://media.0221.com.ar/p/c0a0ee882782005fa0cb976dc23ec9d5/adjuntos/357/imagenes/100/289/0100289709/1200x630/1112x457:1132x477/milton-casco-atletico-nacional.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Fri, 18 Dec 2026 17:25:00 -0300"
+      },
+      {
         "titulo": "\"Hasta siempre Lobizón\": con un sentido posteo, Augusto Max se despidió de Gimnasia",
         "link": "https://www.0221.com.ar/gimnasia/con-un-sentido-posteo-augusto-max-se-despidio-gimnasia-n139211",
         "imagen": "https://media.0221.com.ar/p/f07b30458536f7c7e64862ca8406a547/adjuntos/357/imagenes/100/292/0100292011/1200x630/smart/augusto-max-gimnasia-barracas-central-1.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/17022e541e84f6582835a28e9f67612d/adjuntos/357/imagenes/100/308/0100308923/1200x630/907x760:927x780/rodrigo-auzmendi-mercado-pases-estudiantes.png",
         "fuente": "0221 Deportes",
         "fecha": "Fri, 18 Dec 2026 16:15:00 -0300"
-      },
-      {
-        "titulo": "Pese al interés de Boca, Estudiantes aún no recibió ofertas por Tiago Palacios",
-        "link": "https://www.0221.com.ar/estudiantes/pese-al-interes-boca-estudiantes-aun-no-recibio-ofertas-tiago-palacios-n139205",
-        "imagen": "https://media.0221.com.ar/p/6568a9478d24a3c9f74eb57eba318945/adjuntos/357/imagenes/100/306/0100306418/1200x630/1920x903:1940x923/estudiantes-palmeiras-tiago-palacios.jpg",
-        "fuente": "0221 Deportes",
-        "fecha": "Fri, 18 Dec 2026 14:25:00 -0300"
       },
       {
         "titulo": "Tevez festejó en el Obelisco en la previa de su partido despedida en la Bombonera",
@@ -368,11 +368,11 @@
         "fecha": "Fri, 18 Dec 2026 17:35:24 +0000"
       },
       {
-        "titulo": "La Unión Europea extiende hasta 2028 las sanciones contra ocho guatemaltecos por socavar la democracia, entre ellos la exfiscal general Consuelo Porras",
-        "link": "https://www.infobae.com/guatemala/2026/12/18/la-union-europea-extiende-hasta-2028-las-sanciones-contra-ocho-guatemaltecos-por-socavar-la-democracia-entre-ellos-la-exfiscal-general-consuelo-porras/",
-        "imagen": "https://www.infobae.com/resizer/v2/TFO6KMHLW5HZTFRGKVEUK3DRBQ.png?auth=f67276e9d6704442f7ffcd2d381a99ed07d84a32983b19e932645cf16fd9281a&smart=true&width=1536&height=1024",
+        "titulo": "Nasry Asfura promete más recursos para modernizar y equipar las Fuerzas Armadas de Honduras",
+        "link": "https://www.infobae.com/honduras/2026/12/18/nasry-asfura-promete-mas-recursos-para-modernizar-y-equipar-las-fuerzas-armadas-de-honduras/",
+        "imagen": "https://www.infobae.com/resizer/v2/2F7TMDK4TBFZRFADAQGIDLDLIU.jpeg?auth=3942f275462313deae123346e54cf74584a2cf374894b9f676f75a130178e896&smart=true&width=4096&height=2731",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 19:44:00 +0000"
+        "fecha": "Fri, 18 Dec 2026 20:54:12 +0000"
       },
       {
         "titulo": "EEUU evalúa una posible intervención militar en Cuba: qué se sabe sobre los planes del Donald Trump",
@@ -396,11 +396,11 @@
         "fecha": "Fri, 18 Dec 2026 15:53:07 +0000"
       },
       {
-        "titulo": "Honduras aprueba un presupuesto de USD 17, 700 millones para 2027, con mayores fondos para Educación y Seguridad",
-        "link": "https://www.infobae.com/honduras/2026/12/18/honduras-aprueba-un-presupuesto-de-usd-17-700-millones-para-2027-con-mayores-fondos-para-educacion-y-seguridad/",
-        "imagen": "https://www.infobae.com/resizer/v2/C7PA7PBZDZA63DZWZ5SJLVNCR4.jpeg?auth=7554deef3860165af67da929136ebb016a2c27b8ed6f84d2533e1638033dbeb5&smart=true&width=1505&height=767",
+        "titulo": "Laura Fernández enfrenta a diputado que denuncia un supuesto “narcogobierno” en Costa Rica y desacredita sus pruebas: “Una charlatanería”",
+        "link": "https://www.infobae.com/costa-rica/2026/12/18/laura-fernandez-enfrenta-a-diputado-que-denuncia-un-supuesto-narcogobierno-en-costa-rica-y-desacredita-sus-pruebas-una-charlataneria/",
+        "imagen": "https://www.infobae.com/resizer/v2/WBWVRCNUAVEWXCD3DZW46GGOB4.png?auth=c5a5106c3546c852f2c16b4945017d1951b2f8011864a4f5f7a22ac120193486&smart=true&width=2026&height=1156",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 19:43:42 +0000"
+        "fecha": "Fri, 18 Dec 2026 20:52:01 +0000"
       },
       {
         "titulo": "Luigi Mangione recibirá cadena perpetua por el asesinato del CEO de United Healthcare",
@@ -424,20 +424,20 @@
         "fecha": "Fri, 18 Dec 2026 13:39:55 +0000"
       },
       {
-        "titulo": "El salsero dominicano Johny García falleció tras un accidente de tránsito en la autopista Las Américas",
-        "link": "https://www.infobae.com/republica-dominicana/2026/12/18/el-salsero-dominicano-johny-garcia-fallecio-tras-un-accidente-de-transito-en-la-autopista-las-americas/",
-        "imagen": "https://www.infobae.com/resizer/v2/SV45MUHSIZE2NANAQNN3HOQL4A.png?auth=4d2f1e6d975d1c3ac92fb1d6e3d72a4d44c807ebfe809943cb5a6b2c9453d0ab&smart=true&width=981&height=546",
+        "titulo": "Costa Rica extradita a tres presuntos narcotraficantes a Estados Unidos, entre ellos un expresidente de un club de fútbol y un supuesto líder del Cártel del Caribe Sur",
+        "link": "https://www.infobae.com/costa-rica/2026/12/18/costa-rica-extradita-a-tres-presuntos-narcotraficantes-a-estados-unidos-entre-ellos-un-expresidente-de-un-club-de-futbol-y-un-supuesto-lider-del-cartel-del-caribe-sur/",
+        "imagen": "https://www.infobae.com/resizer/v2/BVRCJRYXSNBRXIQQJHP652Z7J4.png?auth=da7eb7853b97e7a1ba5eb9a9c6c8a1caa98994c6c4c73981bc71e61499abe7ca&smart=true&width=1572&height=930",
         "fuente": "Infobae",
-        "fecha": "Fri, 18 Dec 2026 19:43:16 +0000"
+        "fecha": "Fri, 18 Dec 2026 20:49:29 +0000"
       }
     ],
     "espectaculos": [
       {
-        "titulo": "De Cortázar a Antonioni: sesenta años de \"Blow-Up\"",
-        "link": "https://www.ambito.com/espectaculos/de-cortazar-antonioni-sesenta-anos-blow-up-n6357448",
-        "imagen": "https://media.ambito.com/p/772dcdb933028ccf1b866ce537b17112/adjuntos/239/imagenes/043/843/0043843311/1200x675/smart/blow-up-tapa.jpg",
+        "titulo": "A cancha llena, se realiza el IV Párense de Manos: todos los resultados de las peleas y qué hay detrás de su éxito",
+        "link": "https://www.ambito.com/espectaculos/a-cancha-llena-se-realiza-el-iv-parense-manos-todos-los-resultados-las-peleas-y-que-hay-detras-su-exito-n6357571",
+        "imagen": "https://media.ambito.com/p/0561c03868116fe742fd9796bb287979/adjuntos/239/imagenes/043/844/0043844054/1200x675/smart/parense-manos-iv-participantes.jpg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 18 Dec 2026 15:05:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 17:51:00 -0300"
       },
       {
         "titulo": "Párense de Manos IV EN VIVO: shows, peleas, resultados y minuto a minuto de la velada de boxeo amateur",
@@ -461,11 +461,11 @@
         "fecha": "Fri, 18 Dec 2026 20:36:32 +0000"
       },
       {
-        "titulo": "From desembarca en Netflix: el terror que elogió Stephen King y supera el 95 % de aprobación",
-        "link": "https://www.ambito.com/espectaculos/from-desembarca-netflix-el-terror-que-elogio-stephen-king-y-supera-el-95-aprobacion-n6356847",
-        "imagen": "https://media.ambito.com/p/7cb6203fd8d41f93ca726b8009aa809a/adjuntos/239/imagenes/041/540/0041540803/1200x675/smart/from3webp.png",
+        "titulo": "De Cortázar a Antonioni: sesenta años de \"Blow-Up\"",
+        "link": "https://www.ambito.com/espectaculos/de-cortazar-antonioni-sesenta-anos-blow-up-n6357448",
+        "imagen": "https://media.ambito.com/p/772dcdb933028ccf1b866ce537b17112/adjuntos/239/imagenes/043/843/0043843311/1200x675/smart/blow-up-tapa.jpg",
         "fuente": "Ámbito",
-        "fecha": "Fri, 18 Dec 2026 15:00:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 15:05:00 -0300"
       },
       {
         "titulo": "Doble transmisión de Párense de Manos IV: qué canales pasan en vivo la velada de boxeo",
@@ -489,11 +489,11 @@
         "fecha": "Fri, 18 Dec 2026 19:46:40 +0000"
       },
       {
-        "titulo": "Netflix: la miniserie española de seis capítulos que mezcla drama y suspenso",
-        "link": "https://www.ambito.com/espectaculos/netflix-la-miniserie-espanola-seis-capitulos-que-mezcla-drama-y-suspenso-n6357389",
-        "imagen": "https://media.ambito.com/p/a5f6815d286a005bfe823772da23efaf/adjuntos/239/imagenes/043/843/0043843060/1200x675/529x387:549x407/mv5bndm0mgqznjytzmu4ns00n2ywlthindutzde4m2m3ndgxotq2xkeyxkfqcgc_v1_.jpg",
+        "titulo": "From desembarca en Netflix: el terror que elogió Stephen King y supera el 95 % de aprobación",
+        "link": "https://www.ambito.com/espectaculos/from-desembarca-netflix-el-terror-que-elogio-stephen-king-y-supera-el-95-aprobacion-n6356847",
+        "imagen": "https://media.ambito.com/p/7cb6203fd8d41f93ca726b8009aa809a/adjuntos/239/imagenes/041/540/0041540803/1200x675/smart/from3webp.png",
         "fuente": "Ámbito",
-        "fecha": "Fri, 18 Dec 2026 12:52:00 -0300"
+        "fecha": "Fri, 18 Dec 2026 15:00:00 -0300"
       },
       {
         "titulo": "Párense de Manos IV en vivo: cómo ver el evento de boxeo de Luquitas Rodríguez",
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/c9f169102c5839e90683cd6cc39626d6/adjuntos/326/imagenes/000/415/0000415992/1200x675/smart/gemini-notebook.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 23:39:00 -0300"
+      },
+      {
+        "titulo": "Registro de celulares en México: las líneas con terminación 9 tienen hasta el 31 de diciembre 2026",
+        "link": "https://www.infobae.com/tecno/2026/12/18/registro-de-celulares-en-mexico-las-lineas-con-terminacion-9-tienen-hasta-el-31-de-diciembre-2026-para-vincularse/",
+        "imagen": "https://www.infobae.com/resizer/v2/KVHEIIVA6JGJLDFWR2MA5ILWVQ.jpg?auth=199bb63bf8188a522ae49aafdf4825c54d2e82490122994a0c7eda87f8d09554&smart=true&width=5500&height=3667",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 18 Dec 2026 19:27:15 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Misiones desdobla sus elecciones y se convierte en la sexta provincia en separarse de Nación",
-        "link": "https://www.eldia.com/politica-y-economia/misiones-desdobla-sus-elecciones-en-2027-y-se-convierte-en-la-sexta-provincia-en-separarse-de-nacion-politica-y-economia_1797626369",
+        "titulo": "El desempleo bajó al 8,5% en el Gran La Plata, pero en el país tocó máximos en cinco años",
+        "link": "https://www.eldia.com/politica-y-economia/el-desempleo-bajo-al-8-5-en-el-gran-la-plata-pero-en-el-pais-toco-maximos-en-cinco-anos-politica-y-economia_1797626524",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 20:41:37 GMT"
+        "fecha": "Fri, 18 Dec 2026 20:46:46 GMT"
       },
       {
         "titulo": "Organizan una fiesta navideña en La Plata y repartirán más de 1.500 juguetes",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "Tras su gira por Estados Unidos, Javier Milei realizará una cadena nacional este martes",
-        "link": "https://www.eldia.com/politica-y-economia/tras-su-gira-por-estados-unidos-javier-milei-realizara-una-cadena-nacional-este-martes-politica-y-economia_1797625451",
+        "titulo": "El desempleo subió al 8,3% y alcanzó su nivel más alto en cinco años",
+        "link": "https://www.eldia.com/politica-y-economia/el-desempleo-subio-al-8-3-y-alcanzo-su-nivel-mas-alto-en-cinco-anos-politica-y-economia_1797626248",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 20:25:12 GMT"
+        "fecha": "Fri, 18 Dec 2026 20:37:28 GMT"
       },
       {
         "titulo": "Los comercios de La Plata preparan una maratón de descuentos antes de Navidad",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 08:58:00 -0300"
       },
       {
-        "titulo": "Tini Stoessel y De Paul: ¿Cuánto salió el castillo que construyeron para su boda?",
-        "link": "https://www.eldia.com/espectaculos/tini-stoessel-y-de-paul-cuanto-salio-el-castillo-que-construyeron-para-su-boda-espectaculos_1797623788",
+        "titulo": "Nuevos afiches de Kicillof en La Plata agitan la carrera presidencial",
+        "link": "https://www.eldia.com/politica-y-economia/nuevos-afiches-de-kicillof-en-la-plata-agitan-la-carrera-presidencial-politica-y-economia_1797625215",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 19:56:31 GMT"
+        "fecha": "Fri, 18 Dec 2026 20:20:15 GMT"
       }
     ]
   }
