@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Manchester City, por la remontada más importante de su historia: empezó la apelación por las irregularidades financieras en la Premier League",
-   "link": "https://www.clarin.com/deportes/manchester-city-remontada-importante-historia-empezo-apelacion-irregularidades-financieras-premier-league_0_qwo2US2M6y.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-14T21:51:43.641165+00:00"
-  },
   {
    "titulo": "Mick Jagger y Robert De Niro interpretaron a los padres de la Virgen María en una polémica parodia del pesebre viviente",
    "link": "https://www.clarin.com/espectaculos/mick-jagger-robert-niro-interpretaron-padres-virgen-maria-polemica-parodia-pesebre-viviente_0_v3dOOBsiAV.html",
@@ -6060,6 +6054,24 @@
    "link": "https://www.infobae.com/teleshow/2026/12/18/lourdes-sanchez-respondio-al-ataque-de-yanina-latorre-por-dejar-a-su-hijo-en-buenos-aires-hay-verdades-que-guardo-en-silencio/",
    "categoria": "espectaculos",
    "cuando": "2026-12-18T21:47:27.138053+00:00"
+  },
+  {
+   "titulo": "“Era alegre y muy simpática”: despiden a Johanny Núñez, joven creadora de contenido que murió en accidente en Honduras",
+   "link": "https://www.infobae.com/honduras/2026/12/18/era-alegre-y-muy-simpatica-despiden-a-johanny-nunez-joven-creadora-de-contenido-que-murio-en-accidente-en-honduras/",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T21:52:08.083900+00:00"
+  },
+  {
+   "titulo": "El riesgo país cayó por cuarto día consecutivo y las acciones argentinas repuntaron con el impulso de Wall Street",
+   "link": "https://www.infobae.com/economia/2026/12/18/el-riesgo-pais-cayo-por-cuarto-dia-consecutivo-y-las-acciones-argentinas-repuntaron-con-el-impulso-de-wall-street/",
+   "categoria": "economia",
+   "cuando": "2026-12-18T21:52:32.462293+00:00"
+  },
+  {
+   "titulo": "República Dominicana avanza hacia un expediente único de salud de formato digital",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/18/republica-dominicana-avanza-hacia-un-expediente-unico-de-salud-de-formato-digital/",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T21:52:55.888494+00:00"
   }
  ]
 }
