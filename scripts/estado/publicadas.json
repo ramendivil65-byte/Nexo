@@ -1,36 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "SpaceX de Elon Musk planea levantar un muro de 20 metros alrededor de su centro de datos para reducir el ruido",
-   "link": "https://www.infobae.com/tecno/2026/12/14/spacex-de-elon-musk-planea-levantar-un-muro-de-20-metros-alrededor-de-su-centro-de-datos-para-reducir-el-ruido/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-14T12:21:44.958658+00:00"
-  },
-  {
-   "titulo": "El piloto de avión que se estrelló durante una exhibición en Santa Teresita explicó qué fue lo que pasó",
-   "link": "https://www.c5n.com/sociedad/el-piloto-avion-que-se-estrello-una-exhibicion-santa-teresita-explico-que-fue-lo-que-paso-n256996",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-14T12:22:11.065254+00:00"
-  },
-  {
-   "titulo": "Cuánta vitamina D necesitan los adultos después de los 50 años y qué factores pueden aumentar los requerimientos de este nutriente",
-   "link": "https://www.infobae.com/salud/2026/12/14/cuanta-vitamina-d-necesitan-los-adultos-despues-de-los-50-anos-y-que-factores-pueden-aumentar-los-requerimientos-de-este-nutriente/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-14T12:22:33.969240+00:00"
-  },
-  {
-   "titulo": "Tragedia en China: un terremoto dejó al menos 61 muertos y hay decenas de personas atrapadas entre los escombros",
-   "link": "https://www.c5n.com/mundo/tragedia-china-un-terremoto-dejo-al-menos-61-muertos-y-hay-decenas-personas-atrapadas-los-escombros-n256995",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T12:22:59.797075+00:00"
-  },
-  {
-   "titulo": "Eden Phillpotts, escritor inglés: “El universo está lleno de cosas mágicas, esperando pacientemente a que nuestra inteligencia se agudice”",
-   "link": "https://www.infobae.com/cultura/2026/12/14/eden-phillpotts-escritor-ingles-el-universo-esta-lleno-de-cosas-magicas-esperando-pacientemente-a-que-nuestra-inteligencia-se-agudice/",
-   "categoria": "internacional",
-   "cuando": "2026-12-14T12:23:26.055798+00:00"
-  },
   {
    "titulo": "Navidad 2026: ¿Cómo evitar que los gastos hormiga se coman el aguinaldo de los salvadoreños?",
    "link": "https://www.infobae.com/el-salvador/2026/12/14/navidad-2026-como-evitar-que-los-gastos-hormiga-se-coman-el-aguinaldo-de-los-salvadorenos/",
@@ -6696,6 +6666,24 @@
    "link": "https://www.infobae.com/teleshow/2026/12/18/carmen-barbieri-debio-ser-internada-nuevamente-y-hablo-desde-la-clinica-estoy-esperando-los-resultados/",
    "categoria": "espectaculos",
    "cuando": "2026-12-18T12:23:54.456325+00:00"
+  },
+  {
+   "titulo": "PHP corrige cinco fallas críticas que permiten ejecutar código en servidores de millones de sitios web",
+   "link": "https://www.infobae.com/tecno/2026/12/18/php-corrige-cinco-fallas-criticas-que-permiten-ejecutar-codigo-en-servidores-de-millones-de-sitios-web/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-18T12:26:36.684961+00:00"
+  },
+  {
+   "titulo": "Salvaje crimen en San Martín: un entrenador de fútbol infantil fue asesinado a puñaladas frente a su hija",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/17/salvaje-crimen-en-san-martin-un-entrenador-de-futbol-infantil-fue-asesinado-a-punaladas-frente-a-sus-hijos/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-18T12:27:01.061904+00:00"
+  },
+  {
+   "titulo": "Cuál es el condimento que puede ayudar a proteger el cerebro ante el Alzhéimer, según un neurólogo",
+   "link": "https://www.infobae.com/salud/2026/12/18/cual-es-el-condimento-que-puede-ayudar-a-proteger-el-cerebro-ante-el-alzheimer-segun-un-neurologo/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-18T12:27:25.732025+00:00"
   }
  ]
 }
