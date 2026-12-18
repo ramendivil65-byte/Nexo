@@ -1,30 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "“Me solté un segundo antes del choque”: habló la mujer que se colgó de su auto para evitar que se lo robaran en Temperley",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/14/me-solte-un-segundo-antes-del-choque-hablo-la-mujer-que-se-colgo-de-su-auto-para-evitar-que-se-lo-robaran-en-temperley/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-14T22:26:44.753191+00:00"
-  },
-  {
-   "titulo": "La investigación que cercaba al funcionario del PAMI en Santa Cruz antes de su muerte: proveedores, coimas y transferencias bajo sospecha",
-   "link": "https://www.ambito.com/politica/la-investigacion-que-cercaba-al-funcionario-del-pami-santa-cruz-antes-su-muerte-proveedores-coimas-y-transferencias-sospecha-n6355804",
-   "categoria": "politica",
-   "cuando": "2026-12-14T22:27:09.122725+00:00"
-  },
-  {
-   "titulo": "Argentina y EEUU firmaron un acuerdo para impulsar inversiones en IA, energía nuclear y el espacio",
-   "link": "https://www.ambito.com/politica/argentina-y-eeuu-firmaron-un-acuerdo-impulsar-inversiones-ia-energia-nuclear-y-el-espacio-n6355838",
-   "categoria": "politica",
-   "cuando": "2026-12-14T22:27:32.976160+00:00"
-  },
-  {
-   "titulo": "Cómo bloquear chats en ChatGPT con un PIN de 4 dígitos y qué no protege",
-   "link": "https://www.infobae.com/tecno/2026/12/14/como-bloquear-chats-en-chatgpt-con-un-pin-de-4-digitos-y-que-no-protege/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-14T22:31:53.066086+00:00"
-  },
   {
    "titulo": "Tesla convierte el maletero del Model Y en un accesorio para bañar perros o gatos",
    "link": "https://www.infobae.com/tecno/2026/12/14/tesla-convierte-el-maletero-del-model-y-en-un-accesorio-para-banar-perros-o-gatos/",
@@ -6054,6 +6030,36 @@
    "link": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-rodrigo-auzmendi-intimo-reclamo-libre-pase-queretaro-banfield-estudiantes_0_CIfiyJL5oK.html",
    "categoria": "deportes",
    "cuando": "2026-12-18T22:28:41.300447+00:00"
+  },
+  {
+   "titulo": "Maxi López le regaló una estatua a Wanda Nara por sus 40 años y ella estalló: “Lo odio, me arruinó la fiesta”",
+   "link": "https://www.infobae.com/teleshow/2026/12/18/maxi-lopez-le-regalo-una-estatua-a-wanda-nara-por-sus-40-anos-y-ella-estallo-lo-odio-me-arruino-la-fiesta/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-18T22:32:08.937506+00:00"
+  },
+  {
+   "titulo": "Golpe a la energía en Cuba: Estados Unidos sanciona a importadoras de paneles solares chinos y a un banco británico",
+   "link": "https://www.clarin.com/mundo/golpe-energia-cuba-estados-unidos-sanciona-importadoras-paneles-solares-chinos-banco-britanico_0_4fsSAXBbJS.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-18T22:32:32.112007+00:00"
+  },
+  {
+   "titulo": "Mindlin ratifica sus inversiones en Argentina pese a la volatilidad financiera",
+   "link": "https://www.clarin.com/energia-y-mineria/mindlin-ratifica-inversiones-argentina-pese-volatilidad-financiera_0_zha0oo1f5F.html",
+   "categoria": "economia",
+   "cuando": "2026-12-18T22:32:56.269437+00:00"
+  },
+  {
+   "titulo": "Azconzábal arrancó en Central Córdoba antes del anuncio oficial: \"Hay que armar un plantel de cero en 30 días\"",
+   "link": "https://www.ole.com.ar/futbol-primera/juanmanuelazconzabal-centralcordoba-santiagodelestero-ramirocarrera-fabiannoguera-mauriciomartinez-miltongimenez-marcosmachado-mateomaldonado_0_vfKzooVBt4.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-18T22:33:19.796592+00:00"
+  },
+  {
+   "titulo": "El desempleo subió a 8,3%, el número más alto desde 2021",
+   "link": "https://www.clarin.com/economia/desempleo-subio-83-numero-alto-2021_0_lB7OI4M3eW.html",
+   "categoria": "economia",
+   "cuando": "2026-12-18T22:33:42.355066+00:00"
   }
  ]
 }
