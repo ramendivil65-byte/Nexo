@@ -1,18 +1,6 @@
 {
- "siguiente": 1,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Roland Garros generó más de u$s480 millones para la economía francesa en 2026",
-   "link": "https://www.ambito.com/deportes/roland-garros-genero-mas-us480-millones-la-economia-francesa-2026-n6355966",
-   "categoria": "deportes",
-   "cuando": "2026-12-15T15:16:45.834683+00:00"
-  },
-  {
-   "titulo": "Estados Unidos exigirá a Amazon, Temu y AliExpress mostrar un código obligatorio en los dispositivos que venden",
-   "link": "https://www.infobae.com/tecno/2026/12/15/estados-unidos-exigira-a-amazon-temu-y-aliexpress-mostrar-un-codigo-obligatorio-en-los-dispositivos-que-venden/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-15T15:17:10.180484+00:00"
-  },
   {
    "titulo": "\"Cómo jubilarse rico\", el libro con recomendaciones para planificar el retiro con libertad financiera",
    "link": "https://www.infobae.com/economia/2026/12/15/como-jubilarse-rico-el-libro-con-recomendaciones-para-planificar-el-retiro-con-libertad-financiera/",
@@ -5100,6 +5088,24 @@
    "link": "https://www.0221.com.ar/la-plata/las-farmacias-la-plata-y-la-provincia-se-declararon-crisis-y-advierten-que-hay-faltantes-medicamentos-n139236",
    "categoria": "local",
    "cuando": "2026-12-19T15:12:19.765717+00:00"
+  },
+  {
+   "titulo": "Haití: Médicos Sin Fronteras reportó al menos 300 muertos por la violencia armada en Carrefour",
+   "link": "https://www.infobae.com/el-salvador/2026/12/19/haiti-medicos-sin-fronteras-reporto-al-menos-300-muertos-por-la-violencia-armada-en-carrefour/",
+   "categoria": "internacional",
+   "cuando": "2026-12-19T15:17:26.056801+00:00"
+  },
+  {
+   "titulo": "Un experto en longevidad de 73 años cuestionó la obsesión por el entrenamiento: “Hay que caminar más”",
+   "link": "https://www.infobae.com/salud/2026/12/19/un-experto-en-longevidad-de-73-anos-cuestiono-la-obsesion-por-el-entrenamiento-hay-que-caminar-mas/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-19T15:17:51.307395+00:00"
+  },
+  {
+   "titulo": "El frío se instala en las alturas mientras los vientos nortes cruzan El Salvador este fin de semana",
+   "link": "https://www.infobae.com/el-salvador/2026/12/19/el-frio-se-instala-en-las-alturas-mientras-los-vientos-nortes-cruzan-el-salvador-este-fin-de-semana/",
+   "categoria": "internacional",
+   "cuando": "2026-12-19T15:18:14.874211+00:00"
   }
  ]
 }
