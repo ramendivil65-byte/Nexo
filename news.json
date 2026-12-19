@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T08:20:56.067303+00:00",
+  "actualizado": "2026-12-19T08:25:42.181694+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/c9f169102c5839e90683cd6cc39626d6/adjuntos/326/imagenes/000/415/0000415992/1200x675/smart/gemini-notebook.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 23:39:00 -0300"
+      },
+      {
+        "titulo": "Google eliminará la aplicación Nest el 25 de enero de 2027: esto es lo que debes hacer desde ahora",
+        "link": "https://www.infobae.com/tecno/2026/12/19/google-eliminara-la-aplicacion-nest-el-25-de-enero-de-2027-esto-es-lo-que-debes-hacer-desde-ahora/",
+        "imagen": "https://www.infobae.com/resizer/v2/6BCKSANZBJFKFE23SW6ZI7MCYI.jpg?auth=ebd020e1942d751d7afd429d688de4f10fcd917f68d09f3130b037fac5d01da7&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Tecno",
+        "fecha": "Sat, 19 Dec 2026 01:22:46 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Las ofertas en El Nene para este fin de semana",
-        "link": "https://www.eldia.com/marcasytendencias/2026-5-9-4-0-0-las-ofertas-en-el-nene-para-este-fin-de-semana-marcasytendencias",
+        "titulo": "Vellezo presenta sus promociones especiales de Navidad con descuentos en helados",
+        "link": "https://www.eldia.com/marcasytendencias/vellezo-presenta-sus-promociones-especiales-de-navidad-con-descuentos-en-helados-marcasytendencias_1797663600",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 19 Dec 2026 00:44:59 GMT"
+        "fecha": "Sat, 19 Dec 2026 00:39:39 GMT"
       },
       {
         "titulo": "Los Tilos despidió el año con un divertido videoclip y chicanas a sus rivales del rugby",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "River y Belgrano definen al último campeón del año",
-        "link": "https://www.eldia.com/deportes/river-y-belgrano-definen-al-ultimo-campeon-del-ano-deportes_1797663184",
+        "titulo": "Beltrán y Zelarayán ya empezaron la final",
+        "link": "https://www.eldia.com/deportes/beltran-y-zelarayan-ya-empezaron-la-final-deportes_1797663124",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 19 Dec 2026 06:53:04 GMT"
+        "fecha": "Sat, 19 Dec 2026 06:52:04 GMT"
       },
       {
         "titulo": "La Plata recuperó un servicio diario de micros a un pueblo turístico y poco explotado",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 08:58:00 -0300"
       },
       {
-        "titulo": "Un cruce con mucha rivaliad",
-        "link": "https://www.eldia.com/deportes/un-cruce-con-mucha-rivaliad-deportes_1797663064",
+        "titulo": "Así será el Operativo de seguridad en el Mario Kempes de Córdoba",
+        "link": "https://www.eldia.com/deportes/asi-sera-el-operativo-de-seguridad-en-el-mario-kempes-de-cordoba-deportes_1797663004",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 19 Dec 2026 06:51:04 GMT"
+        "fecha": "Sat, 19 Dec 2026 06:50:04 GMT"
       }
     ]
   }
