@@ -1,30 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Quién es Beauden Barrett, el All Black que romperá el mercado y será el segundo rugbier mejor pago del mundo",
-   "link": "https://www.clarin.com/deportes/beauden-barrett-all-black-rompera-mercado-segundo-rugbier-mejor-pago-mundo_0_L2OJm6EgRW.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-15T15:52:12.051817+00:00"
-  },
-  {
-   "titulo": "La Justicia allanó el hospital de PAMI que La Cámpora inauguró dos veces pero que nunca se terminó",
-   "link": "https://www.clarin.com/zonales/justicia-allano-hospital-pami-campora-inauguro-veces-termino_0_AT8BgVFEJe.html",
-   "categoria": "politica",
-   "cuando": "2026-12-15T15:52:35.883222+00:00"
-  },
-  {
-   "titulo": "Un paisaje que parecía artificial: la historia geológica detrás de la calzada amarilla que despertó teorías sobre la Atlántida",
-   "link": "https://www.infobae.com/america/ciencia-america/2026/12/15/un-paisaje-que-parecia-artificial-la-historia-geologica-detras-de-la-calzada-amarilla-que-desperto-teorias-sobre-la-atlantida/",
-   "categoria": "internacional",
-   "cuando": "2026-12-15T15:53:01.560438+00:00"
-  },
-  {
-   "titulo": "En los nueve primeros meses del año cerraron 10.867 empresas empleadoras en todo el país",
-   "link": "https://www.clarin.com/economia/primeros-meses-ano-cerraron-10867-empresas-empleadoras-pais_0_NX1ijrqfdl.html",
-   "categoria": "economia",
-   "cuando": "2026-12-15T15:53:25.338595+00:00"
-  },
   {
    "titulo": "Multan a Meta con 275 millones de euros por bloquear los \"árbitros\" de la publicidad",
    "link": "https://www.infobae.com/tecno/2026/12/15/multan-a-meta-con-275-millones-de-euros-por-bloquear-los-arbitros-de-la-publicidad/",
@@ -5052,6 +5028,12 @@
    "link": "https://www.infobae.com/america/america-latina/2026/12/19/golpe-al-narco-ecuador-y-eeuu-decomisaron-mas-de-dos-toneladas-de-cocaina-en-galapagos/",
    "categoria": "internacional",
    "cuando": "2026-12-19T15:52:20.006941+00:00"
+  },
+  {
+   "titulo": "El mapa del desempleo en Argentina: las ciudades y regiones con mayor tasa de desocupación",
+   "link": "https://www.c5n.com/economia/el-mapa-del-desempleo-argentina-las-ciudades-y-regiones-mayor-tasa-desocupacion-n257539",
+   "categoria": "economia",
+   "cuando": "2026-12-19T15:56:16.506067+00:00"
   }
  ]
 }
