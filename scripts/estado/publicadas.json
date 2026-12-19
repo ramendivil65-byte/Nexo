@@ -1,24 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "De Tinder a SpaceX y Kalshi: cómo Justin Mateen construyó una fortuna de US$ 1.000 millones como inversor",
-   "link": "https://www.infobae.com/tecno/2026/12/15/de-tinder-a-spacex-y-kalshi-como-justin-mateen-construyo-una-fortuna-de-us-1000-millones-como-inversor/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-15T14:21:51.931590+00:00"
-  },
-  {
-   "titulo": "El Niño y las lluvias aumentan el caudal del río Paraná en el Litoral: por qué se esperan nuevas crecidas hasta fin de año",
-   "link": "https://www.infobae.com/america/medio-ambiente/2026/12/15/el-nino-y-las-lluvias-aumentan-el-caudal-del-rio-parana-en-el-litoral-por-que-se-esperan-nuevas-crecidas-hasta-fin-de-ano/",
-   "categoria": "internacional",
-   "cuando": "2026-12-15T14:22:16.408756+00:00"
-  },
-  {
-   "titulo": "Los 5 juveniles de Boca Juniors que fueron citados para iniciar la pretemporada con la Primera",
-   "link": "https://www.infobae.com/deportes/2026/12/15/los-5-juveniles-de-boca-juniors-que-fueron-citados-para-iniciar-la-pretemporada-con-la-primera/",
-   "categoria": "deportes",
-   "cuando": "2026-12-15T14:22:40.827588+00:00"
-  },
   {
    "titulo": "Ámbito Financiero celebra sus 50 años con un libro que repasa medio siglo de historia argentina",
    "link": "https://www.ambito.com/politica/ambito-financiero-celebra-sus-50-anos-un-libro-que-repasa-medio-siglo-historia-argentina-n6355600",
@@ -5112,6 +5094,24 @@
    "link": "https://www.infobae.com/teleshow/2026/12/19/la-despedida-que-mirtha-legrand-hizo-hace-80-anos-y-nadie-creyo-me-dedicare-por-entero-a-mi-hogar/",
    "categoria": "espectaculos",
    "cuando": "2026-12-19T14:22:44.438081+00:00"
+  },
+  {
+   "titulo": "El sube y baja de Bitcoin: cuál es su valor este 19 de diciembre",
+   "link": "https://www.infobae.com/tecno/2026/12/19/el-sube-y-baja-de-bitcoin-cual-es-su-valor-este-19-de-diciembre/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-19T14:26:22.624390+00:00"
+  },
+  {
+   "titulo": "Clausuraron un puesto de venta de alimentos y detectaron irregularidades en otros cuatro del estadio de Vélez",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/19/clausuraron-un-puesto-de-venta-de-alimentos-y-detectaron-irregularidades-en-otros-cuatro-del-estadio-de-velez/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-19T14:26:46.160331+00:00"
+  },
+  {
+   "titulo": "Qué tener en cuenta al planificar las vacaciones para evitar lesiones y otros problemas de salud",
+   "link": "https://www.infobae.com/salud/2026/12/19/que-tener-en-cuenta-al-planificar-las-vacaciones-para-evitar-lesiones-y-otros-problemas-de-salud/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-19T14:27:09.897444+00:00"
   }
  ]
 }
