@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "La Bolsa porteña sube y el riesgo país opera estable a la espera de la reunión de Caputo en Estados Unidos",
-   "link": "https://www.infobae.com/economia/2026/12/15/la-bolsa-portena-sube-y-el-riesgo-pais-opera-estable-a-la-espera-de-la-reunion-de-caputo-en-estados-unidos/",
-   "categoria": "economia",
-   "cuando": "2026-12-15T15:51:44.617803+00:00"
-  },
   {
    "titulo": "Quién es Beauden Barrett, el All Black que romperá el mercado y será el segundo rugbier mejor pago del mundo",
    "link": "https://www.clarin.com/deportes/beauden-barrett-all-black-rompera-mercado-segundo-rugbier-mejor-pago-mundo_0_L2OJm6EgRW.html",
@@ -5046,6 +5040,18 @@
    "link": "https://www.infobae.com/teleshow/2026/12/19/la-joaqui-se-fue-del-cumple-de-wanda-nara-para-no-cruzarse-con-luck-ra-su-misterioso-destino-y-una-noche-con-sabor-a-victoria/",
    "categoria": "espectaculos",
    "cuando": "2026-12-19T15:47:03.088148+00:00"
+  },
+  {
+   "titulo": "Rogelio Frigerio logró la suspensión de las PASO en Entre Ríos y consolidó los cambios en el sistema electoral",
+   "link": "https://www.infobae.com/politica/2026/12/19/rogelio-frigerio-logro-la-suspension-de-las-paso-en-entre-rios-y-consolido-los-cambios-en-el-sistema-electoral/",
+   "categoria": "politica",
+   "cuando": "2026-12-19T15:51:55.312047+00:00"
+  },
+  {
+   "titulo": "Golpe al narco: Ecuador y EEUU decomisaron más de dos toneladas de cocaína en Galápagos",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/19/golpe-al-narco-ecuador-y-eeuu-decomisaron-mas-de-dos-toneladas-de-cocaina-en-galapagos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-19T15:52:20.006941+00:00"
   }
  ]
 }
