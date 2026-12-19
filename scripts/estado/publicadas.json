@@ -1,12 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Doble crimen de adolescentes en Uruguay: marchas en reclamo de Justicia",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/15/doble-crimen-de-adolescentes-en-uruguay-marchas-en-reclamo-de-justicia/",
-   "categoria": "internacional",
-   "cuando": "2026-12-15T14:56:46.554271+00:00"
-  },
   {
    "titulo": "Cambio en la diplomacia: Javier Milei eligió al empresario Jorge O'Reilly como embajador en Chile",
    "link": "https://www.ambito.com/politica/cambio-la-diplomacia-javier-milei-eligio-al-empresario-jorge-oreilly-como-embajador-chile-n6356049",
@@ -5094,6 +5088,30 @@
    "link": "https://www.infobae.com/estados-unidos/2026/12/19/nvidia-revelo-al-congreso-de-estados-unidos-nuevos-detalles-sobre-la-restitucion-de-jensen-huang-y-sus-charlas-con-el-equipo-de-trump/",
    "categoria": "tecnologia",
    "cuando": "2026-12-19T14:52:31.465222+00:00"
+  },
+  {
+   "titulo": "El recuerdo de un camarógrafo de La Plata herido en la Legislatura durante el estallido de 2001",
+   "link": "https://www.0221.com.ar/el-recuerdo-un-camarografo-la-plata-herido-la-legislatura-el-estallido-2001-n139004",
+   "categoria": "local",
+   "cuando": "2026-12-19T15:02:30.844141+00:00"
+  },
+  {
+   "titulo": "El estallido de diciembre de 2001: las fotografías de la peor crisis de la historia de Argentina",
+   "link": "https://www.c5n.com/politica/el-estallido-diciembre-2001-las-fotografias-la-peor-crisis-la-historia-argentina-n257536",
+   "categoria": "politica",
+   "cuando": "2026-12-19T15:02:54.675011+00:00"
+  },
+  {
+   "titulo": "Galván, el motor invisible de River que va por su propia revancha ante Belgrano",
+   "link": "https://www.ole.com.ar/river-plate/river-plate-tomas-galvan-revancha-final-trofeo-campeones_0_TA8FFehgbr.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-19T15:03:19.301445+00:00"
+  },
+  {
+   "titulo": "Cinco presidentes en menos de dos semanas: qué fue de la vida de cada uno tras la crisis de 2001",
+   "link": "https://www.c5n.com/politica/cinco-presidentes-menos-dos-semanas-que-fue-la-vida-cada-uno-la-crisis-2001-n257301",
+   "categoria": "politica",
+   "cuando": "2026-12-19T15:03:43.075371+00:00"
   }
  ]
 }
