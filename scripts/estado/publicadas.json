@@ -1,36 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "\"Fue un enfrentamiento por drogas\", aseguró la abuela de Ramiro sobre el crimen del niño en San Fernando",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/15/fue-un-enfrentamiento-por-drogas-aseguro-la-abuela-de-ramiro-sobre-el-crimen-del-nino-en-san-fernando/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-15T15:27:18.536086+00:00"
-  },
-  {
-   "titulo": "Malestar entre los periodistas del G20: denunciaron que debían pagar u$s3 por una botella de agua de la marca Trump",
-   "link": "https://www.ambito.com/mundo/malestar-los-periodistas-del-g20-denunciaron-que-debian-pagar-us3-una-botella-agua-la-marca-trump-n6356051",
-   "categoria": "politica",
-   "cuando": "2026-12-15T15:27:48.204092+00:00"
-  },
-  {
-   "titulo": "Condenan a 30 años de cárcel a un hombre tras apuñalar a su hijo de tres años en República Dominicana",
-   "link": "https://www.infobae.com/republica-dominicana/2026/12/15/condenan-a-30-anos-de-carcel-a-un-hombre-tras-apunalar-a-su-hijo-de-tres-anos-en-republica-dominicana/",
-   "categoria": "internacional",
-   "cuando": "2026-12-15T15:28:13.241097+00:00"
-  },
-  {
-   "titulo": "Gimnasia, cerca de acordar la renovación de una de sus figuras de cara al 2027 y la Sudamericana",
-   "link": "https://www.ole.com.ar/futbol-primera/gimnasia-acuerdo-renovacion-delantero-agustin-auzmendi-godoy-cruz_0_TDvfGN0iSX.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-15T15:28:37.176113+00:00"
-  },
-  {
-   "titulo": "Tensión por la ruta Punta Arenas-Malvinas: un diputado de Kast pidió que se retire el apoyo de Chile al reclamo argentino por las Islas",
-   "link": "https://www.infobae.com/politica/2026/12/15/tension-por-la-ruta-punta-arenas-malvinas-un-diputado-de-kast-pidio-que-se-retire-el-apoyo-de-chile-al-reclamo-argentino-por-las-islas/",
-   "categoria": "politica",
-   "cuando": "2026-12-15T15:29:04.531444+00:00"
-  },
   {
    "titulo": "Capturan en Panamá a un profesor colombiano condenado a 14 años de prisión por delitos sexuales contra una menor en Bogotá",
    "link": "https://www.infobae.com/panama/2026/12/15/capturan-en-panama-a-un-profesor-colombiano-condenado-a-14-anos-de-prision-por-delitos-sexuales-contra-una-menor-en-bogota/",
@@ -5082,6 +5052,36 @@
    "link": "https://www.ambito.com/espectaculos/lali-y-miranda-encontraron-bom-una-nueva-forma-hacer-pop-y-convirtieron-el-movistar-arena-una-pista-baile-n6357678",
    "categoria": "espectaculos",
    "cuando": "2026-12-19T15:27:13.334627+00:00"
+  },
+  {
+   "titulo": "Caso Micaela García: los 12 minutos claves y la coartada falsa que sellaron la condena a Néstor Pavón",
+   "link": "https://www.clarin.com/policiales/caso-micaela-garcia-12-minutos-claves-coartada-falsa-sellaron-condena-nestor-pavon_0_wWPR47nS4S.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-19T15:32:04.342166+00:00"
+  },
+  {
+   "titulo": "\"El único maní que tiene adentro\": el nuevo capítulo del duelo por redes entre Villarruel y Lemoine",
+   "link": "https://www.clarin.com/politica/unico-mani-adentro-nuevo-capitulo-duelo-redes-villarruel-lemoine_0_x02HSkVchi.html",
+   "categoria": "politica",
+   "cuando": "2026-12-19T15:32:29.044295+00:00"
+  },
+  {
+   "titulo": "Nucleoeléctrica Argentina abre una licitación para construir un reactor modular junto a Atucha",
+   "link": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+   "categoria": "economia",
+   "cuando": "2026-12-19T15:32:54.081958+00:00"
+  },
+  {
+   "titulo": "Estudiantes recibe plata fresca por la venta de Facundo Rodríguez",
+   "link": "https://www.0221.com.ar/estudiantes/estudiantes-recibe-plata-fresca-la-venta-facundo-rodriguez-n139239",
+   "categoria": "deportes",
+   "cuando": "2026-12-19T15:33:18.311113+00:00"
+  },
+  {
+   "titulo": "Seguirá preso el capo narco uruguayo acusado de ordenar dos sangrientos crímenes por venganza",
+   "link": "https://www.clarin.com/policiales/seguira-preso-capo-narco-uruguayo-acusado-ordenar-sangrientos-crimenes-venganza_0_n0M7229Miv.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-19T15:33:43.332018+00:00"
   }
  ]
 }
