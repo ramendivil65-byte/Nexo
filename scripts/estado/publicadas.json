@@ -1,12 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Alpine reveló el impacto que tuvo el road show de Colapinto en un F1 en Buenos Aires: “El amor y la pasión están ahí”",
-   "link": "https://www.infobae.com/deportes/2026/12/14/alpine-revelo-el-impacto-que-tuvo-el-road-show-de-colapinto-en-un-f1-en-buenos-aires-el-amor-y-la-pasion-estan-ahi/",
-   "categoria": "deportes",
-   "cuando": "2026-12-15T00:06:52.619957+00:00"
-  },
   {
    "titulo": "El jugado look de Sofía Gonet para las fiestas: corpiño y tanga inspirados en el Grinch",
    "link": "https://www.infobae.com/teleshow/2026/12/15/el-jugado-look-de-sofia-gonet-para-las-fiestas-corpino-y-tanga-inspirados-en-el-grinch/",
@@ -6048,6 +6042,12 @@
    "link": "https://www.infobae.com/tecno/2026/12/19/nintendo-mostrara-el-22-de-diciembre-2026-las-primeras-imagenes-de-la-pelicula-de-zelda/",
    "categoria": "tecnologia",
    "cuando": "2026-12-19T00:06:40.757232+00:00"
+  },
+  {
+   "titulo": "La causa contra Manuel Adorni cambia de fuero: la Justicia descartó el enriquecimiento ilícito y remitió la investigación por una posible evasión fiscal",
+   "link": "https://www.ambito.com/politica/la-causa-contra-manuel-adorni-cambia-fuero-la-justicia-descarto-el-enriquecimiento-ilicito-y-remitio-la-investigacion-una-posible-evasion-fiscal-n6357620",
+   "categoria": "politica",
+   "cuando": "2026-12-19T00:11:34.060658+00:00"
   }
  ]
 }
