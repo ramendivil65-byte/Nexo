@@ -1,30 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "El Gobierno rompió el silencio por el caso PAMI en Santa Cruz: qué dijo sobre Jairo Guzmán",
-   "link": "https://www.ambito.com/politica/el-gobierno-rompio-el-silencio-el-caso-pami-santa-cruz-que-dijo-jairo-guzman-n6356044",
-   "categoria": "politica",
-   "cuando": "2026-12-15T14:46:56.880801+00:00"
-  },
-  {
-   "titulo": "Investigadores agrícolas en Panamá buscan adaptar el cáñamo industrial al trópico",
-   "link": "https://www.infobae.com/panama/2026/12/15/investigadores-agricolas-en-panama-buscan-adaptar-el-canamo-industrial-al-tropico/",
-   "categoria": "internacional",
-   "cuando": "2026-12-15T14:47:21.367932+00:00"
-  },
-  {
-   "titulo": "Gimnasia se despide de Pedro Silva Torrejón y avanza con la llegada de Milton Casco",
-   "link": "https://www.0221.com.ar/gimnasia/gimnasia-se-despide-pedro-silva-torrejon-y-avanza-la-llegada-milton-casco-n139008",
-   "categoria": "deportes",
-   "cuando": "2026-12-15T14:47:46.130708+00:00"
-  },
-  {
-   "titulo": "Sin Ortega, Murillo carece de fuerza para sostener el poder y enfrentará el “cobro de facturas” del sandinismo, dice analista",
-   "link": "https://www.infobae.com/nicaragua/2026/12/15/sin-ortega-murillo-carece-de-fuerza-para-sostener-el-poder-y-enfrentara-el-cobro-de-facturas-del-sandinismo-dice-analista/",
-   "categoria": "internacional",
-   "cuando": "2026-12-15T14:48:10.872018+00:00"
-  },
   {
    "titulo": "Compras de Navidad con ahorro: todas las promociones bancarias, descuentos y reintegros",
    "link": "https://www.ambito.com/economia/compras-navidad-ahorro-todas-las-promociones-bancarias-descuentos-y-reintegros-n6356039",
@@ -5112,6 +5088,24 @@
    "link": "https://www.infobae.com/salud/2026/12/19/entrenamiento-posparto-cuando-empezar-que-ejercicios-postergar-y-como-cuidar-el-suelo-pelvico/",
    "categoria": "vida_sana",
    "cuando": "2026-12-19T14:42:40.417824+00:00"
+  },
+  {
+   "titulo": "Marco Rubio habilitó procesos de deportación contra más de 4.440 refugiados somalíes sin Green Card en EEUU",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/19/marco-rubio-habilita-procesos-de-deportacion-contra-mas-de-4440-refugiados-somalies-en-eeuu/",
+   "categoria": "internacional",
+   "cuando": "2026-12-19T14:51:41.919101+00:00"
+  },
+  {
+   "titulo": "El romántico posteo de Tini Stoessel a horas de casarse con Rodrigo de Paul",
+   "link": "https://www.c5n.com/ratingcero/el-romantico-posteo-tini-stoessel-horas-casarse-rodrigo-paul-n257537",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-19T14:52:05.928371+00:00"
+  },
+  {
+   "titulo": "Nvidia reveló al Congreso de Estados Unidos nuevos detalles sobre la restitución de Jensen Huang y sus charlas con el equipo de Trump",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/19/nvidia-revelo-al-congreso-de-estados-unidos-nuevos-detalles-sobre-la-restitucion-de-jensen-huang-y-sus-charlas-con-el-equipo-de-trump/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-19T14:52:31.465222+00:00"
   }
  ]
 }
