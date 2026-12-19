@@ -1,18 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Aprovechó sus vacaciones para investigar los sistemas de la NASA y encontró 12 fallos: quién es el joven reconocido por la agencia",
-   "link": "https://www.infobae.com/america/ciencia-america/2026/12/15/aprovecho-sus-vacaciones-para-investigar-los-sistemas-de-la-nasa-y-encontro-12-fallos-quien-es-el-joven-reconocido-por-la-agencia/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-15T16:22:11.642093+00:00"
-  },
-  {
-   "titulo": "Consejos médicos para disfrutar de estas fiestas si tiene alergias alimentarias",
-   "link": "https://www.infobae.com/salud/2026/12/15/consejos-medicos-para-disfrutar-de-estas-fiestas-si-tiene-alergias-alimentarias/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-15T16:22:36.027049+00:00"
-  },
   {
    "titulo": "La extrema derecha anunció un plan de deportación masiva de inmigrantes en Alemania",
    "link": "https://www.ambito.com/mundo/la-extrema-derecha-anuncio-un-plan-deportacion-masiva-inmigrantes-alemania-n6356072",
@@ -4938,6 +4926,30 @@
    "link": "https://www.infobae.com/salud/2026/12/19/trastornos-del-aprendizaje-senales-para-detectar-las-dificultades-a-tiempo/",
    "categoria": "vida_sana",
    "cuando": "2026-12-19T16:22:50.066309+00:00"
+  },
+  {
+   "titulo": "Tras los ataques rusos contra barcos mercantes, Rumania derribó un dron que violó su espacio aéreo sobre el mar Negro",
+   "link": "https://www.infobae.com/america/mundo/2026/12/19/tras-los-ataques-rusos-contra-barcos-mercantes-rumania-derribo-un-dron-que-violo-su-espacio-aereo-sobre-el-mar-negro/",
+   "categoria": "internacional",
+   "cuando": "2026-12-19T16:26:37.138634+00:00"
+  },
+  {
+   "titulo": "Video: Estudiantes arrancó una nueva \"Navidad Pincha\" con Juan Sebastián Verón a la cabeza",
+   "link": "https://www.0221.com.ar/estudiantes/video-estudiantes-arranco-una-nueva-navidad-pincha-juan-sebastian-veron-la-cabeza-n139242",
+   "categoria": "deportes",
+   "cuando": "2026-12-19T16:27:00.885627+00:00"
+  },
+  {
+   "titulo": "Costa Rica cerró el semestre como el único país centroamericano con pérdida neta de empleo según informe de la OIT",
+   "link": "https://www.infobae.com/costa-rica/2026/12/19/costa-rica-cerro-el-semestre-como-el-unico-pais-centroamericano-con-perdida-neta-de-empleo-segun-informe-de-la-oit/",
+   "categoria": "internacional",
+   "cuando": "2026-12-19T16:27:25.090609+00:00"
+  },
+  {
+   "titulo": "La Previa: Cómo puede Internacional Santa Tecla complicar a FAS en la final según el análisis de Josué Marroquín",
+   "link": "https://www.infobae.com/el-salvador/2026/12/19/la-previa-como-puede-internacional-santa-tecla-complicar-a-fas-en-la-final-segun-el-analisis-de-josue-marroquin/",
+   "categoria": "deportes",
+   "cuando": "2026-12-19T16:27:49.690498+00:00"
   }
  ]
 }
