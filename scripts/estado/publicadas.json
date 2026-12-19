@@ -1,36 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "Del perfume a la metanfetamina: cómo los traficantes utilizan sustancias químicas demasiado comunes para ser prohibidas",
-   "link": "https://www.clarin.com/new-york-times-international-weekly/perfume-metanfetamina-traficantes-utilizan-sustancias-quimicas-demasiado-comunes-prohibidas_0_H2fsdkFucP.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-15T15:57:04.349616+00:00"
-  },
-  {
-   "titulo": "La Argentina redujo su riesgo económico pero perdió atractivo para los inversores, según un ranking regional",
-   "link": "https://www.infobae.com/economia/2026/12/15/la-argentina-redujo-su-riesgo-economico-pero-perdio-atractivo-para-los-inversores-segun-un-ranking-regional/",
-   "categoria": "economia",
-   "cuando": "2026-12-15T15:57:27.274732+00:00"
-  },
-  {
-   "titulo": "DeepSeek admitió que entrenó su nuevo modelo con chips de Nvidia y de Huawei pese a los controles de Estados Unidos",
-   "link": "https://www.infobae.com/tecno/2026/12/15/deepseek-admitio-que-entreno-su-nuevo-modelo-con-chips-de-nvidia-y-de-huawei-pese-a-los-controles-de-estados-unidos/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-15T15:57:56.892195+00:00"
-  },
-  {
-   "titulo": "“On sale”: el trigo argentino se encuentra entre los más baratos del mundo, pero Brasil podría cambiar esa ecuación",
-   "link": "https://www.clarin.com/rural/on-sale-trigo-argentino-encuentra-baratos-mundo-brasil-podria-cambiar-ecuacion_0_rrV5QmyVO6.html",
-   "categoria": "economia",
-   "cuando": "2026-12-15T15:58:21.659906+00:00"
-  },
-  {
-   "titulo": "A la búsqueda de dólares: cuáles son las ocho puertas que golpea Caputo para cubrir los pagos de deuda antes de las elecciones",
-   "link": "https://www.clarin.com/economia/busqueda-dolares-puertas-golpea-caputo-cubrir-pagos-deuda-elecciones_0_GAszJfXwEx.html",
-   "categoria": "economia",
-   "cuando": "2026-12-15T15:58:56.200737+00:00"
-  },
   {
    "titulo": "El desesperado pedido de ayuda de una ex figura del fútbol brasileño: “Trato de conseguir dinero para pagar el alquiler y la factura de la luz”",
    "link": "https://www.infobae.com/deportes/2026/12/15/el-desesperado-pedido-de-ayuda-de-una-ex-figura-del-futbol-brasileno-trato-de-conseguir-dinero-para-pagar-el-alquiler-y-la-factura-de-la-luz/",
@@ -5028,6 +4998,18 @@
    "link": "https://www.c5n.com/economia/el-mapa-del-desempleo-argentina-las-ciudades-y-regiones-mayor-tasa-desocupacion-n257539",
    "categoria": "economia",
    "cuando": "2026-12-19T15:56:16.506067+00:00"
+  },
+  {
+   "titulo": "Encontraron con vida a Delicia Mamani en Bolivia: llevaba un año desaparecida",
+   "link": "https://www.c5n.com/sociedad/encontraron-vida-delicia-mamani-bolivia-llevaba-un-ano-desaparecida-n257541",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-19T16:02:15.624730+00:00"
+  },
+  {
+   "titulo": "Con el calor vuelven los alacranes a La Plata y los expertos dan consejos para prevenir picaduras",
+   "link": "https://www.0221.com.ar/la-plata/con-el-calor-vuelven-los-alacranes-la-plata-y-los-expertos-dan-consejos-prevenir-picaduras-n139241",
+   "categoria": "local",
+   "cuando": "2026-12-19T16:02:39.283870+00:00"
   }
  ]
 }
