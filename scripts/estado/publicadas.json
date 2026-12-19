@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "Caputo se reunió con el secretario de Energía de Estados Unidos para discutir inversiones en Vaca Muerta",
-   "link": "https://www.infobae.com/economia/2026/12/15/caputo-se-reunio-con-el-secretario-de-energia-de-estados-unidos-para-discutir-inversiones-en-vaca-muerta/",
-   "categoria": "economia",
-   "cuando": "2026-12-15T15:11:37.771541+00:00"
-  },
   {
    "titulo": "Roland Garros generó más de u$s480 millones para la economía francesa en 2026",
    "link": "https://www.ambito.com/deportes/roland-garros-genero-mas-us480-millones-la-economia-francesa-2026-n6355966",
@@ -5094,6 +5088,18 @@
    "link": "https://www.infobae.com/deportes/2026/12/19/todas-las-competencias-que-jugara-river-plate-en-2027-si-gana-el-trofeo-de-campeones/",
    "categoria": "deportes",
    "cuando": "2026-12-19T15:06:27.811397+00:00"
+  },
+  {
+   "titulo": "La confesión de Mario Pergolini en la despedida del año que dejó atónitos a Rada y Evelyn Botto: \"No me gustó\"",
+   "link": "https://www.infobae.com/teleshow/2026/12/19/la-confesion-de-mario-pergolini-en-la-despedida-del-ano-que-dejo-atonitos-a-rada-y-evelyn-botto-no-me-gusto/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-19T15:11:55.716902+00:00"
+  },
+  {
+   "titulo": "Las farmacias de La Plata y la provincia se declararon en crisis y advierten que hay faltantes de medicamentos",
+   "link": "https://www.0221.com.ar/la-plata/las-farmacias-la-plata-y-la-provincia-se-declararon-crisis-y-advierten-que-hay-faltantes-medicamentos-n139236",
+   "categoria": "local",
+   "cuando": "2026-12-19T15:12:19.765717+00:00"
   }
  ]
 }
