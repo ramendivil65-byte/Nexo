@@ -1,30 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "Extraditaron a Perú al \"Loco Joe\", un asesino que estuvo 20 años prófugo",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/15/extraditaron-a-peru-al-loco-joe-un-asesino-que-estuvo-20-anos-profugo/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-15T14:36:42.424321+00:00"
-  },
-  {
-   "titulo": "YPF Full superó el millón de hamburguesas y lanza Burga Pizza, su nueva línea junto a Rodrigo De Paul",
-   "link": "https://www.c5n.com/economia/ypf-full-supero-el-millon-hamburguesas-y-lanza-burga-pizza-su-nueva-linea-junto-rodrigo-paul-n257033",
-   "categoria": "economia",
-   "cuando": "2026-12-15T14:37:06.029061+00:00"
-  },
-  {
-   "titulo": "Mariana Fabbiani reapareció tras el problema de salud de su marido: “Mariano está bien y yo tengo que estar en casa”",
-   "link": "https://www.infobae.com/teleshow/2026/12/15/mariana-fabbiani-reaparecio-tras-el-problema-de-salud-de-su-marido-mariano-esta-bien-y-yo-tengo-que-estar-en-casa/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-15T14:37:30.008570+00:00"
-  },
-  {
-   "titulo": "La herencia de Warren Buffett: la curiosa forma en que el legendario inversor distribuyó su fortuna de USD 160.000 millones",
-   "link": "https://www.infobae.com/economia/2026/12/15/la-herencia-de-warren-buffett-la-curiosa-forma-en-que-el-legendario-inversor-distribuyo-su-fortuna-de-usd-160000-millones/",
-   "categoria": "economia",
-   "cuando": "2026-12-15T14:37:53.846744+00:00"
-  },
   {
    "titulo": "Meta explica por qué Muse es distinto a ChatGPT: “La clave no es responder preguntas, sino conocer tu contexto”",
    "link": "https://www.infobae.com/tecno/2026/12/15/meta-explica-por-que-muse-es-distinto-a-chatgpt-la-clave-no-es-responder-preguntas-sino-conocer-tu-contexto/",
@@ -5136,6 +5112,24 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/19/recorria-sudamerica-en-moto-con-el-sueno-de-llegar-a-ushuaia-pero-se-la-robaron-en-la-plata-y-quedo-varado-ofrece-una-recompensa/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-19T14:37:51.825537+00:00"
+  },
+  {
+   "titulo": "La salud se volvió viral: los riesgos de los consejos y las curas milagrosas en redes",
+   "link": "https://www.infobae.com/salud/2026/12/19/la-salud-se-volvio-viral-los-riesgos-de-los-consejos-y-las-curas-milagrosas-en-redes/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-19T14:41:53.346719+00:00"
+  },
+  {
+   "titulo": "La súper fiesta de los 40 años de Wanda por dentro: shows, baile, amor y el final de su docu-serie",
+   "link": "https://www.infobae.com/teleshow/2026/12/19/la-super-fiesta-de-los-40-anos-de-wanda-por-dentro-shows-baile-amor-y-el-final-de-su-docu-serie/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-19T14:42:16.336881+00:00"
+  },
+  {
+   "titulo": "Entrenamiento posparto: cuándo empezar, qué ejercicios postergar y cómo cuidar el suelo pélvico",
+   "link": "https://www.infobae.com/salud/2026/12/19/entrenamiento-posparto-cuando-empezar-que-ejercicios-postergar-y-como-cuidar-el-suelo-pelvico/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-19T14:42:40.417824+00:00"
   }
  ]
 }
