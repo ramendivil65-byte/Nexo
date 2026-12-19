@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Una IA descubrió en internet una infidelidad que su protagonista creía bien escondida",
-   "link": "https://www.infobae.com/tecno/2026/12/15/una-ia-descubrio-en-internet-una-infidelidad-que-su-protagonista-creia-bien-escondida/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-15T00:41:29.486500+00:00"
-  },
   {
    "titulo": "El peronismo porteño puso fecha para la elección de sus autoridades, mientras sigue la tensión por Larreta",
    "link": "https://www.ambito.com/politica/el-peronismo-porteno-puso-fecha-la-eleccion-sus-autoridades-mientras-sigue-la-tension-larreta-n6355719",
@@ -6084,6 +6078,24 @@
    "link": "https://www.clarin.com/mundo/2005-dijo-mismo-incomodo-cruce-lula-cartonera-san-pablo_0_ZWJliacVFJ.html",
    "categoria": "internacional",
    "cuando": "2026-12-19T00:33:02.185071+00:00"
+  },
+  {
+   "titulo": "Abaldo y la chance de ser la primera salida de Independiente en el mercado de pases",
+   "link": "https://www.ole.com.ar/futbol-primera/abaldo-independiente-aris-salonica-mercado-pases-salida_0_4iDiYiswDf.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-19T00:41:43.570143+00:00"
+  },
+  {
+   "titulo": "Griselda Siciliani contó cómo fue su encuentro con Luciano Castro en la boda de Esteban Lamothe: \"Incómodo y distante\"",
+   "link": "https://www.infobae.com/teleshow/2026/12/19/griselda-siciliani-conto-como-fue-su-encuentro-con-luciano-castro-en-la-boda-de-esteban-lamothe-incomodo-y-distante/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-19T00:42:06.916844+00:00"
+  },
+  {
+   "titulo": "ChatGPT llegó a Apple Watch: la aplicación sirve para hablar con el asistente personal “dot”",
+   "link": "https://www.infobae.com/tecno/2026/12/19/chatgpt-llego-a-apple-watch-la-aplicacion-sirve-para-hablar-con-el-asistente-personal-dot/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-19T00:42:32.188250+00:00"
   }
  ]
 }
