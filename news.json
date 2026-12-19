@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T01:25:46.091086+00:00",
+  "actualizado": "2026-12-19T01:31:13.122567+00:00",
   "categorias": {
     "politica": [
       {
@@ -442,7 +442,7 @@
       {
         "titulo": "Wanda Nara dejó afuera de su cumpleaños a Evangelina Anderson y revelaron el polémico motivo: \"Traicionada\"",
         "link": "https://www.c5n.com/ratingcero/wanda-nara-dejo-afuera-su-cumpleanos-evangelina-anderson-y-revelaron-el-polemico-motivo-traicionada-n257519",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/666dbf042216e398079dd375a1706bdf/adjuntos/326/imagenes/000/416/0000416326/1200x675/smart/wanda-eva-y-mauro.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 22:08:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Emiliano Vecchio se quedó con un duelo picante ante Brian Sarmiento: decisión dividida",
         "link": "https://www.c5n.com/ratingcero/emiliano-vecchio-se-quedo-un-duelo-picante-brian-sarmiento-decision-dividida-n257520",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/eecd4c933da61da2a1f5cd9e768aa061/adjuntos/326/imagenes/000/416/0000416329/1200x675/1247x411:1267x431/emiliano-vecchio.jpeg",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 21:57:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Preocupación a horas del cumpleaños de Wanda Nara: preparan un fuerte operativo de seguridad",
         "link": "https://www.c5n.com/ratingcero/preocupacion-horas-del-cumpleanos-wanda-nara-preparan-un-fuerte-operativo-seguridad-n257515",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/032caaf6459f728207fb8982989e66a1/adjuntos/326/imagenes/000/416/0000416318/1200x675/smart/wanda-nara1.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 21:21:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Una investigación de la UNLaM analiza cómo la IA podría optimizar el gasto público social",
+        "link": "https://www.ctys.com.ar/una-investigacion-de-la-unlam-analiza-como-la-ia-podria-optimizar-el-gasto-publico-social/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 18 Dec 2026 17:08:46 +0000"
+      },
+      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
+        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
+      },
+      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/c9f169102c5839e90683cd6cc39626d6/adjuntos/326/imagenes/000/415/0000415992/1200x675/smart/gemini-notebook.png",
         "fuente": "C5N",
         "fecha": "Thu, 17 Dec 2026 23:39:00 -0300"
-      },
-      {
-        "titulo": "ChatGPT llegó a Apple Watch: la aplicación sirve para hablar con el asistente personal “dot”",
-        "link": "https://www.infobae.com/tecno/2026/12/19/chatgpt-llego-a-apple-watch-la-aplicacion-sirve-para-hablar-con-el-asistente-personal-dot/",
-        "imagen": "https://www.infobae.com/resizer/v2/2KO7B3QIVNGAJO5MF6LQFAPG3U.JPG?auth=e9a909c7af7384a4d66c632643a7cdfff915bd06ce42787137c1d73141b2a363&smart=true&width=7135&height=4759",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sat, 19 Dec 2026 00:35:35 +0000"
-      },
-      {
-        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
-        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -870,11 +870,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "Tren Roca: el ramal La Plata no llega hasta Plaza Constitución por un accidente en Villa Domínico",
-        "link": "https://www.eldia.com/la-ciudad/tren-roca-el-ramal-la-plata-no-llega-hasta-plaza-constitucion-por-un-accidente-en-quilmes-la-ciudad_1797553280",
+        "titulo": "Petardos, música y hartazgo vecinal frente a la sede de la UTA",
+        "link": "https://www.eldia.com/la-ciudad/petardos-musica-y-hartazgo-vecinal-frente-a-la-sede-de-la-uta-la-ciudad_1797643040",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 19 Dec 2026 00:24:46 GMT"
+        "fecha": "Sat, 19 Dec 2026 01:19:47 GMT"
       },
       {
         "titulo": "La Plata recuperó un servicio diario de micros a un pueblo turístico y poco explotado",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 08:58:00 -0300"
       },
       {
-        "titulo": "Milei denunció dos intentos de atentado contra funcionarios",
-        "link": "https://www.eldia.com/politica-y-economia/milei-denuncio-dos-intentos-de-atentado-contra-funcionarios-politica-y-economia_1797636900",
+        "titulo": "¿Una opción menos para Estudiantes? Fernando Zuqui en el radar de un club argentino",
+        "link": "https://www.eldia.com/deportes/una-opcion-menos-para-estudiantes-fernando-zuqui-en-el-radar-de-un-club-argentino-deportes_1797639655",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 18 Dec 2026 23:35:00 GMT"
+        "fecha": "Sat, 19 Dec 2026 00:27:19 GMT"
       }
     ]
   }
