@@ -1,36 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Declaración de Tarija: qué dicen los 17 puntos del acuerdo firmado por Bolivia, Uruguay y Paraguay",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/15/declaracion-de-tarija-que-dicen-los-17-puntos-del-acuerdo-firmado-por-bolivia-uruguay-y-paraguay/",
-   "categoria": "internacional",
-   "cuando": "2026-12-15T14:17:04.507009+00:00"
-  },
-  {
-   "titulo": "Revés para Donald Trump en su intento por avanzar contra la Fed: Lisa Cook no será investigada",
-   "link": "https://www.ambito.com/economia/reves-donald-trump-su-intento-avanzar-contra-la-fed-lisa-cook-no-sera-investigada-n6356017",
-   "categoria": "economia",
-   "cuando": "2026-12-15T14:17:28.442780+00:00"
-  },
-  {
-   "titulo": "Intentaron estafar a Georgina Barbarossa: el sofisticado método con IA que casi la hace caer",
-   "link": "https://www.infobae.com/teleshow/2026/12/15/intentaron-estafar-a-georgina-barbarossa-el-sofisticado-metodo-con-ia-que-casi-la-hace-caer/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-15T14:17:53.103012+00:00"
-  },
-  {
-   "titulo": "BMW confirmó el estreno mundial del primer M3 100% eléctrico",
-   "link": "https://parabrisas.perfil.com/noticias/novedades/bmw-confirmo-el-estreno-mundial-del-primer-m3-100-electrico.phtml",
-   "categoria": "autos",
-   "cuando": "2026-12-15T14:18:16.880573+00:00"
-  },
-  {
-   "titulo": "Hoy empieza la venta de entradas para el show de Xuxa en Velez: ubicaciones, precios y cómo comprarlas",
-   "link": "https://www.ambito.com/espectaculos/hoy-empieza-la-venta-entradas-el-show-xuxa-velez-ubicaciones-precios-y-como-comprarlas-n6356030",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-15T14:18:40.218388+00:00"
-  },
   {
    "titulo": "De Tinder a SpaceX y Kalshi: cómo Justin Mateen construyó una fortuna de US$ 1.000 millones como inversor",
    "link": "https://www.infobae.com/tecno/2026/12/15/de-tinder-a-spacex-y-kalshi-como-justin-mateen-construyo-una-fortuna-de-us-1000-millones-como-inversor/",
@@ -5124,6 +5094,24 @@
    "link": "https://www.infobae.com/salud/2026/12/19/el-calzado-que-los-podologos-recomiendan-evitar-a-mujeres-mayores-de-50-anos-y-no-son-los-tacos/",
    "categoria": "vida_sana",
    "cuando": "2026-12-19T14:18:00.094479+00:00"
+  },
+  {
+   "titulo": "La escasez de pollo en Barahona y el peso que carga la cena de Nochebuena de las familias dominicanas",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/19/la-escasez-de-pollo-en-barahona-y-el-peso-que-carga-la-cena-de-nochebuena-de-las-familias-dominicanas/",
+   "categoria": "internacional",
+   "cuando": "2026-12-19T14:21:57.869600+00:00"
+  },
+  {
+   "titulo": "El año electoral amenaza con recalentar la demanda de dólares: qué hacen los argentinos con los billetes que compran",
+   "link": "https://www.infobae.com/economia/2026/12/19/el-ano-electoral-amenaza-con-recalentar-la-demanda-de-dolares-que-hacen-los-argentinos-con-los-billetes-que-compran/",
+   "categoria": "economia",
+   "cuando": "2026-12-19T14:22:21.456743+00:00"
+  },
+  {
+   "titulo": "La despedida que Mirtha Legrand hizo hace 80 años y nadie creyó: \"Me dedicaré por entero a mi hogar\"",
+   "link": "https://www.infobae.com/teleshow/2026/12/19/la-despedida-que-mirtha-legrand-hizo-hace-80-anos-y-nadie-creyo-me-dedicare-por-entero-a-mi-hogar/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-19T14:22:44.438081+00:00"
   }
  ]
 }
