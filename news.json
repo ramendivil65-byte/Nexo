@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T02:20:58.336597+00:00",
+  "actualizado": "2026-12-20T02:25:43.761863+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "Leonardo Ponzio habló tras el 4-0 de River ante Belgrano y reveló la clave del bicampeonato: \"En lo más alto\"",
         "link": "https://www.c5n.com/deportes/leonardo-ponzio-hablo-el-4-0-river-belgrano-y-revelo-la-clave-del-bicampeonato-en-lo-mas-alto-n257594",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2a45a339ab863bcd711bd5d94bb13711/adjuntos/326/imagenes/000/416/0000416657/1200x675/smart/leonardo-ponzio.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 19 Dec 2026 23:07:00 -0300"
       },
@@ -372,7 +372,7 @@
         "link": "https://www.infobae.com/el-salvador/2026/12/20/fas-vs-inter-tecla-en-vivo-la-gran-final-del-futbol-salvadoreno-minuto-a-minuto/",
         "imagen": "https://www.infobae.com/resizer/v2/UKR65JPZD5HDLO2OC6SBYGP2OI.jpeg?auth=7347aa5e5e22fc0ab549ae69e5fa4fcff2ae3a5a066b076fd409a5da736a5d6a&smart=true&width=1600&height=893",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 02:17:44 +0000"
+        "fecha": "Sun, 20 Dec 2026 02:23:09 +0000"
       },
       {
         "titulo": "China advierte a Japón sobre las líneas rojas en Taiwán",
@@ -533,11 +533,11 @@
         "fecha": "Sat, 19 Dec 2026 16:34:00 -0300"
       },
       {
-        "titulo": "Dario Amodei: quiénes son los padres y cuál es el origen del líder de Anthropic",
-        "link": "https://www.infobae.com/tecno/2026/12/20/dario-amodei-quienes-son-los-padres-y-cual-es-el-origen-del-lider-de-anthropic/",
-        "imagen": "https://www.infobae.com/resizer/v2/FCD6COTD4JHYXOXQXEO3A72IFM.JPG?auth=80d56dcec9582be0d7cfc68b9e119bd2f5821dfe2efa31936579f094593971ce&smart=true&width=3703&height=2469",
+        "titulo": "Desarrollan músculos artificiales impresos en 3D para que robots se muevan como animales acuáticos",
+        "link": "https://www.infobae.com/tecno/2026/12/20/desarrollan-musculos-artificiales-impresos-en-3d-para-que-robots-se-muevan-como-animales-acuaticos/",
+        "imagen": "https://www.infobae.com/resizer/v2/VF7P2VHD5JBOTJUMDX355YBZWM.png?auth=c6b3b5ff22849f71fd86dcecfd18de94fe1d09781d3267774f9ebff2fc8b3e64&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 20 Dec 2026 02:07:36 +0000"
+        "fecha": "Sun, 20 Dec 2026 02:20:16 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
@@ -561,11 +568,11 @@
         "fecha": "Sat, 19 Dec 2026 14:04:00 -0300"
       },
       {
-        "titulo": "Por qué un exinvestigador de Google advirtió sobre un posible “Chernóbil de la IA”",
-        "link": "https://www.infobae.com/tecno/2026/12/20/por-que-un-exinvestigador-de-google-advirtio-sobre-un-posible-chernobil-de-la-ia/",
-        "imagen": "https://www.infobae.com/resizer/v2/XOF2J3MIUXPGKQTX2J6IMR474U.jpg?auth=0ef876dbca0fc1e5882641f2462d9a53b09cdc6365f4fbe10cf7f05da80cddb3&smart=true&width=800&height=537",
+        "titulo": "Dario Amodei: quiénes son los padres y cuál es el origen del líder de Anthropic",
+        "link": "https://www.infobae.com/tecno/2026/12/20/dario-amodei-quienes-son-los-padres-y-cual-es-el-origen-del-lider-de-anthropic/",
+        "imagen": "https://www.infobae.com/resizer/v2/FCD6COTD4JHYXOXQXEO3A72IFM.JPG?auth=80d56dcec9582be0d7cfc68b9e119bd2f5821dfe2efa31936579f094593971ce&smart=true&width=3703&height=2469",
         "fuente": "Infobae Tecno",
-        "fecha": "Sun, 20 Dec 2026 01:48:47 +0000"
+        "fecha": "Sun, 20 Dec 2026 02:07:36 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -573,6 +580,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
+      },
+      {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/4056164a581f1ce7f1b42f457662f41d/adjuntos/326/imagenes/000/416/0000416045/1200x675/smart/muse-whatsapp.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 11:49:00 -0300"
-      },
-      {
-        "titulo": "Cómo liberar espacio rápido en un celular Android",
-        "link": "https://www.infobae.com/tecno/2026/12/20/como-liberar-espacio-rapido-en-un-celular-android/",
-        "imagen": "https://www.infobae.com/resizer/v2/WZKE7M4I45CHXHRIMJUQ5IRRZE.JPG?auth=2772fe87a2e572b4f6c676ffee6d6aef7a615e5f37fc29b71a7ba551d8059cbe&smart=true&width=4331&height=2887",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 20 Dec 2026 01:20:38 +0000"
-      },
-      {
-        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
-        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
