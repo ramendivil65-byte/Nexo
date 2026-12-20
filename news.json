@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T01:45:58.339967+00:00",
+  "actualizado": "2026-12-20T01:50:50.991617+00:00",
   "categorias": {
     "politica": [
       {
@@ -210,6 +210,13 @@
         "fecha": "Sun, 20 Dec 2026 01:31:55 +0000"
       },
       {
+        "titulo": "UNO POR UNO",
+        "link": "https://www.eldia.com/deportes/uno-por-uno-deportes_1797731346",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sun, 20 Dec 2026 01:49:17 GMT"
+      },
+      {
         "titulo": "Ponzio, campeón dos veces en una semana",
         "link": "https://www.eldia.com/deportes/ponzio-campeon-dos-veces-en-una-semana-deportes_1797730682",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sun, 20 Dec 2026 01:42:50 GMT"
-      },
-      {
-        "titulo": "Ángel Correa contundente tras la consagración de River Plate: \"Esta camiseta te exige pelear\"",
-        "link": "https://www.eldia.com/deportes/angel-correa-deportes_1797728690",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sun, 20 Dec 2026 01:09:18 GMT"
       },
       {
         "titulo": "Un ex Gimnasia asumirá como nuevo técnico de Independiente",
@@ -356,7 +356,7 @@
       {
         "titulo": "Insólito robo en vivo en la televisión de Brasil: el ladrón trató de huir, pero se filmó la cara",
         "link": "https://www.c5n.com/mundo/insolito-robo-vivo-la-television-brasil-el-ladron-trato-huir-pero-se-filmo-la-cara-n257578",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/cd1c9c8ee93bf4847dcfaadd3df33a48/adjuntos/326/imagenes/000/416/0000416553/1200x675/smart/robo-vivo-una-cronista-brasil.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 19 Dec 2026 22:03:00 -0300"
       },
@@ -372,7 +372,7 @@
         "link": "https://www.infobae.com/el-salvador/2026/12/20/fas-vs-inter-tecla-en-vivo-la-gran-final-del-futbol-salvadoreno-minuto-a-minuto/",
         "imagen": "https://www.infobae.com/resizer/v2/UKR65JPZD5HDLO2OC6SBYGP2OI.jpeg?auth=7347aa5e5e22fc0ab549ae69e5fa4fcff2ae3a5a066b076fd409a5da736a5d6a&smart=true&width=1600&height=893",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 01:41:02 +0000"
+        "fecha": "Sun, 20 Dec 2026 01:46:43 +0000"
       },
       {
         "titulo": "China advierte a Japón sobre las líneas rojas en Taiwán",
@@ -396,11 +396,11 @@
         "fecha": "Sat, 19 Dec 2026 21:21:29 +0000"
       },
       {
-        "titulo": "La ruta oculta hacia EE. UU.: por qué cada vez más cubanos cruzan por la deshabitada Isla de Mona",
-        "link": "https://www.infobae.com/cuba/2026/12/20/la-ruta-oculta-hacia-ee-uu-por-que-cada-vez-mas-cubanos-cruzan-por-la-deshabitada-isla-de-mona/",
-        "imagen": "https://www.infobae.com/resizer/v2/UARCOQJVPRBNPFVXCHIO22X77U.jpg?auth=c914ce7312d7effe824b286517c93270f316bc18b0fd3e789982e0b8524a0518&smart=true&width=1366&height=1010",
+        "titulo": "Las lluvias de diciembre no han sido suficientes para recuperar las reservas de agua del Canal de Panamá",
+        "link": "https://www.infobae.com/panama/2026/12/20/las-lluvias-de-diciembre-no-han-sido-suficientes-para-recuperar-las-reservas-de-agua-del-canal-de-panama/",
+        "imagen": "https://www.infobae.com/resizer/v2/ZWVLDSPXVWNCMM6KNFV5X2CKJY.jpg?auth=9af9c0f83dd6c95763bd99b4f82e2e8f6356a531cabb5e6ed737622b3f446b22&smart=true&width=6347&height=4231",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 01:32:28 +0000"
+        "fecha": "Sun, 20 Dec 2026 01:45:07 +0000"
       },
       {
         "titulo": "Lula da Silva encara cambios en su gabinete para asumir su cuarto mandato presidencial de Brasil",
@@ -424,11 +424,11 @@
         "fecha": "Sat, 19 Dec 2026 21:17:03 +0000"
       },
       {
-        "titulo": "La final del Apertura 2026 y el peso del historial que FAS lleva a su favor frente a Inter Santa Tecla",
-        "link": "https://www.infobae.com/el-salvador/2026/12/20/la-final-del-apertura-2026-y-el-peso-del-historial-que-fas-lleva-a-su-favor-frente-a-inter-santa-tecla/",
-        "imagen": "https://www.infobae.com/resizer/v2/DSAL7J6I3VH47KEFHAAD2B3244.png?auth=694f74647d5c72ccf0f33d2f83bd43da0bce49cc700a78af87531a233293b947&smart=true&width=728&height=517",
+        "titulo": "La ruta oculta hacia EE. UU.: por qué cada vez más cubanos cruzan por la deshabitada Isla de Mona",
+        "link": "https://www.infobae.com/cuba/2026/12/20/la-ruta-oculta-hacia-ee-uu-por-que-cada-vez-mas-cubanos-cruzan-por-la-deshabitada-isla-de-mona/",
+        "imagen": "https://www.infobae.com/resizer/v2/UARCOQJVPRBNPFVXCHIO22X77U.jpg?auth=c914ce7312d7effe824b286517c93270f316bc18b0fd3e789982e0b8524a0518&smart=true&width=1366&height=1010",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 01:31:08 +0000"
+        "fecha": "Sun, 20 Dec 2026 01:32:28 +0000"
       }
     ],
     "espectaculos": [
@@ -454,11 +454,11 @@
         "fecha": "Sat, 19 Dec 2026 21:00:01 +0000"
       },
       {
-        "titulo": "El look de la mamá de Rodrigo de Paul para el casamiento con Tini Stoessel: mangas transparentes y bordado en cristales",
-        "link": "https://www.infobae.com/teleshow/2026/12/20/el-look-de-la-mama-de-rodrigo-de-paul-para-el-casamiento-con-tini-stoessel-mangas-transparentes-y-bordado-en-cristales/",
-        "imagen": "https://www.infobae.com/resizer/v2/6JLLZKRMXBA7TGPL5LM3HAQNGM.png?auth=cea956aa5bb53fc9fc3886dbd3b8b1b59b2db08e3938043ff1a8417b20740a07&smart=true&width=1920&height=1080",
+        "titulo": "La boda de Tini Stoessel y Rodrigo De Paul, en vivo: los deseos de los famosos en el ingreso a la fiesta",
+        "link": "https://www.infobae.com/teleshow/2026/12/19/la-boda-de-tini-stoessel-y-rodrigo-de-paul-en-vivo-la-llegada-de-los-famosos/",
+        "imagen": "https://www.infobae.com/resizer/v2/PNR66F2KSFDUBF4743AMTBGKYY.png?auth=27390d5e0af1418c8c3502c4653b2ef19a1b0ef3b8c41038a835bd37a580f38a&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 01:26:03 +0000"
+        "fecha": "Sun, 20 Dec 2026 01:49:19 +0000"
       },
       {
         "titulo": "La serie de Harry Potter en HBO Max incorpora homenajes a Prince, David Bowie y Dolly Parton",
@@ -482,11 +482,11 @@
         "fecha": "Sat, 19 Dec 2026 20:28:59 +0000"
       },
       {
-        "titulo": "La boda de Tini Stoessel y Rodrigo De Paul, en vivo: los deseos de los famosos en el ingreso a la fiesta",
-        "link": "https://www.infobae.com/teleshow/2026/12/19/la-boda-de-tini-stoessel-y-rodrigo-de-paul-en-vivo-la-llegada-de-los-famosos/",
-        "imagen": "https://www.infobae.com/resizer/v2/PNR66F2KSFDUBF4743AMTBGKYY.png?auth=27390d5e0af1418c8c3502c4653b2ef19a1b0ef3b8c41038a835bd37a580f38a&smart=true&width=2752&height=1536",
+        "titulo": "El look de la mamá de Rodrigo de Paul para el casamiento con Tini Stoessel: mangas transparentes y bordado en cristales",
+        "link": "https://www.infobae.com/teleshow/2026/12/20/el-look-de-la-mama-de-rodrigo-de-paul-para-el-casamiento-con-tini-stoessel-mangas-transparentes-y-bordado-en-cristales/",
+        "imagen": "https://www.infobae.com/resizer/v2/6JLLZKRMXBA7TGPL5LM3HAQNGM.png?auth=cea956aa5bb53fc9fc3886dbd3b8b1b59b2db08e3938043ff1a8417b20740a07&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 01:23:17 +0000"
+        "fecha": "Sun, 20 Dec 2026 01:26:03 +0000"
       },
       {
         "titulo": "De qué murió el histórico humorista Luis Landriscina",
@@ -547,6 +547,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/4056164a581f1ce7f1b42f457662f41d/adjuntos/326/imagenes/000/416/0000416045/1200x675/smart/muse-whatsapp.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 11:49:00 -0300"
-      },
-      {
-        "titulo": "Daniela Amodei, la literata que dejó OpenAI para fundar Anthropic junto a su hermano",
-        "link": "https://www.infobae.com/tecno/2026/12/20/daniela-amodei-la-literata-que-dejo-openai-para-fundar-anthropic-junto-a-su-hermano/",
-        "imagen": "https://www.infobae.com/resizer/v2/S3CCDABXJFHOTN4W3R6IK3QICE.JPG?auth=d9a7eb46fe6e2a9ac299f7ad9caf0fc0a67d7a7d556bf856f87cf50f5acde1c1&smart=true&width=5303&height=3535",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 20 Dec 2026 00:09:14 +0000"
-      },
-      {
-        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
-        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Uno por uno: el boletín de calificaciones de los jugadores de River vs. Belgrano",
-        "link": "https://www.eldia.com/deportes/uno-por-uno-deportes_1797729353",
+        "titulo": "Ponzio, campeón dos veces en una semana",
+        "link": "https://www.eldia.com/deportes/ponzio-campeon-dos-veces-en-una-semana-deportes_1797730682",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 20 Dec 2026 01:42:50 GMT"
+        "fecha": "Sun, 20 Dec 2026 01:42:59 GMT"
       },
       {
         "titulo": "Tolosa celebró su 155° aniversario con un desfile, feria y espectáculos musicales",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Ley de Nietos: qué pasa con quienes tramitan la ciudadanía en la Región",
-        "link": "https://www.eldia.com/la-ciudad/ley-de-nietos-que-pasa-con-quienes-tramitan-la-ciudadania-en-la-region-la-ciudad_1797540925",
+        "titulo": "Ángel Correa contundente tras la consagración de River Plate: \"Esta camiseta te exige pelear\"",
+        "link": "https://www.eldia.com/deportes/angel-correa-deportes_1797728690",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 20 Dec 2026 00:43:29 GMT"
+        "fecha": "Sun, 20 Dec 2026 01:09:18 GMT"
       },
       {
         "titulo": "Aparecieron nuevos afiches de Axel Kicillof en las calles de La Plata",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "Gonzalo Montiel fue figura en River pese a estar lesionado",
-        "link": "https://www.eldia.com/deportes/gonzalo-montiel-fue-figura-en-river-pese-a-estar-lesionado-deportes_1797726044",
+        "titulo": "FOTOS | Festejo millonario en 7 y 50: hinchas de River coparon el centro de La Plata tras un nuevo título",
+        "link": "https://www.eldia.com/deportes/festejo-millonario-en-7-y-50-hinchas-de-river-coparon-el-centro-de-la-plata-tras-el-triunfo-ante-belgrano-deportes_1797727140",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 20 Dec 2026 00:24:40 GMT"
+        "fecha": "Sun, 20 Dec 2026 00:57:10 GMT"
       }
     ]
   }
