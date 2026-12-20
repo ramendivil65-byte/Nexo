@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T01:35:47.946381+00:00",
+  "actualizado": "2026-12-20T01:41:07.643811+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Claudio Vidal encabezó la entrega de viviendas y obras deportivas en Río Gallegos",
         "link": "https://www.c5n.com/politica/claudio-vidal-encabezo-la-entrega-viviendas-y-obras-deportivas-rio-gallegos-n257577",
-        "imagen": "https://media.c5n.com/p/e3131c47b75c0384beaad4f8a81c3a8d/adjuntos/326/imagenes/000/416/0000416544/1200x675/smart/image.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 19 Dec 2026 19:36:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "El estallido de diciembre de 2001: las fotografías de la peor crisis de la historia de Argentina",
         "link": "https://www.c5n.com/politica/el-estallido-diciembre-2001-las-fotografias-la-peor-crisis-la-historia-argentina-n257536",
-        "imagen": "https://media.c5n.com/p/11f5d1c029191300e1c6c604d68c70f7/adjuntos/326/imagenes/000/416/0000416358/1200x675/smart/crisis-del-2001-helicoptero.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 19 Dec 2026 11:51:00 -0300"
       },
@@ -191,16 +191,16 @@
       {
         "titulo": "Cuándo juegan River vs. Boca por la Supercopa Argentina y la Supercopa Internacional",
         "link": "https://www.c5n.com/deportes/cuando-juegan-river-vs-boca-la-supercopa-argentina-y-la-supercopa-internacional-n257589",
-        "imagen": "https://media.c5n.com/p/a8dca76ff7bc6dea8857a5d9453433df/adjuntos/326/imagenes/000/405/0000405967/1200x675/smart/boca-vs-river.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 19 Dec 2026 21:40:00 -0300"
       },
       {
-        "titulo": "Estallaron los memes por la brillante actuación del “River de Ponzio” en la goleada 4-0 sobre Belgrano en el Trofeo de Campeones",
-        "link": "https://www.infobae.com/deportes/2026/12/20/estallaron-los-memes-por-la-brillante-actuacion-del-river-de-ponzio-en-la-goleada-4-0-sobre-belgrano-en-el-trofeo-de-campeones/",
-        "imagen": "https://www.infobae.com/resizer/v2/Y7JAB4UKLVGMZJAZARND2CVN6M.jpg?auth=795a5ba3e2b46dabb347b6d815c74d6b0ae6d597b73a536f253fffe51de4c2ce&smart=true&width=1920&height=1080",
+        "titulo": "Stefano Di Carlo habló tras la victoria de River Plate en el Trofeo de Campeones: “Este es el punto de partida, ahora hay que ir por la Copa”",
+        "link": "https://www.infobae.com/deportes/2026/12/20/stefano-di-carlo-hablo-tras-la-victoria-de-river-plate-en-el-trofeo-de-campeones-este-es-el-punto-de-partida-ahora-hay-que-ir-por-la-copa/",
+        "imagen": "https://www.infobae.com/resizer/v2/NGYLBZFSQFBKNFSXK7SGTIRRSU.png?auth=58efc75fe931bae0a3270d9999d306206dd749bd057292b55a49978b39d4ae02&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 01:28:46 +0000"
+        "fecha": "Sun, 20 Dec 2026 01:35:07 +0000"
       },
       {
         "titulo": "Video: como ante Central, el buen gesto de Ángel Correa con los jugadores de Belgrano",
@@ -208,6 +208,13 @@
         "imagen": "https://www.ole.com.ar/images/2026/12/20/bifH9Tlqv_1200x630__1.jpg",
         "fuente": "Olé",
         "fecha": "Sun, 20 Dec 2026 01:03:37 +0000"
+      },
+      {
+        "titulo": "Ponzio, campeón dos veces en una semana",
+        "link": "https://www.eldia.com/deportes/ponzio-campeon-dos-veces-en-una-semana-deportes_1797730682",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sun, 20 Dec 2026 01:38:12 GMT"
       },
       {
         "titulo": "Uno por uno: el boletín de calificaciones de los jugadores de River vs. Belgrano",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sun, 20 Dec 2026 01:09:18 GMT"
-      },
-      {
-        "titulo": "FOTOS | Festejo millonario en 7 y 50: hinchas de River coparon el centro de La Plata tras un nuevo título",
-        "link": "https://www.eldia.com/deportes/festejo-millonario-en-7-y-50-hinchas-de-river-coparon-el-centro-de-la-plata-tras-el-triunfo-ante-belgrano-deportes_1797727140",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sun, 20 Dec 2026 00:57:10 GMT"
       },
       {
         "titulo": "Un ex Gimnasia asumirá como nuevo técnico de Independiente",
@@ -372,7 +372,7 @@
         "link": "https://www.infobae.com/el-salvador/2026/12/20/fas-vs-inter-tecla-en-vivo-la-gran-final-del-futbol-salvadoreno-minuto-a-minuto/",
         "imagen": "https://www.infobae.com/resizer/v2/UKR65JPZD5HDLO2OC6SBYGP2OI.jpeg?auth=7347aa5e5e22fc0ab549ae69e5fa4fcff2ae3a5a066b076fd409a5da736a5d6a&smart=true&width=1600&height=893",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 01:26:43 +0000"
+        "fecha": "Sun, 20 Dec 2026 01:34:55 +0000"
       },
       {
         "titulo": "China advierte a Japón sobre las líneas rojas en Taiwán",
@@ -396,11 +396,11 @@
         "fecha": "Sat, 19 Dec 2026 21:21:29 +0000"
       },
       {
-        "titulo": "La final del Apertura 2026 y el peso del historial que FAS lleva a su favor frente a Inter Santa Tecla",
-        "link": "https://www.infobae.com/el-salvador/2026/12/20/la-final-del-apertura-2026-y-el-peso-del-historial-que-fas-lleva-a-su-favor-frente-a-inter-santa-tecla/",
-        "imagen": "",
+        "titulo": "La ruta oculta hacia EE. UU.: por qué cada vez más cubanos cruzan por la deshabitada Isla de Mona",
+        "link": "https://www.infobae.com/cuba/2026/12/20/la-ruta-oculta-hacia-ee-uu-por-que-cada-vez-mas-cubanos-cruzan-por-la-deshabitada-isla-de-mona/",
+        "imagen": "https://www.infobae.com/resizer/v2/UARCOQJVPRBNPFVXCHIO22X77U.jpg?auth=c914ce7312d7effe824b286517c93270f316bc18b0fd3e789982e0b8524a0518&smart=true&width=1366&height=1010",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 01:25:35 +0000"
+        "fecha": "Sun, 20 Dec 2026 01:32:28 +0000"
       },
       {
         "titulo": "Lula da Silva encara cambios en su gabinete para asumir su cuarto mandato presidencial de Brasil",
@@ -424,11 +424,11 @@
         "fecha": "Sat, 19 Dec 2026 21:17:03 +0000"
       },
       {
-        "titulo": "Sánchez y Giacone, un duelo de técnicos entre el bicampeonato y una final histórica en El Salvador",
-        "link": "https://www.infobae.com/el-salvador/2026/12/20/sanchez-y-giacone-un-duelo-de-tecnicos-entre-el-bicampeonato-y-una-final-historica-en-el-salvador/",
-        "imagen": "https://www.infobae.com/resizer/v2/7W4SX22LHVAHPGS7YQMLCXLYP4.png?auth=480fd7568016ca949abedfb8494929558bc17727eb49f2ccb482f0b2001f5a6a&smart=true&width=2752&height=1536",
+        "titulo": "La final del Apertura 2026 y el peso del historial que FAS lleva a su favor frente a Inter Santa Tecla",
+        "link": "https://www.infobae.com/el-salvador/2026/12/20/la-final-del-apertura-2026-y-el-peso-del-historial-que-fas-lleva-a-su-favor-frente-a-inter-santa-tecla/",
+        "imagen": "https://www.infobae.com/resizer/v2/DSAL7J6I3VH47KEFHAAD2B3244.png?auth=694f74647d5c72ccf0f33d2f83bd43da0bce49cc700a78af87531a233293b947&smart=true&width=728&height=517",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 01:17:22 +0000"
+        "fecha": "Sun, 20 Dec 2026 01:31:08 +0000"
       }
     ],
     "espectaculos": [
@@ -442,7 +442,7 @@
       {
         "titulo": "Un famoso mostró la intimidad de la previa del casamiento de Tini Stoessel y De Paul: quiénes estaban",
         "link": "https://www.c5n.com/ratingcero/un-famoso-mostro-la-intimidad-la-previa-del-casamiento-tini-stoessel-y-paul-quienes-estaban-n257581",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a20f394f69b8ae96d602e8bb6dde5e91/adjuntos/326/imagenes/000/416/0000416579/1200x675/smart/rikiii.png",
         "fuente": "C5N",
         "fecha": "Sat, 19 Dec 2026 21:58:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Cuál era el verdadero nombre de Luis Landriscina, puesto en honor de su padre italiano",
         "link": "https://www.c5n.com/ratingcero/cual-era-el-verdadero-nombre-luis-landriscina-puesto-honor-su-padre-italiano-n257582",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/3331a3c7535f09af9f521ced69182ab9/adjuntos/326/imagenes/000/416/0000416584/1200x675/smart/luis-landriscina.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 19 Dec 2026 21:55:52 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Filtraron las fotos del castillo de un millón de dólares que Tini Stoessel y De Paul eligieron para su boda",
         "link": "https://www.c5n.com/ratingcero/filtraron-las-fotos-del-castillo-un-millon-dolares-que-tini-stoessel-y-paul-eligieron-su-boda-n257587",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ae1e214a1419b40f3ae5bd0d3d62312b/adjuntos/326/imagenes/000/416/0000416628/1200x675/smart/diseno-titulo-2026-12-19t213230014.png",
         "fuente": "C5N",
         "fecha": "Sat, 19 Dec 2026 21:51:00 -0300"
       },
@@ -842,11 +842,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Ángel Correa contundente tras la consagración de River Plate: \"Esta camiseta te exige pelear\"",
-        "link": "https://www.eldia.com/deportes/angel-correa-deportes_1797728690",
+        "titulo": "Uno por uno: el boletín de calificaciones de los jugadores de River vs. Belgrano",
+        "link": "https://www.eldia.com/deportes/uno-por-uno-deportes_1797729353",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 20 Dec 2026 01:09:18 GMT"
+        "fecha": "Sun, 20 Dec 2026 01:21:30 GMT"
       },
       {
         "titulo": "Tolosa celebró su 155° aniversario con un desfile, feria y espectáculos musicales",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "FOTOS | Festejo millonario en 7 y 50: hinchas de River coparon el centro de La Plata tras un nuevo título",
-        "link": "https://www.eldia.com/deportes/festejo-millonario-en-7-y-50-hinchas-de-river-coparon-el-centro-de-la-plata-tras-el-triunfo-ante-belgrano-deportes_1797727140",
+        "titulo": "Ley de Nietos: qué pasa con quienes tramitan la ciudadanía en la Región",
+        "link": "https://www.eldia.com/la-ciudad/ley-de-nietos-que-pasa-con-quienes-tramitan-la-ciudadania-en-la-region-la-ciudad_1797540925",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 20 Dec 2026 00:57:10 GMT"
+        "fecha": "Sun, 20 Dec 2026 00:43:29 GMT"
       },
       {
         "titulo": "Aparecieron nuevos afiches de Axel Kicillof en las calles de La Plata",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "River goleó 4-0 a Belgrano en Córdoba y se quedó con el Trofeo de Campeones",
-        "link": "https://www.eldia.com/deportes/river-y-belgrano-definen-al-ultimo-campeon-del-ano-deportes_1797663184",
+        "titulo": "Gonzalo Montiel fue figura en River pese a estar lesionado",
+        "link": "https://www.eldia.com/deportes/gonzalo-montiel-fue-figura-en-river-pese-a-estar-lesionado-deportes_1797726044",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 20 Dec 2026 01:22:03 GMT"
+        "fecha": "Sun, 20 Dec 2026 00:24:40 GMT"
       }
     ]
   }
