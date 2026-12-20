@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T19:55:44.654395+00:00",
+  "actualizado": "2026-12-20T19:56:58.598604+00:00",
   "categorias": {
     "politica": [
       {
@@ -540,13 +540,6 @@
         "fecha": "Sun, 20 Dec 2026 18:21:03 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -566,13 +559,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/YABEMZ6S6ZDLFI2N5OZWLINVVE.jpg?auth=bab3915b1ae48c7640360d1ddffb60e03869eb340d012e2fd451c10327c779e8&smart=true&width=3840&height=2160",
         "fuente": "Infobae Tecno",
         "fecha": "Sun, 20 Dec 2026 18:07:19 +0000"
-      },
-      {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
@@ -596,11 +582,25 @@
         "fecha": "Sun, 20 Dec 2026 17:31:01 +0000"
       },
       {
-        "titulo": "Expedición Inka: una excavación arqueológica en vivo desde El Shincal de Quimivil",
-        "link": "https://www.ctys.com.ar/expedicion-inka-el-shincal-de-quimivil/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Wed, 18 Nov 2026 11:30:58 +0000"
+        "titulo": "El CEO de Anthropic alertó por el avance de la IA y pidió ponerle un límite a su desarrollo",
+        "link": "https://www.ambito.com/tecnologia/el-ceo-anthropic-alerto-el-avance-la-ia-y-pidio-ponerle-un-limite-su-desarrollo-n6355964",
+        "imagen": "https://media.ambito.com/p/4ef7e73c6885db39f465687e850a1bf5/adjuntos/239/imagenes/043/834/0043834388/1200x675/660x372:680x392/amodei-ia.jpeg",
+        "fuente": "Ámbito",
+        "fecha": "Tue, 15 Dec 2026 09:32:00 -0300"
+      },
+      {
+        "titulo": "Cómo es \"la estafa del código de seis dígitos\" que roba cuentas de WhatsApp",
+        "link": "https://www.c5n.com/tecnologia/como-es-la-estafa-del-codigo-seis-digitos-que-roba-cuentas-whatsapp-n257448",
+        "imagen": "https://media.c5n.com/p/010bdd6b3ada90c562229a7c63794938/adjuntos/326/imagenes/000/395/0000395966/1200x675/smart/whatsapp1.jpg",
+        "fuente": "C5N",
+        "fecha": "Fri, 18 Dec 2026 11:24:00 -0300"
+      },
+      {
+        "titulo": "Circula por WhatsApp un falso bono navideño con el nombre de Sheinbaum",
+        "link": "https://www.infobae.com/tecno/2026/12/20/circula-por-whatsapp-un-falso-bono-navideno-con-el-nombre-de-sheinbaum/",
+        "imagen": "https://www.infobae.com/resizer/v2/HQDJ64SNBBD5DLWJ53562O7A7Y.jpg?auth=583eb047bf7c978c9db061b8e0efdd5e479c87ef9bee08dd1e0d9168622b82cf&smart=true&width=1536&height=864",
+        "fuente": "Infobae Tecno",
+        "fecha": "Sun, 20 Dec 2026 17:03:08 +0000"
       }
     ],
     "autos": [
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "La simple técnica de respiración que busca acompañar el flujo linfático",
+        "link": "https://www.infobae.com/salud/2026/12/20/la-simple-tecnica-de-respiracion-que-busca-acompanar-el-flujo-linfatico/",
+        "imagen": "https://www.infobae.com/resizer/v2/HRDWCZD2ZBB3PBFOZILPGNQDSY.png?auth=ddbebf0858e31ca03ff70119082a78c05270315550bbe465f6ee181171aa6d15&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Sun, 20 Dec 2026 19:51:21 +0000"
+      },
+      {
         "titulo": "Las seis reglas no escritas del mundo laboral que la Generación Z cuestiona",
         "link": "https://www.infobae.com/salud/2026/12/20/las-seis-reglas-no-escritas-del-mundo-laboral-que-la-generacion-z-cuestiona/",
         "imagen": "https://www.infobae.com/resizer/v2/XOSDWIDFBBGTNC2WSDF6VDC2WA.png?auth=df760d1ccd8741208dca037d51f6dfce23c37442261b1f5143d07b589c8ad13a&smart=true&width=2752&height=1536",
@@ -803,13 +810,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/QDJ7ANDI5NFABKJ6KTUGGDRETA.png?auth=54c9bb279419693f14c7cbad82283060a88af9e63084d7760bca31dce096fe1d&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 20 Dec 2026 07:00:00 +0000"
-      },
-      {
-        "titulo": "Cómo evitar discusiones en la mesa navideña: qué hacer ante preguntas incómodas",
-        "link": "https://www.infobae.com/salud/2026/12/20/como-evitar-discusiones-en-la-mesa-navidena-que-hacer-ante-preguntas-incomodas/",
-        "imagen": "https://www.infobae.com/resizer/v2/YJRCGBV755DDDPASK3XE5HYMXU.png?auth=4fc70f5cf64cb4bbfa8b1bb1de3726fdde29eddb4e8a2e0fc855182b25c5eaee&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Sun, 20 Dec 2026 05:00:00 +0000"
       },
       {
         "titulo": "¿Cuántos kilos se pueden subir en Navidad y Año Nuevo? Consejos de nutricionistas para evitar excesos",
