@@ -1,5 +1,5 @@
 {
- "siguiente": 3,
+ "siguiente": 5,
  "publicadas": [
   {
    "titulo": "Aviso de viaje para usar la tarjeta en el exterior: cómo hacer el trámite y qué tener en cuenta con cada emisora",
@@ -3756,6 +3756,90 @@
    "link": "https://www.ambito.com/mundo/china-advierte-japon-las-lineas-rojas-taiwan-n6357746",
    "categoria": "internacional",
    "cuando": "2026-12-20T03:23:37.133570+00:00"
+  },
+  {
+   "titulo": "Alivio para la industria bonaerense: aprobaron ley de emergencia textil y baja de alícuotas para sectores clave",
+   "link": "https://www.infobae.com/economia/2026/12/20/alivio-para-la-industria-de-buenos-aires-el-impacto-de-la-ley-de-emergencia-textil-y-la-baja-de-alicuotas-para-sectores-clave/",
+   "categoria": "economia",
+   "cuando": "2026-12-20T03:24:19.035553+00:00"
+  },
+  {
+   "titulo": "A 25 años del colapso de 2001: qué pasaba en el fútbol argentino",
+   "link": "https://www.c5n.com/deportes/a-25-anos-del-colapso-2001-que-pasaba-el-futbol-argentino-n257157",
+   "categoria": "deportes",
+   "cuando": "2026-12-20T03:24:43.591560+00:00"
+  },
+  {
+   "titulo": "La nueva miniserie de Netflix que expone la estafa millonaria de FTX y el lado oscuro del \"altruismo\"",
+   "link": "https://www.ambito.com/espectaculos/la-nueva-miniserie-netflix-que-expone-la-estafa-millonaria-ftx-y-el-lado-oscuro-del-altruismo-n6357294",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-20T03:25:07.454235+00:00"
+  },
+  {
+   "titulo": "Cómo usar la traducción en vivo con los AirPods: modelos compatibles, iPhone requerido e idiomas",
+   "link": "https://www.infobae.com/tecno/2026/12/20/como-usar-la-traduccion-en-vivo-con-los-airpods-modelos-compatibles-iphone-requerido-e-idiomas/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-20T03:25:32.193273+00:00"
+  },
+  {
+   "titulo": "A 25 años de diciembre de 2001: las rejas y las vallas que marcaron el paisaje de la Casa Rosada y el Congreso",
+   "link": "https://www.c5n.com/sociedad/a-25-anos-diciembre-2001-las-rejas-y-las-vallas-que-marcaron-el-paisaje-la-casa-rosada-y-el-congreso-n257344",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-20T03:25:55.799592+00:00"
+  },
+  {
+   "titulo": "La rutina de entrenamiento de Antonela Roccuzzo: una hora sin celular, pesas y jump fit",
+   "link": "https://www.infobae.com/tendencias/2026/12/19/la-rutina-de-entrenamiento-de-antonela-roccuzzo-una-hora-sin-celular-pesas-y-jump-fit/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-20T03:26:20.839898+00:00"
+  },
+  {
+   "titulo": "Ricardo Lorenzetti: \"Ningún exceso de poder es bueno, ni siquiera el nuestro en la Corte\"",
+   "link": "https://www.clarin.com/politica/ricardo-lorenzetti-exceso-poder-bueno-siquiera-corte_0_1rxbNztAP5.html",
+   "categoria": "politica",
+   "cuando": "2026-12-20T03:26:44.926272+00:00"
+  },
+  {
+   "titulo": "¿Por qué importa Nvidia? El gigante de la IA es un Wall Street y de la economía de Estados Unidos",
+   "link": "https://www.clarin.com/mundo/importa-nvidia-gigante-ia-wall-street-economia-estados-unidos_0_QtAgE7w4Y2.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-20T03:27:08.695955+00:00"
+  },
+  {
+   "titulo": "El impacto de la Inteligencia Artificial en el empleo: la mayoría de las empresas no piensa en despedir, sino en aumentar productividad",
+   "link": "https://www.ambito.com/economia/el-impacto-la-inteligencia-artificial-el-empleo-la-mayoria-las-empresas-no-piensa-despedir-sino-aumentar-productividad-n6357759",
+   "categoria": "economia",
+   "cuando": "2026-12-20T03:27:32.864046+00:00"
+  },
+  {
+   "titulo": "Estudiantes anunció la compra de Tomás Palacios: ¿hasta cuándo firma?",
+   "link": "https://www.0221.com.ar/estudiantes/estudiantes-anuncio-la-compra-tomas-palacios-hasta-cuando-firma-n139248",
+   "categoria": "deportes",
+   "cuando": "2026-12-20T03:27:56.370299+00:00"
+  },
+  {
+   "titulo": "Un famoso mostró la intimidad de la previa del casamiento de Tini Stoessel y De Paul: quiénes estaban",
+   "link": "https://www.c5n.com/ratingcero/un-famoso-mostro-la-intimidad-la-previa-del-casamiento-tini-stoessel-y-paul-quienes-estaban-n257581",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-20T03:28:20.548834+00:00"
+  },
+  {
+   "titulo": "Federico Sturzenegger se sumó a las críticas por la medición de la UCA: \"Es una encuesta a los pobres\"",
+   "link": "https://www.ambito.com/politica/federico-sturzenegger-se-sumo-las-criticas-la-medicion-la-uca-es-una-encuesta-los-pobres-n6357777",
+   "categoria": "politica",
+   "cuando": "2026-12-20T03:28:44.463987+00:00"
+  },
+  {
+   "titulo": "¿Estados Unidos prepara una operación militar contra Cuba? Crecen las especulaciones y las dudas",
+   "link": "https://www.clarin.com/mundo/estados-unidos-prepara-operacion-militar-cuba-crecen-especulaciones-dudas_0_Kepdr08mo2.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-20T03:29:08.550569+00:00"
+  },
+  {
+   "titulo": "Ignacio Miramón volvió al país y Gimnasia estará atento a un amistoso",
+   "link": "https://www.0221.com.ar/gimnasia/ignacio-miramon-volvio-al-pais-y-gimnasia-estara-atento-un-amistoso-n139245",
+   "categoria": "deportes",
+   "cuando": "2026-12-20T03:29:31.369659+00:00"
   }
  ]
 }
