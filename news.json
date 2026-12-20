@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T20:35:43.697551+00:00",
+  "actualizado": "2026-12-20T20:40:56.309288+00:00",
   "categorias": {
     "politica": [
       {
@@ -193,7 +193,7 @@
         "link": "https://www.c5n.com/deportes/despedida-carlos-tevez-vivo-invitados-shows-goles-y-minuto-minuto-n257632",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 20 Dec 2026 17:30:00 -0300"
+        "fecha": "Sun, 20 Dec 2026 17:36:00 -0300"
       },
       {
         "titulo": "Carlos Tevez tendrá su partido despedida plagado de estrellas en La Bombonera: hora, TV y todos los invitados",
@@ -210,6 +210,13 @@
         "fecha": "Sun, 20 Dec 2026 19:53:37 +0000"
       },
       {
+        "titulo": "Arsenal sigue en lo más alto, se hunde el Manchester United",
+        "link": "https://www.eldia.com/deportes/arsenal-sigue-en-lo-mas-alto-se-hunde-el-manchester-united-deportes_1797798870",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sun, 20 Dec 2026 20:34:33 GMT"
+      },
+      {
         "titulo": "Otamendi-Tapia, otro capítulo en su pelea mediática",
         "link": "https://www.eldia.com/deportes/otamendi-tapia-otro-capitulo-en-su-pelea-mediatica-deportes_1797797376",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sun, 20 Dec 2026 16:43:53 GMT"
-      },
-      {
-        "titulo": "Tiene 11 años, es de La Plata y se consagró quíntuple campeona nacional de natación",
-        "link": "https://www.eldia.com/deportes/tiene-11-anos-es-de-la-plata-y-se-consagro-quintuple-campeona-nacional-de-natacion-deportes_1797763800",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sun, 20 Dec 2026 10:59:37 GMT"
       },
       {
         "titulo": "Una noche de fútbol reunió a figuras de Gimnasia y Estudiantes en un amistoso especial",
@@ -270,7 +270,7 @@
       {
         "titulo": "A qué hora empieza el paro de la CGT este lunes 21 de diciembre",
         "link": "https://www.c5n.com/sociedad/a-que-hora-empieza-el-paro-la-cgt-este-lunes-21-diciembre-n257631",
-        "imagen": "https://media.c5n.com/p/a16a07ceed8b087a51e0af7e6586b2dc/adjuntos/326/imagenes/000/416/0000416798/paro-cgt.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 16:24:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Cambió el pronóstico y llegan tres días con lluvias en el AMBA rumbo a Navidad: cuándo bajan las temperaturas",
         "link": "https://www.c5n.com/sociedad/cambio-el-pronostico-y-llegan-tres-dias-lluvias-el-amba-rumbo-navidad-cuando-bajan-las-temperaturas-n257629",
-        "imagen": "https://media.c5n.com/p/74ee3083464ad34915c5ba3bbe4c4cce/adjuntos/326/imagenes/000/416/0000416776/tormentas-buenos-aires.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 16:09:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Volcó un camión con carne en La Pampa y los vecinos se llevaron toda la mercadería en 20 minutos",
         "link": "https://www.c5n.com/sociedad/volco-un-camion-carne-la-pampa-y-los-vecinos-se-llevaron-toda-la-mercaderia-20-minutos-n257627",
-        "imagen": "https://media.c5n.com/p/c679e4572dc0304c9f61f97f841941a3/adjuntos/326/imagenes/000/416/0000416762/1200x675/smart/camion-la-pampa.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 15:52:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Paro de la CGT: la Ciudad exigió garantizar el funcionamiento de colectivos, subtes y la recolección de residuos",
         "link": "https://www.c5n.com/sociedad/paro-la-cgt-la-ciudad-exigio-garantizar-el-funcionamiento-colectivos-subtes-y-la-recoleccion-residuos-n257618",
-        "imagen": "https://media.c5n.com/p/281d9bdec21b0c9ace0fb23923c82ba0/adjuntos/326/imagenes/000/416/0000416753/1200x675/smart/subte-recoleccion-basura-caba.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 14:09:00 -0300"
       },
@@ -812,9 +812,9 @@
         "fecha": "Sun, 20 Dec 2026 07:00:00 +0000"
       },
       {
-        "titulo": "¿Cuántos kilos se pueden subir en Navidad y Año Nuevo? Consejos de nutricionistas para evitar excesos",
-        "link": "https://www.infobae.com/salud/2026/12/20/cuantos-kilos-se-pueden-subir-en-navidad-y-ano-nuevo-consejos-de-nutricionistas-para-evitar-excesos/",
-        "imagen": "https://www.infobae.com/resizer/v2/D7WHN25UQBH5TPHY32JWZCDQ24.png?auth=3673a29002abd71e22717c538abdf1084c26c5e95bfa42bc801de38e0bebe269&smart=true&width=2752&height=1536",
+        "titulo": "Cómo evitar discusiones en la mesa navideña: qué hacer ante preguntas incómodas",
+        "link": "https://www.infobae.com/salud/2026/12/20/como-evitar-discusiones-en-la-mesa-navidena-que-hacer-ante-preguntas-incomodas/",
+        "imagen": "https://www.infobae.com/resizer/v2/YJRCGBV755DDDPASK3XE5HYMXU.png?auth=4fc70f5cf64cb4bbfa8b1bb1de3726fdde29eddb4e8a2e0fc855182b25c5eaee&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 20 Dec 2026 05:00:00 +0000"
       }
@@ -842,11 +842,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Otamendi-Tapia, otro capítulo en su pelea mediática",
-        "link": "https://www.eldia.com/deportes/otamendi-tapia-otro-capitulo-en-su-pelea-mediatica-deportes_1797797376",
+        "titulo": "El debate por el Presupuesto: cuánto recibiría la UNLP en 2027",
+        "link": "https://www.eldia.com/politica-y-economia/el-debate-por-el-presupuesto-cuanto-recibiria-la-unlp-en-2027-politica-y-economia_1797798343",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 20 Dec 2026 20:09:44 GMT"
+        "fecha": "Sun, 20 Dec 2026 20:31:35 GMT"
       },
       {
         "titulo": "Susto en el cruce de dos transitadas avenidas de La Plata por un choque en cadena",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "En el AMBA, los servicios públicos subieron más de 1.000% en tres años y superaron a la inflación",
-        "link": "https://www.eldia.com/politica-y-economia/en-el-amba-los-servicios-publicos-subieron-mas-de-1-000-en-tres-anos-y-superaron-a-la-inflacion-politica-y-economia_1797796823",
+        "titulo": "Por qué Marín dice que Macri lo complicó con su propuesta a Milei",
+        "link": "https://www.eldia.com/politica-y-economia/por-que-marin-dice-que-macri-lo-complico-con-su-propuesta-a-milei-politica-y-economia_1797796640",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 20 Dec 2026 20:00:35 GMT"
+        "fecha": "Sun, 20 Dec 2026 19:57:23 GMT"
       },
       {
         "titulo": "El Gran La Plata registra casi 12 nacimientos menos por día que hace cinco años",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "Rechazo en Necochea, Lobería y San Cayetano a un cambio en el mapa judicial",
-        "link": "https://www.eldia.com/politica-y-economia/rechazo-en-necochea-loberia-y-san-cayetano-a-un-cambio-en-el-mapa-judicial-politica-y-economia_1797796600",
+        "titulo": "El Niño: inundaciones, miles de evacuados y alerta por una crecida histórica",
+        "link": "https://www.eldia.com/informacion-general/el-nino-inundaciones-miles-de-evacuados-y-alerta-por-una-crecida-historica-informacion-general_1797795895",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 20 Dec 2026 19:56:42 GMT"
+        "fecha": "Sun, 20 Dec 2026 19:44:55 GMT"
       }
     ]
   }
