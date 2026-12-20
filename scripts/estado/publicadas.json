@@ -1,5 +1,5 @@
 {
- "siguiente": 4,
+ "siguiente": 7,
  "publicadas": [
   {
    "titulo": "Aviso de viaje para usar la tarjeta en el exterior: cómo hacer el trámite y qué tener en cuenta con cada emisora",
@@ -5106,6 +5106,12 @@
    "link": "https://www.infobae.com/economia/2026/12/20/segun-un-nobel-de-economia-y-un-execonomista-jefe-del-fmi-la-ia-aun-no-se-ve-en-la-productividad-y-puede-provocar-una-recesion-global/",
    "categoria": "economia",
    "cuando": "2026-12-20T23:37:24.338037+00:00"
+  },
+  {
+   "titulo": "Anthropic lanzó Rattle, un lenguaje que usa pruebas matemáticas para validar código escrito por IA",
+   "link": "https://www.infobae.com/tecno/2026/12/20/anthropic-lanzo-rattle-un-lenguaje-que-usa-pruebas-matematicas-para-validar-codigo-escrito-por-ia/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-20T23:46:41.997609+00:00"
   }
  ]
 }
