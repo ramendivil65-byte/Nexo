@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T19:01:49.541871+00:00",
+  "actualizado": "2026-12-20T19:05:41.181512+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Cuántos políticos gambetearon el \"que se vayan todos\" del 2001 y volvieron a ser funcionarios",
         "link": "https://www.c5n.com/politica/cuantos-politicos-gambetearon-el-que-se-vayan-todos-del-2001-y-volvieron-ser-funcionarios-n257262",
-        "imagen": "https://media.c5n.com/p/e8c40cba2573ccefaf124d5f720dbd2a/adjuntos/326/imagenes/000/415/0000415152/1200x675/smart/helicoptero-fernando-la-rua-2001-archivo-historico-rta-se.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 00:13:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Qué pasó con el Grupo Sushi, el círculo de poder que rodeó a Fernando de la Rúa antes de la crisis de 2001",
         "link": "https://www.c5n.com/politica/que-paso-el-grupo-sushi-el-circulo-poder-que-rodeo-fernando-la-rua-antes-la-crisis-2001-n257251",
-        "imagen": "https://media.c5n.com/p/98f1fc6fbaf6b4b80356bce316f1b4f0/adjuntos/326/imagenes/000/415/0000415272/1200x675/smart/grupo-sushi.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 00:11:00 -0300"
       },
@@ -89,11 +89,11 @@
     ],
     "economia": [
       {
-        "titulo": "Economías regionales: pese a la mejora en 2026, cae el consumo y los productores pierden participación en el precio final",
-        "link": "https://www.ambito.com/economia/s-regionales-pese-la-mejora-2026-cae-el-consumo-y-los-productores-pierden-participacion-el-precio-final-n6357862",
-        "imagen": "",
+        "titulo": "La provincia de Buenos Aires redujo ingresos brutos para cinco sectores industriales: a quiénes aplica",
+        "link": "https://www.ambito.com/economia/la-provincia-buenos-aires-redujo-ingresos-brutos-cinco-sectores-industriales-quienes-aplica-n6357896",
+        "imagen": "https://media.ambito.com/p/51c7ec374265bb00737f66e418e2f79e/adjuntos/239/imagenes/040/514/0040514824/impuestos-inversiones.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sun, 20 Dec 2026 13:46:00 -0300"
+        "fecha": "Sun, 20 Dec 2026 16:01:00 -0300"
       },
       {
         "titulo": "Euro hoy en Uruguay: precio y cotización de la divisa este domingo 20 de diciembre de 2026",
@@ -124,11 +124,11 @@
         "fecha": "Sun, 20 Dec 2026 00:38:11 +0000"
       },
       {
-        "titulo": "La inflación desacelera, pero los servicios y el año electoral amenazan con ponerle un piso en 2027",
-        "link": "https://www.ambito.com/economia/la-inflacion-desacelera-pero-los-servicios-y-el-ano-electoral-amenazan-ponerle-un-piso-2027-n6357849",
-        "imagen": "https://media.ambito.com/p/b5630a527be1dbd239bc1ee72c91dcb6/adjuntos/239/imagenes/043/785/0043785004/supermercado-alimentos-carne-inflacion-precios.jpg",
+        "titulo": "Bajó la carne en noviembre: cuánto cuesta hacer vitel toné para las Fiestas",
+        "link": "https://www.ambito.com/economia/bajo-la-carne-noviembre-cuanto-cuesta-hacer-vitel-tone-las-fiestas-n6357468",
+        "imagen": "https://media.ambito.com/p/eb0a63ba30b8270f8c925e3ca1273def/adjuntos/239/imagenes/043/843/0043843478/1200x675/1331x926:1351x946/carne-corte-carne.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sun, 20 Dec 2026 12:46:00 -0300"
+        "fecha": "Sun, 20 Dec 2026 16:00:00 -0300"
       },
       {
         "titulo": "Euro hoy en Venezuela: precio y cotización de la divisa este domingo 20 de diciembre de 2026",
@@ -159,11 +159,11 @@
         "fecha": "Sat, 19 Dec 2026 22:40:28 +0000"
       },
       {
-        "titulo": "Paro de bancos: qué servicios estarán afectados, por cuánto tiempo y qué trámites se podrán realizar",
-        "link": "https://www.ambito.com/economia/paro-bancos-que-servicios-estaran-afectados-cuanto-tiempo-y-que-tramites-se-podran-realizar-n6356508",
-        "imagen": "https://media.ambito.com/p/3bb8369be8c724bc743d15a60740bf92/adjuntos/239/imagenes/040/723/0040723670/la-bancariajpg.jpg",
+        "titulo": "Economías regionales: pese a la mejora en 2026, cae el consumo y los productores pierden participación en el precio final",
+        "link": "https://www.ambito.com/economia/s-regionales-pese-la-mejora-2026-cae-el-consumo-y-los-productores-pierden-participacion-el-precio-final-n6357862",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Sun, 20 Dec 2026 10:08:00 -0300"
+        "fecha": "Sun, 20 Dec 2026 13:46:00 -0300"
       },
       {
         "titulo": "Euro hoy en Panamá: precio y cotización de la divisa este domingo 20 de diciembre de 2026",
@@ -268,6 +268,27 @@
         "fecha": "Sun, 20 Dec 2026 13:51:26 +0000"
       },
       {
+        "titulo": "Volcó un camión con carne en La Pampa y los vecinos se llevaron toda la mercadería en 20 minutos",
+        "link": "https://www.c5n.com/sociedad/volco-un-camion-carne-la-pampa-y-los-vecinos-se-llevaron-toda-la-mercaderia-20-minutos-n257627",
+        "imagen": "",
+        "fuente": "C5N",
+        "fecha": "Sun, 20 Dec 2026 15:52:00 -0300"
+      },
+      {
+        "titulo": "Postergaron el veredicto en el juicio a “La Toretto”: cuándo se conocerá la sentencia",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/20/postergaron-el-veredicto-en-el-juicio-a-la-toretto-cuando-se-conocera-la-sentencia/",
+        "imagen": "https://www.infobae.com/resizer/v2/R6P24VFKI5BG3PN6W4LTDDU7SA.jpg?auth=4a9035bb001dc9339a3fac3a99f4e1552bd55ef70fda88f1feda395b4ec382fe&smart=true&width=1920&height=1294",
+        "fuente": "Infobae",
+        "fecha": "Sun, 20 Dec 2026 19:01:29 +0000"
+      },
+      {
+        "titulo": "El juicio por la muerte de Diego Maradona llega a su fin: qué puede pasar con el fallo y a quiénes apuntará",
+        "link": "https://www.clarin.com/policiales/juicio-muerte-diego-maradona-llega-fin-puede-pasar-fallo-apuntara_0_xhaZMn8WRx.html",
+        "imagen": "https://www.clarin.com/img/2021/11/24/EJPBAN7Ah_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sun, 20 Dec 2026 09:00:11 +0000"
+      },
+      {
         "titulo": "Paro de la CGT: la Ciudad exigió garantizar el funcionamiento de colectivos, subtes y la recolección de residuos",
         "link": "https://www.c5n.com/sociedad/paro-la-cgt-la-ciudad-exigio-garantizar-el-funcionamiento-colectivos-subtes-y-la-recoleccion-residuos-n257618",
         "imagen": "",
@@ -282,11 +303,11 @@
         "fecha": "Sun, 20 Dec 2026 18:26:31 +0000"
       },
       {
-        "titulo": "El juicio por la muerte de Diego Maradona llega a su fin: qué puede pasar con el fallo y a quiénes apuntará",
-        "link": "https://www.clarin.com/policiales/juicio-muerte-diego-maradona-llega-fin-puede-pasar-fallo-apuntara_0_xhaZMn8WRx.html",
-        "imagen": "https://www.clarin.com/img/2021/11/24/EJPBAN7Ah_1200x630__1.jpg",
+        "titulo": "Choque de cinco camiones en Pehuajó: murió uno de los conductores y hubo lesionados",
+        "link": "https://www.clarin.com/policiales/choque-camiones-pehuajo-murio-conductores-lesionados_0_RNyoi45bOi.html",
+        "imagen": "https://www.clarin.com/img/2026/12/19/QRprYqZfk_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sun, 20 Dec 2026 09:00:11 +0000"
+        "fecha": "Sat, 19 Dec 2026 20:58:47 +0000"
       },
       {
         "titulo": "Paro de la CGT lunes 21 de diciembre: cómo funcionará el transporte público en el AMBA",
@@ -303,11 +324,11 @@
         "fecha": "Sun, 20 Dec 2026 15:57:26 +0000"
       },
       {
-        "titulo": "Choque de cinco camiones en Pehuajó: murió uno de los conductores y hubo lesionados",
-        "link": "https://www.clarin.com/policiales/choque-camiones-pehuajo-murio-conductores-lesionados_0_RNyoi45bOi.html",
-        "imagen": "https://www.clarin.com/img/2026/12/19/QRprYqZfk_1200x630__1.jpg",
+        "titulo": "Prófugo desde 2024, cayó en Almagro el narco rosarino más buscado: ofrecían 70 millones de pesos de recompensa",
+        "link": "https://www.clarin.com/policiales/profugo-2024-cayo-almagro-narco-rosarino-buscado-ofrecian-10-millones-pesos-recompensa_0_B9YMbrVZUn.html",
+        "imagen": "https://www.clarin.com/img/2026/12/19/0uBY4aA9D_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 19 Dec 2026 20:58:47 +0000"
+        "fecha": "Sat, 19 Dec 2026 19:32:24 +0000"
       },
       {
         "titulo": "Estafas de verano: advertencias sobre QR, reservas falsas y stickers en WhatsApp",
@@ -322,27 +343,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/6UMPPSVXJJHZ5IINDP7Y7B4WVU.jpeg?auth=f662e225fc96eaed8890f0866779f7cd75389b99b932e7a4702b257d49777032&smart=true&width=1280&height=960",
         "fuente": "Infobae",
         "fecha": "Sun, 20 Dec 2026 14:20:33 +0000"
-      },
-      {
-        "titulo": "Prófugo desde 2024, cayó en Almagro el narco rosarino más buscado: ofrecían 70 millones de pesos de recompensa",
-        "link": "https://www.clarin.com/policiales/profugo-2024-cayo-almagro-narco-rosarino-buscado-ofrecian-10-millones-pesos-recompensa_0_B9YMbrVZUn.html",
-        "imagen": "https://www.clarin.com/img/2026/12/19/0uBY4aA9D_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Sat, 19 Dec 2026 19:32:24 +0000"
-      },
-      {
-        "titulo": "Villa Urquiza: manejaba alcoholizado y chocó motos estacionadas a metros de una comisaría",
-        "link": "https://www.c5n.com/sociedad/villa-urquiza-manejaba-alcoholizado-y-choco-motos-estacionadas-metros-una-comisaria-n257601",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Sun, 20 Dec 2026 09:25:00 -0300"
-      },
-      {
-        "titulo": "Villa Soldati: le robaron el celular a un adolescente, pidió ayuda en un tótem de seguridad y el ladrón fue detenido",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/20/villa-soldati-le-robaron-el-celular-a-un-adolescente-pidio-ayuda-en-un-totem-de-seguridad-y-el-ladron-fue-detenido/",
-        "imagen": "https://www.infobae.com/resizer/v2/NESV7OEZD5FXJNRVFAKSTVGWRY.png?auth=3ea175b7834f59f116590b2feb9d526e800c6bc648b42de3d8de2a4acb4abe77&smart=true&width=1290&height=749",
-        "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 12:27:13 +0000"
       }
     ],
     "internacional": [
