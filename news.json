@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T06:45:54.645049+00:00",
+  "actualizado": "2026-12-20T06:51:09.273560+00:00",
   "categorias": {
     "politica": [
       {
@@ -35,7 +35,7 @@
         "link": "https://www.infobae.com/politica/2026/12/20/milei-exultante-por-que-crece-su-optimismo-para-el-2027-y-el-indicador-clave-que-preocupa-a-parte-del-gobierno/",
         "imagen": "https://www.infobae.com/resizer/v2/SJXS737OIVCHHA57R32GNX67GE.jpg?auth=8692f8051a20206538a034ea95fc285a5167af6d80ac8bf4aeaf844d0592a45b&smart=true&width=3900&height=2600",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 06:34:25 +0000"
+        "fecha": "Sun, 20 Dec 2026 06:41:12 +0000"
       },
       {
         "titulo": "Una economía estallada empujó a la población a hacer el Argentinazo",
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/4056164a581f1ce7f1b42f457662f41d/adjuntos/326/imagenes/000/416/0000416045/1200x675/smart/muse-whatsapp.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 11:49:00 -0300"
+      },
+      {
+        "titulo": "Android 17 y iOS 18 incluyen una función que reduce el mareo al usar el celular en el auto",
+        "link": "https://www.infobae.com/tecno/2026/12/20/android-17-y-ios-18-incluyen-una-funcion-que-reduce-el-mareo-al-usar-el-celular-en-el-auto/",
+        "imagen": "https://www.infobae.com/resizer/v2/5IMPF7WT7VDKTJUECEJ3S5H7QM.jpg?auth=f14077cb9e23efac13f602528bdecdb6d57b2084c3c6d12af912f31429f01975&smart=true&width=900&height=600",
+        "fuente": "Infobae Tecno",
+        "fecha": "Sun, 20 Dec 2026 02:51:11 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -777,16 +777,16 @@
     ],
     "vida_sana": [
       {
-        "titulo": "Cómo evitar discusiones en la mesa navideña: qué hacer ante preguntas incómodas",
-        "link": "https://www.infobae.com/salud/2026/12/20/como-evitar-discusiones-en-la-mesa-navidena-que-hacer-ante-preguntas-incomodas/",
-        "imagen": "https://www.infobae.com/resizer/v2/YJRCGBV755DDDPASK3XE5HYMXU.png?auth=4fc70f5cf64cb4bbfa8b1bb1de3726fdde29eddb4e8a2e0fc855182b25c5eaee&smart=true&width=2752&height=1536",
+        "titulo": "¿Cuántos kilos se pueden subir en Navidad y Año Nuevo? Consejos de nutricionistas para evitar excesos",
+        "link": "https://www.infobae.com/salud/2026/12/20/cuantos-kilos-se-pueden-subir-en-navidad-y-ano-nuevo-consejos-de-nutricionistas-para-evitar-excesos/",
+        "imagen": "https://www.infobae.com/resizer/v2/D7WHN25UQBH5TPHY32JWZCDQ24.png?auth=3673a29002abd71e22717c538abdf1084c26c5e95bfa42bc801de38e0bebe269&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 20 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "¿Cuántos kilos se pueden subir en Navidad y Año Nuevo? Consejos de nutricionistas para evitar excesos",
-        "link": "https://www.infobae.com/salud/2026/12/20/cuantos-kilos-se-pueden-subir-en-navidad-y-ano-nuevo-consejos-de-nutricionistas-para-evitar-excesos/",
-        "imagen": "https://www.infobae.com/resizer/v2/D7WHN25UQBH5TPHY32JWZCDQ24.png?auth=3673a29002abd71e22717c538abdf1084c26c5e95bfa42bc801de38e0bebe269&smart=true&width=2752&height=1536",
+        "titulo": "Cómo evitar discusiones en la mesa navideña: qué hacer ante preguntas incómodas",
+        "link": "https://www.infobae.com/salud/2026/12/20/como-evitar-discusiones-en-la-mesa-navidena-que-hacer-ante-preguntas-incomodas/",
+        "imagen": "https://www.infobae.com/resizer/v2/YJRCGBV755DDDPASK3XE5HYMXU.png?auth=4fc70f5cf64cb4bbfa8b1bb1de3726fdde29eddb4e8a2e0fc855182b25c5eaee&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 20 Dec 2026 05:00:00 +0000"
       },
