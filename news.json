@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T10:31:12.890958+00:00",
+  "actualizado": "2026-12-20T10:36:03.516607+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/4056164a581f1ce7f1b42f457662f41d/adjuntos/326/imagenes/000/416/0000416045/1200x675/smart/muse-whatsapp.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 11:49:00 -0300"
+      },
+      {
+        "titulo": "Android 17 y iOS 18 incluyen una función que reduce el mareo al usar el celular en el auto",
+        "link": "https://www.infobae.com/tecno/2026/12/20/android-17-y-ios-18-incluyen-una-funcion-que-reduce-el-mareo-al-usar-el-celular-en-el-auto/",
+        "imagen": "https://www.infobae.com/resizer/v2/5IMPF7WT7VDKTJUECEJ3S5H7QM.jpg?auth=f14077cb9e23efac13f602528bdecdb6d57b2084c3c6d12af912f31429f01975&smart=true&width=900&height=600",
+        "fuente": "Infobae Tecno",
+        "fecha": "Sun, 20 Dec 2026 02:51:11 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
