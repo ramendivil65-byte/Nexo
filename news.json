@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T17:55:43.034323+00:00",
+  "actualizado": "2026-12-20T18:01:23.596071+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "Abrazos, sonrisas y recuerdos: Carlos Tevez se reencontró con Carlos Bianchi antes de su partido despedida",
         "link": "https://www.c5n.com/deportes/abrazos-sonrisas-y-recuerdos-carlos-tevez-se-reencontro-carlos-bianchi-antes-su-partido-despedida-n257620",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/525577f229f2edfbedc3d23813d8df9d/adjuntos/326/imagenes/000/416/0000416751/1200x675/smart/carlos-bianchi-y-carlos-tevez.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 14:43:00 -0300"
       },
@@ -433,16 +433,16 @@
     ],
     "espectaculos": [
       {
-        "titulo": "A 25 años de la crisis de 2001: películas, series y documentales que reconstruyen el estallido social y dónde verlos",
-        "link": "https://www.ambito.com/espectaculos/del-corralito-la-represion-series-peliculas-y-documentales-que-reconstruyen-la-crisis-argentina-2001-n6357850",
-        "imagen": "https://media.ambito.com/p/64e4e54d62296387d8229b12de058eb1/adjuntos/239/imagenes/040/701/0040701052/diciembre-2001-seriejpg.jpg",
+        "titulo": "La mamá de Tini Stoessel rompió el silencio en medio de la interna familiar por el casamiento con Rodrigo De Paul: qué dijo",
+        "link": "https://www.ambito.com/espectaculos/la-mama-tini-stoessel-rompio-el-silencio-medio-la-interna-familiar-el-casamiento-rodrigo-paul-que-dijo-n6357878",
+        "imagen": "https://media.ambito.com/p/56574954081f7b3c765217ad7cbc7cb9/adjuntos/239/imagenes/043/614/0043614137/mariana-muzlera-tini.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sun, 20 Dec 2026 12:36:39 -0300"
+        "fecha": "Sun, 20 Dec 2026 14:49:00 -0300"
       },
       {
         "titulo": "La suegra de Tini Stoessel mostró su look para el casamiento: así es el vestido",
         "link": "https://www.c5n.com/ratingcero/la-suegra-tini-stoessel-mostro-su-look-el-casamiento-asi-es-el-vestido-n257621",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c9e226e172e2a0f366ec6a44d681a249/adjuntos/326/imagenes/000/416/0000416752/1200x675/smart/monica-ferraroti-rodrigo-paul.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 14:54:00 -0300"
       },
@@ -452,6 +452,34 @@
         "imagen": "https://www.clarin.com/img/2026/10/04/yrjHGpoyu_1200x630__1.jpg",
         "fuente": "Clarín",
         "fecha": "Sun, 20 Dec 2026 09:00:08 +0000"
+      },
+      {
+        "titulo": "El velatorio de Luis Landriscina: la emotiva despedida de sus familiares, amigos y su entrañable público",
+        "link": "https://www.infobae.com/teleshow/2026/12/20/comenzo-el-velatorio-a-luis-landriscina-la-emotiva-despedida-de-sus-familiares-amigos-y-su-entranable-publico/",
+        "imagen": "https://www.infobae.com/resizer/v2/CYVP6PNT6NDANE35GU7EQATQEE.jpg?auth=75d0b0687beb600d78deb04bf15366e74d465dcd270396b731018e284f026f87&smart=true&width=1920&height=1080",
+        "fuente": "Infobae",
+        "fecha": "Sun, 20 Dec 2026 17:56:44 +0000"
+      },
+      {
+        "titulo": "A 25 años de la crisis de 2001: películas, series y documentales que reconstruyen el estallido social y dónde verlos",
+        "link": "https://www.ambito.com/espectaculos/del-corralito-la-represion-series-peliculas-y-documentales-que-reconstruyen-la-crisis-argentina-2001-n6357850",
+        "imagen": "https://media.ambito.com/p/64e4e54d62296387d8229b12de058eb1/adjuntos/239/imagenes/040/701/0040701052/diciembre-2001-seriejpg.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Sun, 20 Dec 2026 12:36:39 -0300"
+      },
+      {
+        "titulo": "Justo el mismo día que Tini, Paulo Londra se casó con Martina Quetglas: todos los detalles de la boda",
+        "link": "https://www.c5n.com/ratingcero/justo-el-mismo-dia-que-tini-paulo-londra-se-caso-martina-quetglas-todos-los-detalles-la-boda-n257624",
+        "imagen": "https://media.c5n.com/p/87182b8fc3a14361187e840f5eea25b1/adjuntos/326/imagenes/000/416/0000416756/1200x675/smart/paulo-londra-casamiento.jpg",
+        "fuente": "C5N",
+        "fecha": "Sun, 20 Dec 2026 14:39:00 -0300"
+      },
+      {
+        "titulo": "Daniel Hendler y Muriel Santa Ana llegan a Corrientes con una comedia para revisar las propias certezas: \"Que uno se vaya más blando de ideas\"",
+        "link": "https://www.clarin.com/espectaculos/daniel-hendler-muriel-santa-ana-llegan-corrientes-comedia-revisar-propias-certezas-vaya-blando-ideas_0_PcxiOfuC8k.html",
+        "imagen": "https://www.clarin.com/img/2026/12/17/XbJJ-L65O_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sun, 20 Dec 2026 09:00:07 +0000"
       },
       {
         "titulo": "Por qué Lali Espósito faltó a la boda de Tini Stoessel y Rodrigo De Paul",
@@ -468,37 +496,9 @@
         "fecha": "Sun, 20 Dec 2026 10:00:00 -0300"
       },
       {
-        "titulo": "Justo el mismo día que Tini, Paulo Londra se casó con Martina Quetglas: todos los detalles de la boda",
-        "link": "https://www.c5n.com/ratingcero/justo-el-mismo-dia-que-tini-paulo-londra-se-caso-martina-quetglas-todos-los-detalles-la-boda-n257624",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Sun, 20 Dec 2026 14:39:00 -0300"
-      },
-      {
-        "titulo": "Daniel Hendler y Muriel Santa Ana llegan a Corrientes con una comedia para revisar las propias certezas: \"Que uno se vaya más blando de ideas\"",
-        "link": "https://www.clarin.com/espectaculos/daniel-hendler-muriel-santa-ana-llegan-corrientes-comedia-revisar-propias-certezas-vaya-blando-ideas_0_PcxiOfuC8k.html",
-        "imagen": "https://www.clarin.com/img/2026/12/17/XbJJ-L65O_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Sun, 20 Dec 2026 09:00:07 +0000"
-      },
-      {
-        "titulo": "Los primeros detalles de la boda de Tini Stoessel y Rodrigo De Paul: el outfit de los novios, los shows y baile hasta la madrugada",
-        "link": "https://www.infobae.com/teleshow/2026/12/20/los-primeros-detalles-de-la-boda-de-tini-stoessel-y-rodrigo-de-paul-el-outfit-de-los-novios-los-shows-y-baile-hasta-la-madrugada/",
-        "imagen": "https://www.infobae.com/resizer/v2/5WAL35JTKJFRFJQSQRST46KVFI.png?auth=38e0fd1ebba43fd215aed9b0076e547e7186d8299cf997debaea8f24fc36c663&smart=true&width=2752&height=1536",
-        "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 17:20:34 +0000"
-      },
-      {
-        "titulo": "Tini Stoessel y Rodrigo De Paul celebraron su boda en una fiesta exclusiva con un castillo de Rapunzel y ausencias familiares",
-        "link": "https://www.ambito.com/espectaculos/tini-stoessel-y-rodrigo-paul-celebraron-su-boda-una-fiesta-exclusiva-un-castillo-rapunzel-y-ausencias-familiares-n6357813",
-        "imagen": "https://media.ambito.com/p/6c3837226c58637decedb19e441a190a/adjuntos/239/imagenes/043/840/0043840424/tini-y-paul.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Sun, 20 Dec 2026 09:50:00 -0300"
-      },
-      {
         "titulo": "Patrice Evra y Carlos Tevez bailaron folklore en la previa del partido despedida: \"No me saca ni Interpol\"",
         "link": "https://www.c5n.com/ratingcero/patrice-evra-y-carlos-tevez-bailaron-folklore-la-previa-del-partido-despedida-no-me-saca-ni-interpol-n257617",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/41f2a7f3640707f0b6d6cd3a1cab32f8/adjuntos/326/imagenes/000/416/0000416749/1200x675/smart/patrice-evra-carlos-tevez.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 13:32:00 -0300"
       },
@@ -510,11 +510,11 @@
         "fecha": "Sun, 20 Dec 2026 09:00:07 +0000"
       },
       {
-        "titulo": "La muestra Mafalda Inmersiva fue seleccionada para participar del Festival de Cannes",
-        "link": "https://www.infobae.com/teleshow/2026/12/18/mafalda-lleva-la-experiencia-inmersiva-de-buenos-aires-al-festival-de-cannes/",
-        "imagen": "https://www.infobae.com/resizer/v2/DRM7IIPCKVFR5P4QSLFL6OINNM.jpg?auth=a9c06bc684b07228b8ee4a66a8263e341b5513131ce5f45fddc752b74bf119aa&smart=true&width=2000&height=1331",
+        "titulo": "Los primeros detalles de la boda de Tini Stoessel y Rodrigo De Paul: el outfit de los novios, los shows y baile hasta la madrugada",
+        "link": "https://www.infobae.com/teleshow/2026/12/20/los-primeros-detalles-de-la-boda-de-tini-stoessel-y-rodrigo-de-paul-el-outfit-de-los-novios-los-shows-y-baile-hasta-la-madrugada/",
+        "imagen": "https://www.infobae.com/resizer/v2/5WAL35JTKJFRFJQSQRST46KVFI.png?auth=38e0fd1ebba43fd215aed9b0076e547e7186d8299cf997debaea8f24fc36c663&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sun, 20 Dec 2026 17:17:02 +0000"
+        "fecha": "Sun, 20 Dec 2026 17:20:34 +0000"
       }
     ],
     "tecnologia": [
@@ -798,16 +798,16 @@
         "fecha": "Sun, 20 Dec 2026 07:00:00 +0000"
       },
       {
-        "titulo": "¿Cuántos kilos se pueden subir en Navidad y Año Nuevo? Consejos de nutricionistas para evitar excesos",
-        "link": "https://www.infobae.com/salud/2026/12/20/cuantos-kilos-se-pueden-subir-en-navidad-y-ano-nuevo-consejos-de-nutricionistas-para-evitar-excesos/",
-        "imagen": "https://www.infobae.com/resizer/v2/D7WHN25UQBH5TPHY32JWZCDQ24.png?auth=3673a29002abd71e22717c538abdf1084c26c5e95bfa42bc801de38e0bebe269&smart=true&width=2752&height=1536",
+        "titulo": "Cómo evitar discusiones en la mesa navideña: qué hacer ante preguntas incómodas",
+        "link": "https://www.infobae.com/salud/2026/12/20/como-evitar-discusiones-en-la-mesa-navidena-que-hacer-ante-preguntas-incomodas/",
+        "imagen": "https://www.infobae.com/resizer/v2/YJRCGBV755DDDPASK3XE5HYMXU.png?auth=4fc70f5cf64cb4bbfa8b1bb1de3726fdde29eddb4e8a2e0fc855182b25c5eaee&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 20 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "Cómo evitar discusiones en la mesa navideña: qué hacer ante preguntas incómodas",
-        "link": "https://www.infobae.com/salud/2026/12/20/como-evitar-discusiones-en-la-mesa-navidena-que-hacer-ante-preguntas-incomodas/",
-        "imagen": "https://www.infobae.com/resizer/v2/YJRCGBV755DDDPASK3XE5HYMXU.png?auth=4fc70f5cf64cb4bbfa8b1bb1de3726fdde29eddb4e8a2e0fc855182b25c5eaee&smart=true&width=2752&height=1536",
+        "titulo": "¿Cuántos kilos se pueden subir en Navidad y Año Nuevo? Consejos de nutricionistas para evitar excesos",
+        "link": "https://www.infobae.com/salud/2026/12/20/cuantos-kilos-se-pueden-subir-en-navidad-y-ano-nuevo-consejos-de-nutricionistas-para-evitar-excesos/",
+        "imagen": "https://www.infobae.com/resizer/v2/D7WHN25UQBH5TPHY32JWZCDQ24.png?auth=3673a29002abd71e22717c538abdf1084c26c5e95bfa42bc801de38e0bebe269&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 20 Dec 2026 05:00:00 +0000"
       },
