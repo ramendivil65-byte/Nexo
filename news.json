@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T15:21:04.257548+00:00",
+  "actualizado": "2026-12-21T15:25:43.904574+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Paro de la CGT: manifestaciones y cortes parciales en Acceso Oeste y el Puente Pueyrredón",
         "link": "https://www.c5n.com/politica/tesion-puente-pueyrredon-despliegue-policial-paro-cgt-manifestacion-21-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/376cd055557fb930d0832b50490486fa/adjuntos/326/imagenes/000/416/0000416944/1200x675/smart/puente-pueyrredon.jpeg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 10:56:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Javier Milei buscó justificar la suba del desempleo y celebró que \"haya más gente que quiere salir a trabajar\"",
         "link": "https://www.c5n.com/politica/javier-milei-busco-justificar-la-suba-del-desempleo-y-celebro-que-haya-mas-gente-que-quiere-salir-trabajar-n257685",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/5540767f72e032b51971b457a992c859/adjuntos/326/imagenes/000/248/0000248844/1200x675/smart/desempleo.png",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 10:54:00 -0300"
       },
@@ -231,6 +231,13 @@
         "fecha": "Mon, 21 Dec 2026 12:10:36 GMT"
       },
       {
+        "titulo": "Rodrigo Braña tiene su primer refuerzo para la Reserva de Estudiantes",
+        "link": "https://www.0221.com.ar/estudiantes/rodrigo-brana-tiene-su-primer-refuerzo-la-reserva-estudiantes-n139309",
+        "imagen": "https://media.0221.com.ar/p/db8954310727ade7c92252c9b4b06261/adjuntos/357/imagenes/100/309/0100309174/1200x630/1094x498:1114x518/rodrigo-brana.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Mon, 21 Dec 2026 12:16:00 -0300"
+      },
+      {
         "titulo": "Gimnasia comenzó a regularizar los salarios y apunta a un cambio de escenario en 2027",
         "link": "https://www.0221.com.ar/gimnasia/gimnasia-comenzo-regularizar-los-salarios-y-apunta-un-cambio-escenario-2027-n139307",
         "imagen": "https://media.0221.com.ar/p/0b0fb82c86875fad6357555ca4227a0e/adjuntos/357/imagenes/100/293/0100293152/1200x630/1889x1472:1909x1492/conferencia-gimnasia-anacleto-dirigencia.jpeg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/4cc6a59b05a345db917eee27b4ff5522/adjuntos/357/imagenes/100/309/0100309165/1200x630/1278x276:1298x296/muslera-rochet.png",
         "fuente": "0221 Deportes",
         "fecha": "Mon, 21 Dec 2026 11:14:00 -0300"
-      },
-      {
-        "titulo": "¿Qué hay detrás de los rumores que vinculan a Alexis Steimbach con Colo Colo?",
-        "link": "https://www.0221.com.ar/gimnasia/que-hay-detras-los-rumores-que-vinculan-alexis-steimbach-colo-colo-n139298",
-        "imagen": "",
-        "fuente": "0221 Deportes",
-        "fecha": "Mon, 21 Dec 2026 09:46:00 -0300"
       },
       {
         "titulo": "La íntima e imperdible charla entre Tevez y Messi en la despedida del Apache: el colegio de los hijos y la vida en Miami",
@@ -354,11 +354,11 @@
         "fecha": "Mon, 21 Dec 2026 11:09:00 -0300"
       },
       {
-        "titulo": "El Niño no da tregua: cerró uno de los principales pasos fronterizos entre Argentina y Paraguay por las inundaciones",
-        "link": "https://www.c5n.com/mundo/el-nino-no-da-tregua-al-menos-24-muertos-paraguay-y-miles-evacuados-chaco-y-formosa-n257633",
+        "titulo": "En su mensaje de Navidad, León XIV pidió seguir combatiendo los abusos sexuales en la Iglesia",
+        "link": "https://www.c5n.com/mundo/en-su-mensaje-navidad-leon-xiv-pidio-seguir-combatiendo-los-abusos-sexuales-la-iglesia-n257694",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 20 Dec 2026 16:52:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 12:24:00 -0300"
       },
       {
         "titulo": "El mensaje de Navidad de León XIV a la Curia incluyó el difícil tema de los abusos sexuales: “Continuemos trabajando en la lucha del triste fenómeno\"",
@@ -382,11 +382,11 @@
         "fecha": "Mon, 21 Dec 2026 10:45:00 -0300"
       },
       {
-        "titulo": "Lula da Silva designó a su hombre en el Mercosur como canciller en medio del choque con Javier Milei",
-        "link": "https://www.c5n.com/mundo/lula-da-silva-designo-su-hombre-el-mercosur-como-canciller-medio-del-choque-javier-milei-n257626",
+        "titulo": "El Niño no da tregua: cerró uno de los principales pasos fronterizos entre Argentina y Paraguay por las inundaciones",
+        "link": "https://www.c5n.com/mundo/el-nino-no-da-tregua-al-menos-24-muertos-paraguay-y-miles-evacuados-chaco-y-formosa-n257633",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 20 Dec 2026 15:34:00 -0300"
+        "fecha": "Sun, 20 Dec 2026 16:52:00 -0300"
       },
       {
         "titulo": "Israel cancela el plan de rodear con cocodrilos del Nilo una cárcel con presos palestinos",
@@ -410,11 +410,11 @@
         "fecha": "Mon, 21 Dec 2026 10:08:00 -0300"
       },
       {
-        "titulo": "El patriarca latino de Jerusalén realizó una misa de Navidad en Gaza: \"No están abandonados\"",
-        "link": "https://www.c5n.com/mundo/el-patriarca-latino-jerusalen-realizo-una-misa-navidad-gaza-no-estan-abandonados-n257616",
+        "titulo": "Lula da Silva designó a su hombre en el Mercosur como canciller en medio del choque con Javier Milei",
+        "link": "https://www.c5n.com/mundo/lula-da-silva-designo-su-hombre-el-mercosur-como-canciller-medio-del-choque-javier-milei-n257626",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 20 Dec 2026 13:22:00 -0300"
+        "fecha": "Sun, 20 Dec 2026 15:34:00 -0300"
       },
       {
         "titulo": "Propaganda narco y lavado de dinero: la trama detrás de los crímenes de influencers en México",
@@ -435,7 +435,7 @@
       {
         "titulo": "Una polémica vinculada al Dalai Lama pone en peligro el estreno de \"Dune: Parte 3\" en los cines de China",
         "link": "https://www.ambito.com/espectaculos/una-polemica-vinculada-al-dalai-lama-pone-peligro-el-estreno-dune-parte-3-los-cines-china-n6358152",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/513fb68b679d6b3241b47ab7d79f0519/adjuntos/239/imagenes/043/732/0043732401/dune-parte-3.jpg",
         "fuente": "Ámbito",
         "fecha": "Mon, 21 Dec 2026 12:13:00 -0300"
       },
@@ -463,7 +463,7 @@
       {
         "titulo": "\"Harry Potter y la piedra filosofal\": qué dicen las primeras reacciones sobre la nueva serie de HBO",
         "link": "https://www.ambito.com/espectaculos/harry-potter-y-la-piedra-filosofal-que-dicen-las-primeras-reacciones-la-nueva-serie-hbo-n6358138",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/28bd1027b6614c8e9f73bd337bebe83f/adjuntos/239/imagenes/043/618/0043618481/dominic-mclaughlin-serie-harry-potter-hbo-max.jpg",
         "fuente": "Ámbito",
         "fecha": "Mon, 21 Dec 2026 11:33:00 -0300"
       },
@@ -491,7 +491,7 @@
       {
         "titulo": "El particular mensaje de Tini Stoessel y Rodrigo De Paul en su boda que despertó especulaciones",
         "link": "https://www.ambito.com/espectaculos/el-particular-mensaje-tini-stoessel-y-rodrigo-paul-su-boda-que-desperto-especulaciones-n6358143",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/6db37c3b04b01d2d8c82a50219d3d5f2/adjuntos/239/imagenes/043/784/0043784906/tini-y-paul.jpg",
         "fuente": "Ámbito",
         "fecha": "Mon, 21 Dec 2026 11:29:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Mon, 21 Dec 2026 10:47:00 -0300"
       },
       {
-        "titulo": "El nuevo modelo abierto de Meta lidera su categoría en programación pero se niega a responder varias preguntas",
-        "link": "https://www.infobae.com/tecno/2026/12/21/el-nuevo-modelo-abierto-de-meta-lidera-su-categoria-en-programacion-pero-se-niega-a-responder-varias-preguntas/",
-        "imagen": "https://www.infobae.com/resizer/v2/3PJCF27UBJDURLDN7KIXOSUJJE.JPG?auth=a11d4cd0d11f01ad725b148b1498a1c1305fe6dc30c44abcbf8deac14315518d&smart=true&width=4000&height=2250",
+        "titulo": "Solo 8 de 47 estados prometieron usar parte del acuerdo de Meta en adolescentes",
+        "link": "https://www.infobae.com/tecno/2026/12/21/solo-8-de-47-estados-prometieron-usar-parte-del-acuerdo-de-meta-en-adolescentes/",
+        "imagen": "https://www.infobae.com/resizer/v2/LQ67PBCFP5BIZLFSZO4DBDZWKQ.JPG?auth=d22bd6f3076871ad1c0ca310b5beafd3b9e848277aa8a7f4a8df83c258e02563&smart=true&width=5113&height=2876",
         "fuente": "Infobae Tecno",
-        "fecha": "Mon, 21 Dec 2026 15:00:39 +0000"
+        "fecha": "Mon, 21 Dec 2026 15:21:19 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -545,13 +545,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
-      },
-      {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
@@ -568,11 +561,11 @@
         "fecha": "Sat, 19 Dec 2026 16:34:00 -0300"
       },
       {
-        "titulo": "El boom de OpenAI y Anthropic dispara el sector inmobiliario: empleados compran refugios de hasta USD 20 millones",
-        "link": "https://www.infobae.com/tecno/2026/12/21/el-boom-de-openai-y-anthropic-dispara-el-sector-inmobiliario-empleados-compran-refugios-de-hasta-usd-20-millones/",
-        "imagen": "https://www.infobae.com/resizer/v2/KVZVD2HL6ZFCDCRTMB5M5BIVHU.JPG?auth=792486b06a6ae36f465e29206adb4039bf90c00f6de416e76f3db481873ba33f&smart=true&width=3500&height=2333",
+        "titulo": "El nuevo modelo abierto de Meta lidera su categoría en programación pero se niega a responder varias preguntas",
+        "link": "https://www.infobae.com/tecno/2026/12/21/el-nuevo-modelo-abierto-de-meta-lidera-su-categoria-en-programacion-pero-se-niega-a-responder-varias-preguntas/",
+        "imagen": "https://www.infobae.com/resizer/v2/3PJCF27UBJDURLDN7KIXOSUJJE.JPG?auth=a11d4cd0d11f01ad725b148b1498a1c1305fe6dc30c44abcbf8deac14315518d&smart=true&width=4000&height=2250",
         "fuente": "Infobae Tecno",
-        "fecha": "Mon, 21 Dec 2026 14:53:15 +0000"
+        "fecha": "Mon, 21 Dec 2026 15:00:39 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -580,13 +573,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
-      },
-      {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/fc5c03d9aaac8ce79f4ec717b0c95842/adjuntos/326/imagenes/000/409/0000409372/1200x675/smart/stickers-sonido-whatsapp-2.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 19 Dec 2026 14:04:00 -0300"
+      },
+      {
+        "titulo": "El boom de OpenAI y Anthropic dispara el sector inmobiliario: empleados compran refugios de hasta USD 20 millones",
+        "link": "https://www.infobae.com/tecno/2026/12/21/el-boom-de-openai-y-anthropic-dispara-el-sector-inmobiliario-empleados-compran-refugios-de-hasta-usd-20-millones/",
+        "imagen": "https://www.infobae.com/resizer/v2/KVZVD2HL6ZFCDCRTMB5M5BIVHU.JPG?auth=792486b06a6ae36f465e29206adb4039bf90c00f6de416e76f3db481873ba33f&smart=true&width=3500&height=2333",
+        "fuente": "Infobae Tecno",
+        "fecha": "Mon, 21 Dec 2026 14:53:15 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
