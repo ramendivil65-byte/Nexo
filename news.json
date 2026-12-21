@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T10:35:44.144448+00:00",
+  "actualizado": "2026-12-21T10:41:12.408165+00:00",
   "categorias": {
     "politica": [
       {
@@ -196,11 +196,11 @@
         "fecha": "Mon, 21 Dec 2026 07:24:00 -0300"
       },
       {
-        "titulo": "Autos con cámaras a 300 km/h y Fangio como actor: la historia de Grand Prix, la película de F1 más grande de todos los tiempos",
-        "link": "https://www.infobae.com/historia/2026/12/21/autos-con-camaras-a-300-kmh-y-fangio-como-actor-la-historia-de-grand-prix-la-pelicula-de-f1-mas-grande-de-todos-los-tiempos/",
-        "imagen": "https://www.infobae.com/resizer/v2/455GCZWC5VCM5K3CMXT3EKEJKQ.jpg?auth=72de525f3014811fe841c3555c68fa3cbc88068e59e59bb8ded6b5727957940a&smart=true&width=2800&height=1575",
+        "titulo": "Pasillo de leyendas, operación despiste de Messi y el termómetro en las tribunas: lo que no se vio de la despedida de Tevez en La Bombonera",
+        "link": "https://www.infobae.com/deportes/2026/12/21/pasillo-de-leyendas-operacion-despiste-de-messi-y-el-termometro-en-las-tribunas-lo-que-no-se-vio-de-la-despedida-de-tevez-en-la-bombonera/",
+        "imagen": "https://www.infobae.com/resizer/v2/QJMQ25S2XNHPPHK7WMGN52YK3Y.JPG?auth=0fcd94f9077e4a6eff2ec2bb91799b13af90287fd96160406d0a9dde08c672de&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 10:22:45 +0000"
+        "fecha": "Mon, 21 Dec 2026 10:28:40 +0000"
       },
       {
         "titulo": "Sorteos de la Liga Profesional y de la Copa Argentina: día, horario y todos los participantes",
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/4056164a581f1ce7f1b42f457662f41d/adjuntos/326/imagenes/000/416/0000416045/1200x675/smart/muse-whatsapp.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 11:49:00 -0300"
+      },
+      {
+        "titulo": "OpenAI suspendió un experimento de IA después de que sus agentes desarrollaran objetivos propios y organizaran una boda virtual",
+        "link": "https://www.infobae.com/tecno/2026/12/21/openai-suspendio-un-experimento-de-ia-despues-de-que-sus-agentes-desarrollaran-objetivos-propios-y-organizaran-una-boda-virtual/",
+        "imagen": "https://www.infobae.com/resizer/v2/PYJTE27IK5GYHDAIJI3RI43BQM.JPG?auth=cf1f35e2d44d6cb070aa4d0547a1f5206356b8538ecf0a541f083413c6e9da1d&smart=true&width=3500&height=2333",
+        "fuente": "Infobae Tecno",
+        "fecha": "Mon, 21 Dec 2026 04:53:01 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -777,13 +777,6 @@
     ],
     "vida_sana": [
       {
-        "titulo": "Cómo reconocer las primeras señales de demencia en cada década de la vida, desde los 40 hasta los 70 años",
-        "link": "https://www.infobae.com/salud/2026/12/21/como-reconocer-las-primeras-senales-de-demencia-en-cada-decada-de-la-vida-desde-los-40-hasta-los-70-anos/",
-        "imagen": "https://www.infobae.com/resizer/v2/QFGW5YK435AHTE4EDXEYNECJB4.jpg?auth=0fb5e7e21b83aa4c7efda91a85b685de31ac9b2324049ff7c4c7d6a4734dc935&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Mon, 21 Dec 2026 09:00:01 +0000"
-      },
-      {
         "titulo": "Cómo ganar masa muscular con calistenia: los ejercicios que permiten entrenar brazos, piernas y abdomen con el propio peso",
         "link": "https://www.infobae.com/salud/2026/12/21/como-ganar-masa-muscular-con-calistenia-los-ejercicios-que-permiten-entrenar-brazos-piernas-y-abdomen-con-el-propio-peso/",
         "imagen": "https://www.infobae.com/resizer/v2/MXT2L6COURDLLKZWADOUTK2UMY.png?auth=7a2d1f3168c76b19a457858c5fa4997abd2f078471cf9fd7e8884e7f3698b9f2&smart=true&width=860&height=484",
@@ -798,11 +791,11 @@
         "fecha": "Mon, 21 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "15 sopas con fibra para sumar legumbres y verduras al menú",
-        "link": "https://www.infobae.com/salud/2026/12/21/15-sopas-con-fibra-para-sumar-legumbres-y-verduras-al-menu/",
-        "imagen": "https://www.infobae.com/resizer/v2/J6PSS6IQRZGODMIBIK2IPTUWV4.jpg?auth=4be198f26d1825fccbe8071cc55b91e1b4f3de03f549e7433d2702ab032081bc&smart=true&width=1456&height=816",
+        "titulo": "Cómo reconocer las primeras señales de demencia en cada década de la vida, desde los 40 hasta los 70 años",
+        "link": "https://www.infobae.com/salud/2026/12/21/como-reconocer-las-primeras-senales-de-demencia-en-cada-decada-de-la-vida-desde-los-40-hasta-los-70-anos/",
+        "imagen": "https://www.infobae.com/resizer/v2/QFGW5YK435AHTE4EDXEYNECJB4.jpg?auth=0fb5e7e21b83aa4c7efda91a85b685de31ac9b2324049ff7c4c7d6a4734dc935&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Mon, 21 Dec 2026 09:00:00 +0000"
+        "fecha": "Mon, 21 Dec 2026 09:00:01 +0000"
       },
       {
         "titulo": "Por qué el hilo dental es importante en la rutina de salud bucal",
@@ -812,9 +805,16 @@
         "fecha": "Mon, 21 Dec 2026 09:00:00 +0000"
       },
       {
-        "titulo": "Cómo preparar comidas más saludables para las fiestas sin renunciar a las recetas tradicionales",
-        "link": "https://www.infobae.com/salud/2026/12/21/como-preparar-comidas-mas-saludables-para-las-fiestas-sin-renunciar-a-las-recetas-tradicionales/",
-        "imagen": "https://www.infobae.com/resizer/v2/AHXANWDO6NFHBD2J4AMV4DWFJA.png?auth=eac4870b15a1fda62d8f6c773c83f7baae89557df33da08737d7f0ce0c6674a3&smart=true&width=2752&height=1536",
+        "titulo": "15 sopas con fibra para sumar legumbres y verduras al menú",
+        "link": "https://www.infobae.com/salud/2026/12/21/15-sopas-con-fibra-para-sumar-legumbres-y-verduras-al-menu/",
+        "imagen": "https://www.infobae.com/resizer/v2/J6PSS6IQRZGODMIBIK2IPTUWV4.jpg?auth=4be198f26d1825fccbe8071cc55b91e1b4f3de03f549e7433d2702ab032081bc&smart=true&width=1456&height=816",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 21 Dec 2026 09:00:00 +0000"
+      },
+      {
+        "titulo": "Cuántas comidas al día conviene hacer para cuidar la salud",
+        "link": "https://www.infobae.com/salud/2026/12/21/cuantas-comidas-al-dia-conviene-hacer-para-cuidar-la-salud/",
+        "imagen": "https://www.infobae.com/resizer/v2/RM54SUHM2VBO7CFM7OMDUG2YBA.png?auth=6a9ee25ac3338fa6c8c83faf9bc6843d3bb45e8752dc22be71d56518f5cb1344&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 21 Dec 2026 09:00:00 +0000"
       }
