@@ -1,24 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "El negocio que la China Suárez y Mauro Icardi estarían planeando en secreto en medio del embarazo",
-   "link": "https://www.c5n.com/ratingcero/el-negocio-que-la-china-suarez-y-mauro-icardi-estarian-planeando-secreto-medio-del-embarazo-n257395",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-17T23:26:40.411700+00:00"
-  },
-  {
-   "titulo": "Infobae, Clarín y La Nación ya usan IA en sus redacciones: ninguno deja que la máquina decida qué se publica",
-   "link": "https://www.infobae.com/tecno/2026/10/30/infobae-clarin-y-la-nacion-ya-usan-ia-en-sus-redacciones-ninguno-deja-que-la-maquina-decida-que-se-publica/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-17T23:27:05.340247+00:00"
-  },
-  {
-   "titulo": "La historia de “Gorila Albino”: el fisicoculturista que hizo historia en silla de ruedas y por el que llora el mundo del deporte",
-   "link": "https://www.infobae.com/deportes/2026/12/17/la-historia-de-gorila-albino-el-fisicoculturista-que-hizo-historia-en-silla-de-ruedas-y-por-el-que-llora-el-mundo-del-deporte/",
-   "categoria": "deportes",
-   "cuando": "2026-12-17T23:27:29.705861+00:00"
-  },
   {
    "titulo": "Martín Menem: “El Presidente va a reelegir en primera vuelta”",
    "link": "https://www.infobae.com/politica/2026/12/17/martin-menem-el-presidente-va-a-reelegir-en-primera-vuelta/",
@@ -5844,6 +5826,12 @@
    "link": "https://www.infobae.com/tecno/2026/12/21/google-destaca-a-shakira-entre-las-artistas-mas-buscadas-en-2026-de-colombia-para-el-mundo/",
    "categoria": "tecnologia",
    "cuando": "2026-12-21T23:26:43.593637+00:00"
+  },
+  {
+   "titulo": "La informalidad laboral llegó al 44,1% y afecta más a los jóvenes",
+   "link": "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
+   "categoria": "economia",
+   "cuando": "2026-12-21T23:31:59.601500+00:00"
   }
  ]
 }
