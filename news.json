@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T21:50:54.978441+00:00",
+  "actualizado": "2026-12-21T21:55:44.679887+00:00",
   "categorias": {
     "politica": [
       {
@@ -22,6 +22,13 @@
         "imagen": "https://media.ambito.com/p/6f25b32d5b8925c4db0d2b9ca5aa0f7e/adjuntos/239/imagenes/042/836/0042836422/1200x675/532x474:552x494/covid.jpg",
         "fuente": "Ámbito Mundo",
         "fecha": "Mon, 21 Dec 2026 17:46:00 -0300"
+      },
+      {
+        "titulo": "Alejandro Bercovich: \"A Javier Milei le conviene que nosotros no estemos al aire\"",
+        "link": "https://www.c5n.com/politica/alejandro-bercovich-a-javier-milei-le-conviene-que-nosotros-no-estemos-al-aire-n257725",
+        "imagen": "https://media.c5n.com/p/c27c3a0a77c5729656ae867eb734ea55/adjuntos/326/imagenes/000/417/0000417121/1200x675/smart/alejandro-bercovich.jpg",
+        "fuente": "C5N",
+        "fecha": "Mon, 21 Dec 2026 18:43:00 -0300"
       },
       {
         "titulo": "La CGT mostró satisfacción por un paro de bajo impacto, expuso sus internas y dejó un mensaje electoral",
@@ -59,6 +66,13 @@
         "fecha": "Mon, 21 Dec 2026 15:33:00 -0300"
       },
       {
+        "titulo": "Javier Milei recibirá esta noche en Olivos a legisladores de La Libertad Avanza",
+        "link": "https://www.c5n.com/politica/javier-milei-cena-olivos-legisladores-la-libertad-avanza",
+        "imagen": "https://media.c5n.com/p/76b0826846213ab0457a2ad0e70a870b/adjuntos/326/imagenes/000/412/0000412965/1200x675/smart/milei-congreso-juventud.jpg",
+        "fuente": "C5N",
+        "fecha": "Mon, 21 Dec 2026 18:32:00 -0300"
+      },
+      {
         "titulo": "Paro aeronáutico: el Gobierno dictó la conciliación obligatoria para garantizar vuelos en las Fiestas",
         "link": "https://www.infobae.com/politica/2026/12/21/paro-aeronautico-el-gobierno-dicto-la-conciliacion-obligatoria-para-garantizar-vuelos-en-las-fiestas/",
         "imagen": "https://www.infobae.com/resizer/v2/IXHE5H75KRA5DPNN4ZQSASNIL4.jpg?auth=679736d25a07402d757b352755e68ef64e8b240a288bd7a73a65488440c10621&smart=true&width=1920&height=1080",
@@ -71,20 +85,6 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Mon, 21 Dec 2026 20:03:11 +0000"
-      },
-      {
-        "titulo": "Caso $LIBRA: un organismo anticorrupción insiste en investigar pese a los sobreseimientos",
-        "link": "https://www.ambito.com/politica/caso-libra-un-organismo-anticorrupcion-insiste-investigar-pese-los-sobreseimientos-n6358323",
-        "imagen": "https://media.ambito.com/p/db277a81f3856f28ccf4d579d4c6d20f/adjuntos/239/imagenes/043/220/0043220053/1200x675/smart/hayden-davis-libra.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 17:37:00 -0300"
-      },
-      {
-        "titulo": "Presiones y maniobras en la Fuerza Aérea para deslindar responsabilidades por la compra de un avión con sobreprecio",
-        "link": "https://www.clarin.com/politica/presiones-maniobras-fuerza-aerea-deslindar-responsabilidades-compra-avion-sobreprecio_0_CPKixeoWVn.html",
-        "imagen": "https://www.clarin.com/img/2026/12/18/uPI7yOGRb_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Mon, 21 Dec 2026 17:39:08 +0000"
       }
     ],
     "economia": [
@@ -105,7 +105,7 @@
       {
         "titulo": "¿Vuelven a subir las expensas en diciembre? El peso del aguinaldo tras el salto de noviembre",
         "link": "https://www.c5n.com/economia/vuelven-subir-las-expensas-diciembre-el-peso-del-aguinaldo-el-salto-noviembre-n257732",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/3603f7406029d5ddccd68aebdaa05617/adjuntos/326/imagenes/000/373/0000373290/1200x675/smart/servicios-expensas.png",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 18:47:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotizó el 21 de diciembre",
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotizo-el-21-diciembre-n257666",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/31d86250b7f02ebc0baf93e268f70dab/adjuntos/326/imagenes/000/224/0000224542/1200x675/smart/dolar-blue-billetes-dolares.png",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 17:29:00 -0300"
       },
@@ -203,11 +203,11 @@
         "fecha": "Mon, 21 Dec 2026 21:46:02 +0000"
       },
       {
-        "titulo": "El pibe de River que Tigre y Nelson Vivas quieren retener",
-        "link": "https://www.ole.com.ar/tigre/tiagoserrago-tigre-nelsonvivas-rivercamp-martindemichelis-leoponzio-copasudamericana-monumental-victoria-river-nunez-matador_0_XRlbAfWa6t.html",
-        "imagen": "https://www.ole.com.ar/images/2026/02/07/hTi6wUJg7_1200x630__1.jpg",
+        "titulo": "Una gran noticia para Insua en San Lorenzo: Gastón Hernández tiene el alta y será uno más en el comienzo de la pretemporada",
+        "link": "https://www.ole.com.ar/san-lorenzo/san-lorenzo-gaston-hernandez-lesion-recuperacion-refuerzo-insua_0_yEWi2YsAM8.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/21/HKxRVoZ5v_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Mon, 21 Dec 2026 21:30:15 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:40:35 +0000"
       },
       {
         "titulo": "Se dilata la negociación por Ignacio Miramón y crece la incertidumbre en Gimnasia",
@@ -533,11 +533,11 @@
         "fecha": "Mon, 21 Dec 2026 17:01:00 -0300"
       },
       {
-        "titulo": "Creador de Gears of War asegura que casi todos los estudios ya usan IA, pero no lo admiten",
-        "link": "https://www.infobae.com/tecno/2026/12/21/creador-de-gears-of-war-asegura-que-casi-todos-los-estudios-ya-usan-ia-pero-no-lo-admiten/",
-        "imagen": "https://www.infobae.com/resizer/v2/E7GPXSMC2REYXPXQVEJI3IX3KE.png?auth=c5fbd46f1ba244fda7b2ba2980367de491f7a7e4233bfc25dd21a1fcd874b8ee&smart=true&width=1314&height=730",
+        "titulo": "Qué celular regalar en Navidad y qué funciones se deben revisar antes de comprar",
+        "link": "https://www.infobae.com/tecno/2026/12/21/que-celular-regalar-en-navidad-y-que-funciones-se-deben-revisar-antes-de-comprar/",
+        "imagen": "https://www.infobae.com/resizer/v2/JV4WTDDGM5FEDKYG26FPWKISZM.JPG?auth=cab82887501460e0b150bc32026f9e07de91b4cfbb77150aa3e553fb5730fec2&smart=true&width=7395&height=4160",
         "fuente": "Infobae Tecno",
-        "fecha": "Mon, 21 Dec 2026 20:45:00 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:53:30 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -568,11 +568,11 @@
         "fecha": "Mon, 21 Dec 2026 15:57:42 -0300"
       },
       {
-        "titulo": "Proponen una ley para regular el despliegue de los modelos más avanzados de inteligencia artificial",
-        "link": "https://www.infobae.com/tecno/2026/12/21/proponen-una-ley-para-regular-el-despliegue-de-los-modelos-mas-avanzados-de-inteligencia-artificial/",
-        "imagen": "https://www.infobae.com/resizer/v2/LCHI2VTU2RCYDGL2JGIQPNUVNU.png?auth=baad65f02e8be96d8bf9b6b0ffc74a339bca0ff49a087d70a42e4c11cb278a36&smart=true&width=2752&height=1536",
+        "titulo": "Creador de Gears of War asegura que casi todos los estudios ya usan IA, pero no lo admiten",
+        "link": "https://www.infobae.com/tecno/2026/12/21/creador-de-gears-of-war-asegura-que-casi-todos-los-estudios-ya-usan-ia-pero-no-lo-admiten/",
+        "imagen": "https://www.infobae.com/resizer/v2/E7GPXSMC2REYXPXQVEJI3IX3KE.png?auth=c5fbd46f1ba244fda7b2ba2980367de491f7a7e4233bfc25dd21a1fcd874b8ee&smart=true&width=1314&height=730",
         "fuente": "Infobae Tecno",
-        "fecha": "Mon, 21 Dec 2026 20:40:54 +0000"
+        "fecha": "Mon, 21 Dec 2026 20:45:00 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -781,7 +781,7 @@
         "link": "https://www.infobae.com/salud/2026/12/21/alerta-por-el-coronavirus-mers-en-china-como-se-transmite-y-en-que-se-diferencia-del-covid-19/",
         "imagen": "https://www.infobae.com/resizer/v2/HOGEJY6KB5CJNJWTIZJQTTN7M4.png?auth=7ccd98a0b8012613f87ac1e8789ae41ce5c5ce0d98353a62d5a9e655d0e7dfc9&smart=true&width=1408&height=768",
         "fuente": "Infobae Salud",
-        "fecha": "Mon, 21 Dec 2026 21:32:18 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:47:19 +0000"
       },
       {
         "titulo": "Menopausia y proteínas: cuántos gramos al día necesitan las mujeres para cuidar su masa muscular",
