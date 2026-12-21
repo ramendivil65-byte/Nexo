@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T13:10:59.602803+00:00",
+  "actualizado": "2026-12-21T13:15:57.070148+00:00",
   "categorias": {
     "politica": [
       {
@@ -35,7 +35,7 @@
         "link": "https://www.infobae.com/politica/2026/12/21/javier-milei-confirmo-que-santilli-sera-candidato-a-gobernador-bonaerense-y-reconocio-es-cierto-que-este-ano-crecimos-menos-de-lo-esperado/",
         "imagen": "https://www.infobae.com/resizer/v2/VMDCFD7DQNHWJIAT7SWVENPOJU.png?auth=d0c0130417c1b6ee563fac57b06d32bebf0953ef525279b581c31871ae959bd0&smart=true&width=944&height=514",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 13:06:06 +0000"
+        "fecha": "Mon, 21 Dec 2026 13:11:37 +0000"
       },
       {
         "titulo": "El cierre de 2026 se viene con paros y medidas de fuerza de ATE y la CGT",
@@ -77,7 +77,7 @@
         "link": "https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-en-vivo-las-ultimas-noticias-de-hoy-21-de-diciembre-minuto-a-minuto/",
         "imagen": "https://www.infobae.com/resizer/v2/7JE7QJZGJ5BXBISASJAP4UVU5Q.jpg?auth=6b175b4b1779a1b54c7090cf32cca03ad6375aff0b7a7dfa904626e4a394ea27&smart=true&width=994&height=559",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 13:00:34 +0000"
+        "fecha": "Mon, 21 Dec 2026 13:07:05 +0000"
       },
       {
         "titulo": "Persecución en las aulas: Jorge Macri sanciona a un docente que se solidarizó con las niñeces de Palestina",
@@ -105,7 +105,7 @@
       {
         "titulo": "El Gobierno aumentó las prestaciones por discapacidad en diciembre: de cuánto es el nuevo monto",
         "link": "https://www.c5n.com/economia/el-gobierno-aumento-las-prestaciones-discapacidad-diciembre-cuanto-es-el-nuevo-monto-n257675",
-        "imagen": "https://media.c5n.com/p/8c81dc7a67b5434ec27048787cd23c48/adjuntos/326/imagenes/000/416/0000416917/1200x675/smart/discapacidad-silla-ruedas.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 09:38:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "Reducen el IVA de una serie de productos clave para cocinar",
         "link": "https://www.c5n.com/economia/reducen-el-iva-una-serie-productos-clave-cocinar-n257673",
-        "imagen": "https://media.c5n.com/p/ebd4138aeed146cb6d6c1ec5086e4450/adjuntos/326/imagenes/000/416/0000416915/1200x675/smart/cocinar-harina-huevos-masa.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 09:18:00 -0300"
       },
@@ -203,18 +203,25 @@
         "fecha": "Mon, 21 Dec 2026 12:24:55 +0000"
       },
       {
-        "titulo": "Sorteos de la Liga Profesional y de la Copa Argentina: día, horario y todos los participantes",
-        "link": "https://www.ole.com.ar/futbol-primera/sorteos-liga-profesional-copa-argentina-dia-hora-tv-ver-equipos-participantes_0_vm2rTx94jV.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/20/unohdTp1T_1200x630__1.jpg",
+        "titulo": "Se sortea la Liga Profesional 2027: el abc del nuevo torneo",
+        "link": "https://www.ole.com.ar/futbol-primera/sorteo-liga-profesional-2027-claves-nuevo-formato_0_ASwvPiTQHz.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/21/iI-q4Qx1A_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Mon, 21 Dec 2026 08:30:23 +0000"
+        "fecha": "Mon, 21 Dec 2026 12:56:20 +0000"
+      },
+      {
+        "titulo": "La charla íntima viral de Messi con Carlos Tevez en la Bombonera",
+        "link": "https://www.eldia.com/deportes/la-charla-intima-viral-de-messi-con-carlos-tevez-en-la-bombonera-deportes_1797858527",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Mon, 21 Dec 2026 13:08:47 GMT"
       },
       {
         "titulo": "Se sortea la Copa Argentina 2027: los 64 equipos y en qué bombo están Estudiantes y Gimnasia",
         "link": "https://www.eldia.com/deportes/se-sortea-la-copa-argentina-2027-los-64-equipo-y-en-que-bombo-estan-estudiantes-y-gimnasia-deportes_1797858015",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Mon, 21 Dec 2026 13:05:07 GMT"
+        "fecha": "Mon, 21 Dec 2026 13:07:05 GMT"
       },
       {
         "titulo": "La despedida de Tévez: ¿cómo le fue al Apache con el rating de la TV?",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Mon, 21 Dec 2026 12:10:36 GMT"
-      },
-      {
-        "titulo": "Tevez tuvo una despedida histórica y emotiva a la vez",
-        "link": "https://www.eldia.com/deportes/tevez-tuvo-una-despedida-historica-y-emotiva-a-la-vez-deportes_1797831072",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Mon, 21 Dec 2026 09:34:07 GMT"
       },
       {
         "titulo": "Jorge Rodríguez dio un paso clave para su regreso a Estudiantes y se viene la primera reunión",
@@ -270,7 +270,7 @@
       {
         "titulo": "Confirman un nuevo feriado para el miércoles 23 de diciembre: quiénes tienen fin de semana extralargo",
         "link": "https://www.c5n.com/sociedad/confirman-un-nuevo-feriado-el-miercoles-23-diciembre-quienes-tienen-fin-semana-extralargo-n257678",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a6d11609828dfbdd6b02ff6a9010f8f5/adjuntos/326/imagenes/000/412/0000412311/1200x675/smart/armar-arbolito-navidad.png",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 10:07:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "El desgarrador último adiós a Tiziano, el niño que murió electrocutado en una celebración navideña",
         "link": "https://www.c5n.com/sociedad/el-desgarrador-ultimo-adios-tiziano-el-nino-que-murio-electrocutado-una-celebracion-navidena-n257676",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a6fb11f19593c5f5eaf0140d86ee33b3/adjuntos/326/imagenes/000/416/0000416918/1200x675/smart/tiziano.jpeg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 09:40:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Video: una joven y su perro se salvaron de milagro cuando se desplomó un balcón en plena vereda",
         "link": "https://www.c5n.com/sociedad/video-una-joven-y-su-perro-se-salvaron-milagro-cuando-se-desplomo-un-balcon-plena-vereda-n257671",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ce96dfebe00d21e390cf3d7b060db746/adjuntos/326/imagenes/000/416/0000416914/1200x675/smart/tres-febrero.png",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 09:12:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Paro escalonado de subtes: a qué hora deja de funcionar cada línea este lunes 21 de diciembre",
         "link": "https://www.c5n.com/sociedad/paro-escalonado-subtes-que-hora-deja-funcionar-cada-linea-este-lunes-21-diciembre-n257672",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/5d413edd5402373590de139248b4cd2d/adjuntos/326/imagenes/000/404/0000404023/1200x675/smart/paro-subte.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 09:05:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Sat, 19 Dec 2026 16:34:00 -0300"
       },
       {
-        "titulo": "Investigación que pone a Starlink bajo presión: el acceso a US$42.500 millones en fondos de banda ancha",
-        "link": "https://www.infobae.com/tecno/2026/12/21/el-senado-investiga-si-spacex-recibio-un-trato-preferencial-en-un-plan-de-internet-de-us42500-millones/",
-        "imagen": "https://www.infobae.com/resizer/v2/FMVNI63Q4ZE7DL6GU2R7IVHP5I.JPG?auth=5e736aa7cb4368b27f8edc7000b2c60faa12bfbf52aa2171cb3db4077dd3865f&smart=true&width=3000&height=1911",
+        "titulo": "Un ciberataque a la agencia tributaria de Bélgica expuso datos personales de 600.000 personas",
+        "link": "https://www.infobae.com/tecno/2026/12/21/un-ciberataque-a-la-agencia-tributaria-de-belgica-expuso-datos-personales-de-600000-personas/",
+        "imagen": "https://www.infobae.com/resizer/v2/RZLWWBP4OVAD7KLUVY6ATMZ2HI.JPG?auth=cadd5e2b2693db706f168f72ff4e29f18510ad8efc00b4522f9734499d8b897e&smart=true&width=5500&height=3094",
         "fuente": "Infobae Tecno",
-        "fecha": "Mon, 21 Dec 2026 13:02:55 +0000"
+        "fecha": "Mon, 21 Dec 2026 13:10:17 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
@@ -561,11 +568,11 @@
         "fecha": "Sat, 19 Dec 2026 14:04:00 -0300"
       },
       {
-        "titulo": "Cómo limitar lo que un agente de IA puede comprar con la tarjeta de crédito",
-        "link": "https://www.infobae.com/tecno/2026/12/21/como-limitar-lo-que-un-agente-de-ia-puede-comprar-con-la-tarjeta-de-credito/",
-        "imagen": "https://www.infobae.com/resizer/v2/4OKXCHWBEVFBFEX7XWS2EJDY4E.png?auth=c0453fda9a07e44d1140a1999b4f29ebbae2acb67e90be989410a707eb87c328&smart=true&width=2752&height=1536",
+        "titulo": "Investigación que pone a Starlink bajo presión: el acceso a US$42.500 millones en fondos de banda ancha",
+        "link": "https://www.infobae.com/tecno/2026/12/21/el-senado-investiga-si-spacex-recibio-un-trato-preferencial-en-un-plan-de-internet-de-us42500-millones/",
+        "imagen": "https://www.infobae.com/resizer/v2/FMVNI63Q4ZE7DL6GU2R7IVHP5I.JPG?auth=5e736aa7cb4368b27f8edc7000b2c60faa12bfbf52aa2171cb3db4077dd3865f&smart=true&width=3000&height=1911",
         "fuente": "Infobae Tecno",
-        "fecha": "Mon, 21 Dec 2026 12:55:24 +0000"
+        "fecha": "Mon, 21 Dec 2026 13:02:55 +0000"
       },
       {
         "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
@@ -573,6 +580,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
+      },
+      {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/4056164a581f1ce7f1b42f457662f41d/adjuntos/326/imagenes/000/416/0000416045/1200x675/smart/muse-whatsapp.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 11:49:00 -0300"
-      },
-      {
-        "titulo": "Sigue a Papá Noel con Google Santa Tracker 2026: ruta en tiempo real y juegos gratis",
-        "link": "https://www.infobae.com/tecno/2026/12/21/sigue-a-papa-noel-con-google-santa-tracker-2026-ruta-en-tiempo-real-y-juegos-gratis/",
-        "imagen": "https://www.infobae.com/resizer/v2/JBI7ENT6LFD2HB3NEORTQGYELQ.png?auth=382fe54f0ac8b6c90133bd091adc111d7c8981c62ae78fc2652cb54c3bf0cf41&smart=true&width=1200&height=630",
-        "fuente": "Infobae Tecno",
-        "fecha": "Mon, 21 Dec 2026 12:47:17 +0000"
-      },
-      {
-        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
-        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -846,7 +846,7 @@
         "link": "https://www.eldia.com/politica-y-economia/milei-admitio-que-la-foto-actual-es-mala-y-confirmo-a-santilli-como-candidato-en-provincia-politica-y-economia_1797858204",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 13:07:19 GMT"
+        "fecha": "Mon, 21 Dec 2026 13:11:38 GMT"
       },
       {
         "titulo": "La Plata empieza la semana con un lunes gris y con alerta amarillo por tormentas fuertes",
