@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T08:35:42.710040+00:00",
+  "actualizado": "2026-12-21T08:40:56.019253+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/4056164a581f1ce7f1b42f457662f41d/adjuntos/326/imagenes/000/416/0000416045/1200x675/smart/muse-whatsapp.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 11:49:00 -0300"
+      },
+      {
+        "titulo": "Qué es el clic interno que se escucha al mover el Sony Xperia Pro - I",
+        "link": "https://www.infobae.com/tecno/2026/12/21/que-es-el-clic-interno-que-se-escucha-al-mover-el-sony-xperia-pro-i/",
+        "imagen": "https://www.infobae.com/resizer/v2/VIECRIM7ZRD6JJHM5GGWJKNEWA.png?auth=61fc081143bc4bd17c2f96a8b89b95fa6318a0b4c80289a53aabca5723edabec&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Tecno",
+        "fecha": "Mon, 21 Dec 2026 03:06:43 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -777,16 +777,16 @@
     ],
     "vida_sana": [
       {
-        "titulo": "14 hábitos matinales para comenzar el día con mayor calma",
-        "link": "https://www.infobae.com/salud/2026/12/21/14-habitos-matinales-para-comenzar-el-dia-con-mayor-calma/",
-        "imagen": "https://www.infobae.com/resizer/v2/NW2JBLQNVBEQRE2XZB25R3ITE4.png?auth=49aa4db924f7750301d863aeaecfe7fca818c8efc5f047f3d18a21c1147902b2&smart=true&width=2752&height=1536",
+        "titulo": "La terapia somática propone atender al cuerpo para reducir la ansiedad",
+        "link": "https://www.infobae.com/salud/2026/12/21/la-terapia-somatica-propone-atender-al-cuerpo-para-reducir-la-ansiedad/",
+        "imagen": "https://www.infobae.com/resizer/v2/GEKWXSA6E5FI5DAROF24KZPBBM.png?auth=07690b680d1d6b12d16d907b85c22b08bb0fba85a88850a748a19c30f2b1eea1&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 21 Dec 2026 08:00:00 +0000"
       },
       {
-        "titulo": "La terapia somática propone atender al cuerpo para reducir la ansiedad",
-        "link": "https://www.infobae.com/salud/2026/12/21/la-terapia-somatica-propone-atender-al-cuerpo-para-reducir-la-ansiedad/",
-        "imagen": "https://www.infobae.com/resizer/v2/GEKWXSA6E5FI5DAROF24KZPBBM.png?auth=07690b680d1d6b12d16d907b85c22b08bb0fba85a88850a748a19c30f2b1eea1&smart=true&width=2752&height=1536",
+        "titulo": "14 hábitos matinales para comenzar el día con mayor calma",
+        "link": "https://www.infobae.com/salud/2026/12/21/14-habitos-matinales-para-comenzar-el-dia-con-mayor-calma/",
+        "imagen": "https://www.infobae.com/resizer/v2/NW2JBLQNVBEQRE2XZB25R3ITE4.png?auth=49aa4db924f7750301d863aeaecfe7fca818c8efc5f047f3d18a21c1147902b2&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 21 Dec 2026 08:00:00 +0000"
       },
