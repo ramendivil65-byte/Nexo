@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T01:01:28.005143+00:00",
+  "actualizado": "2026-12-21T01:05:43.056705+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Javier Milei hablará por cadena nacional esta semana, mientras el Congreso se alista para definir leyes clave",
         "link": "https://www.c5n.com/politica/javier-milei-hablara-cadena-nacional-esta-semana-mientras-el-congreso-se-alista-definir-leyes-clave-n257656",
-        "imagen": "https://media.c5n.com/p/f477badce52fe942f873ef3efb720647/adjuntos/326/imagenes/000/397/0000397409/1200x675/smart/javier-milei-cadena-nacional-islas-malvinas.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 21:32:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Cuántos políticos gambetearon el \"que se vayan todos\" del 2001 y volvieron a ser funcionarios",
         "link": "https://www.c5n.com/politica/cuantos-politicos-gambetearon-el-que-se-vayan-todos-del-2001-y-volvieron-ser-funcionarios-n257262",
-        "imagen": "https://media.c5n.com/p/e8c40cba2573ccefaf124d5f720dbd2a/adjuntos/326/imagenes/000/415/0000415152/1200x675/smart/helicoptero-fernando-la-rua-2001-archivo-historico-rta-se.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 00:13:00 -0300"
       },
@@ -191,7 +191,7 @@
       {
         "titulo": "Despedida de Carlos Tevez EN VIVO: invitados, shows, goles y minuto a minuto",
         "link": "https://www.c5n.com/deportes/despedida-carlos-tevez-vivo-invitados-shows-goles-y-minuto-minuto-n257632",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/cb42c99d188ce034561905c92ee014ad/adjuntos/326/imagenes/000/416/0000416897/1200x675/smart/carlos-tevez.png",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 21:57:00 -0300"
       },
@@ -210,6 +210,13 @@
         "fecha": "Sun, 20 Dec 2026 23:11:19 +0000"
       },
       {
+        "titulo": "Messi, en la despedida de Carlos Tevez: \"Mi viejo quería que disfrutara de mi último mundial\"",
+        "link": "https://www.eldia.com/deportes/messi-en-la-despedida-de-carlos-tevez-mi-viejo-queria-que-disfrutara-de-mi-ultimo-mundial-deportes_1797814561",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Mon, 21 Dec 2026 00:56:58 GMT"
+      },
+      {
         "titulo": "VIDEOS | Los goles de la despedida de Tevez",
         "link": "https://www.eldia.com/deportes/videos-los-goles-de-la-despedida-de-tevez-deportes_1797813364",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sun, 20 Dec 2026 23:47:33 GMT"
-      },
-      {
-        "titulo": "Martín Palermo se mostró emocionado tras ser ovacionado por La Bombonera",
-        "link": "https://www.eldia.com/deportes/martin-palermo-se-mostro-emocionado-tras-ser-ovacionado-por-la-bombonera-deportes_1797808617",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sun, 20 Dec 2026 23:17:22 GMT"
       },
       {
         "titulo": "\"Quería que juegue y disfrute\": la confesión de Lionel Messi sobre su padre en la despedida de Carlos Tevez",
@@ -433,11 +433,11 @@
     ],
     "espectaculos": [
       {
-        "titulo": "A 25 años de 2001: el arte como espejo de una sociedad en transformación",
-        "link": "https://www.ambito.com/espectaculos/a-25-anos-2001-el-arte-como-espejo-una-sociedad-transformacion-n6357943",
-        "imagen": "https://media.ambito.com/p/09af4482cfe6e29122ff5793d58cd56b/adjuntos/239/imagenes/043/845/0043845644/1200x675/smart/pizza-birra-faso.jpg",
+        "titulo": "Rojo, blanco y boda real: cuándo se estrena en Prime Video la secuela con Nicholas Galitzine y Taylor Zakhar Perez",
+        "link": "https://www.ambito.com/espectaculos/rojo-blanco-y-boda-real-cuando-se-estrena-prime-video-la-secuela-nicholas-galitzine-y-taylor-zakhar-perez-n6357486",
+        "imagen": "https://media.ambito.com/p/811c8b4eb5942afa607f84287775fdc7/adjuntos/239/imagenes/043/843/0043843544/1200x675/979x675:999x695/prime-video-1.png",
         "fuente": "Ámbito",
-        "fecha": "Sun, 20 Dec 2026 19:03:00 -0300"
+        "fecha": "Sun, 20 Dec 2026 22:00:00 -0300"
       },
       {
         "titulo": "Párense de Manos IV: versiones cruzadas sobre un pedido especial de Momo tras su derrota ante Maurito",
@@ -461,11 +461,11 @@
         "fecha": "Mon, 21 Dec 2026 00:07:47 +0000"
       },
       {
-        "titulo": "Murió Raúl Padovani, cantante y actor de \"Música en libertad\"",
-        "link": "https://www.ambito.com/espectaculos/murio-raul-padovani-cantante-y-actor-musica-libertad-n6357933",
-        "imagen": "https://media.ambito.com/p/216f4fc413a0288eea717521601e6c8d/adjuntos/239/imagenes/043/845/0043845507/1200x675/smart/raul-padovani.jpg",
+        "titulo": "A 25 años de 2001: el arte como espejo de una sociedad en transformación",
+        "link": "https://www.ambito.com/espectaculos/a-25-anos-2001-el-arte-como-espejo-una-sociedad-transformacion-n6357943",
+        "imagen": "https://media.ambito.com/p/09af4482cfe6e29122ff5793d58cd56b/adjuntos/239/imagenes/043/845/0043845644/1200x675/smart/pizza-birra-faso.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sun, 20 Dec 2026 18:29:12 -0300"
+        "fecha": "Sun, 20 Dec 2026 20:09:54 -0300"
       },
       {
         "titulo": "El final inesperado que tuvo el Cadillac que usaron Tini Stoessel y Rodrigo De Paul en su casamiento",
@@ -489,11 +489,11 @@
         "fecha": "Sun, 20 Dec 2026 23:32:34 +0000"
       },
       {
-        "titulo": "El insólito final del Cadillac que usaron Tini Stoessel y Rodrigo De Paul en su casamiento",
-        "link": "https://www.ambito.com/espectaculos/el-insolito-final-del-cadillac-que-usaron-tini-stoessel-y-rodrigo-paul-su-casamiento-n6357886",
-        "imagen": "https://media.ambito.com/p/9fefd1ddef6797fc095b82883975c925/adjuntos/239/imagenes/043/845/0043845428/1200x675/smart/auto-tini-stoessel-rodrigo-paul.jpg",
+        "titulo": "Murió Raúl Padovani, cantante y actor de \"Música en libertad\"",
+        "link": "https://www.ambito.com/espectaculos/murio-raul-padovani-cantante-y-actor-musica-libertad-n6357933",
+        "imagen": "https://media.ambito.com/p/216f4fc413a0288eea717521601e6c8d/adjuntos/239/imagenes/043/845/0043845507/1200x675/smart/raul-padovani.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sun, 20 Dec 2026 15:52:00 -0300"
+        "fecha": "Sun, 20 Dec 2026 18:43:24 -0300"
       },
       {
         "titulo": "Preocupación por La Mona Jiménez: habló de la muerte en un show y dijo cómo quiere su despedida",
@@ -547,6 +547,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/4056164a581f1ce7f1b42f457662f41d/adjuntos/326/imagenes/000/416/0000416045/1200x675/smart/muse-whatsapp.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 11:49:00 -0300"
-      },
-      {
-        "titulo": "Anthropic lanzó Rattle, un lenguaje que usa pruebas matemáticas para validar código escrito por IA",
-        "link": "https://www.infobae.com/tecno/2026/12/20/anthropic-lanzo-rattle-un-lenguaje-que-usa-pruebas-matematicas-para-validar-codigo-escrito-por-ia/",
-        "imagen": "https://www.infobae.com/resizer/v2/P64WQFI3BJHOFMEC6EOXCBW3YY.JPG?auth=5d33897c8074913b4d2271179f3ae63a9edfe38377f8193502f37ef756cfed71&smart=true&width=3000&height=2001",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 20 Dec 2026 23:56:14 +0000"
-      },
-      {
-        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
-        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -902,7 +902,7 @@
         "link": "https://www.eldia.com/deportes/videos-los-goles-de-la-despedida-de-tevez-deportes_1797813364",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 00:36:04 GMT"
+        "fecha": "Mon, 21 Dec 2026 01:03:44 GMT"
       }
     ]
   }
