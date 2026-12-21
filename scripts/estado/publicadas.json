@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Demandan a SpaceXAI de Elon Musk por homicidio culposo",
-   "link": "https://www.infobae.com/tecno/2026/12/17/demandan-a-spacexai-de-elon-musk-por-homicidio-culposo/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-17T23:46:38.927757+00:00"
-  },
   {
    "titulo": "Juicio por Loan: “Acordate lo que tenés que decir”, la escucha que complica a uno de los acusados de entorpecer la investigación",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/17/juicio-por-loan-acordate-lo-que-tenes-que-decir-la-escucha-que-complica-a-uno-de-los-acusados-de-entorpecer-la-investigacion/",
@@ -5826,6 +5820,18 @@
    "link": "https://www.0221.com.ar/gimnasia/cuadro-situacion-gimnasia-no-se-baja-la-pelea-ignacio-miramon-y-negocia-lille-n139347",
    "categoria": "deportes",
    "cuando": "2026-12-21T23:43:05.938617+00:00"
+  },
+  {
+   "titulo": "La PIA insiste con un nuevo recurso de queja para reclamar la reapertura de la causa $LIBRA",
+   "link": "https://www.infobae.com/politica/2026/12/21/la-pia-insiste-con-un-nuevo-recurso-de-queja-para-reclamar-la-reapertura-de-la-causa-libra/",
+   "categoria": "politica",
+   "cuando": "2026-12-21T23:46:59.890945+00:00"
+  },
+  {
+   "titulo": "Subió el dólar: en medio de un escaso monto de operaciones en el mercado de cambios, la divisa cerró en $1.655 en el Banco Nación",
+   "link": "https://www.infobae.com/economia/2026/12/21/subio-el-dolar-con-un-escaso-monto-de-operaciones-en-el-mercado-de-cambios/",
+   "categoria": "economia",
+   "cuando": "2026-12-21T23:47:23.363937+00:00"
   }
  ]
 }
