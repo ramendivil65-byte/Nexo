@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T16:35:48.133380+00:00",
+  "actualizado": "2026-12-21T16:40:58.497357+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Javier Milei: \"El cariño de los argentinos por las Fuerzas Armadas está más vivo que nunca\"",
         "link": "https://www.c5n.com/politica/javier-milei-el-carino-los-argentinos-las-fuerzas-armadas-esta-mas-vivo-que-nunca-n257697",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/e6e76942de19578a427550a5f34c86b5/adjuntos/326/imagenes/000/417/0000417004/1200x675/smart/javier-milei-entrega-despachos-y-sables-los-ascensos-las-fuerzas-armadas-21-diciembre-2026.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 13:29:56 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Paro de la CGT: manifestaciones y cortes parciales en Acceso Oeste y el Puente Pueyrredón",
         "link": "https://www.c5n.com/politica/tesion-puente-pueyrredon-despliegue-policial-paro-cgt-manifestacion-21-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/376cd055557fb930d0832b50490486fa/adjuntos/326/imagenes/000/416/0000416944/1200x675/smart/puente-pueyrredon.jpeg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 10:56:00 -0300"
       },
@@ -191,7 +191,7 @@
       {
         "titulo": "Histórico: Manu Ginóbili ingresará al Salón de la Fama de la FIBA",
         "link": "https://www.c5n.com/deportes/historico-manu-ginobili-ingresara-al-salon-la-fama-la-fiba-n257695",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/3b049e6c74ae4e965e929bbdf8028e96/adjuntos/326/imagenes/000/338/0000338846/1200x675/smart/manu-ginobili.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 13:30:00 -0300"
       },
@@ -231,6 +231,13 @@
         "fecha": "Mon, 21 Dec 2026 12:10:36 GMT"
       },
       {
+        "titulo": "Gimnasia busca cerrar un conflicto con Comunidad Rural por la transferencia de Benjamín Domínguez",
+        "link": "https://www.0221.com.ar/gimnasia/gimnasia-busca-cerrar-un-conflicto-comunidad-rural-la-transferencia-benjamin-dominguez-n139315",
+        "imagen": "https://media.0221.com.ar/p/6c8792b4afa66bbb1958aa9a416ac0da/adjuntos/357/imagenes/100/309/0100309238/1200x630/473x402:493x422/benjamin-dominguez-sassuolo.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Mon, 21 Dec 2026 13:39:00 -0300"
+      },
+      {
         "titulo": "Rodrigo Braña tiene su primer refuerzo para la Reserva de Estudiantes",
         "link": "https://www.0221.com.ar/estudiantes/rodrigo-brana-tiene-su-primer-refuerzo-la-reserva-estudiantes-n139309",
         "imagen": "https://media.0221.com.ar/p/db8954310727ade7c92252c9b4b06261/adjuntos/357/imagenes/100/309/0100309174/1200x630/1094x498:1114x518/rodrigo-brana.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/0b0fb82c86875fad6357555ca4227a0e/adjuntos/357/imagenes/100/293/0100293152/1200x630/1889x1472:1909x1492/conferencia-gimnasia-anacleto-dirigencia.jpeg",
         "fuente": "0221 Deportes",
         "fecha": "Mon, 21 Dec 2026 11:48:00 -0300"
-      },
-      {
-        "titulo": "El arquero de Selección que vinculan con Estudiantes tras la salida de Fernando Muslera",
-        "link": "https://www.0221.com.ar/estudiantes/el-arquero-seleccion-que-vinculan-estudiantes-la-salida-fernando-muslera-n139301",
-        "imagen": "https://media.0221.com.ar/p/4cc6a59b05a345db917eee27b4ff5522/adjuntos/357/imagenes/100/309/0100309165/1200x630/1278x276:1298x296/muslera-rochet.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Mon, 21 Dec 2026 11:14:00 -0300"
       },
       {
         "titulo": "La íntima e imperdible charla entre Tevez y Messi en la despedida del Apache: el colegio de los hijos y la vida en Miami",
@@ -270,7 +270,7 @@
       {
         "titulo": "¿Mesa adentro o afuera? El pronóstico de Diego Angeli para Nochebuena y Navidad",
         "link": "https://www.c5n.com/sociedad/mesa-adentro-o-afuera-el-pronostico-diego-angeli-nochebuena-y-navidad-n257693",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/99745fdcdb2f20b25b510afb1e42443d/adjuntos/326/imagenes/000/416/0000416989/1200x675/smart/tiempo-clima-nochebuena-navidad.jpeg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 12:34:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Confirman un nuevo feriado para el miércoles 23 de diciembre: quiénes tienen fin de semana extralargo",
         "link": "https://www.c5n.com/sociedad/confirman-un-nuevo-feriado-el-miercoles-23-diciembre-quienes-tienen-fin-semana-extralargo-n257678",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a6d11609828dfbdd6b02ff6a9010f8f5/adjuntos/326/imagenes/000/412/0000412311/1200x675/smart/armar-arbolito-navidad.png",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 10:07:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "El desgarrador último adiós a Tiziano, el niño que murió electrocutado en una celebración navideña",
         "link": "https://www.c5n.com/sociedad/el-desgarrador-ultimo-adios-tiziano-el-nino-que-murio-electrocutado-una-celebracion-navidena-n257676",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a6fb11f19593c5f5eaf0140d86ee33b3/adjuntos/326/imagenes/000/416/0000416918/1200x675/smart/tiziano.jpeg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 09:40:00 -0300"
       },
@@ -368,11 +368,11 @@
         "fecha": "Mon, 21 Dec 2026 14:15:58 +0000"
       },
       {
-        "titulo": "El “infierno en la tierra” ya existe: es el régimen cubano",
-        "link": "https://www.infobae.com/america/opinion/2026/12/21/el-infierno-en-la-tierra-ya-existe-es-el-regimen-cubano/",
-        "imagen": "https://www.infobae.com/resizer/v2/HDGIT5DDMBCSXNDUHDGKCM3BQU.JPG?auth=6c7972dd3d45bee6f31080cd83663b871a1b623420e717b05fc5f132a4fea87d&smart=true&width=5392&height=3592",
+        "titulo": "Casi 20.000 afectados en Manta y una ciudad sepultada por el lodo: El Niño profundiza la emergencia en Ecuador",
+        "link": "https://www.infobae.com/america/america-latina/2026/12/21/casi-20000-afectados-en-manta-y-una-ciudad-sepultada-por-el-lodo-el-nino-profundiza-la-emergencia-en-ecuador/",
+        "imagen": "https://www.infobae.com/resizer/v2/KUVHEFBJ3REHPOQ3YWZ75HR57A.jpg?auth=1edcae7e9ad5c94c055f7c6501a71085aa5627af91dc9054ea96b8a96a196703&smart=true&width=4226&height=2817",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 16:29:10 +0000"
+        "fecha": "Mon, 21 Dec 2026 16:30:54 +0000"
       },
       {
         "titulo": "Un grupo de arqueólogos encontró en Italia un pozo negro que les permitirá reconstruir la vida en la antigua Roma",
@@ -396,11 +396,11 @@
         "fecha": "Mon, 21 Dec 2026 13:45:34 +0000"
       },
       {
-        "titulo": "Carmen Maura, la eterna \"chica Almodóvar\", recibirá el Goya de Honor",
-        "link": "https://www.infobae.com/cultura/2026/12/21/carmen-maura-la-eterna-chica-almodovar-recibira-el-goya-de-honor/",
-        "imagen": "https://www.infobae.com/resizer/v2/YMHLOOQ7ZVCXTHKIRVTH4IL7BU.jpg?auth=2e344fe04bd9d867f36d79ffc081fb9887eda0f35f09c4057a0e8e2fbfdececd&smart=true&width=1814&height=1200",
+        "titulo": "El “infierno en la tierra” ya existe: es el régimen cubano",
+        "link": "https://www.infobae.com/america/opinion/2026/12/21/el-infierno-en-la-tierra-ya-existe-es-el-regimen-cubano/",
+        "imagen": "https://www.infobae.com/resizer/v2/HDGIT5DDMBCSXNDUHDGKCM3BQU.JPG?auth=6c7972dd3d45bee6f31080cd83663b871a1b623420e717b05fc5f132a4fea87d&smart=true&width=5392&height=3592",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 16:21:40 +0000"
+        "fecha": "Mon, 21 Dec 2026 16:29:10 +0000"
       },
       {
         "titulo": "Marine Le Pen mantendrá la ayuda militar a Ucrania, pero no sumará un euro más al gasto de cooperación",
@@ -424,11 +424,11 @@
         "fecha": "Mon, 21 Dec 2026 13:18:00 +0000"
       },
       {
-        "titulo": "Tres enfermedades infecciosas crecen con la temperatura, según un estudio europeo con casi dos décadas de datos",
-        "link": "https://www.infobae.com/america/ciencia-america/2026/12/21/tres-enfermedades-infecciosas-crecen-con-la-temperatura-segun-un-estudio-europeo-con-casi-dos-decadas-de-datos/",
-        "imagen": "https://www.infobae.com/resizer/v2/M7QXYMSZYBGSPG743B2GPRGUKQ.png?auth=c653b6494b3d9af571f0897dc363d4aa44027c674e874e3c2ec3fb1aef0ff4ae&smart=true&width=2752&height=1536",
+        "titulo": "Carmen Maura, la eterna \"chica Almodóvar\", recibirá el Goya de Honor",
+        "link": "https://www.infobae.com/cultura/2026/12/21/carmen-maura-la-eterna-chica-almodovar-recibira-el-goya-de-honor/",
+        "imagen": "https://www.infobae.com/resizer/v2/YMHLOOQ7ZVCXTHKIRVTH4IL7BU.jpg?auth=2e344fe04bd9d867f36d79ffc081fb9887eda0f35f09c4057a0e8e2fbfdececd&smart=true&width=1814&height=1200",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 15:57:55 +0000"
+        "fecha": "Mon, 21 Dec 2026 16:21:40 +0000"
       }
     ],
     "espectaculos": [
@@ -440,11 +440,11 @@
         "fecha": "Mon, 21 Dec 2026 13:27:00 -0300"
       },
       {
-        "titulo": "El descargo de Shelao tras el impactante KO en Párense de Manos IV: \"Como persona, Andoni...\"",
-        "link": "https://www.c5n.com/ratingcero/el-descargo-shelao-el-impactante-ko-parense-manos-iv-como-persona-andoni-n257691",
+        "titulo": "Luto en la música: falleció un icónico cantante que marcó la historia del pop",
+        "link": "https://www.c5n.com/ratingcero/luto-la-musica-fallecio-un-iconico-cantante-que-marco-la-historia-del-pop-n257696",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 12:20:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 13:36:00 -0300"
       },
       {
         "titulo": "\"Cascanueces\" en el Teatro Colón: la historia y los secretos detrás del clásico navideño",
@@ -458,7 +458,7 @@
         "link": "https://www.infobae.com/teleshow/2026/12/21/el-vestido-de-francesca-de-paul-para-la-boda-de-tini-stoessel-y-su-padre-las-imagenes/",
         "imagen": "https://www.infobae.com/resizer/v2/Y5M5KBKV65FH3BCEILVYFK3ITA.jpg?auth=8a63061c646de0de612574f9ef37a826f566c2dbb141146f52f0915927421f17&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 16:33:47 +0000"
+        "fecha": "Mon, 21 Dec 2026 16:35:29 +0000"
       },
       {
         "titulo": "Llega la tercera edición del ciclo de teatro, humor y música judía al Paseo La Plaza",
@@ -468,11 +468,11 @@
         "fecha": "Mon, 21 Dec 2026 12:57:00 -0300"
       },
       {
-        "titulo": "Luto en Hollywood: murió Lance Henriksen, reconocido actor del cine de ciencia ficción y terror",
-        "link": "https://www.c5n.com/ratingcero/luto-hollywood-murio-lance-henriksen-reconocido-actor-del-cine-ciencia-ficcion-y-terror-n257687",
+        "titulo": "El descargo de Shelao tras el impactante KO en Párense de Manos IV: \"Como persona, Andoni...\"",
+        "link": "https://www.c5n.com/ratingcero/el-descargo-shelao-el-impactante-ko-parense-manos-iv-como-persona-andoni-n257691",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 11:20:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 12:20:00 -0300"
       },
       {
         "titulo": "Murió a los 86 años Lance Henriksen, el actor que brilló en papeles secundarios del cine de ciencia ficción",
@@ -496,11 +496,11 @@
         "fecha": "Mon, 21 Dec 2026 12:25:00 -0300"
       },
       {
-        "titulo": "Mirtha Legrand se despide hoy de la televisión: a qué hora es su último programa",
-        "link": "https://www.c5n.com/ratingcero/mirtha-legrand-se-despide-hoy-la-television-que-hora-es-su-ultimo-programa-n257684",
+        "titulo": "Luto en Hollywood: murió Lance Henriksen, reconocido actor del cine de ciencia ficción y terror",
+        "link": "https://www.c5n.com/ratingcero/luto-hollywood-murio-lance-henriksen-reconocido-actor-del-cine-ciencia-ficcion-y-terror-n257687",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 10:39:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 11:20:00 -0300"
       },
       {
         "titulo": "El profesor que buscó a John Lennon y cambió la historia de los discos de los Beatles",
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/fc5c03d9aaac8ce79f4ec717b0c95842/adjuntos/326/imagenes/000/409/0000409372/1200x675/smart/stickers-sonido-whatsapp-2.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 19 Dec 2026 14:04:00 -0300"
+      },
+      {
+        "titulo": "Qué estudiaron en la universidad Sam Altman y Dario Amodei, líderes de OpenAI y Anthropic",
+        "link": "https://www.infobae.com/tecno/2026/12/21/que-estudiaron-en-la-universidad-sam-altman-y-dario-amodei-lideres-de-openai-y-anthropic/",
+        "imagen": "https://www.infobae.com/resizer/v2/H5KAQVKPHNAORJ7B5ZMSWVO26A.jpg?auth=bef5ef5cf966ac370444043cb0a02497a28e893d4e3f2c70d3101e33d4165473&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Tecno",
+        "fecha": "Mon, 21 Dec 2026 15:41:40 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -812,9 +812,9 @@
         "fecha": "Mon, 21 Dec 2026 11:54:52 +0000"
       },
       {
-        "titulo": "Cómo reconocer las primeras señales de demencia en cada década de la vida, desde los 40 hasta los 70 años",
-        "link": "https://www.infobae.com/salud/2026/12/21/como-reconocer-las-primeras-senales-de-demencia-en-cada-decada-de-la-vida-desde-los-40-hasta-los-70-anos/",
-        "imagen": "https://www.infobae.com/resizer/v2/QFGW5YK435AHTE4EDXEYNECJB4.jpg?auth=0fb5e7e21b83aa4c7efda91a85b685de31ac9b2324049ff7c4c7d6a4734dc935&smart=true&width=2752&height=1536",
+        "titulo": "Cómo ganar masa muscular con calistenia: los ejercicios que permiten entrenar brazos, piernas y abdomen con el propio peso",
+        "link": "https://www.infobae.com/salud/2026/12/21/como-ganar-masa-muscular-con-calistenia-los-ejercicios-que-permiten-entrenar-brazos-piernas-y-abdomen-con-el-propio-peso/",
+        "imagen": "https://www.infobae.com/resizer/v2/MXT2L6COURDLLKZWADOUTK2UMY.png?auth=7a2d1f3168c76b19a457858c5fa4997abd2f078471cf9fd7e8884e7f3698b9f2&smart=true&width=860&height=484",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 21 Dec 2026 09:00:01 +0000"
       }
