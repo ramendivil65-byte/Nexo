@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T21:45:57.128224+00:00",
+  "actualizado": "2026-12-21T21:50:54.978441+00:00",
   "categorias": {
     "politica": [
       {
@@ -22,13 +22,6 @@
         "imagen": "https://media.ambito.com/p/6f25b32d5b8925c4db0d2b9ca5aa0f7e/adjuntos/239/imagenes/042/836/0042836422/1200x675/532x474:552x494/covid.jpg",
         "fuente": "Ámbito Mundo",
         "fecha": "Mon, 21 Dec 2026 17:46:00 -0300"
-      },
-      {
-        "titulo": "Alejandro Bercovich: \"A Javier Milei le conviene que nosotros no estemos al aire\"",
-        "link": "https://www.c5n.com/politica/alejandro-bercovich-a-javier-milei-le-conviene-que-nosotros-no-estemos-al-aire-n257725",
-        "imagen": "https://media.c5n.com/p/c27c3a0a77c5729656ae867eb734ea55/adjuntos/326/imagenes/000/417/0000417121/1200x675/smart/alejandro-bercovich.jpg",
-        "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 18:43:00 -0300"
       },
       {
         "titulo": "La CGT mostró satisfacción por un paro de bajo impacto, expuso sus internas y dejó un mensaje electoral",
@@ -66,13 +59,6 @@
         "fecha": "Mon, 21 Dec 2026 15:33:00 -0300"
       },
       {
-        "titulo": "Javier Milei recibirá esta noche en Olivos a legisladores de La Libertad Avanza",
-        "link": "https://www.c5n.com/politica/javier-milei-cena-olivos-legisladores-la-libertad-avanza",
-        "imagen": "https://media.c5n.com/p/76b0826846213ab0457a2ad0e70a870b/adjuntos/326/imagenes/000/412/0000412965/1200x675/smart/milei-congreso-juventud.jpg",
-        "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 18:32:00 -0300"
-      },
-      {
         "titulo": "Paro aeronáutico: el Gobierno dictó la conciliación obligatoria para garantizar vuelos en las Fiestas",
         "link": "https://www.infobae.com/politica/2026/12/21/paro-aeronautico-el-gobierno-dicto-la-conciliacion-obligatoria-para-garantizar-vuelos-en-las-fiestas/",
         "imagen": "https://www.infobae.com/resizer/v2/IXHE5H75KRA5DPNN4ZQSASNIL4.jpg?auth=679736d25a07402d757b352755e68ef64e8b240a288bd7a73a65488440c10621&smart=true&width=1920&height=1080",
@@ -85,6 +71,20 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Mon, 21 Dec 2026 20:03:11 +0000"
+      },
+      {
+        "titulo": "Caso $LIBRA: un organismo anticorrupción insiste en investigar pese a los sobreseimientos",
+        "link": "https://www.ambito.com/politica/caso-libra-un-organismo-anticorrupcion-insiste-investigar-pese-los-sobreseimientos-n6358323",
+        "imagen": "https://media.ambito.com/p/db277a81f3856f28ccf4d579d4c6d20f/adjuntos/239/imagenes/043/220/0043220053/1200x675/smart/hayden-davis-libra.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Mon, 21 Dec 2026 17:37:00 -0300"
+      },
+      {
+        "titulo": "Presiones y maniobras en la Fuerza Aérea para deslindar responsabilidades por la compra de un avión con sobreprecio",
+        "link": "https://www.clarin.com/politica/presiones-maniobras-fuerza-aerea-deslindar-responsabilidades-compra-avion-sobreprecio_0_CPKixeoWVn.html",
+        "imagen": "https://www.clarin.com/img/2026/12/18/uPI7yOGRb_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Mon, 21 Dec 2026 17:39:08 +0000"
       }
     ],
     "economia": [
@@ -103,11 +103,11 @@
         "fecha": "Mon, 21 Dec 2026 19:02:17 +0000"
       },
       {
-        "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotizó el 21 de diciembre",
-        "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotizo-el-21-diciembre-n257666",
+        "titulo": "¿Vuelven a subir las expensas en diciembre? El peso del aguinaldo tras el salto de noviembre",
+        "link": "https://www.c5n.com/economia/vuelven-subir-las-expensas-diciembre-el-peso-del-aguinaldo-el-salto-noviembre-n257732",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 17:29:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 18:47:00 -0300"
       },
       {
         "titulo": "Ramiro Marra quiere ser presidente de la Bolsa de Comercio de Buenos Aires",
@@ -138,11 +138,11 @@
         "fecha": "Mon, 21 Dec 2026 18:59:15 +0000"
       },
       {
-        "titulo": "La actividad económica permanece estancada y cayó 1,8% interanual en octubre",
-        "link": "https://www.c5n.com/economia/la-actividad-economica-permanece-estancada-y-cayo-18-interanual-octubre-n257715",
+        "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotizó el 21 de diciembre",
+        "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotizo-el-21-diciembre-n257666",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 16:28:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 17:29:00 -0300"
       },
       {
         "titulo": "El riesgo país perforó el piso de los 800 puntos y las acciones argentinas volvieron a subir",
@@ -191,16 +191,16 @@
       {
         "titulo": "Caruso Lombardi explicó su plan para salvar al Manchester United del descenso en la Premier League",
         "link": "https://www.c5n.com/deportes/caruso-lombardi-explico-su-plan-salvar-al-manchester-united-del-descenso-la-premier-league-n257731",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/d0727dc408dc81498f46d22b643fca52/adjuntos/326/imagenes/000/324/0000324587/1200x675/smart/ricardo-caruso-lombardi.png",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 18:39:00 -0300"
       },
       {
-        "titulo": "Los asesinatos por los que dos barras recibieron dos de las condenas más altas en la historia del fútbol argentino",
-        "link": "https://www.infobae.com/deportes/2026/12/21/los-asesinatos-por-los-que-dos-barras-recibieron-dos-de-las-condenas-mas-altas-en-la-historia-del-futbol-argentino/",
-        "imagen": "https://www.infobae.com/resizer/v2/OJ5YLI2SQ5AWDLIH4ZLCNWUGJU.jpeg?auth=d6fbfd5fad5f8e025343eb4337129651f1f8d26854df61c7b7164f553e906af0&smart=true&width=1100&height=619",
+        "titulo": "En video: Julián Quiñones anotó 17 goles en un solo partido en Colombia, esta es la historia",
+        "link": "https://www.infobae.com/colombia/deportes/2026/06/12/en-video-julian-quinones-anoto-17-goles-en-un-solo-partido-en-colombia-esta-es-la-historia/",
+        "imagen": "https://www.infobae.com/resizer/v2/3NUOK2IN5VEJDAHKJWR4ARFVME.jpg?auth=ec5281c64e00978a9ad4fb16d52f259b030ea4ffe81c491ef8f42284b5c3875d&smart=true&width=1194&height=796",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 21:40:55 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:46:02 +0000"
       },
       {
         "titulo": "El pibe de River que Tigre y Nelson Vivas quieren retener",
@@ -270,16 +270,16 @@
       {
         "titulo": "Javier Milei y Diego Santilli firmaron el Decreto 1512/2026 que define si es feriado el 24 y 31 de diciembre",
         "link": "https://www.c5n.com/sociedad/javier-milei-y-diego-santilli-firmaron-el-decreto-15122026-que-define-si-es-feriado-el-24-y-31-diciembre-n257730",
-        "imagen": "https://media.c5n.com/p/3417553633558a521dc732873d447398/adjuntos/326/imagenes/000/417/0000417134/diego-santilli-javier-milei-firma.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 18:39:00 -0300"
       },
       {
-        "titulo": "“A mí no me sirve que me paguen un cajón”: el reclamo de la madre del nene de 9 años que murió electrocutado en José C. Paz",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/a-mi-no-me-sirve-que-me-paguen-un-cajon-el-reclamo-de-la-madre-del-nene-que-murio-electrocutado-en-jose-c-paz/",
-        "imagen": "https://www.infobae.com/resizer/v2/WUBH4ZVCL5EDFBFA26ZK7223QM.png?auth=1cdd2dc2c1353de637fb6acf288ff20ba73c5ccd3cf942325b71fbe9a7a61998&smart=true&width=2752&height=1536",
+        "titulo": "Vendían autos y generaban deudas a espaldas de los compradores: cómo operaba la banda que desbarataron en Neuquén y Córdoba",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/vendian-autos-y-generaban-deudas-a-espaldas-de-los-compradores-como-operaba-la-banda-que-desbarataron-en-neuquen-y-cordoba/",
+        "imagen": "https://www.infobae.com/resizer/v2/LCXQG2MTTRCMPDCRWQISSS37O4.jpeg?auth=c90ecb88c726b6a30f0e8a0273407ed54e3f2c33bb0adb69439609bd38b59827&smart=true&width=1600&height=1200",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 21:28:01 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:46:45 +0000"
       },
       {
         "titulo": "Quiénes eran los dos camioneros, papás de tres mujeres, que murieron en un choque múltiple en la ruta 5",
@@ -291,16 +291,16 @@
       {
         "titulo": "Nochebuena y Navidad con mucho calor en el AMBA: qué temperaturas habrá y cuándo bajarán",
         "link": "https://www.c5n.com/sociedad/nochebuena-y-navidad-mucho-calor-el-amba-que-temperaturas-habra-y-cuando-bajaran-n257728",
-        "imagen": "https://media.c5n.com/p/9fd47ac6f99d8dd0a70a52f1b8bbcd11/adjuntos/326/imagenes/000/417/0000417123/1200x675/smart/calor-el-amba.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 18:39:00 -0300"
       },
       {
-        "titulo": "Córdoba: encontraron muerto a un hombre en una estancia e investigan si fue atacado por su toro",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/cordoba-encontraron-muerto-a-un-hombre-en-una-estancia-e-investigan-si-fue-atacado-por-su-toro/",
-        "imagen": "https://www.infobae.com/resizer/v2/L3XRLZX73VDCPNTVUREABATYY4.png?auth=07de2edf7aa4e44d7d0d3c4e5893202c98af774fd46ad707c50c4d02dc195f18&smart=true&width=491&height=362",
+        "titulo": "“A mí no me sirve que me paguen un cajón”: el reclamo de la madre del nene de 9 años que murió electrocutado en José C. Paz",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/a-mi-no-me-sirve-que-me-paguen-un-cajon-el-reclamo-de-la-madre-del-nene-que-murio-electrocutado-en-jose-c-paz/",
+        "imagen": "https://www.infobae.com/resizer/v2/WUBH4ZVCL5EDFBFA26ZK7223QM.png?auth=1cdd2dc2c1353de637fb6acf288ff20ba73c5ccd3cf942325b71fbe9a7a61998&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 21:12:50 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:28:01 +0000"
       },
       {
         "titulo": "\"La Patrona\", el capo narco de Rosario que se encomendaba a Harry Potter y cayó en un kiosco de Almagro",
@@ -312,16 +312,16 @@
       {
         "titulo": "Cajas navideñas gratis para jubilados: cuándo y dónde comienza la entrega",
         "link": "https://www.c5n.com/sociedad/cajas-navidenas-gratis-jubilados-cuando-y-donde-comienza-la-entrega-n256787",
-        "imagen": "https://media.c5n.com/p/b0014f280813b77ef77b44bb5e2af543/adjuntos/326/imagenes/000/413/0000413174/1200x675/smart/cajas-navidenas-gratis.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 17:58:00 -0300"
       },
       {
-        "titulo": "Una pelea por un pantalón terminó con un adolescente de 17 años muerto de un botellazo en Berisso",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/20/una-pelea-por-un-pantalon-termino-con-un-adolescente-de-17-anos-muerto-de-un-botellazo-en-berisso/",
-        "imagen": "https://www.infobae.com/resizer/v2/ROCAMCYSJ5D6RPXG44PCFUEFUY.jpg?auth=afc788a8c2f7daf9f8a386e19d8e0282bf58fad4ac7305ab09b8a7cec47a937f&smart=true&width=2560&height=1440",
+        "titulo": "Córdoba: encontraron muerto a un hombre en una estancia e investigan si fue atacado por su toro",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/cordoba-encontraron-muerto-a-un-hombre-en-una-estancia-e-investigan-si-fue-atacado-por-su-toro/",
+        "imagen": "https://www.infobae.com/resizer/v2/L3XRLZX73VDCPNTVUREABATYY4.png?auth=07de2edf7aa4e44d7d0d3c4e5893202c98af774fd46ad707c50c4d02dc195f18&smart=true&width=491&height=362",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 20:30:29 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:12:50 +0000"
       },
       {
         "titulo": "Tras ser detenido, el líder de la banda narco Los Menores ingresó al régimen de alto riesgo del Servicio Penitenciario Federal",
@@ -333,16 +333,16 @@
       {
         "titulo": "A qué hora llega el diluvio al AMBA, con lluvias y ráfagas, y cuándo mejora: rige alerta por tormentas fuertes",
         "link": "https://www.c5n.com/sociedad/a-que-hora-llega-el-diluvio-al-amba-lluvias-y-rafagas-y-cuando-mejora-rige-alerta-tormentas-fuertes-n257721",
-        "imagen": "https://media.c5n.com/p/feaa178e50e00d05977807736bb434af/adjuntos/326/imagenes/000/417/0000417087/lluvias-buenos-aires-tormentas.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 17:37:00 -0300"
       },
       {
-        "titulo": "“Mataron al pibe”: así fue la pelea que terminó con un adolescente muerto en Berisso",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/mataron-al-pibe-asi-fue-la-pelea-que-termino-con-un-adolescente-muerto-en-berisso/",
-        "imagen": "https://www.infobae.com/resizer/v2/E327UYG54VH55DR3PBS2Z44M2Y.jpg?auth=557051cbe6a15d0d127c53166fb567252350ace1744010e063f1b89a5a6e1091&smart=true&width=1920&height=1080",
+        "titulo": "Una pelea por un pantalón terminó con un adolescente de 17 años muerto de un botellazo en Berisso",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/20/una-pelea-por-un-pantalon-termino-con-un-adolescente-de-17-anos-muerto-de-un-botellazo-en-berisso/",
+        "imagen": "https://www.infobae.com/resizer/v2/ROCAMCYSJ5D6RPXG44PCFUEFUY.jpg?auth=afc788a8c2f7daf9f8a386e19d8e0282bf58fad4ac7305ab09b8a7cec47a937f&smart=true&width=2560&height=1440",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 20:28:48 +0000"
+        "fecha": "Mon, 21 Dec 2026 20:30:29 +0000"
       }
     ],
     "internacional": [
@@ -368,11 +368,11 @@
         "fecha": "Mon, 21 Dec 2026 17:58:25 +0000"
       },
       {
-        "titulo": "Crisis inédita en la ONU: ante la ausencia de un acuerdo político, el Consejo de Seguridad nombró a una Secretaria General interina",
-        "link": "https://www.infobae.com/america/2026/12/21/crisis-inedita-en-la-onu-ante-la-ausencia-de-un-acuerdo-politico-el-consejo-de-seguridad-nombro-a-una-secretaria-general-interina/",
-        "imagen": "https://www.infobae.com/resizer/v2/XX4FVKMEIZDUTHXEK5WH2JLTB4.jpg?auth=74ef15dc4281fa30d200b4129303c73ba04df5e8bb5f7e69729fb8b5074c932e&smart=true&width=1920&height=1080",
+        "titulo": "El Salvador exportó USD 19 millones en energía eléctrica: el déficit comercial llegó a USD 2.8 millones",
+        "link": "https://www.infobae.com/el-salvador/2026/12/21/el-salvador-exporto-usd-19-millones-en-energia-electrica-el-deficit-comercial-llego-a-usd-28-millones/",
+        "imagen": "https://www.infobae.com/resizer/v2/2Y43KOHW45DRDEL544UT3KPII4.jpg?auth=eb94654b3d90440d05777fa3f6adcff972605df486e7ae7e3638d449a5744c51&smart=true&width=2048&height=1364",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 21:37:10 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:47:05 +0000"
       },
       {
         "titulo": "\"El Padrino\" y el \"turismo mafioso\" en Corleone: la sorpresiva medida que tomarán en la ciudad italiana",
@@ -396,11 +396,11 @@
         "fecha": "Mon, 21 Dec 2026 17:30:31 +0000"
       },
       {
-        "titulo": "Restringen el tránsito de vehículos de carga pesada en Guatemala durante las fiestas de fin de año y anuncian controles del alcoholemia",
-        "link": "https://www.infobae.com/guatemala/2026/12/21/restringen-el-transito-de-vehiculos-de-carga-pesada-en-guatemala-durante-las-fiestas-de-fin-de-ano-y-anuncian-controles-del-alcoholemia/",
-        "imagen": "https://www.infobae.com/resizer/v2/S2WEOKFF6JA6XPYRTCEDKCGZZY.jpg?auth=c1ef4afcc5287626a1316fbfe1eb50cf107c8e32751663378d49599d087eed72&smart=true&width=1920&height=1081",
+        "titulo": "Los componentes electrónicos lideraron el crecimiento manufacturero salvadoreño durante 2026",
+        "link": "https://www.infobae.com/el-salvador/2026/12/21/los-componentes-electronicos-lideraron-el-crecimiento-manufacturero-salvadoreno-durante-2026/",
+        "imagen": "https://www.infobae.com/resizer/v2/VEV4HPWCC5DMDCLS4PWRBL3W3Q.png?auth=b530a3fe0f5b00a179e69a92a674a4cdb47807e49ef70089adf0479051d2ba98&smart=true&width=1536&height=1024",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 21:26:07 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:45:34 +0000"
       },
       {
         "titulo": "El papa León XIV exigió mayor firmeza al Vaticano para combatir los abusos sexuales en la Iglesia",
@@ -424,11 +424,11 @@
         "fecha": "Mon, 21 Dec 2026 16:13:18 +0000"
       },
       {
-        "titulo": "Conductores ebrios encienden las alarmas en Honduras durante Navidad",
-        "link": "https://www.infobae.com/honduras/2026/12/21/conductores-ebrios-encienden-las-alarmas-en-honduras-durante-navidad/",
-        "imagen": "https://www.infobae.com/resizer/v2/R33FEXSWQJEJFPQJTUHXMDWRCU.jpeg?auth=3e89195f8aa5646317c8b6f272b79da6f49b90a1378fae92886977da00ec5ba9&smart=true&width=1280&height=587",
+        "titulo": "Crisis inédita en la ONU: ante la ausencia de un acuerdo político, el Consejo de Seguridad nombró a una Secretaria General interina",
+        "link": "https://www.infobae.com/america/2026/12/21/crisis-inedita-en-la-onu-ante-la-ausencia-de-un-acuerdo-politico-el-consejo-de-seguridad-nombro-a-una-secretaria-general-interina/",
+        "imagen": "https://www.infobae.com/resizer/v2/XX4FVKMEIZDUTHXEK5WH2JLTB4.jpg?auth=74ef15dc4281fa30d200b4129303c73ba04df5e8bb5f7e69729fb8b5074c932e&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 21:22:59 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:44:29 +0000"
       }
     ],
     "espectaculos": [
@@ -458,7 +458,7 @@
         "link": "https://www.infobae.com/teleshow/2026/12/21/moria-casan-lanzo-una-filosa-frase-sobre-pampita-y-un-posible-retoque-estetico-hay-make-up-con-una-aguja/",
         "imagen": "https://www.infobae.com/resizer/v2/S2E5ZNMWIBGKZLWYPZJAOIZPPE.jpg?auth=c87f69ac352f385b7d4d4a96abbb20465327fa76da3fe7f2caadc48aae5a5e04&smart=true&width=1980&height=1090",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 21:23:46 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:46:21 +0000"
       },
       {
         "titulo": "\"El Padrino\" y el \"turismo mafioso\" en Corleone: la sorpresiva medida que tomarán en la ciudad italiana",
@@ -482,11 +482,11 @@
         "fecha": "Mon, 21 Dec 2026 16:55:57 +0000"
       },
       {
-        "titulo": "Yanina Latorre recordó el día que se enteró de la infidelidad de Diego: “No le perdonaría que se enamore de otra”",
-        "link": "https://www.infobae.com/teleshow/2026/12/21/yanina-latorre-recordo-el-dia-que-se-entero-la-infidelidad-de-diego-no-le-perdonaria-que-se-enamore-de-otra/",
-        "imagen": "https://www.infobae.com/resizer/v2/34R7FUSXYNBONIEOUBU3YL5ZEI.png?auth=94cee39918680a757c33fb77f7b643b1cb04c775146927db326a13c5dc193de8&smart=true&width=1280&height=720",
+        "titulo": "La foto de Tini Stoessel y Rodrigo de Paul tras su casamiento que despertó rumores de embarazo",
+        "link": "https://www.infobae.com/teleshow/2026/12/21/la-foto-de-tini-stoessel-y-rodrigo-de-paul-tras-su-casamiento-que-desperto-rumores-de-embarazo/",
+        "imagen": "https://www.infobae.com/resizer/v2/W6SSK5U26RD3RFYNBPSTD2MH7A.png?auth=a09189f58ef44f9f037ab0a9d577974ecca9c4c08138957158d6346567ba1744&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 20:23:17 +0000"
+        "fecha": "Mon, 21 Dec 2026 21:45:44 +0000"
       },
       {
         "titulo": "A dos años del reencuentro, Los Piojos anunciaron el lanzamiento de un disco en vivo",
@@ -510,11 +510,11 @@
         "fecha": "Mon, 21 Dec 2026 16:23:09 +0000"
       },
       {
-        "titulo": "Las lágrimas de Xuxa y Sasha en el momento más emotivo de la despedida de la artista en el Maracaná",
-        "link": "https://www.infobae.com/teleshow/2026/12/21/la-lagrimas-de-xuxa-y-sasha-en-el-momento-mas-emotivo-de-la-despedida-de-la-artista-en-el-maracana/",
-        "imagen": "https://www.infobae.com/resizer/v2/3HCIMAPIDVFPRE5F5ABYTB2KBE.jpg?auth=51c54d5eb2f10476ac9cb9a9df4ed85da35344b1080e34e4d9b0ecfdba3e9015&smart=true&width=1920&height=1081",
+        "titulo": "Yanina Latorre recordó el día que se enteró de la infidelidad de Diego: “No le perdonaría que se enamore de otra”",
+        "link": "https://www.infobae.com/teleshow/2026/12/21/yanina-latorre-recordo-el-dia-que-se-entero-la-infidelidad-de-diego-no-le-perdonaria-que-se-enamore-de-otra/",
+        "imagen": "https://www.infobae.com/resizer/v2/34R7FUSXYNBONIEOUBU3YL5ZEI.png?auth=94cee39918680a757c33fb77f7b643b1cb04c775146927db326a13c5dc193de8&smart=true&width=1280&height=720",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 19:05:15 +0000"
+        "fecha": "Mon, 21 Dec 2026 20:23:17 +0000"
       }
     ],
     "tecnologia": [
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "Dos juezas de La Plata seguirán siendo investigadas por presuntas irregularidades en la Cámara Penal",
-        "link": "https://www.0221.com.ar/la-plata/dos-juezas-la-plata-seguiran-siendo-investigadas-presuntas-irregularidades-la-camara-penal-n139305",
-        "imagen": "https://media.0221.com.ar/p/0220bde5955ae5bd3b63d3984bdcc4c7/adjuntos/357/imagenes/100/299/0100299507/1200x630/1963x1729:1983x1749/fuero-penal-tribunales-la-plata.JPG",
+        "titulo": "El Teatro Coliseo Podestá cerró el año con más público por función y una renovación histórica de su edificio",
+        "link": "https://www.0221.com.ar/la-plata/el-teatro-coliseo-podesta-cerro-el-ano-mas-publico-funcion-y-una-renovacion-historica-su-edificio-n139323",
+        "imagen": "",
         "fuente": "0221",
-        "fecha": "Mon, 21 Dec 2026 18:22:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 18:45:00 -0300"
       },
       {
         "titulo": "La Facultad de Ingeniería de la UNLP batió un récord histórico de inscriptos para 2027",
@@ -842,18 +842,18 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "El dólar blue sigue subiendo y cerró a $1.705",
-        "link": "https://www.eldia.com/politica-y-economia/el-dolar-blue-sigue-subiendo-y-cerro-a-1-705-politica-y-economia_1797889169",
+        "titulo": "Se dilata la negociación por Ignacio Miramón y crece la incertidumbre en Gimnasia",
+        "link": "https://www.eldia.com/deportes/se-dilata-la-negociacion-por-ignacio-miramon-y-crece-la-incertidumbre-en-gimnasia-deportes_1797889183",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 21:39:38 GMT"
+        "fecha": "Mon, 21 Dec 2026 21:39:57 GMT"
       },
       {
-        "titulo": "Muñequeros de La Plata denuncian que la Municipalidad busca \"matar la tradición\" tras ordenar mudar los momos",
-        "link": "https://www.0221.com.ar/la-plata/munequeros-la-plata-denuncian-que-la-municipalidad-busca-matar-la-tradicion-ordenar-mudar-los-momos-n139325",
-        "imagen": "",
+        "titulo": "Dos juezas de La Plata seguirán siendo investigadas por presuntas irregularidades en la Cámara Penal",
+        "link": "https://www.0221.com.ar/la-plata/dos-juezas-la-plata-seguiran-siendo-investigadas-presuntas-irregularidades-la-camara-penal-n139305",
+        "imagen": "https://media.0221.com.ar/p/0220bde5955ae5bd3b63d3984bdcc4c7/adjuntos/357/imagenes/100/299/0100299507/1200x630/1963x1729:1983x1749/fuero-penal-tribunales-la-plata.JPG",
         "fuente": "0221",
-        "fecha": "Mon, 21 Dec 2026 18:09:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 18:22:00 -0300"
       },
       {
         "titulo": "Ya se anotaron casi 35.000 jóvenes para estudiar en la UNLP durante 2027",
@@ -870,18 +870,18 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Coronavirus MERS: ¿qué riesgo hay para el Gran La Plata?",
-        "link": "https://www.eldia.com/la-ciudad/coronavirus-mers-que-riesgo-hay-para-el-gran-la-plata-la-ciudad_1797888578",
+        "titulo": "Un ex Gimnasia vuelve al fútbol argentino para ser refuerzo de Newell's",
+        "link": "https://www.eldia.com/deportes/un-ex-gimnasia-vuelve-al-futbol-argentino-para-ser-refuerzo-de-newell-s-deportes_1797889093",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 21:29:38 GMT"
+        "fecha": "Mon, 21 Dec 2026 21:38:18 GMT"
       },
       {
-        "titulo": "Decretan asueto administrativo para los trabajadores municipales de La Plata durante el 24 y 31 de diciembre",
-        "link": "https://www.0221.com.ar/la-plata/decretan-asueto-administrativo-los-trabajadores-municipales-la-plata-el-24-y-31-diciembre-n139335",
-        "imagen": "https://media.0221.com.ar/p/1da14af8fcbd61aa036515de22b3fca4/adjuntos/357/imagenes/100/292/0100292545/1200x630/2147x1327:2167x1347/municipalidad-palacio-municipal-5.jpg",
+        "titulo": "Muñequeros de La Plata denuncian que la Municipalidad busca \"matar la tradición\" tras ordenar mudar los momos",
+        "link": "https://www.0221.com.ar/la-plata/munequeros-la-plata-denuncian-que-la-municipalidad-busca-matar-la-tradicion-ordenar-mudar-los-momos-n139325",
+        "imagen": "",
         "fuente": "0221",
-        "fecha": "Mon, 21 Dec 2026 17:47:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 18:09:00 -0300"
       },
       {
         "titulo": "Alarma por un derrame de amoníaco en la facultad de Ciencias Exactas: la advertencia del Consejo de químicos",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Denuncian ocupaciones ilegales en la Reserva Natural de Punta Lara",
-        "link": "https://www.eldia.com/la-ciudad/denuncian-ocupaciones-ilegales-en-la-reserva-natural-de-punta-lara-la-ciudad_1797887966",
+        "titulo": "VIDEOS | Impactante granizada en Ameghino: hubo daños en techos y vehículos",
+        "link": "https://www.eldia.com/informacion-general/videos-impactante-granizada-en-ameghino-hubo-danos-en-techos-y-vehiculos-informacion-general_1797888332",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 21:20:05 GMT"
+        "fecha": "Mon, 21 Dec 2026 21:25:55 GMT"
       }
     ]
   }
