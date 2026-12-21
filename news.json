@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T12:20:56.191381+00:00",
+  "actualizado": "2026-12-21T12:25:41.119416+00:00",
   "categorias": {
     "politica": [
       {
@@ -103,11 +103,11 @@
         "fecha": "Mon, 21 Dec 2026 00:10:56 +0000"
       },
       {
-        "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 21 de diciembre",
-        "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-21-diciembre-n257666",
-        "imagen": "",
+        "titulo": "Reducen el IVA de una serie de productos clave para cocinar",
+        "link": "https://www.c5n.com/economia/reducen-el-iva-una-serie-productos-clave-cocinar-n257673",
+        "imagen": "https://media.c5n.com/p/ebd4138aeed146cb6d6c1ec5086e4450/adjuntos/326/imagenes/000/416/0000416915/1200x675/smart/cocinar-harina-huevos-masa.png",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 08:10:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 09:18:00 -0300"
       },
       {
         "titulo": "A cuánto llegará la inflación de diciembre y cómo impactará el 0% de los precios mayoristas de noviembre",
@@ -138,11 +138,11 @@
         "fecha": "Sun, 20 Dec 2026 22:16:04 +0000"
       },
       {
-        "titulo": "ANSES: quiénes cobran sus beneficios hoy, lunes 21 de diciembre",
-        "link": "https://www.c5n.com/economia/anses-quienes-cobran-sus-beneficios-hoy-lunes-21-diciembre-n257652",
-        "imagen": "",
+        "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 21 de diciembre",
+        "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-21-diciembre-n257666",
+        "imagen": "https://media.c5n.com/p/31d86250b7f02ebc0baf93e268f70dab/adjuntos/326/imagenes/000/224/0000224542/1200x675/smart/dolar-blue-billetes-dolares.png",
         "fuente": "C5N",
-        "fecha": "Sun, 20 Dec 2026 22:11:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 08:10:00 -0300"
       },
       {
         "titulo": "El Gobierno enfrenta esta semana el último vencimiento del año con el FMI: cuánto deberá pagar y cómo lo hará",
@@ -210,6 +210,13 @@
         "fecha": "Mon, 21 Dec 2026 08:30:23 +0000"
       },
       {
+        "titulo": "La despedida de Tévez: ¿cómo le fue al Apache con el rating de la TV?",
+        "link": "https://www.eldia.com/deportes/la-despedida-de-tevez-como-le-fue-al-apache-con-el-rating-de-la-tv-deportes_1797855024",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Mon, 21 Dec 2026 12:10:36 GMT"
+      },
+      {
         "titulo": "Tevez tuvo una despedida histórica y emotiva a la vez",
         "link": "https://www.eldia.com/deportes/tevez-tuvo-una-despedida-historica-y-emotiva-a-la-vez-deportes_1797831072",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Mon, 21 Dec 2026 08:14:56 GMT"
-      },
-      {
-        "titulo": "Messi, el centro de las miradas en un partido repleto de estrellas",
-        "link": "https://www.eldia.com/deportes/messi-el-centro-de-las-miradas-en-un-partido-repleto-de-estrellas-deportes_1797830952",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Mon, 21 Dec 2026 05:29:12 GMT"
       },
       {
         "titulo": "Ignacio Miramón rompió el silencio mientras Gimnasia avanza en su continuidad",
@@ -547,13 +547,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "La nueva IA de Google permite renovar fotos de catálogo sin rehacer sesiones ni deformar el producto",
         "link": "https://www.ambito.com/tecnologia/la-nueva-ia-google-permite-renovar-fotos-catalogo-rehacer-sesiones-ni-deformar-el-producto-n6355712",
         "imagen": "https://media.ambito.com/p/0b7a5cce3767eda061d89b472d2cb204/adjuntos/239/imagenes/043/833/0043833308/1200x675/937x463:957x483/nano-banana-3.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Nvidia suspendió los envíos de varios chips de IA a China mientras EEUU presiona por el caso Jensen Huang",
         "link": "https://www.ambito.com/tecnologia/nvidia-suspendio-los-envios-varios-chips-ia-china-mientras-eeuu-presiona-el-caso-jensen-huang-n6356021",
         "imagen": "https://media.ambito.com/p/bcc24014652c551a40371302049b96af/adjuntos/239/imagenes/043/380/0043380161/1200x675/691x438:711x458/jensen-huang-china.jpeg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/4056164a581f1ce7f1b42f457662f41d/adjuntos/326/imagenes/000/416/0000416045/1200x675/smart/muse-whatsapp.png",
         "fuente": "C5N",
         "fecha": "Fri, 18 Dec 2026 11:49:00 -0300"
+      },
+      {
+        "titulo": "Qué son las tecnologías digitales: los sistemas detrás de los pagos, IA, criptomonedas y más",
+        "link": "https://www.infobae.com/tecno/2026/12/21/que-son-las-tecnologias-digitales-los-sistemas-detras-de-los-pagos-ia-criptomonedas-y-mas/",
+        "imagen": "https://www.infobae.com/resizer/v2/LBA4ZRARAVECBJIHLFLJPIDW3I.jpeg?auth=f53694dbfbe68be53c8ccd4d75883579c8c4d48fe20da333f92a9fd09442aff3&smart=true&width=1170&height=780",
+        "fuente": "Infobae Tecno",
+        "fecha": "Mon, 21 Dec 2026 11:58:39 +0000"
+      },
+      {
+        "titulo": "Investigan el potencial del ADN “funcional” como herramienta molecular para ayudar al diagnóstico de enfermedades",
+        "link": "https://www.agenciacyta.org.ar/2026/11/investigan-el-potencial-del-adn-funcional-como-herramienta-molecular-para-ayudar-al-diagnostico-de-enfermedades/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Fri, 20 Nov 2026 13:00:21 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Demoras en la Autopista, sentido a CABA",
-        "link": "https://www.eldia.com/la-ciudad/demoras-en-la-autopista-sentido-a-caba-la-ciudad_1797854822",
+        "titulo": "La empresa que pagaba por escanear el iris se va del país: qué pasa con la información",
+        "link": "https://www.eldia.com/informacion-general/la-empresa-que-pagaba-por-escanear-el-iris-se-va-del-pais-que-pasa-con-la-informacion-informacion-general_1797855602",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 12:07:02 GMT"
+        "fecha": "Mon, 21 Dec 2026 12:20:12 GMT"
       },
       {
         "titulo": "La Plata empieza la semana con un lunes gris y con alerta amarillo por tormentas fuertes",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Día del Gemelo: por qué se celebra hoy",
-        "link": "https://www.eldia.com/informacion-general/dia-del-gemelo-por-que-se-celebra-hoy-informacion-general_1797853826",
+        "titulo": "Demoras en la Autopista, sentido a CABA",
+        "link": "https://www.eldia.com/la-ciudad/demoras-en-la-autopista-sentido-a-caba-la-ciudad_1797854822",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 11:50:31 GMT"
+        "fecha": "Mon, 21 Dec 2026 12:07:02 GMT"
       },
       {
         "titulo": "Ya rige el horario de verano en La Plata y los micros circulan con hasta un 30% menos de frecuencias",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "Llegó el verano y en un barrio de La Plata llevan más de 12 horas sin luz por un corte de Edelap",
-        "link": "https://www.eldia.com/la-ciudad/llego-el-verano-y-en-un-barrio-de-la-plata-llevan-mas-de-12-horas-sin-luz-por-un-corte-de-edelap-la-ciudad_1797853719",
+        "titulo": "Día del Gemelo: por qué se celebra hoy",
+        "link": "https://www.eldia.com/informacion-general/dia-del-gemelo-por-que-se-celebra-hoy-informacion-general_1797853826",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 11:50:09 GMT"
+        "fecha": "Mon, 21 Dec 2026 11:50:31 GMT"
       }
     ]
   }
