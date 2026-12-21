@@ -1,24 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Martín Menem: “El Presidente va a reelegir en primera vuelta”",
-   "link": "https://www.infobae.com/politica/2026/12/17/martin-menem-el-presidente-va-a-reelegir-en-primera-vuelta/",
-   "categoria": "politica",
-   "cuando": "2026-12-17T23:32:00.955426+00:00"
-  },
-  {
-   "titulo": "El nuevo video con IA que publicó Javier Milei: se \"transformó en Messi\" y le metió un gol a los \"KUKAS\"",
-   "link": "https://www.c5n.com/politica/el-nuevo-video-ia-que-publico-javier-milei-se-transformo-messi-y-le-metio-un-gol-los-kukas-n257403",
-   "categoria": "politica",
-   "cuando": "2026-12-17T23:32:24.787947+00:00"
-  },
-  {
-   "titulo": "Video: el tierno tutorial de Montiel con su hijo para patear penales",
-   "link": "https://www.ole.com.ar/river-plate/river-montiel-ponzio-gio-gonzalez-belgrano-trofeo-campeones-gonzalomontiel_0_MWgFzNJSRT.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-17T23:36:33.511709+00:00"
-  },
   {
    "titulo": "El impactante regalo de Mario Pergolini a una joven de Vorterix por haber terminado la universidad: “Estamos orgullosos”",
    "link": "https://www.infobae.com/teleshow/2026/12/17/el-impactante-regalo-de-mario-pergolini-a-una-joven-de-vorterix-por-haber-terminado-la-universidad-estamos-orgullosos/",
@@ -5832,6 +5814,12 @@
    "link": "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
    "categoria": "economia",
    "cuando": "2026-12-21T23:31:59.601500+00:00"
+  },
+  {
+   "titulo": "Devoción total: el encuentro de Juan Román Riquelme con estrellas internacionales en la despedida de Carlos Tevez",
+   "link": "https://www.c5n.com/deportes/devocion-total-el-encuentro-juan-roman-riquelme-estrellas-internacionales-la-despedida-carlos-tevez-n257745",
+   "categoria": "deportes",
+   "cuando": "2026-12-21T23:37:00.780756+00:00"
   }
  ]
 }
