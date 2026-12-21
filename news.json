@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T18:45:56.136915+00:00",
+  "actualizado": "2026-12-21T18:50:55.938519+00:00",
   "categorias": {
     "politica": [
       {
@@ -24,7 +24,7 @@
         "fecha": "Mon, 21 Dec 2026 15:33:00 -0300"
       },
       {
-        "titulo": "La CGT volvió a cargar contra el Gobierno tras el paro: \"El proyecto económico no nos incluye\"",
+        "titulo": "La CGT cargó contra el Gobierno tras el paro: \"Se perdieron 57.000 empleos formales desde la reforma laboral\"",
         "link": "https://www.c5n.com/politica/cgt-paro-cese-actividades-conferencia-prensa-21-diciembre-2026",
         "imagen": "",
         "fuente": "C5N",
@@ -33,9 +33,9 @@
       {
         "titulo": "Terminó el paro de la CGT y los sindicalistas apuntaron contra el Gobierno: “Hay una Argentina con dos economías”",
         "link": "https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-en-vivo-las-ultimas-noticias-de-hoy-21-de-diciembre-minuto-a-minuto/",
-        "imagen": "https://www.infobae.com/resizer/v2/3MB5QAHNPZFS7PQ4IWESYVLXNM.png?auth=dea20fcccb6148c414de96eef32ff2e8b6ec68c69634382bf4490b01723c2fc8&smart=true&width=734&height=413",
+        "imagen": "https://www.infobae.com/resizer/v2/UHWY2LNLBNFCPFBF4MVLEVCFQI.jpg?auth=196efbe95e62986cf90a797360d14439460f96a15594079b8026ae5a88529c51&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 18:39:41 +0000"
+        "fecha": "Mon, 21 Dec 2026 18:43:17 +0000"
       },
       {
         "titulo": "Murió Juan Pablo Baylac, exvocero presidencial de Fernando de la Rúa",
@@ -196,11 +196,11 @@
         "fecha": "Mon, 21 Dec 2026 15:10:00 -0300"
       },
       {
-        "titulo": "Argentina hace historia: le dio vuelta el partido a Inglaterra, ganó 2-1 y jugará la final del Mundial por segunda vez consecutiva",
-        "link": "https://www.infobae.com/deportes/2026/07/15/inglaterra-argentina-en-vivo-por-las-semifinales-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
-        "imagen": "https://www.infobae.com/resizer/v2/JXBZGPQZGBDKJAJRULUTAMKNBQ.JPG?auth=05061ac12328df515d80fe1cbc9356e19b1ce18968403c5dd73d3a9ce0645a39&smart=true&width=5026&height=2827",
+        "titulo": "Argentina volvió a sufrir, pero venció a Suiza en el suplementario y jugará las semifinales del Mundial ante Inglaterra",
+        "link": "https://www.infobae.com/deportes/2026/07/11/argentina-suiza-en-vivo-por-los-cuartos-de-final-del-mundial-2026-hora-tv-formaciones-y-todo-lo-que-hay-que-saber/",
+        "imagen": "https://www.infobae.com/resizer/v2/2HQZLL3VVNDYBOUA6A7E2JPKFU.JPG?auth=7760f90a2a4c57aa99b8d8d5f83872f946ec384e13e561bcd897b9cb72026b19&smart=true&width=2300&height=1294",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 18:09:50 +0000"
+        "fecha": "Mon, 21 Dec 2026 18:42:07 +0000"
       },
       {
         "titulo": "Cumbre en Independiente: Álvarez se reunió con Nakis y Agüero",
@@ -777,6 +777,20 @@
     ],
     "vida_sana": [
       {
+        "titulo": "La resaca no es el único riesgo de beber alcohol durante las fiestas",
+        "link": "https://www.infobae.com/salud/2026/12/21/la-resaca-no-es-el-unico-riesgo-de-beber-alcohol-durante-las-fiestas/",
+        "imagen": "https://www.infobae.com/resizer/v2/P3IKISZ32ZD5ZK6NWDQKJQ6474.jpg?auth=5809f9ed125b1ceb96bf79539635ec25adf7ee4a6fca25cc0b55079c077c0e1f&smart=true&width=1200&height=800",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 21 Dec 2026 18:46:03 +0000"
+      },
+      {
+        "titulo": "3 de cada 4 padres aceptarían que sus hijos adolescentes llevaran a su pareja a casa por Navidad",
+        "link": "https://www.infobae.com/salud/2026/12/21/3-de-cada-4-padres-aceptarian-que-sus-hijos-adolescentes-llevaran-a-su-pareja-a-casa-por-navidad/",
+        "imagen": "https://www.infobae.com/resizer/v2/42AWOWAUH5B37N4TQIQFUZS7LM.jpg?auth=2088c904d5d8291ba2c4aeea425eb7ff871c5417ca99400b84bab071895b787d&smart=true&width=1200&height=800",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 21 Dec 2026 18:45:45 +0000"
+      },
+      {
         "titulo": "¿Cómo resolver en EE.UU. la escasez de médicos de familia?",
         "link": "https://www.infobae.com/salud/2026/12/21/como-resolver-en-eeuu-la-escasez-de-medicos-de-familia/",
         "imagen": "https://www.infobae.com/resizer/v2/YRYVV7QIKFCL3PXTQOXJGN6K5M.jpg?auth=46fdd77af88b1593bff40ec43286b4396a47d3d093f6a4c76e5fdb9fc3d9a763&smart=true&width=1200&height=900",
@@ -803,20 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/JET63EBMXVECTBQG77HWJOMVNY.png?auth=6bbb4f18a3e6fb66e44fa5c9ee0f3662ef7d00e07d7d653639be629bccab94c8&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 21 Dec 2026 17:24:37 +0000"
-      },
-      {
-        "titulo": "Cómo el estrés crónico puede afectar la salud del corazón, según un experto",
-        "link": "https://www.infobae.com/salud/2026/12/16/como-el-estres-cronico-puede-afectar-la-salud-del-corazon-segun-un-experto/",
-        "imagen": "https://www.infobae.com/resizer/v2/XWPTER7OOFDCBP3V6H6T475JNA.png?auth=00ebfaae4635198f58a1bdf8fcae88b7a053ded016730b794ce990ea91c50442&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Mon, 21 Dec 2026 17:24:03 +0000"
-      },
-      {
-        "titulo": "Escuchar música fuerte, limpiarse los oídos con hisopos y fumar: 8 prácticas que pueden aumentar el riesgo de pérdida auditiva",
-        "link": "https://www.infobae.com/salud/2026/12/15/escuchar-musica-fuerte-limpiarse-los-oidos-con-hisopos-y-fumar-8-practicas-que-pueden-aumentar-el-riesgo-de-perdida-auditiva/",
-        "imagen": "https://www.infobae.com/resizer/v2/YUATZ4WC4NG37DCL3ZNLULO3AM.png?auth=6e7da6c6f35bc6f5037c13f5d7d0cf3741252349ab099f3454924f45d2c239cc&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Mon, 21 Dec 2026 17:23:37 +0000"
       }
     ],
     "local": [
