@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T11:16:11.469649+00:00",
+  "actualizado": "2026-12-21T11:20:56.043573+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "La ANMAT cambia de nombre y amplía sus funciones: las principales modificaciones",
         "link": "https://www.c5n.com/politica/la-anmat-cambia-nombre-y-amplia-sus-funciones-las-principales-modificaciones-n257667",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2d137327167640a8d68c286a75d42e60/adjuntos/326/imagenes/000/397/0000397031/1200x675/smart/anmat.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 08:01:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Luis Caputo aseguró que \"hay muchísimos más seguros\" que en las elecciones de 2025",
         "link": "https://www.c5n.com/politica/luis-caputo-aseguro-que-hay-muchisimos-mas-seguros-que-las-elecciones-2025-n257657",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/02570d017b2a33acc8e0cfddd1b095ef/adjuntos/326/imagenes/000/416/0000416899/1200x675/smart/luis-caputo.png",
         "fuente": "C5N",
         "fecha": "Sun, 20 Dec 2026 22:16:00 -0300"
       },
@@ -89,11 +89,11 @@
     ],
     "economia": [
       {
-        "titulo": "El puerto de Bahía Blanca aumentará 5,53% sus tarifas en dólares desde enero",
-        "link": "https://www.ambito.com/economia/el-puerto-bahia-blanca-aumentara-553-sus-tarifas-dolares-enero-n6358009",
-        "imagen": "https://media.ambito.com/p/24312e9b46717cbfdf116722aba86fd7/adjuntos/239/imagenes/041/910/0041910389/1200x675/smart/puerto-bahia-blanca-jpgwebp.png",
+        "titulo": "El Senado de EEUU aprueba una ley de control de exportaciones de chips ante los temores por el caso Nvidia",
+        "link": "https://www.ambito.com/economia/el-senado-eeuu-aprueba-una-ley-control-exportaciones-chips-los-temores-el-caso-nvidia-n6358022",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 07:45:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 08:15:00 -0300"
       },
       {
         "titulo": "Tras el swap con EE.UU., Caputo confirmó que ya recibió US$ 1.800 millones de China para pagar vencimientos de deuda",
@@ -124,11 +124,11 @@
         "fecha": "Mon, 21 Dec 2026 01:39:45 +0000"
       },
       {
-        "titulo": "Promulgan la ley que reduce el IVA a la fécula y la harina de mandioca",
-        "link": "https://www.ambito.com/economia/promulgan-la-ley-que-reduce-el-iva-la-fecula-y-la-harina-mandioca-n6358007",
-        "imagen": "https://media.ambito.com/p/56fe6aaee58bbfa6df958bd4114793b3/adjuntos/239/imagenes/043/845/0043845769/1200x675/smart/harina-mandioca.png",
+        "titulo": "El puerto de Bahía Blanca aumentará 5,53% sus tarifas en dólares desde enero",
+        "link": "https://www.ambito.com/economia/el-puerto-bahia-blanca-aumentara-553-sus-tarifas-dolares-enero-n6358009",
+        "imagen": "https://media.ambito.com/p/24312e9b46717cbfdf116722aba86fd7/adjuntos/239/imagenes/041/910/0041910389/1200x675/smart/puerto-bahia-blanca-jpgwebp.png",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 07:44:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 07:45:00 -0300"
       },
       {
         "titulo": "Plan Bessent: el Gobierno tironea con bancos por la recompra de deuda y el pago a los bonistas en enero",
@@ -159,11 +159,11 @@
         "fecha": "Sun, 20 Dec 2026 00:38:11 +0000"
       },
       {
-        "titulo": "Swap con China: Luis Caputo confirmó que ya entraron u$s1.800 millones y anticipó cuándo llegará el resto",
-        "link": "https://www.ambito.com/economia/luis-caputo-aseguro-que-hay-muchisimos-mas-seguros-las-elecciones-2027-n6357994",
-        "imagen": "https://media.ambito.com/p/c8a61acb6f59f6958cab44912697b090/adjuntos/239/imagenes/043/332/0043332993/1200x675/658x299:678x319/luis-caputo-fuchila-7.jpg",
+        "titulo": "Promulgan la ley que reduce el IVA a la fécula y la harina de mandioca",
+        "link": "https://www.ambito.com/economia/promulgan-la-ley-que-reduce-el-iva-la-fecula-y-la-harina-mandioca-n6358007",
+        "imagen": "https://media.ambito.com/p/56fe6aaee58bbfa6df958bd4114793b3/adjuntos/239/imagenes/043/845/0043845769/1200x675/smart/harina-mandioca.png",
         "fuente": "Ámbito",
-        "fecha": "Sun, 20 Dec 2026 23:28:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 07:44:00 -0300"
       },
       {
         "titulo": "Riesgo país en baja: qué salió bien para el Gobierno y qué espera la City de cara a 2027",
@@ -268,11 +268,11 @@
         "fecha": "Sun, 20 Dec 2026 13:51:26 +0000"
       },
       {
-        "titulo": "El Gobierno confirmó los asuetos por las Fiestas: quiénes tendrán los dos fines de semana largos",
-        "link": "https://www.c5n.com/sociedad/el-gobierno-confirmo-los-asuetos-las-fiestas-quienes-tendran-los-dos-fines-semana-largos-n257664",
+        "titulo": "Paro de la CGT: cuándo arranca y a partir de qué hora deja de funcionar el transporte público",
+        "link": "https://www.c5n.com/sociedad/paro-la-cgt-cuando-arranca-y-partir-que-hora-deja-funcionar-el-transporte-publico-n257669",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 07:54:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 08:17:47 -0300"
       },
       {
         "titulo": "Choque fatal entre un patrullero y una moto delivery en Parque Chacabuco: un muerto",
@@ -289,11 +289,11 @@
         "fecha": "Sun, 20 Dec 2026 09:00:11 +0000"
       },
       {
-        "titulo": "Lunes extremo con alerta naranja por tormentas: hasta cuándo llueve en el AMBA",
-        "link": "https://www.c5n.com/sociedad/clima-alertas-pronostico-smn-21-diciembre-2026",
+        "titulo": "El Gobierno confirmó los asuetos por las Fiestas: quiénes tendrán los dos fines de semana largos",
+        "link": "https://www.c5n.com/sociedad/el-gobierno-confirmo-los-asuetos-las-fiestas-quienes-tendran-los-dos-fines-semana-largos-n257664",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 07:47:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 07:54:00 -0300"
       },
       {
         "titulo": "Salió de su casa para ayudar a su hermano durante un tiroteo y murió tras recibir varios disparos: hay dos jóvenes detenidos",
@@ -310,11 +310,11 @@
         "fecha": "Sat, 19 Dec 2026 20:58:47 +0000"
       },
       {
-        "titulo": "Paro de la CGT y ATE este lunes 21: cómo funcionarán el subte, los bancos, ANSES y PAMI",
-        "link": "https://www.c5n.com/sociedad/paro-la-cgt-y-ate-este-lunes-21-como-funcionaran-el-subte-los-bancos-anses-y-pami-n257661",
+        "titulo": "Lunes extremo con alerta naranja por tormentas: hasta cuándo llueve en el AMBA",
+        "link": "https://www.c5n.com/sociedad/clima-alertas-pronostico-smn-21-diciembre-2026",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 20 Dec 2026 23:08:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 07:47:00 -0300"
       },
       {
         "titulo": "Robaron en una casa de La Plata y huyeron minutos antes de que la familia regrese",
@@ -331,11 +331,11 @@
         "fecha": "Sat, 19 Dec 2026 19:32:24 +0000"
       },
       {
-        "titulo": "Quini 6: los resultados del sorteo 3.436 del domingo 20 de diciembre de 2026",
-        "link": "https://www.c5n.com/sociedad/quini-6-los-resultados-del-sorteo-3436-del-domingo-20-diciembre-2026-n257659",
+        "titulo": "Paro de la CGT y ATE este lunes 21: cómo funcionarán el subte, los bancos, ANSES y PAMI",
+        "link": "https://www.c5n.com/sociedad/paro-la-cgt-y-ate-este-lunes-21-como-funcionaran-el-subte-los-bancos-anses-y-pami-n257661",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 20 Dec 2026 23:07:00 -0300"
+        "fecha": "Sun, 20 Dec 2026 23:08:00 -0300"
       },
       {
         "titulo": "Asesinaron a un hincha de un club de fútbol de Salta en un tiroteo y analizan una posible disputa de la barra",
@@ -835,11 +835,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Penas de hasta 10 años de prisión por determinados daños rurales",
-        "link": "https://www.eldia.com/politica-y-economia/penas-de-hasta-10-anos-de-prision-por-determinados-danos-rurales-politica-y-economia_1797850981",
+        "titulo": "El Mate ya tiene nuevo presidente tras una asamblea clave",
+        "link": "https://www.eldia.com/quilmes/el-mate-ya-tiene-nuevo-presidente-tras-una-asamblea-clave-quilmes_1797850860",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 11:10:29 GMT"
+        "fecha": "Mon, 21 Dec 2026 11:04:42 GMT"
       },
       {
         "titulo": "Los creadores de muñecos de fin de año se reúnen con el Municipio para organizar la quema",
@@ -863,11 +863,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Evitan un suicidio en el puente de Abril en Hudson",
-        "link": "https://www.eldia.com/quilmes/evitan-un-suicidio-en-el-puente-de-abril-en-hudson-quilmes_1797849360",
+        "titulo": "VIDEO | Así fue la pelea en donde mataron a Thiago Retamar en Berisso",
+        "link": "https://www.eldia.com/policiales/video-asi-fue-la-pelea-en-donde-mataron-a-thiago-retamar-en-berisso-policiales_1797850813",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 10:57:47 GMT"
+        "fecha": "Mon, 21 Dec 2026 11:04:07 GMT"
       },
       {
         "titulo": "Lanzan un alerta amarillo por tormentas fuertes en La Plata durante la noche del lunes",
@@ -891,11 +891,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "Se vienen tormentas fuertes y calor agobiante en Quilmes y Berazategui",
-        "link": "https://www.eldia.com/quilmes/se-vienen-tormentas-fuertes-y-calor-agobiante-en-quilmes-y-berazategui-quilmes_1797848400",
+        "titulo": "El truco casero que sorprende: qué pasa si colocas papel aluminio debajo del televisor",
+        "link": "https://www.eldia.com/informacion-general/el-truco-casero-que-sorprende-que-pasa-si-colocas-papel-aluminio-debajo-del-televisor-informacion-general_1797850164",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 10:31:05 GMT"
+        "fecha": "Mon, 21 Dec 2026 10:49:31 GMT"
       }
     ]
   }
