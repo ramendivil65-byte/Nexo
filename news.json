@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T23:10:52.224902+00:00",
+  "actualizado": "2026-12-21T23:16:15.015924+00:00",
   "categorias": {
     "politica": [
       {
@@ -210,6 +210,13 @@
         "fecha": "Mon, 21 Dec 2026 22:45:30 +0000"
       },
       {
+        "titulo": "Chelsea, con Dibu en el arco, perdió con Aston Villa",
+        "link": "https://www.eldia.com/deportes/chelsea-con-dibu-en-el-arco-perdio-con-aston-villa-deportes_1797894398",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Mon, 21 Dec 2026 23:06:39 GMT"
+      },
+      {
         "titulo": "Manu Ginóbili agiganta su leyenda con el ingreso al Salón de la Fama",
         "link": "https://www.eldia.com/deportes/manu-ginobili-agiganta-su-leyenda-con-el-ingreso-al-salon-de-la-fama-deportes_1797890295",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Mon, 21 Dec 2026 21:39:57 GMT"
-      },
-      {
-        "titulo": "Un ex Gimnasia vuelve al fútbol argentino para ser refuerzo de Newell's",
-        "link": "https://www.eldia.com/deportes/un-ex-gimnasia-vuelve-al-futbol-argentino-para-ser-refuerzo-de-newell-s-deportes_1797889093",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Mon, 21 Dec 2026 21:38:18 GMT"
       },
       {
         "titulo": "El video de Cristian Medina que ilusionó a los hinchas de Estudiantes con su regreso",
@@ -270,7 +270,7 @@
       {
         "titulo": "Juicio por la muerte de Diego Maradona: a qué hora se conoce el veredicto",
         "link": "https://www.c5n.com/sociedad/juicio-la-muerte-diego-maradona-que-hora-se-conoce-el-veredicto-n257741",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/cec05e77a80ebfaf1a393d465c780d88/adjuntos/326/imagenes/000/417/0000417193/1200x675/smart/diego-maradona.png",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 20:04:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Sorprendieron a una pareja robando en las carpas de un balneario en Mar del Plata: la mujer logró huir",
         "link": "https://www.c5n.com/sociedad/sorprendieron-una-pareja-robando-las-carpas-un-balneario-mar-del-plata-la-mujer-logro-huir-n257735",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/13ae9c500f9acc4d7144e35534fe1ce7/adjuntos/326/imagenes/000/417/0000417171/1200x675/smart/detenido-mar-del-plata-playa.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 19:34:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Tucumán: un sismo sorprendió a los vecinos y también se sintió en Salta, Catamarca y Santiago del Estero",
         "link": "https://www.c5n.com/sociedad/tucuman-un-sismo-sorprendio-los-vecinos-y-tambien-se-sintio-salta-catamarca-y-santiago-del-estero-n257736",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/3a7a85be47270ac07c7dfaf767a8cb84/adjuntos/326/imagenes/000/417/0000417169/1200x675/smart/sismo-tucuman.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 19:25:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Casi 7 de cada 10 jóvenes están en la informalidad y tener trabajo ya no evita la pobreza",
         "link": "https://www.c5n.com/sociedad/casi-7-cada-10-jovenes-estan-la-informalidad-y-tener-trabajo-ya-no-evita-la-pobreza-n257734",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/e46d0876d20781b4926fd9223b502859/adjuntos/326/imagenes/000/417/0000417168/1200x675/smart/precarizacion_torres_03-1.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 19:05:00 -0300"
       },
@@ -440,11 +440,11 @@
         "fecha": "Mon, 21 Dec 2026 15:56:00 -0300"
       },
       {
-        "titulo": "Daniela Celis se fue de un boliche con una figura de Boca y estallaron los rumores sobre un nuevo romance",
-        "link": "https://www.c5n.com/ratingcero/daniela-celis-se-fue-un-boliche-una-figura-boca-y-estallaron-los-rumores-un-nuevo-romance-n257744",
-        "imagen": "https://media.c5n.com/p/29e0318ddc30bc40beba35cf58ee7b0e/adjuntos/326/imagenes/000/403/0000403731/1200x675/smart/daniela-celis.jpeg",
+        "titulo": "Afirman que Tini Stoessel le dedicó una explosiva frase a su padre en su casamiento",
+        "link": "https://www.c5n.com/ratingcero/afirman-que-tini-stoessel-le-dedico-una-explosiva-frase-su-padre-su-casamiento-n257743",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 20:03:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 20:12:00 -0300"
       },
       {
         "titulo": "Murió Frankie Valli, el cantante que popularizó \"Can't Take My Eyes Off You\"",
@@ -468,11 +468,11 @@
         "fecha": "Mon, 21 Dec 2026 15:33:00 -0300"
       },
       {
-        "titulo": "Preocupa el estado de salud de Carmen Barbieri: continúa internada y buscan identificar la bacteria",
-        "link": "https://www.c5n.com/ratingcero/preocupa-el-estado-salud-carmen-barbieri-continua-internada-y-buscan-identificar-la-bacteria-n257739",
-        "imagen": "https://media.c5n.com/p/4ac9fd87f90a4a76b633c0578cbd130a/adjuntos/326/imagenes/000/404/0000404743/1200x675/smart/carmen-barbieri.jpg",
+        "titulo": "Daniela Celis se fue de un boliche con una figura de Boca y estallaron los rumores sobre un nuevo romance",
+        "link": "https://www.c5n.com/ratingcero/daniela-celis-se-fue-un-boliche-una-figura-boca-y-estallaron-los-rumores-un-nuevo-romance-n257744",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 19:36:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 20:03:00 -0300"
       },
       {
         "titulo": "Furor por BOM: Lali y Miranda! agotaron otras dos funciones y anunciaron tres nuevos shows en el Movistar Arena",
@@ -496,11 +496,11 @@
         "fecha": "Mon, 21 Dec 2026 13:27:00 -0300"
       },
       {
-        "titulo": "En qué libros se basa la nueva serie de Harry Potter",
-        "link": "https://www.c5n.com/ratingcero/en-que-libros-se-basa-la-nueva-serie-harry-potter-n257737",
-        "imagen": "https://media.c5n.com/p/dd650e024006ee6f6c57bca499b1d5cd/adjuntos/326/imagenes/000/417/0000417181/serie-harry-potter-2.jpg",
+        "titulo": "Preocupa el estado de salud de Carmen Barbieri: continúa internada y buscan identificar la bacteria",
+        "link": "https://www.c5n.com/ratingcero/preocupa-el-estado-salud-carmen-barbieri-continua-internada-y-buscan-identificar-la-bacteria-n257739",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 19:30:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 19:36:00 -0300"
       },
       {
         "titulo": "Lo que viene: lo nuevo de \"Emily en París\" encabeza los estrenos de la semana en el streaming",
