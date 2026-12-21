@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-21T13:05:42.724461+00:00",
+  "actualizado": "2026-12-21T13:10:59.602803+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "\"El 2026 fue muy duro y hay que explicarlo\": Javier Milei anticipó su balance por cadena nacional",
         "link": "https://www.ambito.com/politica/el-2026-fue-muy-duro-y-hay-que-explicarlo-javier-milei-anticipo-su-balance-cadena-nacional-n6358081",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/6fc000f844375cf1dd0121a1bf6d6895/adjuntos/239/imagenes/041/210/0041210220/1200x675/smart/milei-cadena-nacionaljpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 09:58:46 -0300"
+        "fecha": "Mon, 21 Dec 2026 09:58:00 -0300"
       },
       {
         "titulo": "Un líder de la CGT admitió que el paro de hoy no generará un cambio inmediato, pero reclamó una mesa de trabajo con el Gobierno y empresarios",
@@ -26,16 +26,16 @@
       {
         "titulo": "Javier Milei: \"La foto es espantosa, pero es la mejor película de la historia\"",
         "link": "https://www.c5n.com/politica/javier-milei-la-foto-es-espantosa-pero-es-la-mejor-pelicula-la-historia-n257677",
-        "imagen": "https://media.c5n.com/p/da7b390f174ac21774651118c6d6d0a2/adjuntos/326/imagenes/000/415/0000415772/1200x675/smart/javier-milei-8.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 09:53:00 -0300"
       },
       {
-        "titulo": "Paro de la CGT, en vivo: las últimas noticias de hoy, 21 de diciembre, minuto a minuto",
-        "link": "https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-en-vivo-las-ultimas-noticias-de-hoy-21-de-diciembre-minuto-a-minuto/",
-        "imagen": "https://www.infobae.com/resizer/v2/7JE7QJZGJ5BXBISASJAP4UVU5Q.jpg?auth=6b175b4b1779a1b54c7090cf32cca03ad6375aff0b7a7dfa904626e4a394ea27&smart=true&width=994&height=559",
+        "titulo": "Javier Milei confirmó que Santilli será candidato a gobernador bonaerense, dijo que la pobreza es de 32% y reconoció que el 2026 fue “muy duro”",
+        "link": "https://www.infobae.com/politica/2026/12/21/javier-milei-confirmo-que-santilli-sera-candidato-a-gobernador-bonaerense-y-reconocio-es-cierto-que-este-ano-crecimos-menos-de-lo-esperado/",
+        "imagen": "https://www.infobae.com/resizer/v2/VMDCFD7DQNHWJIAT7SWVENPOJU.png?auth=d0c0130417c1b6ee563fac57b06d32bebf0953ef525279b581c31871ae959bd0&smart=true&width=944&height=514",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 13:00:34 +0000"
+        "fecha": "Mon, 21 Dec 2026 13:06:06 +0000"
       },
       {
         "titulo": "El cierre de 2026 se viene con paros y medidas de fuerza de ATE y la CGT",
@@ -68,16 +68,16 @@
       {
         "titulo": "La ANMAT cambia de nombre y amplía sus funciones: las principales modificaciones",
         "link": "https://www.c5n.com/politica/la-anmat-cambia-nombre-y-amplia-sus-funciones-las-principales-modificaciones-n257667",
-        "imagen": "https://media.c5n.com/p/2d137327167640a8d68c286a75d42e60/adjuntos/326/imagenes/000/397/0000397031/1200x675/smart/anmat.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 08:01:00 -0300"
       },
       {
-        "titulo": "Javier Milei confirmó que Santilli será candidato a gobernador bonaerense y reconoció: “Es cierto que este año crecimos menos de lo esperado”",
-        "link": "https://www.infobae.com/politica/2026/12/21/javier-milei-confirmo-que-santilli-sera-candidato-a-gobernador-bonaerense-y-reconocio-es-cierto-que-este-ano-crecimos-menos-de-lo-esperado/",
-        "imagen": "https://www.infobae.com/resizer/v2/VMDCFD7DQNHWJIAT7SWVENPOJU.png?auth=d0c0130417c1b6ee563fac57b06d32bebf0953ef525279b581c31871ae959bd0&smart=true&width=944&height=514",
+        "titulo": "Paro de la CGT, en vivo: las últimas noticias de hoy, 21 de diciembre, minuto a minuto",
+        "link": "https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-en-vivo-las-ultimas-noticias-de-hoy-21-de-diciembre-minuto-a-minuto/",
+        "imagen": "https://www.infobae.com/resizer/v2/7JE7QJZGJ5BXBISASJAP4UVU5Q.jpg?auth=6b175b4b1779a1b54c7090cf32cca03ad6375aff0b7a7dfa904626e4a394ea27&smart=true&width=994&height=559",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 12:59:52 +0000"
+        "fecha": "Mon, 21 Dec 2026 13:00:34 +0000"
       },
       {
         "titulo": "Persecución en las aulas: Jorge Macri sanciona a un docente que se solidarizó con las niñeces de Palestina",
@@ -89,11 +89,11 @@
     ],
     "economia": [
       {
-        "titulo": "Consumo a dos velocidades: las ventas de electrodomésticos caen hasta 17% en el AMBA, pero resisten en el interior",
-        "link": "https://www.ambito.com/economia/consumo-dos-velocidades-las-ventas-electrodomesticos-caen-17-el-amba-pero-resisten-el-interior-n6358040",
-        "imagen": "https://media.ambito.com/p/503230eb4c0c62d034f8ee3d30f25344/adjuntos/239/imagenes/042/616/0042616436/linea-blanca-electrodomesticos.jpg",
+        "titulo": "Crece la tensión en la cadena de pagos: los cheques rechazados saltaron casi 87% en noviembre",
+        "link": "https://www.ambito.com/economia/crece-la-tension-la-cadena-pagos-los-cheques-rechazados-saltaron-casi-87-noviembre-n6358080",
+        "imagen": "https://media.ambito.com/p/8d9abae6322e86fcfe3c8584925c6b60/adjuntos/239/imagenes/036/334/0036334558/1200x675/smart/cheques-bolsajpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 09:37:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 10:08:00 -0300"
       },
       {
         "titulo": "Amba I, el plan para renovar el transporte de electricidad que esperó durante cuatro gobiernos",
@@ -110,11 +110,11 @@
         "fecha": "Mon, 21 Dec 2026 09:38:00 -0300"
       },
       {
-        "titulo": "Plazo fijo: cuánto pagan los principales bancos por depósitos de $1 millón",
-        "link": "https://www.infobae.com/economia/2026/12/21/plazo-fijo-cuanto-pagan-los-principales-bancos-por-depositos-de-1-millon/",
-        "imagen": "https://www.infobae.com/resizer/v2/BW2GMJ7FZFCNJCMDBUH5W3JFXY.JPG?auth=3fa5048723a299c203df0f414bff77f020c3e7b3dbce0d7fc5ddcb1491623690&smart=true&width=5500&height=3666",
+        "titulo": "El trabajo por cuenta propia ya no alcanza para compensar la destrucción de empleos asalariados",
+        "link": "https://www.infobae.com/economia/2026/12/21/el-trabajo-por-cuenta-propia-ya-no-alcanza-para-compensar-la-destruccion-de-empleos-asalariados/",
+        "imagen": "https://www.infobae.com/resizer/v2/RDOL4K6BSNCLPKFL5AEVKC6VGU.jpg?auth=1f2f3ace3f6698b012443c2785fa6fb717b7902f9a4376dc27ad59724f96047f&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 13:00:49 +0000"
+        "fecha": "Mon, 21 Dec 2026 13:03:18 +0000"
       },
       {
         "titulo": "Caputo defendió su pronóstico sobre “los mejores 18 meses” y afirmó que el error se debió a «shocks externos»",
@@ -124,11 +124,11 @@
         "fecha": "Mon, 21 Dec 2026 01:39:45 +0000"
       },
       {
-        "titulo": "Paro de bancos: qué servicios estarán afectados, por cuánto tiempo y qué trámites se podrán realizar",
-        "link": "https://www.ambito.com/economia/paro-bancos-que-servicios-estaran-afectados-cuanto-tiempo-y-que-tramites-se-podran-realizar-n6356508",
-        "imagen": "https://media.ambito.com/p/3bb8369be8c724bc743d15a60740bf92/adjuntos/239/imagenes/040/723/0040723670/la-bancariajpg.jpg",
+        "titulo": "Consumo a dos velocidades: las ventas de electrodomésticos caen hasta 17% en el AMBA, pero resisten en el interior",
+        "link": "https://www.ambito.com/economia/consumo-dos-velocidades-las-ventas-electrodomesticos-caen-17-el-amba-pero-resisten-el-interior-n6358040",
+        "imagen": "https://media.ambito.com/p/503230eb4c0c62d034f8ee3d30f25344/adjuntos/239/imagenes/042/616/0042616436/linea-blanca-electrodomesticos.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 09:28:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 09:37:00 -0300"
       },
       {
         "titulo": "Euro hoy en Venezuela: precio y cotización de la divisa este lunes 21 de diciembre de 2026",
@@ -145,11 +145,11 @@
         "fecha": "Mon, 21 Dec 2026 09:18:00 -0300"
       },
       {
-        "titulo": "Qué lugar ocupa la Argentina en el ranking petrolero global tras alcanzar el millón de barriles diarios de producción",
-        "link": "https://www.infobae.com/economia/2026/12/21/que-lugar-ocupa-la-argentina-en-el-ranking-petrolero-global-tras-alcanzar-el-millon-de-barriles-diarios-de-produccion/",
-        "imagen": "https://www.infobae.com/resizer/v2/DRQOQEAXQRGJTPELA6ALF56KDI.JPG?auth=e1903e76c05234c0d2e9668de03fb33c2c69508674eb8eb917eadcabd7f5a079&smart=true&width=5130&height=3423",
+        "titulo": "Del efectivo a los pagos inteligentes: cómo está evolucionando la forma de pagar en Argentina",
+        "link": "https://www.infobae.com/opinion/2026/12/21/del-efectivo-a-los-pagos-inteligentes-como-esta-evolucionando-la-forma-de-pagar-en-argentina/",
+        "imagen": "https://www.infobae.com/resizer/v2/OACQCFKESBET5GKLFY5E7U3ZE4.jpg?auth=a6e370819da0309eba9ec19a68b0c4372398f3409bbccaa9dba9a754c51ce2b4&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 12:37:13 +0000"
+        "fecha": "Mon, 21 Dec 2026 13:01:51 +0000"
       },
       {
         "titulo": "Los datos de la economía muestran que la alegría financiera es una cáscara vacía",
@@ -159,11 +159,11 @@
         "fecha": "Sun, 20 Dec 2026 00:38:11 +0000"
       },
       {
-        "titulo": "Luis Caputo recibe a la UIA: pedido de medidas fiscales, preocupación por el Mercosur y el RIGI como trasfondo",
-        "link": "https://www.ambito.com/economia/luis-caputo-recibe-la-uia-pedido-medidas-fiscales-preocupacion-el-mercosur-y-el-rigi-como-trasfondo-n6358030",
-        "imagen": "https://media.ambito.com/p/41f54bc2ecde9fe722688a63ecc39392/adjuntos/239/imagenes/043/618/0043618115/1200x675/804x354:824x374/dia-la-industria.jpeg",
+        "titulo": "Paro de bancos: qué servicios estarán afectados, por cuánto tiempo y qué trámites se podrán realizar",
+        "link": "https://www.ambito.com/economia/paro-bancos-que-servicios-estaran-afectados-cuanto-tiempo-y-que-tramites-se-podran-realizar-n6356508",
+        "imagen": "https://media.ambito.com/p/3bb8369be8c724bc743d15a60740bf92/adjuntos/239/imagenes/040/723/0040723670/la-bancariajpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 08:54:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 09:28:00 -0300"
       },
       {
         "titulo": "Euro hoy en Uruguay: precio y cotización de la divisa este lunes 21 de diciembre de 2026",
@@ -210,6 +210,13 @@
         "fecha": "Mon, 21 Dec 2026 08:30:23 +0000"
       },
       {
+        "titulo": "Se sortea la Copa Argentina 2027: los 64 equipos y en qué bombo están Estudiantes y Gimnasia",
+        "link": "https://www.eldia.com/deportes/se-sortea-la-copa-argentina-2027-los-64-equipo-y-en-que-bombo-estan-estudiantes-y-gimnasia-deportes_1797858015",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Mon, 21 Dec 2026 13:05:07 GMT"
+      },
+      {
         "titulo": "La despedida de Tévez: ¿cómo le fue al Apache con el rating de la TV?",
         "link": "https://www.eldia.com/deportes/la-despedida-de-tevez-como-le-fue-al-apache-con-el-rating-de-la-tv-deportes_1797855024",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Mon, 21 Dec 2026 09:34:07 GMT"
-      },
-      {
-        "titulo": "Carlos Tevez: “Gente, yo no me voy a ir nunca”",
-        "link": "https://www.eldia.com/deportes/carlos-tevez-gente-yo-no-me-voy-a-ir-nunca-deportes_1797831012",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Mon, 21 Dec 2026 08:14:56 GMT"
       },
       {
         "titulo": "Jorge Rodríguez dio un paso clave para su regreso a Estudiantes y se viene la primera reunión",
@@ -268,11 +268,11 @@
         "fecha": "Mon, 21 Dec 2026 09:00:26 +0000"
       },
       {
-        "titulo": "El desgarrador último adiós a Tiziano, el niño que murió electrocutado en una celebración navideña",
-        "link": "https://www.c5n.com/sociedad/el-desgarrador-ultimo-adios-tiziano-el-nino-que-murio-electrocutado-una-celebracion-navidena-n257676",
+        "titulo": "Confirman un nuevo feriado para el miércoles 23 de diciembre: quiénes tienen fin de semana extralargo",
+        "link": "https://www.c5n.com/sociedad/confirman-un-nuevo-feriado-el-miercoles-23-diciembre-quienes-tienen-fin-semana-extralargo-n257678",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 09:40:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 10:07:00 -0300"
       },
       {
         "titulo": "Choque fatal entre un patrullero y una moto delivery en Parque Chacabuco: un muerto",
@@ -289,11 +289,11 @@
         "fecha": "Sun, 20 Dec 2026 13:51:26 +0000"
       },
       {
-        "titulo": "Video: una joven y su perro se salvaron de milagro cuando se desplomó un balcón en plena vereda",
-        "link": "https://www.c5n.com/sociedad/video-una-joven-y-su-perro-se-salvaron-milagro-cuando-se-desplomo-un-balcon-plena-vereda-n257671",
+        "titulo": "El desgarrador último adiós a Tiziano, el niño que murió electrocutado en una celebración navideña",
+        "link": "https://www.c5n.com/sociedad/el-desgarrador-ultimo-adios-tiziano-el-nino-que-murio-electrocutado-una-celebracion-navidena-n257676",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 09:12:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 09:40:00 -0300"
       },
       {
         "titulo": "Salió de su casa para ayudar a su hermano durante un tiroteo y murió tras recibir varios disparos: hay dos jóvenes detenidos",
@@ -310,11 +310,11 @@
         "fecha": "Sun, 20 Dec 2026 09:00:11 +0000"
       },
       {
-        "titulo": "Paro escalonado de subtes: a qué hora deja de funcionar cada línea este lunes 21 de diciembre",
-        "link": "https://www.c5n.com/sociedad/paro-escalonado-subtes-que-hora-deja-funcionar-cada-linea-este-lunes-21-diciembre-n257672",
+        "titulo": "Video: una joven y su perro se salvaron de milagro cuando se desplomó un balcón en plena vereda",
+        "link": "https://www.c5n.com/sociedad/video-una-joven-y-su-perro-se-salvaron-milagro-cuando-se-desplomo-un-balcon-plena-vereda-n257671",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 09:05:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 09:12:00 -0300"
       },
       {
         "titulo": "Robaron en una casa de La Plata y huyeron minutos antes de que la familia regrese",
@@ -331,11 +331,11 @@
         "fecha": "Sat, 19 Dec 2026 20:58:47 +0000"
       },
       {
-        "titulo": "Paro de subtes: confirmaron cómo funcionará cada línea este lunes 21 de diciembre",
-        "link": "https://www.c5n.com/sociedad/paro-subtes-confirmaron-como-funcionara-cada-linea-este-lunes-21-diciembre-n257668",
+        "titulo": "Paro escalonado de subtes: a qué hora deja de funcionar cada línea este lunes 21 de diciembre",
+        "link": "https://www.c5n.com/sociedad/paro-escalonado-subtes-que-hora-deja-funcionar-cada-linea-este-lunes-21-diciembre-n257672",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 21 Dec 2026 08:20:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 09:05:00 -0300"
       },
       {
         "titulo": "Asesinaron a un hincha de un club de fútbol de Salta en un tiroteo y analizan una posible disputa de la barra",
@@ -433,11 +433,11 @@
     ],
     "espectaculos": [
       {
-        "titulo": "Perdidos en la noche: el thriller con Ester Expósito que escala en Netflix",
-        "link": "https://www.ambito.com/espectaculos/perdidos-la-noche-el-thriller-ester-exposito-que-escala-netflix-n6358041",
-        "imagen": "https://media.ambito.com/p/6354d4835af3355e2314af468fb25293/adjuntos/239/imagenes/043/845/0043845944/1200x675/2243x911:2263x931/perdidos-la-noche.jpg",
+        "titulo": "Fito Páez anunció que dejará de tocar durante 2027 para dedicarse a \"estudiar música\"",
+        "link": "https://www.ambito.com/espectaculos/fito-paez-anuncio-que-dejara-tocar-2027-dedicarse-estudiar-musica-n6358073",
+        "imagen": "https://media.ambito.com/p/d4476caf90b6bda487041c662a59dd0d/adjuntos/239/imagenes/043/846/0043846155/fito-paez.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 10:00:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 10:06:00 -0300"
       },
       {
         "titulo": "La esposa de Ángel Di María compartió fotos de Tini y Rodrigo de Paul tras su casamiento",
@@ -461,11 +461,11 @@
         "fecha": "Mon, 21 Dec 2026 12:53:57 +0000"
       },
       {
-        "titulo": "Murió Frankie Valli, cantante de The Four Seasons y dueño de una extensa carrera musical como solista",
-        "link": "https://www.ambito.com/espectaculos/murio-frankie-valli-cantante-the-four-seasons-y-dueno-una-extensa-carrera-musical-como-solista-n6358053",
-        "imagen": "",
+        "titulo": "Perdidos en la noche: el thriller con Ester Expósito que escala en Netflix",
+        "link": "https://www.ambito.com/espectaculos/perdidos-la-noche-el-thriller-ester-exposito-que-escala-netflix-n6358041",
+        "imagen": "https://media.ambito.com/p/6354d4835af3355e2314af468fb25293/adjuntos/239/imagenes/043/845/0043845944/1200x675/2243x911:2263x931/perdidos-la-noche.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 09:47:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 10:00:00 -0300"
       },
       {
         "titulo": "Párense de Manos IV: versiones cruzadas sobre un pedido especial de Momo tras su derrota ante Maurito",
@@ -489,11 +489,11 @@
         "fecha": "Mon, 21 Dec 2026 11:44:42 +0000"
       },
       {
-        "titulo": "Murió Lance Henriksen, reconocido actor de películas como \"Terminator\" y \"Aliens\"",
-        "link": "https://www.ambito.com/espectaculos/murio-lance-henriksen-reconocido-actor-peliculas-como-terminator-y-aliens-n6358037",
-        "imagen": "https://media.ambito.com/p/fd7fbcceeba3885903e346431a5e7ca2/adjuntos/239/imagenes/043/845/0043845978/lance-henriksen.jpg",
+        "titulo": "Murió Frankie Valli, cantante de The Four Seasons y dueño de una extensa carrera musical como solista",
+        "link": "https://www.ambito.com/espectaculos/murio-frankie-valli-cantante-the-four-seasons-y-dueno-una-extensa-carrera-musical-como-solista-n6358053",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 09:34:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 09:47:00 -0300"
       },
       {
         "titulo": "El final inesperado que tuvo el Cadillac que usaron Tini Stoessel y Rodrigo De Paul en su casamiento",
@@ -842,11 +842,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Se sortea la Copa Argentina 2027: los 64 equipos y en qué bombo están Estudiantes y Gimnasia",
-        "link": "https://www.eldia.com/deportes/se-sortea-la-copa-argentina-2027-los-64-equipo-y-en-que-bombo-estan-estudiantes-y-gimnasia-deportes_1797858015",
+        "titulo": "Milei admitió que la foto actual \"es mala\" y confirmó a Santilli como candidato en Provincia",
+        "link": "https://www.eldia.com/politica-y-economia/milei-admitio-que-la-foto-actual-es-mala-y-confirmo-a-santilli-como-candidato-en-provincia-politica-y-economia_1797858204",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 13:05:07 GMT"
+        "fecha": "Mon, 21 Dec 2026 13:07:19 GMT"
       },
       {
         "titulo": "La Plata empieza la semana con un lunes gris y con alerta amarillo por tormentas fuertes",
@@ -870,11 +870,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Filtran la primera foto de Tini Stoessel y Rodrigo De Paul tras su boda",
-        "link": "https://www.eldia.com/espectaculos/filtran-la-primera-foto-de-tini-stoessel-y-rodrigo-de-paul-tras-su-boda-espectaculos_1797857188",
+        "titulo": "Un reloj de Apple puede grabar conversaciones sin que lo sepas",
+        "link": "https://www.eldia.com/informacion-general/un-reloj-de-apple-watch-puede-grabar-conversaciones-sin-que-lo-sepas-informacion-general_1797857456",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 12:46:35 GMT"
+        "fecha": "Mon, 21 Dec 2026 12:54:01 GMT"
       },
       {
         "titulo": "Ya rige el horario de verano en La Plata y los micros circulan con hasta un 30% menos de frecuencias",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 09:05:00 -0300"
       },
       {
-        "titulo": "Un auto se prendió fuego en plena madrugada y alarmó a un barrio en La Plata",
-        "link": "https://www.eldia.com/policiales/un-auto-se-prendio-en-plena-madrugada-y-alarmo-a-un-barrio-en-la-plata-policiales_1797856537",
+        "titulo": "OpenAI suspendió una prueba tras descubrir que agentes de su IA organizaron boda virtual",
+        "link": "https://www.eldia.com/el-mundo/openai-suspendio-una-prueba-tras-descubrir-que-agentes-de-su-ia-organizaron-boda-virtual-el-mundo_1797856910",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 21 Dec 2026 12:51:13 GMT"
+        "fecha": "Mon, 21 Dec 2026 12:45:28 GMT"
       }
     ]
   }
