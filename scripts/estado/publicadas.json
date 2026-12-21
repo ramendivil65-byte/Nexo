@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "La tentadora oferta que rechazó Mauro Icardi tras enterarse de que la China Suárez está embarazada",
-   "link": "https://www.infobae.com/deportes/2026/12/17/la-tentadora-oferta-que-rechazo-mauro-icardi-tras-enterarse-de-que-la-china-suarez-esta-embarazada/",
-   "categoria": "deportes",
-   "cuando": "2026-12-17T23:12:04.040201+00:00"
-  },
-  {
-   "titulo": "Pulso Motor by Parabrisas: todo sobre el mercado automotor y sus protagonistas en +Perfil",
-   "link": "https://parabrisas.perfil.com/noticias/autos/pulso-motor-by-parabrisas-todo-sobre-el-mercado-automotor-y-sus-protagonistas-en-perfil.phtml",
-   "categoria": "autos",
-   "cuando": "2026-12-17T23:12:27.899932+00:00"
-  },
   {
    "titulo": "\"Tenemos que sacar del continente\": Javier Milei volvió a apuntar contra Lula da Silva aunque sin nombrarlo",
    "link": "https://www.c5n.com/politica/tenemos-que-sacar-del-continente-javier-milei-volvio-apuntar-contra-lula-da-silva-aunque-nombrarlo-n257400",
@@ -5838,6 +5826,12 @@
    "link": "https://www.infobae.com/guatemala/2026/12/21/la-noche-mas-larga-del-ano-en-guatemala-12-horas-de-oscuridad-el-eje-terrestre-inclinado-y-un-ritual-de-velas-que-cierra-el-ciclo/",
    "categoria": "internacional",
    "cuando": "2026-12-21T23:13:53.565933+00:00"
+  },
+  {
+   "titulo": "Juicio por la muerte de Diego Maradona: a qué hora se conoce el veredicto",
+   "link": "https://www.c5n.com/sociedad/juicio-la-muerte-diego-maradona-que-hora-se-conoce-el-veredicto-n257741",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-21T23:17:05.206460+00:00"
   }
  ]
 }
