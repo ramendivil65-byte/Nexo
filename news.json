@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T20:36:07.218548+00:00",
+  "actualizado": "2026-12-22T20:40:58.135909+00:00",
   "categorias": {
     "politica": [
       {
@@ -35,7 +35,7 @@
         "link": "https://www.infobae.com/politica/2026/12/22/super-martes-del-gobierno-milei-siguio-desde-olivos-el-traspie-en-el-senado-y-prepara-la-cadena-nacional/",
         "imagen": "https://www.infobae.com/resizer/v2/2L5T7BYOQNBE7BCLKLEUDSFBTA.jpg?auth=60c4c57d20caf6b8933fe6cc08113a65d13f675884c07813fa5ea1084ffc1f15&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 20:32:19 +0000"
+        "fecha": "Tue, 22 Dec 2026 20:34:56 +0000"
       },
       {
         "titulo": "Diputados convirtió en ley el Presupuesto 2027, con el aumento a las Universidades",
@@ -114,7 +114,7 @@
         "link": "https://www.infobae.com/economia/2026/12/22/ahorrar-en-billetes-verdes-cuantos-dolares-tienen-los-argentinos-debajo-del-colchon/",
         "imagen": "https://www.infobae.com/resizer/v2/ECETOS6ODJAODJKOSJXHJCMAUY.png?auth=30ed1192bf55fbeecf77e0dccf5f6011923f5ab1c50507672291390ed84a1017&smart=true&width=1536&height=1024",
         "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 20:20:36 +0000"
+        "fecha": "Tue, 22 Dec 2026 20:30:25 +0000"
       },
       {
         "titulo": "Tras la recesión, una economía planchada: el EMAE cayó 1,8% en octubre",
@@ -191,7 +191,7 @@
       {
         "titulo": "Se filtró la foto de Lamine Yamal con la camiseta de un club de Argentina y causó furor en los hinchas",
         "link": "https://www.c5n.com/deportes/se-filtro-la-foto-lamine-yamal-la-camiseta-un-club-argentina-y-causo-furor-los-hinchas-n257769",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b9e99190070f5642bfd8277a11669997/adjuntos/326/imagenes/000/417/0000417322/1200x675/smart/lamine.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 17:33:00 -0300"
       },
@@ -203,11 +203,11 @@
         "fecha": "Tue, 22 Dec 2026 20:08:37 +0000"
       },
       {
-        "titulo": "Boca-River y la hermosa piedra en el zapato justo después del superclásico",
-        "link": "https://www.ole.com.ar/futbol-internacional/libertadores/boca-river-debut-libertadores-superclasico-apertura_0_N0twukf1x2.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/22/vjXG7gpz4_1200x630__1.jpg",
+        "titulo": "Bombazo en Independiente: Rey deja el club después de cuatro años",
+        "link": "https://www.ole.com.ar/independiente/rodrigorey-independiente-gustavoalvarez_0_4CDtWGPU2X.html",
+        "imagen": "https://www.ole.com.ar/images/2026/04/09/EW5dmnzQb_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Tue, 22 Dec 2026 20:13:58 +0000"
+        "fecha": "Tue, 22 Dec 2026 20:26:10 +0000"
       },
       {
         "titulo": "VIDEO | \"Un aplauso para Anacleto\": el particular pedido de Chiqui Tapia para el presidente del Lobo",
@@ -268,9 +268,30 @@
         "fecha": "Tue, 22 Dec 2026 16:52:54 +0000"
       },
       {
+        "titulo": "Confirman un nuevo feriado para el miércoles 23 de diciembre: quiénes tienen fin de semana extralargo",
+        "link": "https://www.c5n.com/sociedad/confirman-un-nuevo-feriado-el-miercoles-23-diciembre-quienes-tienen-fin-semana-extralargo-n257678",
+        "imagen": "https://media.c5n.com/p/a6d11609828dfbdd6b02ff6a9010f8f5/adjuntos/326/imagenes/000/412/0000412311/1200x675/smart/armar-arbolito-navidad.png",
+        "fuente": "C5N",
+        "fecha": "Tue, 22 Dec 2026 17:34:00 -0300"
+      },
+      {
+        "titulo": "Asesinaron a puñaladas a una joven neuquina de 19 años: la encontraron en un basural de Río Negro",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/22/asesinaron-a-punaladas-a-una-joven-neuquina-de-19-anos-la-encontraron-en-un-basural-de-rio-negro/",
+        "imagen": "https://www.infobae.com/resizer/v2/XPBFMH6KOJGAHNEIVJXVZSH4R4.jpg?auth=f143e54d2656059dcea386386e542560f1e8c862879f0798e34a3b194bec84dd&smart=true&width=1920&height=1080",
+        "fuente": "Infobae",
+        "fecha": "Tue, 22 Dec 2026 20:38:43 +0000"
+      },
+      {
+        "titulo": "Juicio por la muerte de Diego Maradona: quiénes son los condenados y cuáles recibieron las penas más duras",
+        "link": "https://www.clarin.com/policiales/juicio-muerte-diego-maradona-condenados-recibieron-penas-duras_0_P2jybBx4rd.html",
+        "imagen": "https://www.clarin.com/img/2026/12/22/3UwJHsH21_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Tue, 22 Dec 2026 15:58:53 +0000"
+      },
+      {
         "titulo": "Horror en Merlo: un camionero murió tras ser atacado por cuatro perros pitbull",
         "link": "https://www.c5n.com/sociedad/horror-merlo-un-camionero-murio-ser-atacado-cuatro-perros-pitbull-n257810",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/92c8abed3f26bd3e7a968b66052a57cb/adjuntos/326/imagenes/000/417/0000417471/1200x675/smart/muerto-merlo.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 17:23:49 -0300"
       },
@@ -282,16 +303,16 @@
         "fecha": "Tue, 22 Dec 2026 20:32:53 +0000"
       },
       {
-        "titulo": "Juicio por la muerte de Diego Maradona: quiénes son los condenados y cuáles recibieron las penas más duras",
-        "link": "https://www.clarin.com/policiales/juicio-muerte-diego-maradona-condenados-recibieron-penas-duras_0_P2jybBx4rd.html",
-        "imagen": "https://www.clarin.com/img/2026/12/22/3UwJHsH21_1200x630__1.jpg",
+        "titulo": "Fallo por la muerte de Diego Maradona, EN VIVO: condenan a los seis acusados con duras penas a Luque, Cosachov y Forlini",
+        "link": "https://www.clarin.com/policiales/juicio-muerte-diego-maradona-vivo-sentencia-veredicto-acusados_0_vTK2Yw6hCh.html",
+        "imagen": "https://www.clarin.com/img/2026/12/22/JZpXUumFM_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Tue, 22 Dec 2026 15:58:53 +0000"
+        "fecha": "Tue, 22 Dec 2026 11:00:53 +0000"
       },
       {
         "titulo": "MERS: diferencias con el COVID y claves para entender este virus",
         "link": "https://www.c5n.com/sociedad/mers-diferencias-el-covid-y-claves-entender-este-virus-n257807",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/d5b1cb8212362578954ab0dbe3e66f69/adjuntos/326/imagenes/000/417/0000417457/portada_virusmers-ok.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 17:15:00 -0300"
       },
@@ -303,16 +324,16 @@
         "fecha": "Tue, 22 Dec 2026 20:13:50 +0000"
       },
       {
-        "titulo": "Fallo por la muerte de Diego Maradona, EN VIVO: condenan a los seis acusados con duras penas a Luque, Cosachov y Forlini",
-        "link": "https://www.clarin.com/policiales/juicio-muerte-diego-maradona-vivo-sentencia-veredicto-acusados_0_vTK2Yw6hCh.html",
-        "imagen": "https://www.clarin.com/img/2026/12/22/JZpXUumFM_1200x630__1.jpg",
+        "titulo": "Otra tragedia en la ruta 5: el chico de 19 años en un Peugeot 504 al que lloran en Suipacha",
+        "link": "https://www.clarin.com/policiales/tragedia-ruta-5-chico-19-anos-peugeot-504-lloran-suipacha_0_EV6nZJnltX.html",
+        "imagen": "https://www.clarin.com/img/2026/12/22/nSZe5VgnH_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Tue, 22 Dec 2026 11:00:53 +0000"
+        "fecha": "Tue, 22 Dec 2026 09:00:44 +0000"
       },
       {
         "titulo": "Verónica Ojeda tras el fallo por la muerte de Diego Maradona: \"Por lo menos están todos condenados\"",
         "link": "https://www.c5n.com/sociedad/veronica-ojeda-el-fallo-la-muerte-diego-maradona-por-lo-menos-estan-todos-condenados-n257794",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a40518f605de3fa394a099155a9cce88/adjuntos/326/imagenes/000/417/0000417435/1200x675/smart/veronica-ojeda.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 16:46:00 -0300"
       },
@@ -322,27 +343,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/C5IBGGZ3S5DIVNYRZOGHEQBL6Y.png?auth=564d23c48cd552feedb6e9bb41ad1270280233c45c3d6fad02293135791755c3&smart=true&width=1314&height=765",
         "fuente": "Infobae",
         "fecha": "Tue, 22 Dec 2026 19:59:55 +0000"
-      },
-      {
-        "titulo": "Otra tragedia en la ruta 5: el chico de 19 años en un Peugeot 504 al que lloran en Suipacha",
-        "link": "https://www.clarin.com/policiales/tragedia-ruta-5-chico-19-anos-peugeot-504-lloran-suipacha_0_EV6nZJnltX.html",
-        "imagen": "https://www.clarin.com/img/2026/12/22/nSZe5VgnH_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Tue, 22 Dec 2026 09:00:44 +0000"
-      },
-      {
-        "titulo": "Río Negro: quién era Sabrina Flores, la mujer asesinada y hallada en un basural",
-        "link": "https://www.c5n.com/sociedad/rio-negro-quien-era-sabrina-flores-la-mujer-asesinada-y-hallada-un-basural-n257791",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 15:20:00 -0300"
-      },
-      {
-        "titulo": "Quiénes son Leopoldo Luque, Agustina Cosachov y Nancy Forlini, los principales condenados por la muerte de Diego Maradona",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/22/quienes-son-leopoldo-luque-agustina-cosachov-y-nancy-forlini-los-principales-condenados-por-la-muerte-de-diego-maradona/",
-        "imagen": "https://www.infobae.com/resizer/v2/JARKP6QOXRGYBOIL626QTTERCM.jpg?auth=6a9bc50eed835b74f39c180aac1753024660cd0f67c036d7330667c10f24a8d8&smart=true&width=1920&height=1080",
-        "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 18:11:07 +0000"
       }
     ],
     "internacional": [
@@ -356,7 +356,7 @@
       {
         "titulo": "Expertos alertan que El Niño se acerca a su punto máximo: \"Se espera que 2027 sea aún más cálido\"",
         "link": "https://www.c5n.com/mundo/expertos-alertan-que-el-nino-se-acerca-su-punto-maximo-se-espera-que-2027-sea-aun-mas-calido-n257768",
-        "imagen": "https://media.c5n.com/p/ffb413714de6fd80761994525915a140/adjuntos/326/imagenes/000/417/0000417320/1200x675/smart/el-nino-22-12-26.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 12:23:00 -0300"
       },
@@ -384,7 +384,7 @@
       {
         "titulo": "Alerta en la NASA: detectaron un problema en uno de los circuitos de la Estación Espacial Internacional",
         "link": "https://www.c5n.com/mundo/alerta-la-nasa-detectaron-un-problema-uno-los-circuitos-la-estacion-espacial-internacional-n257762",
-        "imagen": "https://media.c5n.com/p/317b1bbbc0d00f6e7c620c8bdec13d79/adjuntos/326/imagenes/000/417/0000417306/1200x675/smart/estacion-espacial-internacional-imagen-22-12-26.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 09:51:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Por primera vez desde los años 50, se fue más gente de la que llegó a Estados Unidos",
         "link": "https://www.c5n.com/mundo/por-primera-vez-los-anos-50-se-fue-mas-gente-la-que-llego-estados-unidos-n257746",
-        "imagen": "https://media.c5n.com/p/ec79e631285140b8d6b24470d7946845/adjuntos/326/imagenes/000/407/0000407028/1200x675/smart/donald-trump-casa-blanca.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 20:47:00 -0300"
       },
@@ -440,11 +440,11 @@
         "fecha": "Tue, 22 Dec 2026 17:27:00 -0300"
       },
       {
-        "titulo": "Revelaron la escandalosa cifra millonaria que gastó la China Suárez en sus compras navideñas",
-        "link": "https://www.c5n.com/ratingcero/revelaron-la-escandalosa-cifra-millonaria-que-gasto-la-china-suarez-sus-compras-navidenas-n257804",
-        "imagen": "",
+        "titulo": "Luto en la cumbia: falleció un referente histórico y productor clave de la música tropical",
+        "link": "https://www.c5n.com/ratingcero/luto-la-cumbia-fallecio-un-referente-historico-y-productor-clave-la-musica-tropical-n257604",
+        "imagen": "https://media.c5n.com/p/6ff3c3fa66347027485e200b086e8e1c/adjuntos/326/imagenes/000/388/0000388712/1200x675/smart/luto-musica-1-jpg.png",
         "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 17:33:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 17:36:00 -0300"
       },
       {
         "titulo": "Timothée Chalamet sorprendió con un contundente discurso contra el avance de la inteligencia artificial: “No queremos morir”",
@@ -468,11 +468,11 @@
         "fecha": "Tue, 22 Dec 2026 15:31:00 -0300"
       },
       {
-        "titulo": "Moria Casán cruzó a Susana Giménez por sus dichos en el último programa de Mirtha Legrand",
-        "link": "https://www.c5n.com/ratingcero/moria-casan-cruzo-susana-gimenez-sus-dichos-el-ultimo-programa-mirtha-legrand-n257798",
-        "imagen": "",
+        "titulo": "Revelaron la escandalosa cifra millonaria que gastó la China Suárez en sus compras navideñas",
+        "link": "https://www.c5n.com/ratingcero/revelaron-la-escandalosa-cifra-millonaria-que-gasto-la-china-suarez-sus-compras-navidenas-n257804",
+        "imagen": "https://media.c5n.com/p/9f85a3c78a2389a4e3add415b757d92a/adjuntos/326/imagenes/000/417/0000417469/1200x675/smart/el-gasto-millonario.png",
         "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 16:57:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 17:33:00 -0300"
       },
       {
         "titulo": "\"Manu x Ginóbili\": el largo viaje de un flaco que tuvo la suerte de pegar el estirón",
@@ -496,11 +496,11 @@
         "fecha": "Tue, 22 Dec 2026 14:30:00 -0300"
       },
       {
-        "titulo": "Evangelina Anderson confirmó su vínculo con Mauro Icardi tras el escándalo con Wanda Nara",
-        "link": "https://www.c5n.com/ratingcero/evangelina-anderson-confirmo-su-vinculo-mauro-icardi-el-escandalo-wanda-nara-n257801",
-        "imagen": "",
+        "titulo": "Moria Casán cruzó a Susana Giménez por sus dichos en el último programa de Mirtha Legrand",
+        "link": "https://www.c5n.com/ratingcero/moria-casan-cruzo-susana-gimenez-sus-dichos-el-ultimo-programa-mirtha-legrand-n257798",
+        "imagen": "https://media.c5n.com/p/593bde6a2109b6898a36ccd39925d34a/adjuntos/326/imagenes/000/417/0000417429/1200x675/smart/susana-gimenez-moria-casan.jpg",
         "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 16:54:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 16:57:00 -0300"
       },
       {
         "titulo": "Gracias Mirtha, la televisión abierta, una vez más, volvió a dar que hablar: y eso no lo logra cualquiera",
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Dos ingenieros de Google renunciaron preocupados por un \"Chernobyl de la IA\"",
         "link": "https://www.ambito.com/tecnologia/dos-ingenieros-google-renunciaron-preocupados-un-chernobyl-la-ia-n6358144",
         "imagen": "https://media.ambito.com/p/5569b5bce2c640721222f6deaca3dffd/adjuntos/239/imagenes/042/478/0042478508/google-1jpg.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Arabia Saudita crea un gigante global de los videojuegos tras comprar EA por u$s55.000 millones",
         "link": "https://www.ambito.com/tecnologia/arabia-saudita-crea-un-gigante-global-los-videojuegos-comprar-ea-us55000-millones-n6358026",
         "imagen": "",
@@ -587,20 +601,6 @@
         "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 15:57:42 -0300"
-      },
-      {
-        "titulo": "Cinco apps falsas de Muse, la IA de Meta, robaron cuentas de Facebook desde la tienda de Apple",
-        "link": "https://www.infobae.com/tecno/2026/12/22/cinco-apps-falsas-de-muse-la-ia-de-meta-robaron-cuentas-de-facebook-desde-la-tienda-de-apple/",
-        "imagen": "https://www.infobae.com/resizer/v2/E6DPTIYRHNATVIDAG64EMYMLHI.JPG?auth=25220fb4f5142cbc1b90a022c78625a317705654a44a8f222005e1ea23885b74&smart=true&width=4000&height=2250",
-        "fuente": "Infobae Tecno",
-        "fecha": "Tue, 22 Dec 2026 19:58:47 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -691,11 +691,11 @@
     ],
     "turismo": [
       {
-        "titulo": "Caribe: 6 planes para conocer Turks y Caicos más allá de las playas de Grace Bay",
-        "link": "https://argentina.viajando.travel/sol-y-playa/caribe-6-planes-conocer-turks-y-caicos-mas-alla-las-playas-grace-bay-n110789",
+        "titulo": "Virgin Voyages: cruceros solo para adultos que reinventa la experiencia en alta mar",
+        "link": "https://argentina.viajando.travel/cruceros/virgin-voyages-cruceros-solo-adultos-que-reinventa-la-experiencia-alta-mar-n110944",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Tue, 22 Dec 2026 17:02:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 17:35:00 -0300"
       },
       {
         "titulo": "Vacaciones en Europa: España y Portugal entre capitales, pueblos medievales y paisajes costeros",
@@ -712,11 +712,11 @@
         "fecha": "Thu, 15 Jan 2026 18:38:00 -0300"
       },
       {
-        "titulo": "Playa del Carmen: el corazón cosmopolita del Caribe Mexicano",
-        "link": "https://argentina.viajando.travel/destinos/playa-del-carmen-el-corazon-cosmopolita-del-caribe-mexicano-n110871",
+        "titulo": "Caribe: 6 planes para conocer Turks y Caicos más allá de las playas de Grace Bay",
+        "link": "https://argentina.viajando.travel/sol-y-playa/caribe-6-planes-conocer-turks-y-caicos-mas-alla-las-playas-grace-bay-n110789",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Tue, 22 Dec 2026 16:22:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 17:02:00 -0300"
       },
       {
         "titulo": "De Seúl a Tokio: el paquete perfecto para conectar con Corea y Japón, por € 4.359",
@@ -733,11 +733,11 @@
         "fecha": "Fri, 02 Jan 2026 14:31:00 -0300"
       },
       {
-        "titulo": "España: por qué rendirse ante su alta cocina y su tradición gastronómica",
-        "link": "https://argentina.viajando.travel/gastronomia/espana-que-rendirse-su-alta-cocina-y-su-tradicion-gastronomica-n110919",
+        "titulo": "Playa del Carmen: el corazón cosmopolita del Caribe Mexicano",
+        "link": "https://argentina.viajando.travel/destinos/playa-del-carmen-el-corazon-cosmopolita-del-caribe-mexicano-n110871",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Tue, 22 Dec 2026 15:49:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 16:22:00 -0300"
       },
       {
         "titulo": "China clásica: un viaje por Asia que es el nuevo elegido de los turistas argentinos",
@@ -754,11 +754,11 @@
         "fecha": "Tue, 30 Dec 2025 14:11:00 -0300"
       },
       {
-        "titulo": "Vacaciones en Playa del Carmen: dos hoteles all inclusive renovados para la temporada 2027",
-        "link": "https://argentina.viajando.travel/hoteles/vacaciones-playa-del-carmen-dos-hoteles-all-inclusive-renovados-la-temporada-2027-n110893",
+        "titulo": "España: por qué rendirse ante su alta cocina y su tradición gastronómica",
+        "link": "https://argentina.viajando.travel/gastronomia/espana-que-rendirse-su-alta-cocina-y-su-tradicion-gastronomica-n110919",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Tue, 22 Dec 2026 11:45:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 15:49:00 -0300"
       },
       {
         "titulo": "Vacaciones: Corea al completo, un paquete turístico para descubrir un mundo",
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Messi mostró sus mejores fotos del casamiento de Tini y De Paul",
-        "link": "https://www.eldia.com/espectaculos/messi-mostro-sus-mejores-fotos-del-casamiento-de-tini-y-de-paul-espectaculos_1797971346",
+        "titulo": "El Niño y el regreso de los calamares jumbo a California",
+        "link": "https://www.eldia.com/informacion-general/el-nino-y-el-regreso-de-los-calamares-jumbo-a-california-informacion-general_1797971206",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 22 Dec 2026 20:32:58 GMT"
+        "fecha": "Tue, 22 Dec 2026 20:26:46 GMT"
       },
       {
         "titulo": "El actor platense Diego Cremonesi fue declarado personalidad destacada de la provincia de Buenos Aires",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "VIDEO | \"Un aplauso para Anacleto\": el particular pedido de Chiqui Tapia para el presidente del Lobo",
-        "link": "https://www.eldia.com/deportes/video-un-aplauso-para-anacleto-el-particular-pedido-de-chiqui-tapia-para-el-presidente-del-lobo-deportes_1797970329",
+        "titulo": "Cuánto y dónde será la despedida al Flaco Poletti",
+        "link": "https://www.eldia.com/deportes/cuanto-y-donde-sera-la-despedida-al-flaco-poletti-deportes_1797969493",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 22 Dec 2026 20:12:12 GMT"
+        "fecha": "Tue, 22 Dec 2026 20:12:30 GMT"
       },
       {
         "titulo": "10 y 62: la esquina de La Plata que empieza a convertirse en un nuevo polo gastronómico",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "VIDEO | Murió Alberto Poletti: el recuerdo de una charla íntima con el héroe de Old Trafford",
-        "link": "https://www.eldia.com/deportes/video-murio-alberto-poletti-el-recuerdo-de-una-charla-intima-con-el-heroe-de-old-trafford-deportes_1797968134",
+        "titulo": "Papá Noel atiende en 3 y 47: vuelven \"Los Noeles de Noel\", un clásico de la Navidad platense",
+        "link": "https://www.eldia.com/espectaculos/papa-noel-atiende-en-3-y-47-vuelven-los-noeles-de-noel-un-clasico-de-la-navidad-platense-espectaculos_1797966655",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 22 Dec 2026 20:14:06 GMT"
+        "fecha": "Tue, 22 Dec 2026 19:11:07 GMT"
       }
     ]
   }
