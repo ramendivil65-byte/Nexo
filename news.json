@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T10:26:01.090384+00:00",
+  "actualizado": "2026-12-22T10:31:37.386477+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Milei se reunió con sus legisladores en la Quinta de Olivos con un pedido: \"Trabajar en la reelección\"",
         "link": "https://www.c5n.com/politica/milei-se-reunio-sus-legisladores-la-quinta-olivos-un-pedido-trabajar-la-reeleccion-n257750",
-        "imagen": "https://media.c5n.com/p/21029f0e56b0e841c4b7d6a3d81e3192/adjuntos/326/imagenes/000/417/0000417273/1200x675/smart/milei.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 23:55:00 -0300"
       },
@@ -175,11 +175,11 @@
     ],
     "deportes": [
       {
-        "titulo": "Fausto Vera no continuará en River en 2027: el regalo de despedida que le hizo a sus compañeros",
-        "link": "https://www.ambito.com/deportes/fausto-vera-no-continuara-river-2027-el-regalo-despedida-que-le-hizo-sus-companeros-n6358317",
-        "imagen": "https://media.ambito.com/p/cc1916c5ace3eb60c999652576d48fa5/adjuntos/239/imagenes/043/847/0043847711/1200x675/659x247:679x267/fausto-vera-river-regalo.jpg",
+        "titulo": "Liberty Media busca en MotoGP el negocio que construyó con la Fórmula 1: patrocinios, televisión y más ingresos",
+        "link": "https://www.ambito.com/deportes/liberty-media-busca-motogp-el-negocio-que-construyo-la-formula-1-patrocinios-television-y-mas-ingresos-n6358279",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 17:55:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 07:29:00 -0300"
       },
       {
         "titulo": "Premios Olimpia: Leandro Paredes fue galardonado con la estatuilla de oro al deportista del año",
@@ -231,6 +231,13 @@
         "fecha": "Tue, 22 Dec 2026 09:46:39 GMT"
       },
       {
+        "titulo": "Se sortea la Copa Argentina 2027 con Estudiantes y Gimnasia como cabezas de serie: sus posibles rivales",
+        "link": "https://www.0221.com.ar/deportes/se-sortea-la-copa-argentina-2027-estudiantes-y-gimnasia-como-cabezas-serie-sus-posibles-rivales-n139317",
+        "imagen": "https://media.0221.com.ar/p/c4a487dd9d49e058f279bc5bff7b658d/adjuntos/357/imagenes/100/309/0100309243/1200x630/1021x759:1041x779/sorteo-copa-argentina.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Tue, 22 Dec 2026 07:19:00 -0300"
+      },
+      {
         "titulo": "Cuadro de situación: Gimnasia no se baja de la pelea por Ignacio Miramón y negocia con Lille",
         "link": "https://www.0221.com.ar/gimnasia/cuadro-situacion-gimnasia-no-se-baja-la-pelea-ignacio-miramon-y-negocia-lille-n139347",
         "imagen": "https://media.0221.com.ar/p/45bcc230bb10e1a9c94f2fc7a5a3245f/adjuntos/357/imagenes/100/290/0100290447/1200x630/1780x1185:1800x1205/gimnasia-barracas-miramon-2.jpg",
@@ -245,18 +252,11 @@
         "fecha": "Mon, 21 Dec 2026 19:18:00 -0300"
       },
       {
-        "titulo": "Estudiantes ya tiene fecha para viajar a Uruguay y prepara su pretemporada en Montevideo",
-        "link": "https://www.0221.com.ar/estudiantes/estudiantes-ya-tiene-fecha-viajar-uruguay-y-prepara-su-pretemporada-montevideo-n139333",
-        "imagen": "https://media.0221.com.ar/p/ef7deca1c2cd09d8d602f69f7300fa6d/adjuntos/357/imagenes/100/306/0100306037/1200x630/smart/estudiantes-final-copa-libertadores-2026-ultimo-entrenamiento-29.jpg",
-        "fuente": "0221 Deportes",
-        "fecha": "Mon, 21 Dec 2026 17:32:00 -0300"
-      },
-      {
-        "titulo": "La dura crítica de la Federación Argentina de Boxeo tras el evento de streamers \"Párense de Manos IV\"",
-        "link": "https://www.ambito.com/deportes/la-dura-critica-la-federacion-argentina-boxeo-el-evento-streamers-parense-manos-iv-n6358293",
-        "imagen": "https://media.ambito.com/p/f0f58b0e04970c7eb508bb87e513f0ce/adjuntos/239/imagenes/043/847/0043847606/1200x675/950x253:970x273/parense-manos-4.jpg",
+        "titulo": "Fausto Vera no continuará en River en 2027: el regalo de despedida que le hizo a sus compañeros",
+        "link": "https://www.ambito.com/deportes/fausto-vera-no-continuara-river-2027-el-regalo-despedida-que-le-hizo-sus-companeros-n6358317",
+        "imagen": "https://media.ambito.com/p/cc1916c5ace3eb60c999652576d48fa5/adjuntos/239/imagenes/043/847/0043847711/1200x675/659x247:679x267/fausto-vera-river-regalo.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 17:16:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 17:55:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -470,7 +470,7 @@
       {
         "titulo": "Afirman que Tini Stoessel le dedicó una explosiva frase a su padre en su casamiento",
         "link": "https://www.c5n.com/ratingcero/afirman-que-tini-stoessel-le-dedico-una-explosiva-frase-su-padre-su-casamiento-n257743",
-        "imagen": "https://media.c5n.com/p/6fa2d4d19edc84145419950e6e1449bc/adjuntos/326/imagenes/000/417/0000417229/1200x675/smart/tini-stoessel-vestida-novia.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 20:12:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Daniela Celis se fue de un boliche con una figura de Boca y estallaron los rumores sobre un nuevo romance",
         "link": "https://www.c5n.com/ratingcero/daniela-celis-se-fue-un-boliche-una-figura-boca-y-estallaron-los-rumores-un-nuevo-romance-n257744",
-        "imagen": "https://media.c5n.com/p/29e0318ddc30bc40beba35cf58ee7b0e/adjuntos/326/imagenes/000/403/0000403731/1200x675/smart/daniela-celis.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 20:03:00 -0300"
       },
@@ -812,9 +812,9 @@
         "fecha": "Tue, 22 Dec 2026 08:00:00 +0000"
       },
       {
-        "titulo": "No es solo una cena abundante: el estrés, el alcohol y el calor pueden aumentar el riesgo cardiovascular durante las Fiestas",
-        "link": "https://www.infobae.com/salud/2026/12/22/no-es-solo-una-cena-abundante-el-estres-el-alcohol-y-el-calor-pueden-aumentar-el-riesgo-cardiovascular-durante-las-fiestas/",
-        "imagen": "https://www.infobae.com/resizer/v2/PP7QYCWWK5CRNEIN2B5J2EY4JU.png?auth=eeeab5602cf0c3f3d6cdbba5488805e2356a0ceca5e13e7b16e7192238066a7c&smart=true&width=2752&height=1536",
+        "titulo": "Crecida del Río Paraná e inundaciones: cómo prevenir las enfermedades que persisten después de la bajante",
+        "link": "https://www.infobae.com/salud/2026/12/22/crecida-del-rio-parana-e-inundaciones-como-prevenir-las-enfermedades-que-persisten-despues-de-la-bajante/",
+        "imagen": "https://www.infobae.com/resizer/v2/EPA5S32ZI5BCLKL4WR32VCYRWM.jpg?auth=a44c0cc475d2cfa91bc2d809e7bcdb1a0a050f40998a44a179fcaaa3a404736b&smart=true&width=700&height=467",
         "fuente": "Infobae Salud",
         "fecha": "Tue, 22 Dec 2026 05:00:00 +0000"
       }
