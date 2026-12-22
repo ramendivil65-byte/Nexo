@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T10:40:56.524937+00:00",
+  "actualizado": "2026-12-22T10:46:00.762460+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Sesión especial en Diputados: revisan los cambios del Senado al Presupuesto 2027 y debaten el Súper RIGI",
         "link": "https://www.c5n.com/politica/camara-diputados-sesion-presupuesto-super-rigi-22-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/7de603a39f13cbf95fbb5bdd09434aa6/adjuntos/326/imagenes/000/408/0000408314/1200x675/smart/camara-diputados-quorum.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 07:37:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Milei se reunió con sus legisladores en la Quinta de Olivos con un pedido: \"Trabajar en la reelección\"",
         "link": "https://www.c5n.com/politica/milei-se-reunio-sus-legisladores-la-quinta-olivos-un-pedido-trabajar-la-reeleccion-n257750",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/21029f0e56b0e841c4b7d6a3d81e3192/adjuntos/326/imagenes/000/417/0000417273/1200x675/smart/milei.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 23:55:00 -0300"
       },
@@ -89,11 +89,11 @@
     ],
     "economia": [
       {
-        "titulo": "Consumo deprimido: luego de otro año de caída en las ventas, los analistas no esperan un repunte en 2027",
-        "link": "https://www.ambito.com/economia/consumo-deprimido-luego-otro-ano-caida-las-ventas-los-analistas-no-esperan-un-repunte-2027-n6357078",
-        "imagen": "https://media.ambito.com/p/2e6ce1d50bba5d6004e153299e1ae62a/adjuntos/239/imagenes/042/960/0042960314/supermercados-consumo-gondolas-precios-inflacion.jpg",
+        "titulo": "Deuda: el Gobierno aprobó un crédito de hasta u$s250 millones con la CAF",
+        "link": "https://www.ambito.com/economia/el-gobierno-aprobo-un-prestamo-la-caf-us250-millones-n6358427",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Tue, 22 Dec 2026 07:00:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 07:38:00 -0300"
       },
       {
         "titulo": "Llegó la hora de flexibilizar el MERCOSUR sin desarmarlo",
@@ -124,11 +124,11 @@
         "fecha": "Mon, 21 Dec 2026 21:10:41 +0000"
       },
       {
-        "titulo": "La informalidad laboral llegó al 44,1% y afecta más a los jóvenes",
-        "link": "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
-        "imagen": "https://media.ambito.com/p/0123cbb1a48722fb4bbc13c3304df656/adjuntos/239/imagenes/029/751/0029751535/1200x675/smart/estudio-la-uca-revelo-que-la-informalidad-laboral-sigue-alta-pero-ingresos-mas-bajos.jpg",
+        "titulo": "Consumo deprimido: luego de otro año de caída en las ventas, los analistas no esperan un repunte en 2027",
+        "link": "https://www.ambito.com/economia/consumo-deprimido-luego-otro-ano-caida-las-ventas-los-analistas-no-esperan-un-repunte-2027-n6357078",
+        "imagen": "https://media.ambito.com/p/2e6ce1d50bba5d6004e153299e1ae62a/adjuntos/239/imagenes/042/960/0042960314/supermercados-consumo-gondolas-precios-inflacion.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 20:30:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 07:00:00 -0300"
       },
       {
         "titulo": "Un crucero quedó varado en el Amazonas y advierten sobre los riesgos de El Niño para las exportaciones brasileñas",
@@ -159,11 +159,11 @@
         "fecha": "Mon, 21 Dec 2026 21:07:02 +0000"
       },
       {
-        "titulo": "Aguinaldo 2026: por qué cancelar la tarjeta hoy rinde más que un plazo fijo",
-        "link": "https://www.ambito.com/economia/aguinaldo-2026-que-cancelar-la-tarjeta-hoy-rinde-mas-que-un-plazo-fijo-n6358241",
-        "imagen": "https://media.ambito.com/p/ed834ac2b74589a8fd066fe32e11bc86/adjuntos/239/imagenes/043/749/0043749396/1200x675/1020x682:1040x702/plazo-fijo-freepik.jpg",
+        "titulo": "La informalidad laboral llegó al 44,1% y afecta más a los jóvenes",
+        "link": "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
+        "imagen": "https://media.ambito.com/p/0123cbb1a48722fb4bbc13c3304df656/adjuntos/239/imagenes/029/751/0029751535/1200x675/smart/estudio-la-uca-revelo-que-la-informalidad-laboral-sigue-alta-pero-ingresos-mas-bajos.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 21 Dec 2026 20:00:00 -0300"
+        "fecha": "Mon, 21 Dec 2026 20:30:00 -0300"
       },
       {
         "titulo": "El precio internacional de la soja subió casi US$ 9 y el valor de la cosecha argentina cotiza en alza",
@@ -231,6 +231,13 @@
         "fecha": "Tue, 22 Dec 2026 09:46:39 GMT"
       },
       {
+        "titulo": "Los Mellizos y Chirola Romero en Racing, como hace 30 años en Gimnasia en la previa de Navidad",
+        "link": "https://www.0221.com.ar/gimnasia/los-mellizos-y-chirola-romero-racing-como-hace-30-anos-gimnasia-la-previa-navidad-n139313",
+        "imagen": "https://media.0221.com.ar/p/2edbcf67f921edfd045988813601413f/adjuntos/357/imagenes/100/309/0100309191/1200x630/1350x354:1370x374/guillermo-barros-schelotto-gustavo-gimnasia.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Tue, 22 Dec 2026 07:42:00 -0300"
+      },
+      {
         "titulo": "Se sortea la Copa Argentina 2027 con Estudiantes y Gimnasia como cabezas de serie: sus posibles rivales",
         "link": "https://www.0221.com.ar/deportes/se-sortea-la-copa-argentina-2027-estudiantes-y-gimnasia-como-cabezas-serie-sus-posibles-rivales-n139317",
         "imagen": "https://media.0221.com.ar/p/c4a487dd9d49e058f279bc5bff7b658d/adjuntos/357/imagenes/100/309/0100309243/1200x630/1021x759:1041x779/sorteo-copa-argentina.jpg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/45bcc230bb10e1a9c94f2fc7a5a3245f/adjuntos/357/imagenes/100/290/0100290447/1200x630/1780x1185:1800x1205/gimnasia-barracas-miramon-2.jpg",
         "fuente": "0221 Deportes",
         "fecha": "Mon, 21 Dec 2026 20:32:00 -0300"
-      },
-      {
-        "titulo": "El video de Cristian Medina que ilusionó a los hinchas de Estudiantes con su regreso",
-        "link": "https://www.0221.com.ar/estudiantes/el-video-cristian-medina-que-ilusiono-los-hinchas-estudiantes-su-regreso-n139341",
-        "imagen": "https://media.0221.com.ar/p/a2b14653c13dc002bd5b957671c924a8/adjuntos/357/imagenes/100/225/0100225658/1200x630/smart/universidad-chile-estudiantes-cristian-medinajpg.jpg",
-        "fuente": "0221 Deportes",
-        "fecha": "Mon, 21 Dec 2026 19:18:00 -0300"
       },
       {
         "titulo": "Liberty Media busca en MotoGP el negocio que construyó con la Fórmula 1: patrocinios, televisión y más ingresos",
