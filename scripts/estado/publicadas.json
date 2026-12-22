@@ -1,24 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Qué juegos rebajó Epic Games Store en Navidad y hasta cuándo estarán disponibles",
-   "link": "https://www.infobae.com/tecno/2026/12/17/que-juegos-rebajo-epic-games-store-en-navidad-y-hasta-cuando-estaran-disponibles/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-18T00:02:38.804364+00:00"
-  },
-  {
-   "titulo": "Grego Rossello disparó tras quedar afuera de MasterChef: el apodo de Nazareno Casero y su apoyo a Wanda frente a la China",
-   "link": "https://www.infobae.com/teleshow/2026/12/17/grego-rossello-disparo-tras-quedar-afuera-de-masterchef-el-apodo-de-nazareno-casero-y-su-apoyo-a-wanda-frente-a-la-china/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-18T00:03:04.222069+00:00"
-  },
-  {
-   "titulo": "Entre el fútbol, la comedia y el regreso a la tragedia de los Andes",
-   "link": "https://www.ambito.com/espectaculos/entre-el-futbol-la-comedia-y-el-regreso-la-tragedia-los-andes-n6357206",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-18T00:06:39.583237+00:00"
-  },
   {
    "titulo": "El Senado debate el Presupuesto 2027 y el Gobierno espera que se convierta en ley",
    "link": "https://www.c5n.com/politica/senado-debate-presupuesto-2027-17-diciembre-2026",
@@ -5826,6 +5808,24 @@
    "link": "https://www.infobae.com/deportes/2026/12/21/el-sorprendente-mensaje-que-morena-beltran-le-envio-a-messi-tras-la-despedida-de-tevez-a-vos-te-hablo/",
    "categoria": "deportes",
    "cuando": "2026-12-22T00:02:24.261859+00:00"
+  },
+  {
+   "titulo": "Música electrónica entre las montañas: cómo será la nueva edición del festival Walüng en la Patagonia",
+   "link": "https://www.clarin.com/espectaculos/musica-electronica-montanas-nueva-edicion-festival-walung-patagonia_0_pii3ZrmIOQ.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-22T00:07:25.266807+00:00"
+  },
+  {
+   "titulo": "Lula suma a Victoria Villarruel a su asunción el 5 de enero, pero sigue sin convocar a Milei",
+   "link": "https://www.clarin.com/politica/lula-suma-victoria-villarruel-asuncion-1-enero-sigue-convocar-milei_0_2k3eR68CS2.html",
+   "categoria": "politica",
+   "cuando": "2026-12-22T00:07:47.334284+00:00"
+  },
+  {
+   "titulo": "El Consejo de Seguridad de la ONU recomienda a Catherine Pollard como secretaria general interina ante la falta de acuerdo",
+   "link": "https://www.clarin.com/mundo/consejo-seguridad-onu-recomienda-catherine-pollard-secretaria-general-interina-falta-acuerdo_0_Qfi5HBgj1i.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-22T00:08:10.325945+00:00"
   }
  ]
 }
