@@ -2,12 +2,6 @@
  "siguiente": 3,
  "publicadas": [
   {
-   "titulo": "República Dominicana encabeza las pérdidas eléctricas entre los países del Sistema de la Integración Centroamericana",
-   "link": "https://www.infobae.com/republica-dominicana/2026/12/18/republica-dominicana-encabeza-las-perdidas-electricas-entre-los-paises-del-sistema-de-la-integracion-centroamericana/",
-   "categoria": "internacional",
-   "cuando": "2026-12-18T00:11:55.281022+00:00"
-  },
-  {
    "titulo": "Régimen de Nicaragua elimina la elección de diputados al Parlamento Centroamericano",
    "link": "https://www.infobae.com/america/america-latina/2026/12/18/regimen-de-nicaragua-elimina-la-eleccion-de-diputados-al-parlamento-centroamericano/",
    "categoria": "internacional",
@@ -5850,6 +5844,18 @@
    "link": "https://www.clarin.com/mundo/catastrofe-historica-paraguay-crecida-rio-agua-avanza-asuncion-cerraron-cruce-clorinda_0_9HwN1i7lsG.html",
    "categoria": "internacional",
    "cuando": "2026-12-22T00:13:30.157069+00:00"
+  },
+  {
+   "titulo": "Olvida Excel y Word: el truco gratis de Gemini para crear hojas de cálculo y documentos",
+   "link": "https://www.infobae.com/tecno/2026/12/22/olvida-excel-y-word-el-truco-gratis-de-gemini-para-crear-hojas-de-calculo-y-documentos/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-22T00:17:03.367603+00:00"
+  },
+  {
+   "titulo": "Kramatorsk bajo fuego: cómo la guerra de drones lanzada por Rusia convirtió a una ciudad ucraniana en una zona de muerte",
+   "link": "https://www.clarin.com/mundo/kramatorsk-fuego-guerra-drones-lanzada-rusia-convirtio-ciudad-ucraniana-zona-muerte_0_iahV01opP8.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-22T00:17:27.245054+00:00"
   }
  ]
 }
