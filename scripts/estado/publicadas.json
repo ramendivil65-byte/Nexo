@@ -1,24 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Ahora podrás hablarle a Claude para dictar textos en cualquier app y delegar tareas en 50 idiomas",
-   "link": "https://www.infobae.com/tecno/2026/12/18/ahora-podras-hablarle-a-claude-para-dictar-textos-en-cualquier-app-y-delegar-tareas-en-50-idiomas/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-18T00:46:52.655814+00:00"
-  },
-  {
-   "titulo": "Con la presencia de Axel Kicillof, se entregaron los premios Papa Francisco en el Teatro Argentino de La Plata",
-   "link": "https://www.0221.com.ar/la-plata/con-la-presencia-axel-kicillof-se-entregaron-los-premios-papa-francisco-el-teatro-argentino-la-plata-n139179",
-   "categoria": "local",
-   "cuando": "2026-12-18T00:47:16.306560+00:00"
-  },
-  {
-   "titulo": "Senado: tras el aplazamiento del acuerdo con los EEUU, el Gobierno va por el Súper RIGI",
-   "link": "https://www.ambito.com/politica/senado-el-aplazamiento-del-acuerdo-los-eeuu-el-gobierno-va-el-super-rigi-n6357190",
-   "categoria": "politica",
-   "cuando": "2026-12-18T00:47:41.155913+00:00"
-  },
   {
    "titulo": "Una colombiana ocultó láminas de cocaína en su maleta y fue arrestada en el aeropuerto de Punta Cana",
    "link": "https://www.infobae.com/republica-dominicana/2026/12/18/una-colombiana-oculto-laminas-de-cocaina-en-su-maleta-y-fue-arrestada-en-el-aeropuerto-de-punta-cana/",
@@ -5790,6 +5772,12 @@
    "link": "https://www.infobae.com/tecno/2026/12/22/construir-codigos-mientras-el-fuego-arde-la-alerta-del-ceo-de-microsoft-sobre-la-ia/",
    "categoria": "tecnologia",
    "cuando": "2026-12-22T00:47:08.323774+00:00"
+  },
+  {
+   "titulo": "De vender droga en un Fonavi a liderar “Los Menores”: el vertiginoso ascenso de Matías Gazzani en el mapa narco de Rosario",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/22/de-vender-droga-en-un-fonavi-a-liderar-los-menores-el-vertiginoso-ascenso-de-matias-gazzani-en-el-mapa-narco-de-rosario/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-22T00:51:43.011162+00:00"
   }
  ]
 }
