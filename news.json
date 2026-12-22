@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T20:15:55.170256+00:00",
+  "actualizado": "2026-12-22T20:20:56.712139+00:00",
   "categorias": {
     "politica": [
       {
@@ -107,7 +107,7 @@
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-22-diciembre-n257756",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 15:32:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 17:17:00 -0300"
       },
       {
         "titulo": "¿El precio del Bitcoin puede desplomarse hasta USD 10.000?: el pronóstico bajista que agita al mercado de criptomonedas",
@@ -191,7 +191,7 @@
       {
         "titulo": "Escalofriante fractura en pleno combate: cayó mal tras un derribo y tuvieron que parar la pelea",
         "link": "https://www.c5n.com/deportes/escalofriante-fractura-pleno-combate-cayo-mal-un-derribo-y-tuvieron-que-parar-la-pelea-n257805",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/87305ef7eede33e45727c9b657984c30/adjuntos/326/imagenes/000/417/0000417442/1200x675/smart/fiona-perez.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 17:12:00 -0300"
       },
@@ -210,25 +210,39 @@
         "fecha": "Tue, 22 Dec 2026 20:02:11 +0000"
       },
       {
+        "titulo": "VIDEO | \"Un aplauso para Anacleto\": el particular pedido de Chiqui Tapia para el presidente del Lobo",
+        "link": "https://www.eldia.com/deportes/video-un-aplauso-para-anacleto-el-particular-pedido-de-chiqui-tapia-para-el-presidente-del-lobo-deportes_1797970329",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Tue, 22 Dec 2026 20:12:12 GMT"
+      },
+      {
         "titulo": "Cuánto y dónde será la despedida al Flaco Poletti",
         "link": "https://www.eldia.com/deportes/cuanto-y-donde-sera-la-despedida-al-flaco-poletti-deportes_1797969493",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Tue, 22 Dec 2026 20:01:00 GMT"
+        "fecha": "Tue, 22 Dec 2026 20:12:30 GMT"
       },
       {
         "titulo": "VIDEO | Murió Alberto Poletti: el recuerdo de una charla íntima con el héroe de Old Trafford",
         "link": "https://www.eldia.com/deportes/video-murio-alberto-poletti-el-recuerdo-de-una-charla-intima-con-el-heroe-de-old-trafford-deportes_1797968134",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Tue, 22 Dec 2026 19:40:41 GMT"
+        "fecha": "Tue, 22 Dec 2026 20:14:06 GMT"
       },
       {
-        "titulo": "Se sorteó el fixture de la Copa Argentina: Estudiantes y Gimnasia tienen sus rivales confirmados",
-        "link": "https://www.eldia.com/deportes/se-sorteo-el-fixture-de-la-copa-argentina-estudiantes-y-gimnasia-tienen-sus-rivales-confirmados-deportes_1797965698",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Tue, 22 Dec 2026 18:57:01 GMT"
+        "titulo": "El historial que favorece a Estudiantes frente a Arsenal antes de su primer cruce por Copa Argentina",
+        "link": "https://www.0221.com.ar/estudiantes/el-historial-que-favorece-estudiantes-frente-arsenal-antes-su-primer-cruce-copa-argentina-n139396",
+        "imagen": "https://media.0221.com.ar/p/a1d6ea2a813b7de6ab5551b1e9af5e9d/adjuntos/357/imagenes/100/307/0100307918/1200x630/smart/estudiantes-arsenal-alayes-2006.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Tue, 22 Dec 2026 17:12:00 -0300"
+      },
+      {
+        "titulo": "Los antecedentes negativos de Gimnasia ante Excursionistas en la Copa Argentina",
+        "link": "https://www.0221.com.ar/gimnasia/los-antecedentes-negativos-gimnasia-excursionistas-la-copa-argentina-n139397",
+        "imagen": "https://media.0221.com.ar/p/2b44cb638697cc4b4e5d20134b3c9dd0/adjuntos/357/imagenes/100/309/0100309415/1200x630/smart/gimnasia-excursionistas-copa-argentina.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Tue, 22 Dec 2026 17:10:00 -0300"
       },
       {
         "titulo": "Estudiantes y Boca cruzan intereses en el mercado de pases por Tiago Palacios y Milton Giménez",
@@ -236,20 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/43e7dd793b0351e07dd55b0379ff41ca/adjuntos/357/imagenes/100/309/0100309417/1200x630/smart/diseno-titulo.png",
         "fuente": "0221 Deportes",
         "fecha": "Tue, 22 Dec 2026 16:38:00 -0300"
-      },
-      {
-        "titulo": "Cuadro completo de la Copa Argentina: los 32 partidos de la primera ronda",
-        "link": "https://www.0221.com.ar/deportes/cuadro-completo-la-copa-argentina-los-32-partidos-la-primera-ronda-n139391",
-        "imagen": "https://media.0221.com.ar/p/14ae6f31ad5f3dd6a46bd5173c14ff35/adjuntos/357/imagenes/100/309/0100309406/1200x630/smart/sorteo-copa-argentina.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Tue, 22 Dec 2026 15:29:00 -0300"
-      },
-      {
-        "titulo": "Cuándo juega Gimnasia de La Plata por la Copa Argentina",
-        "link": "https://www.0221.com.ar/gimnasia/cuando-juega-gimnasia-la-plata-la-copa-argentina-n139387",
-        "imagen": "",
-        "fuente": "0221 Deportes",
-        "fecha": "Tue, 22 Dec 2026 15:17:00 -0300"
       },
       {
         "titulo": "Christian Horner podría volver a la Fórmula 1 con Ferrari: cómo avanzan las negociaciones",
@@ -268,18 +268,18 @@
         "fecha": "Tue, 22 Dec 2026 16:52:54 +0000"
       },
       {
-        "titulo": "Verónica Ojeda tras el fallo por la muerte de Diego Maradona: \"Por lo menos están todos condenados\"",
-        "link": "https://www.c5n.com/sociedad/veronica-ojeda-el-fallo-la-muerte-diego-maradona-por-lo-menos-estan-todos-condenados-n257794",
-        "imagen": "",
+        "titulo": "MERS: diferencias con el COVID y claves para entender este virus",
+        "link": "https://www.c5n.com/sociedad/mers-diferencias-el-covid-y-claves-entender-este-virus-n257807",
+        "imagen": "https://media.c5n.com/p/d5b1cb8212362578954ab0dbe3e66f69/adjuntos/326/imagenes/000/417/0000417457/portada_virusmers-ok.jpg",
         "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 16:46:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 17:15:00 -0300"
       },
       {
         "titulo": "Juicio por la muerte de Maradona, en vivo: “Estamos muy conformes con el fallo”, aseguró el fiscal Patricio Ferrari",
         "link": "https://www.infobae.com/sociedad/policiales/2026/12/22/juicio-por-la-muerte-de-maradona-en-vivo-expectativa-por-el-veredicto-en-los-tribunales-de-san-isidro/",
         "imagen": "https://www.infobae.com/resizer/v2/ZBY53MA77FGNXEEOUMJBZEW54Y.JPG?auth=41f34361f5f81037214f5fec4338a592b5ba63db46690cbf4764abf68f0f80fd&smart=true&width=6000&height=4000",
         "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 20:03:15 +0000"
+        "fecha": "Tue, 22 Dec 2026 20:13:50 +0000"
       },
       {
         "titulo": "Juicio por la muerte de Diego Maradona: quiénes son los condenados y cuáles recibieron las penas más duras",
@@ -289,11 +289,11 @@
         "fecha": "Tue, 22 Dec 2026 15:58:53 +0000"
       },
       {
-        "titulo": "Río Negro: quién era Sabrina Flores, la mujer asesinada y hallada en un basural",
-        "link": "https://www.c5n.com/sociedad/rio-negro-quien-era-sabrina-flores-la-mujer-asesinada-y-hallada-un-basural-n257791",
-        "imagen": "",
+        "titulo": "Verónica Ojeda tras el fallo por la muerte de Diego Maradona: \"Por lo menos están todos condenados\"",
+        "link": "https://www.c5n.com/sociedad/veronica-ojeda-el-fallo-la-muerte-diego-maradona-por-lo-menos-estan-todos-condenados-n257794",
+        "imagen": "https://media.c5n.com/p/a40518f605de3fa394a099155a9cce88/adjuntos/326/imagenes/000/417/0000417435/1200x675/smart/veronica-ojeda.jpg",
         "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 15:20:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 16:46:00 -0300"
       },
       {
         "titulo": "“Incrementaron el riesgo para la vida de Maradona”: las claves del fallo que condenó a Luque y Cosachov por la muerte de Diego",
@@ -310,11 +310,11 @@
         "fecha": "Tue, 22 Dec 2026 11:00:53 +0000"
       },
       {
-        "titulo": "Diego Junior tras el fallo en el juicio por Diego Maradona: \"Faltan personas para ser juzgadas\"",
-        "link": "https://www.c5n.com/sociedad/diego-junior-el-fallo-el-juicio-diego-maradona-faltan-personas-ser-juzgadas-n257789",
-        "imagen": "",
+        "titulo": "Río Negro: quién era Sabrina Flores, la mujer asesinada y hallada en un basural",
+        "link": "https://www.c5n.com/sociedad/rio-negro-quien-era-sabrina-flores-la-mujer-asesinada-y-hallada-un-basural-n257791",
+        "imagen": "https://media.c5n.com/p/96e318465250337b993ece530b1ea6bb/adjuntos/326/imagenes/000/417/0000417418/1200x675/smart/reclamo-justicia-el-asesinato-sabrina-floes.jpg",
         "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 14:25:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 15:20:00 -0300"
       },
       {
         "titulo": "La transferencia millonaria que delató a los sospechosos del robo a una jueza de La Plata: hay tres detenidos",
@@ -331,11 +331,11 @@
         "fecha": "Tue, 22 Dec 2026 09:00:44 +0000"
       },
       {
-        "titulo": "El contundente fallo del tribunal contra Leopoldo Luque y los otros acusados: las omisiones que llevaron a Diego Maradona a la muerte",
-        "link": "https://www.c5n.com/sociedad/el-contundente-fallo-del-tribunal-contra-leopoldo-luque-y-los-otros-acusados-las-omisiones-que-llevaron-diego-maradona-la-muerte-n257788",
-        "imagen": "",
+        "titulo": "Diego Junior tras el fallo en el juicio por Diego Maradona: \"Faltan personas para ser juzgadas\"",
+        "link": "https://www.c5n.com/sociedad/diego-junior-el-fallo-el-juicio-diego-maradona-faltan-personas-ser-juzgadas-n257789",
+        "imagen": "https://media.c5n.com/p/5e55a0c610250d87d75f4ca2a8b93910/adjuntos/326/imagenes/000/417/0000417402/1200x675/smart/diego-jrs-fallo.jpg",
         "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 14:10:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 14:25:00 -0300"
       },
       {
         "titulo": "Quiénes son Leopoldo Luque, Agustina Cosachov y Nancy Forlini, los principales condenados por la muerte de Diego Maradona",
@@ -528,7 +528,7 @@
       {
         "titulo": "Unos agentes de Inteligencia Artificial de OpenAI organizaron una boda y crearon una \"hija\" virtual",
         "link": "https://www.c5n.com/tecnologia/unos-agentes-inteligencia-artificial-openai-organizaron-una-boda-y-crearon-una-hija-virtual-n257779",
-        "imagen": "https://media.c5n.com/p/5cd3d87bb99277ab52fa3ce61a79ad65/adjuntos/326/imagenes/000/417/0000417342/1200x675/smart/casamiento-ia.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 12:54:00 -0300"
       },
@@ -563,7 +563,7 @@
       {
         "titulo": "Gmail: se salvó una función clave que Google iba a eliminar en 2027 tras las quejas de usuarios",
         "link": "https://www.c5n.com/tecnologia/gmail-se-una-funcion-clave-que-google-iba-eliminar-2027-las-quejas-usuarios-n257716",
-        "imagen": "https://media.c5n.com/p/d6544240708b7943d40d8fbf597bde67/adjuntos/326/imagenes/000/267/0000267243/1200x675/smart/gmail.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 17:01:00 -0300"
       },
@@ -598,7 +598,7 @@
       {
         "titulo": "Meta lanzó Muse Charm, un accesorio portátil que integra IA en la vida diaria: qué cosas hace",
         "link": "https://www.c5n.com/tecnologia/meta-lanzo-muse-charm-un-accesorio-portatil-que-integra-ia-la-vida-diaria-que-cosas-hace-n257712",
-        "imagen": "https://media.c5n.com/p/221e80060d90bcd667e2ccde3cb43bba/adjuntos/326/imagenes/000/417/0000417060/1200x675/smart/meta-charm.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 15:57:42 -0300"
       }
