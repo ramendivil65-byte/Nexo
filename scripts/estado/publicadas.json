@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Cómo ahorrar electricidad con las luces de Navidad y evitar que aumente el recibo de luz",
-   "link": "https://www.infobae.com/tecno/2026/12/18/como-ahorrar-electricidad-con-las-luces-de-navidad-y-evitar-que-aumente-el-recibo-de-luz/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-18T23:02:22.775601+00:00"
-  },
-  {
-   "titulo": "Oficializaron la sesión en Diputados para convertir en ley el Presupuesto 2027",
-   "link": "https://www.ambito.com/politica/oficializaron-la-sesion-diputados-convertir-ley-el-presupuesto-2027-n6357600",
-   "categoria": "politica",
-   "cuando": "2026-12-18T23:02:46.606479+00:00"
-  },
   {
    "titulo": "Cuánto cuesta llenar el tanque de nafta y viajar en auto a la Costa o Brasil",
    "link": "https://www.ambito.com/economia/cuanto-cuesta-llenar-el-tanque-y-viajar-auto-la-costa-o-brasil-n6357452",
@@ -6030,6 +6018,18 @@
    "link": "https://www.infobae.com/panama/2026/12/22/panama-es-reelecta-por-unanimidad-en-la-presidencia-pro-tempore-de-la-comunidad-de-las-democracias/",
    "categoria": "internacional",
    "cuando": "2026-12-22T23:04:00.174354+00:00"
+  },
+  {
+   "titulo": "Dos científicas egresadas de la UNLP quedaron entre las 100 más influyentes del mundo",
+   "link": "https://www.0221.com.ar/universidad/dos-cientificas-egresadas-la-unlp-quedaron-las-100-mas-influyentes-del-mundo-n139401",
+   "categoria": "local",
+   "cuando": "2026-12-22T23:06:34.128326+00:00"
+  },
+  {
+   "titulo": "Javier Milei grabó la cadena nacional: situación económica y shock externo, los ejes del mensaje",
+   "link": "https://www.ambito.com/politica/javier-milei-grabo-la-cadena-nacional-situacion-economica-y-shock-externo-los-ejes-del-mensaje-n6358854",
+   "categoria": "politica",
+   "cuando": "2026-12-22T23:06:58.094951+00:00"
   }
  ]
 }
