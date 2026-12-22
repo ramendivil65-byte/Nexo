@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T06:31:12.302532+00:00",
+  "actualizado": "2026-12-22T06:35:49.030604+00:00",
   "categorias": {
     "politica": [
       {
@@ -31,11 +31,11 @@
         "fecha": "Mon, 21 Dec 2026 23:55:00 -0300"
       },
       {
-        "titulo": "Milei se reunió con los diputados y senadores de LLA: el pedido para buscar la reelección y el brindis de Karina",
-        "link": "https://www.infobae.com/politica/2026/12/21/milei-se-reune-con-los-diputados-y-senadores-de-la-libertad-avanza-antes-de-la-ultima-sesion-del-ano/",
-        "imagen": "https://www.infobae.com/resizer/v2/FPWH7CM6URCNPIFYSWSCHDX2EA.jpg?auth=f6ef6382b6da0a48ce42b67bbc4c33b174729c16b09f834490543d36688fd4c6&smart=true&width=2000&height=1333",
+        "titulo": "Con dudas por el quórum, el Senado sesiona para votar el acuerdo comercial con los Estados Unidos",
+        "link": "https://www.infobae.com/politica/2026/12/22/con-dudas-por-el-quorum-el-senado-sesiona-para-votar-el-acuerdo-comercial-con-los-estados-unidos/",
+        "imagen": "https://www.infobae.com/resizer/v2/HG35LJEB4VDH3NOS3WSYU3AGLQ.jpg?auth=5a0560fb8e601034b8eaf96a86591b6f0175ea9772b0d1368aa58fce7f516ca5&smart=true&width=1920&height=1280",
         "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 01:40:23 +0000"
+        "fecha": "Tue, 22 Dec 2026 06:32:42 +0000"
       },
       {
         "titulo": "Organismos marchan para pedir la libertad de los detenidos tras la fuga de Bertulazzi",
@@ -73,11 +73,11 @@
         "fecha": "Mon, 21 Dec 2026 21:28:00 -0300"
       },
       {
-        "titulo": "La PIA insiste con un nuevo recurso de queja para reclamar la reapertura de la causa $LIBRA",
-        "link": "https://www.infobae.com/politica/2026/12/21/la-pia-insiste-con-un-nuevo-recurso-de-queja-para-reclamar-la-reapertura-de-la-causa-libra/",
-        "imagen": "https://www.infobae.com/resizer/v2/3JUUYNPDCVCFNEP3S6HJ4L6544.png?auth=e2a13d6d75807cd821285d16942783ed55710f55addbe16e7299fb599dc27773&smart=true&width=1596&height=1028",
+        "titulo": "Con el Gobierno expectante, la Cámara de Diputados se prepara para aprobar el Presupuesto 2027 y el Súper RIGI",
+        "link": "https://www.infobae.com/politica/2026/12/22/con-el-gobierno-expectante-la-camara-de-diputados-se-prepara-para-aprobar-el-presupuesto-2027-y-el-super-rigi/",
+        "imagen": "https://www.infobae.com/resizer/v2/U5XMCBI7MFDLVHTQL7PC53QP6A.JPG?auth=2ec57f9d94f0c8822d595ece7053949fde378788d81e407c8db338cfb897be4e&smart=true&width=5382&height=3588",
         "fuente": "Infobae",
-        "fecha": "Mon, 21 Dec 2026 23:38:41 +0000"
+        "fecha": "Tue, 22 Dec 2026 06:32:21 +0000"
       },
       {
         "titulo": "Fuerte movilización de ATE Capital contra el ajuste, los despidos y recortes salariales del gobierno porteño",
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "\"Están por encima de la ley\": la crítica de Dario Amodei a los CEOs tecnológicos que se creen indispensables",
         "link": "https://www.ambito.com/tecnologia/estan-encima-la-ley-la-critica-dario-amodei-los-ceos-tecnologicos-que-se-creen-indispensables-n6357683",
         "imagen": "https://media.ambito.com/p/6c7b126c64fdaf10505c6e3426391fab/adjuntos/239/imagenes/043/844/0043844656/1200x675/407x226:427x246/amodei-vs-huang.jpeg",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Corea del Sur estrena una Inteligencia Artificial gratis para toda su población: qué cambia y cómo funciona",
         "link": "https://www.ambito.com/tecnologia/corea-del-sur-estrena-una-ia-gratis-toda-su-poblacion-que-cambia-y-como-funciona-n6356965",
         "imagen": "https://media.ambito.com/p/75662d92fdd6aed074ce9b1b48c6d8d8/adjuntos/239/imagenes/043/768/0043768965/1200x675/1020x662:1040x682/inteligencia-artificial-freepik.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/437d34736a4fd9a4271afed2d6dd9866/adjuntos/326/imagenes/000/406/0000406172/1200x675/smart/inteligencia-artificial.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 10:47:00 -0300"
-      },
-      {
-        "titulo": "Cuando todos querían que vendiera Facebook, Mark Zuckerberg fue a ver a Steve Jobs y esto pasó",
-        "link": "https://www.infobae.com/tecno/2026/12/22/cuando-todos-querian-que-vendiera-facebook-mark-zuckerberg-fue-a-ver-a-steve-jobs-y-esto-paso/",
-        "imagen": "https://www.infobae.com/resizer/v2/GY7OYFOP3JHMRDGCZVUKZ355VA.png?auth=5edc2cb575fe9264e013aacfe574e26f1bebc3069a36f54b7a39e1b05031767a&smart=true&width=1200&height=700",
-        "fuente": "Infobae Tecno",
-        "fecha": "Tue, 22 Dec 2026 01:47:00 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
