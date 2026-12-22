@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T21:05:43.191622+00:00",
+  "actualizado": "2026-12-22T21:11:03.699049+00:00",
   "categorias": {
     "politica": [
       {
@@ -24,18 +24,18 @@
         "fecha": "Tue, 22 Dec 2026 14:53:00 -0300"
       },
       {
-        "titulo": "Diputados aprobó el Presupuesto 2027, el Súper RIGI y la Ley de Cabotaje: también debatirá otros temas clave",
-        "link": "https://www.c5n.com/politica/camara-diputados-sesion-presupuesto-super-rigi-22-diciembre-2026",
-        "imagen": "",
+        "titulo": "Cuánto dura la cadena nacional de Javier Milei: los detalles",
+        "link": "https://www.c5n.com/politica/cuanto-dura-la-cadena-nacional-javier-milei-los-detalles-n257822",
+        "imagen": "https://media.c5n.com/p/ab97c7af6a81c4dc648ff19ac767d676/adjuntos/326/imagenes/000/392/0000392745/1200x675/smart/javier-milei-cadena-nacional-30-07-26.png",
         "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 17:58:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 18:09:00 -0300"
       },
       {
-        "titulo": "Súper martes del Gobierno: Milei ya grabó la cadena nacional e irá al Congreso para el cierre de la sesión en Diputados",
-        "link": "https://www.infobae.com/politica/2026/12/22/super-martes-del-gobierno-milei-siguio-desde-olivos-el-traspie-en-el-senado-y-prepara-la-cadena-nacional/",
-        "imagen": "https://www.infobae.com/resizer/v2/2L5T7BYOQNBE7BCLKLEUDSFBTA.jpg?auth=60c4c57d20caf6b8933fe6cc08113a65d13f675884c07813fa5ea1084ffc1f15&smart=true&width=1920&height=1080",
+        "titulo": "Tras la sanción del Presupuesto y el Súper RIGI, continúa la sesión en Diputados con Ludopatía II en el temario",
+        "link": "https://www.infobae.com/politica/2026/12/22/diputados-en-vivo-el-oficialismo-logro-el-quorum-y-se-debate-para-aprobar-el-presupuesto-2027-y-el-super-rigi/",
+        "imagen": "https://www.infobae.com/resizer/v2/U5XMCBI7MFDLVHTQL7PC53QP6A.JPG?auth=2ec57f9d94f0c8822d595ece7053949fde378788d81e407c8db338cfb897be4e&smart=true&width=5382&height=3588",
         "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 20:58:33 +0000"
+        "fecha": "Tue, 22 Dec 2026 21:06:40 +0000"
       },
       {
         "titulo": "Diputados convirtió en ley el Presupuesto 2027, con el aumento a las Universidades",
@@ -66,18 +66,18 @@
         "fecha": "Tue, 22 Dec 2026 14:14:00 -0300"
       },
       {
-        "titulo": "Javier Milei vuelve a la cadena nacional y ensaya un cambio de comunicación con la mira puesta en 2027",
-        "link": "https://www.c5n.com/politica/javier-milei-vuelve-la-cadena-nacional-y-ensaya-un-cambio-comunicacion-la-mira-puesta-2027-n257802",
-        "imagen": "",
+        "titulo": "La fiscalía imputó a Manuel Adorni por evasión tributaria y pidió avanzar con la causa",
+        "link": "https://www.c5n.com/politica/la-fiscalia-imputo-manuel-adorni-evasion-tributaria-y-pidio-avanzar-la-causa-n257820",
+        "imagen": "https://media.c5n.com/p/e9034d7de55452e3e93538664a331083/adjuntos/326/imagenes/000/385/0000385644/1200x675/smart/adorni-1.jpg",
         "fuente": "C5N",
-        "fecha": "Tue, 22 Dec 2026 16:21:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 18:03:00 -0300"
       },
       {
-        "titulo": "Tras la sanción del Presupuesto y el Súper RIGI, continúa la sesión en Diputados con Ludopatía II en el temario",
-        "link": "https://www.infobae.com/politica/2026/12/22/diputados-en-vivo-el-oficialismo-logro-el-quorum-y-se-debate-para-aprobar-el-presupuesto-2027-y-el-super-rigi/",
-        "imagen": "https://www.infobae.com/resizer/v2/U5XMCBI7MFDLVHTQL7PC53QP6A.JPG?auth=2ec57f9d94f0c8822d595ece7053949fde378788d81e407c8db338cfb897be4e&smart=true&width=5382&height=3588",
+        "titulo": "Súper martes del Gobierno: Milei ya grabó la cadena nacional e irá al Congreso para el cierre de la sesión en Diputados",
+        "link": "https://www.infobae.com/politica/2026/12/22/super-martes-del-gobierno-milei-siguio-desde-olivos-el-traspie-en-el-senado-y-prepara-la-cadena-nacional/",
+        "imagen": "https://www.infobae.com/resizer/v2/2L5T7BYOQNBE7BCLKLEUDSFBTA.jpg?auth=60c4c57d20caf6b8933fe6cc08113a65d13f675884c07813fa5ea1084ffc1f15&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 20:56:06 +0000"
+        "fecha": "Tue, 22 Dec 2026 21:05:06 +0000"
       },
       {
         "titulo": "La Corte Suprema falló contra Insfrán y le impidió postularse para un noveno mandato como gobernador de Formosa",
@@ -191,23 +191,30 @@
       {
         "titulo": "Arrancó la preventa de entradas para River vs. Inter Miami: precios, plazos y cómo sacarlas",
         "link": "https://www.c5n.com/deportes/arranco-la-preventa-entradas-river-vs-inter-miami-precios-plazos-y-como-sacarlas-n257817",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/cdb8e33dcf9c2402f0cffd566deaa2c1/adjuntos/326/imagenes/000/417/0000417496/1200x675/smart/otamendi-messi.jpeg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 17:50:00 -0300"
       },
       {
-        "titulo": "Leonardo Ponzio renovó contrato con River Plate y hablará en conferencia con Stefano Di Carlo y Enzo Francescoli",
-        "link": "https://www.infobae.com/deportes/2026/12/22/leonardo-ponzio-renovo-contrato-con-river-plate-y-hablara-en-conferencia-con-stefano-di-carlo-y-enzo-francescoli/",
-        "imagen": "https://www.infobae.com/resizer/v2/ETFYL4V25RFP3LMPHJX5VLI6QA.jfif?auth=864b16e7738122074162e5ffdc3386bfbba730763aa5671fd8b8a27f56728f87&smart=true&width=1200&height=675",
+        "titulo": "La historia de las 200 margaritas que se repartieron durante el juicio por la muerte de Diego Maradona",
+        "link": "https://www.infobae.com/deportes/rugby/2026/12/22/las-historia-de-las-200-margaritas-que-se-repartieron-durante-el-juicio-por-la-muerte-de-diego-maradona/",
+        "imagen": "https://www.infobae.com/resizer/v2/JGAADEQDGJADBAAX2FPJI2RWN4.JPG?auth=823571e5b2e2ed5e2fd8d1523d0bc7561b4b6d4429274cab6664fc0ad5b558ba&smart=true&width=6000&height=4000",
         "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 20:59:58 +0000"
+        "fecha": "Tue, 22 Dec 2026 16:43:32 +0000"
       },
       {
-        "titulo": "Bombazo en Independiente: Rey deja el club después de cuatro años",
-        "link": "https://www.ole.com.ar/independiente/rodrigorey-independiente-gustavoalvarez_0_4CDtWGPU2X.html",
-        "imagen": "https://www.ole.com.ar/images/2026/04/09/EW5dmnzQb_1200x630__1.jpg",
+        "titulo": "Ponzio firmó en River hasta 2028",
+        "link": "https://www.ole.com.ar/river-plate/ponzio-firmo-contrato-2028-conferencia-river-dicarlo-francescoli_0_9nqDpHQdhe.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/22/jzW-jMoFp_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Tue, 22 Dec 2026 20:26:10 +0000"
+        "fecha": "Tue, 22 Dec 2026 20:54:58 +0000"
+      },
+      {
+        "titulo": "Gimnasia premió a sus deportistas, Oyola se quedó con la Copa Arana",
+        "link": "https://www.eldia.com/deportes/gimnasia-premio-a-sus-deportistas-oyola-se-quedo-con-la-copa-arana-deportes_1797973436",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Tue, 22 Dec 2026 21:05:27 GMT"
       },
       {
         "titulo": "Boca avanzó por Tiago Palacios pero Estudiantes no aceptó la oferta",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Tue, 22 Dec 2026 20:12:12 GMT"
-      },
-      {
-        "titulo": "Cuánto y dónde será la despedida al Flaco Poletti",
-        "link": "https://www.eldia.com/deportes/cuanto-y-donde-sera-la-despedida-al-flaco-poletti-deportes_1797969493",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Tue, 22 Dec 2026 20:12:30 GMT"
       },
       {
         "titulo": "El historial que favorece a Estudiantes frente a Arsenal antes de su primer cruce por Copa Argentina",
@@ -270,7 +270,7 @@
       {
         "titulo": "San Isidro incorporó 15 patrulleros blindados y sumó 63 efectivos para reforzar el monitoreo y la prevención",
         "link": "https://www.c5n.com/sociedad/san-isidro-incorporo-15-patrulleros-blindados-y-sumo-63-efectivos-reforzar-el-monitoreo-y-la-prevencion-n257821",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/3aa3fb143e677c0ce741eb3218aae342/adjuntos/326/imagenes/000/417/0000417506/1200x675/smart/san-isidro.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 17:59:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "A qué hora cae un diluvio hoy en AMBA, con lluvias, granizo y ráfagas: las zonas en alerta por tormentas",
         "link": "https://www.c5n.com/sociedad/a-que-hora-cae-un-diluvio-hoy-amba-lluvias-granizo-y-rafagas-las-zonas-alerta-tormentas-n257812",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/eb4928eb536459ab77bab1ff47e11263/adjuntos/326/imagenes/000/417/0000417485/tormentas-buenos-aires-lluvias.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 17:47:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Confirman un nuevo feriado para el miércoles 23 de diciembre: quiénes tienen fin de semana extralargo",
         "link": "https://www.c5n.com/sociedad/confirman-un-nuevo-feriado-el-miercoles-23-diciembre-quienes-tienen-fin-semana-extralargo-n257678",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a6d11609828dfbdd6b02ff6a9010f8f5/adjuntos/326/imagenes/000/412/0000412311/1200x675/smart/armar-arbolito-navidad.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 17:34:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Horror en Merlo: un camionero murió tras ser atacado por cuatro perros pitbull",
         "link": "https://www.c5n.com/sociedad/horror-merlo-un-camionero-murio-ser-atacado-cuatro-perros-pitbull-n257810",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/92c8abed3f26bd3e7a968b66052a57cb/adjuntos/326/imagenes/000/417/0000417471/1200x675/smart/muerto-merlo.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 17:23:49 -0300"
       },
@@ -368,11 +368,11 @@
         "fecha": "Tue, 22 Dec 2026 18:00:49 +0000"
       },
       {
-        "titulo": "GTA V y la misión que abrió un debate sobre los límites del entretenimiento interactivo",
-        "link": "https://www.infobae.com/tecno/2026/12/22/gta-v-y-la-mision-que-abrio-un-debate-sobre-los-limites-del-entretenimiento-interactivo/",
-        "imagen": "https://www.infobae.com/resizer/v2/L67MBQP7VNFNLATNXQXJTQ5WL4.jpg?auth=22b6c94312b9cd45d12fd05624c7fe99ca8bd1fbb05f85b6f3ae5b468dd1abda&smart=true&width=1200&height=600",
+        "titulo": "Conductor de rutas Quetzal muere tras ataque armado dentro de un autobús en San Juan Sacatepéquez, Guatemala",
+        "link": "https://www.infobae.com/guatemala/2026/12/22/conductor-de-rutas-quetzal-muere-tras-ataque-armado-dentro-de-un-autobus-en-san-juan-sacatepequez-guatemala/",
+        "imagen": "https://www.infobae.com/resizer/v2/J62M7UXZQNCTJNZWTA7FVHSDXM.png?auth=f5acc0d293cbaa5053a22f2500668762813a2bb12197fdd97895494b2a95b1a9&smart=true&width=1536&height=1024",
         "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 20:56:11 +0000"
+        "fecha": "Tue, 22 Dec 2026 21:06:46 +0000"
       },
       {
         "titulo": "Gadi Eisenkot se reunirá con Donald Trump por primera vez con foco en la guerra con Irán",
@@ -396,11 +396,11 @@
         "fecha": "Tue, 22 Dec 2026 17:04:48 +0000"
       },
       {
-        "titulo": "Cómo destacó la prensa internacional las condenas por la muerte de Diego Maradona",
-        "link": "https://www.infobae.com/america/mundo/2026/12/22/como-destaco-la-prensa-internacional-las-condenas-por-la-muerte-de-diego-maradona/",
-        "imagen": "https://www.infobae.com/resizer/v2/PTZG2QWBQZBTVFN3227COLVPLA.JPG?auth=d8ddbb8e00e3064e4d49b578660a66d7952897f234c4ad75de8126253c16c456&smart=true&width=4152&height=2751",
+        "titulo": "Recuperan el cuerpo de turista estadounidense que murió sepultada por un alud en Honduras durante sus vacaciones navideñas",
+        "link": "https://www.infobae.com/honduras/2026/12/22/recuperan-el-cuerpo-de-turista-estadounidense-que-murio-sepultada-por-un-alud-en-honduras-durante-sus-vacaciones-navidenas/",
+        "imagen": "https://www.infobae.com/resizer/v2/5BTJPHBBYZBE5GXQNFVLM37ELU.jpg?auth=6ab2565b9031db0ad04b3ffa3611776b334ec227072fd74fc8205aeec02929b5&smart=true&width=1200&height=900",
         "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 20:31:26 +0000"
+        "fecha": "Tue, 22 Dec 2026 21:04:15 +0000"
       },
       {
         "titulo": "Donald Trump defiende las leyes vigentes en EEUU para controlar la IA ante el temor por fraudes y ciberataques",
@@ -424,11 +424,11 @@
         "fecha": "Tue, 22 Dec 2026 16:22:43 +0000"
       },
       {
-        "titulo": "Wong amplía su presencia en Perú con tres nuevas tiendas",
-        "link": "https://www.infobae.com/america/inhouse/2026/12/22/wong-amplia-su-presencia-en-peru-con-tres-nuevas-tiendas/",
-        "imagen": "https://www.infobae.com/resizer/v2/DCBZUP32EVE4DI45QIWRY5SJCY.jpg?auth=5dd1e5cee7471d5c18a2e35a7d6a9d985471600f013fc38b90d9d70cd9126efa&smart=true&width=7752&height=5171",
+        "titulo": "GTA V y la misión que abrió un debate sobre los límites del entretenimiento interactivo",
+        "link": "https://www.infobae.com/tecno/2026/12/22/gta-v-y-la-mision-que-abrio-un-debate-sobre-los-limites-del-entretenimiento-interactivo/",
+        "imagen": "https://www.infobae.com/resizer/v2/L67MBQP7VNFNLATNXQXJTQ5WL4.jpg?auth=22b6c94312b9cd45d12fd05624c7fe99ca8bd1fbb05f85b6f3ae5b468dd1abda&smart=true&width=1200&height=600",
         "fuente": "Infobae",
-        "fecha": "Tue, 22 Dec 2026 20:29:14 +0000"
+        "fecha": "Tue, 22 Dec 2026 20:56:11 +0000"
       }
     ],
     "espectaculos": [
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Gimnasia premió a sus deportistas, Oyola se quedó con la Copa Arana",
-        "link": "https://www.eldia.com/deportes/gimnasia-premio-a-sus-deportistas-oyola-se-quedo-con-la-copa-arana-deportes_1797973436",
+        "titulo": "Malvinas: Reino Unido evalúa vetar a la Argentina en un pacto comercial",
+        "link": "https://www.eldia.com/politica-y-economia/malvinas-reino-unido-evalua-vetar-a-la-argentina-en-un-pacto-comercial-politica-y-economia_1797973451",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 22 Dec 2026 21:04:08 GMT"
+        "fecha": "Tue, 22 Dec 2026 21:04:15 GMT"
       },
       {
         "titulo": "El actor platense Diego Cremonesi fue declarado personalidad destacada de la provincia de Buenos Aires",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Boca avanzó por Tiago Palacios pero Estudiantes no aceptó la oferta",
-        "link": "https://www.eldia.com/deportes/boca-avanzo-por-tiago-palacios-pero-estudiantes-no-acepto-la-oferta-deportes_1797972141",
+        "titulo": "Drones y radares rumbo a la Costa: no multarán por tomar mate, pero frenarán a los conductores",
+        "link": "https://www.eldia.com/la-ciudad/rumbo-a-la-costa-drones-radares-y-multas-de-hasta-2-3-millones-la-ciudad_1797972663",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 22 Dec 2026 20:42:36 GMT"
+        "fecha": "Tue, 22 Dec 2026 21:09:17 GMT"
       },
       {
         "titulo": "10 y 62: la esquina de La Plata que empieza a convertirse en un nuevo polo gastronómico",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "El Niño y el regreso de los calamares jumbo a California",
-        "link": "https://www.eldia.com/informacion-general/el-nino-y-el-regreso-de-los-calamares-jumbo-a-california-informacion-general_1797971206",
+        "titulo": "El argentino Giuliani encabeza un pedido de libertad en Venezuela",
+        "link": "https://www.eldia.com/informacion-general/el-argentino-giuliani-encabeza-un-pedido-de-libertad-en-venezuela-informacion-general_1797972215",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 22 Dec 2026 20:26:46 GMT"
+        "fecha": "Tue, 22 Dec 2026 20:43:37 GMT"
       }
     ]
   }
