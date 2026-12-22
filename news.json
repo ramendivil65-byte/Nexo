@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T19:41:21.427583+00:00",
+  "actualizado": "2026-12-22T19:45:59.987612+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Javier Milei vuelve a la cadena nacional y ensaya un cambio de comunicación con la mira puesta en 2027",
         "link": "https://www.c5n.com/politica/javier-milei-vuelve-la-cadena-nacional-y-ensaya-un-cambio-comunicacion-la-mira-puesta-2027-n257802",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/742120fa53b583f5260ed04804bb494a/adjuntos/326/imagenes/000/417/0000417434/1200x675/smart/javier-milei.jpeg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 16:21:00 -0300"
       },
@@ -210,6 +210,13 @@
         "fecha": "Tue, 22 Dec 2026 19:13:02 +0000"
       },
       {
+        "titulo": "VIDEO | Murió Alberto Poletti: el recuerdo de una charla íntima con el héroe de Old Trafford",
+        "link": "https://www.eldia.com/deportes/video-murio-alberto-poletti-el-recuerdo-de-una-charla-intima-con-el-heroe-de-old-trafford-deportes_1797968134",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Tue, 22 Dec 2026 19:40:33 GMT"
+      },
+      {
         "titulo": "Se sorteó el fixture de la Copa Argentina: Estudiantes y Gimnasia tienen sus rivales confirmados",
         "link": "https://www.eldia.com/deportes/se-sorteo-el-fixture-de-la-copa-argentina-estudiantes-y-gimnasia-tienen-sus-rivales-confirmados-deportes_1797965698",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Tue, 22 Dec 2026 17:34:27 GMT"
-      },
-      {
-        "titulo": "¿En qué fecha se jugará el Superclásico Boca vs River?",
-        "link": "https://www.eldia.com/deportes/en-que-fecha-se-jugara-el-superclasico-boca-vs-river-deportes_1797956463",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Tue, 22 Dec 2026 16:21:16 GMT"
       },
       {
         "titulo": "Estudiantes y Boca cruzan intereses en el mercado de pases por Tiago Palacios y Milton Giménez",
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Dos ingenieros de Google renunciaron preocupados por un \"Chernobyl de la IA\"",
         "link": "https://www.ambito.com/tecnologia/dos-ingenieros-google-renunciaron-preocupados-un-chernobyl-la-ia-n6358144",
         "imagen": "https://media.ambito.com/p/5569b5bce2c640721222f6deaca3dffd/adjuntos/239/imagenes/042/478/0042478508/google-1jpg.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Arabia Saudita crea un gigante global de los videojuegos tras comprar EA por u$s55.000 millones",
         "link": "https://www.ambito.com/tecnologia/arabia-saudita-crea-un-gigante-global-los-videojuegos-comprar-ea-us55000-millones-n6358026",
         "imagen": "",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/221e80060d90bcd667e2ccde3cb43bba/adjuntos/326/imagenes/000/417/0000417060/1200x675/smart/meta-charm.jpeg",
         "fuente": "C5N",
         "fecha": "Mon, 21 Dec 2026 15:57:42 -0300"
-      },
-      {
-        "titulo": "Startups de IA como Perplexity y Harvey comienzan a abandonar los modelos más caros de OpenAI y Anthropic para reducir sus pérdidas",
-        "link": "https://www.infobae.com/tecno/2026/12/22/startups-de-ia-como-perplexity-y-harvey-comienzan-a-abandonar-los-modelos-mas-caros-de-openai-y-anthropic-para-reducir-sus-perdidas/",
-        "imagen": "https://www.infobae.com/resizer/v2/7VZYEJMCQJCG7G6RBEJXMPUENQ.JPG?auth=02cdfe0f5dc6cbb9a7cf3eaccc60ef04c11b98b9be099bf36ca2ea913dd3095b&smart=true&width=3398&height=2265",
-        "fuente": "Infobae Tecno",
-        "fecha": "Tue, 22 Dec 2026 19:15:06 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
