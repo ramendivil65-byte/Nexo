@@ -1,42 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Manuel Magro, mecánico: “Muchos vuelven de la costa preocupados por no lavar el auto, pero el verdadero problema no es estético sino mecánico”",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/17/manuel-magro-mecanico-muchos-vuelven-de-la-costa-preocupados-por-no-lavar-el-auto-pero-el-verdadero-problema-no-es-estetico/",
-   "categoria": "autos",
-   "cuando": "2026-12-18T00:32:00.660648+00:00"
-  },
-  {
-   "titulo": "En 2027, vuelve la elección del menos malo",
-   "link": "https://www.clarin.com/politica/2027-vuelve-eleccion-malo_0_AuBXKVDLQy.html",
-   "categoria": "politica",
-   "cuando": "2026-12-18T00:32:24.344504+00:00"
-  },
-  {
-   "titulo": "De James Bond a los Juegos Olímpicos: la historia de Beretta, el fabricante de armas más antiguo del mundo que cumple 500 años",
-   "link": "https://www.clarin.com/mundo/james-bond-juegos-olimpicos-historia-beretta-fabricante-armas-antiguo-mundo-cumple-500-anos_0_LU2OeST8iU.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-18T00:32:47.118835+00:00"
-  },
-  {
-   "titulo": "La baja del petróleo fue clave para desinflar el índice mayorista y darle margen a Milei para festejar",
-   "link": "https://www.clarin.com/economia/baja-petroleo-clave-desinflar-indice-mayorista-darle-margen-milei-festejar_0_Wu9efznkPz.html",
-   "categoria": "economia",
-   "cuando": "2026-12-18T00:33:10.529234+00:00"
-  },
-  {
-   "titulo": "La fecha clave para Felipe Massa en su lucha para que le reconozcan el título de la Fórmula 1 de 2008: “Hubo una conspiración”",
-   "link": "https://www.infobae.com/deportes/2026/12/18/la-fecha-clave-para-felipe-massa-en-su-lucha-para-que-le-reconozcan-el-titulo-de-la-formula-1-de-2008-hubo-una-conspiracion/",
-   "categoria": "deportes",
-   "cuando": "2026-12-18T00:33:33.233107+00:00"
-  },
-  {
-   "titulo": "Rock en Baradero 2027: con el regreso de Attaque 77, Molotov y No Te Va Gustar, el festival confirmó su grilla",
-   "link": "https://www.clarin.com/espectaculos/rock-baradero-2027-regreso-attaque-77-molotov-va-gustar-festival-confirmo-grilla_0_XY5a9q6o9Y.html",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-18T00:36:24.266616+00:00"
-  },
   {
    "titulo": "Grabois se lanzó como candidato a gobernador bonaerense y suma otro motivo de tensión entre Kicillof y el kirchnerismo",
    "link": "https://www.clarin.com/politica/grabois-lanzo-candidato-gobernador-bonaerense-suma-motivo-tension-kicillof-kirchnerismo_0_AsbxRMr2aG.html",
@@ -5826,6 +5790,24 @@
    "link": "https://www.infobae.com/nicaragua/2026/12/22/futbolista-nicaraguense-muere-tras-chocar-su-motocicleta-contra-un-camion-en-esteli/",
    "categoria": "internacional",
    "cuando": "2026-12-22T00:32:27.592039+00:00"
+  },
+  {
+   "titulo": "La fuerte canción que le dedicaron los fanáticos del Aston Villa a Dibu Martínez y el duro puntaje que recibió en la caída del Chelsea",
+   "link": "https://www.infobae.com/deportes/2026/12/22/la-fuerte-cancion-que-le-dedicaron-los-fanaticos-del-aston-villa-a-dibu-martinez-y-el-duro-puntaje-que-recibio-en-la-caida-del-chelsea/",
+   "categoria": "deportes",
+   "cuando": "2026-12-22T00:36:57.933371+00:00"
+  },
+  {
+   "titulo": "Julio Alak habilitó un nuevo tramo de la avenida 60 y la obra ya llegó hasta 155",
+   "link": "https://www.0221.com.ar/la-plata/julio-alak-habilito-un-nuevo-tramo-la-avenida-60-y-la-obra-ya-llego-155-n139346",
+   "categoria": "local",
+   "cuando": "2026-12-22T00:37:21.083155+00:00"
+  },
+  {
+   "titulo": "Central confirmó la renovación de Jorge Almirón",
+   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-angel-di-maria_0_tGUzzrrLtU.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-22T00:37:44.235296+00:00"
   }
  ]
 }
