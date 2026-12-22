@@ -1,24 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Grabois se lanzó como candidato a gobernador bonaerense y suma otro motivo de tensión entre Kicillof y el kirchnerismo",
-   "link": "https://www.clarin.com/politica/grabois-lanzo-candidato-gobernador-bonaerense-suma-motivo-tension-kicillof-kirchnerismo_0_AsbxRMr2aG.html",
-   "categoria": "politica",
-   "cuando": "2026-12-18T00:36:47.912039+00:00"
-  },
-  {
-   "titulo": "En medio de las excarcelaciones, el régimen cubano revocó la libertad condicional de la presa política Yilian Oramas García",
-   "link": "https://www.infobae.com/cuba/2026/12/18/en-medio-de-las-excarcelaciones-el-regimen-cubano-revoco-la-libertad-condicional-de-la-presa-politica-yilian-oramas-garcia/",
-   "categoria": "internacional",
-   "cuando": "2026-12-18T00:37:12.321416+00:00"
-  },
-  {
-   "titulo": "Boca busca blindar a sus joyas ante el interés de Europa: quiénes son los juveniles que quiere retener",
-   "link": "https://www.c5n.com/deportes/boca-busca-blindar-sus-joyas-el-interes-europa-quienes-son-los-juveniles-que-quiere-retener-n257416",
-   "categoria": "deportes",
-   "cuando": "2026-12-18T00:37:36.167689+00:00"
-  },
   {
    "titulo": "Informe de C5N: revelan vínculos de Peter Thiel con la compra de tierras y permisos en zonas de frontera",
    "link": "https://www.c5n.com/politica/informe-c5n-revelan-vinculos-peter-thiel-la-compra-tierras-y-permisos-zonas-frontera-n257419",
@@ -5808,6 +5790,12 @@
    "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-angel-di-maria_0_tGUzzrrLtU.html",
    "categoria": "deportes",
    "cuando": "2026-12-22T00:37:44.235296+00:00"
+  },
+  {
+   "titulo": "“Trabajaré incansablemente para recuperar su confianza”: el mea culpa de Jensen Huang ante los empleados de Nvidia",
+   "link": "https://www.infobae.com/tecno/2026/12/22/trabajare-incansablemente-para-recuperar-su-confianza-el-mea-culpa-de-jensen-huang-ante-los-empleados-de-nvidia/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-22T00:41:46.680873+00:00"
   }
  ]
 }
