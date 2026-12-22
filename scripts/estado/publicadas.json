@@ -1,48 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "Tesla actualiza sus carros al modo Trineo de Santa: cómo usarlo gratis",
-   "link": "https://www.infobae.com/tecno/2026/12/18/tesla-actualiza-sus-carros-al-modo-trineo-de-santa-como-usarlo-gratis/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-18T23:32:37.140920+00:00"
-  },
-  {
-   "titulo": "2027 traerá cinco eclipses y uno de ellos se verá desde CABA: cuándo será y qué fenómenos habrá",
-   "link": "https://www.c5n.com/sociedad/2027-traera-cinco-eclipses-y-uno-ellos-se-vera-caba-cuando-sera-y-que-fenomenos-habra-n257508",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-18T23:33:01.129971+00:00"
-  },
-  {
-   "titulo": "La Facultad de Ingeniería de la UNLP batió un récord histórico de inscriptos para 2027",
-   "link": "https://www.0221.com.ar/la-plata/la-facultad-ingenieria-la-unlp-batio-un-record-historico-inscriptos-2027-n139226",
-   "categoria": "local",
-   "cuando": "2026-12-18T23:33:25.475614+00:00"
-  },
-  {
-   "titulo": "CABA intimó a los gremios para que garanticen los servicios mínimos durante el paro de la CGT",
-   "link": "https://www.ambito.com/politica/caba-intimo-los-gremios-que-garanticen-los-servicios-minimos-el-paro-la-cgt-n6357601",
-   "categoria": "politica",
-   "cuando": "2026-12-18T23:33:50.447104+00:00"
-  },
-  {
-   "titulo": "La foto de Ponzio jugando en Cantilo a horas de la final",
-   "link": "https://www.ole.com.ar/futbol-primera/ponzio-river-jugando-cantilo-belgrano_0_10nAIwoFb6.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-18T23:34:14.863503+00:00"
-  },
-  {
-   "titulo": "\"Sabía y quería lo que hacía\": los argumentos de la condena a \"Pity\" Álvarez por matar a un vecino en Villa Lugano",
-   "link": "https://www.clarin.com/policiales/sabia-queria-argumentos-condena-pity-alvarez-matar-vecino-villa-lugano_0_nPb6MwQAqC.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-18T23:34:38.620038+00:00"
-  },
-  {
-   "titulo": "A qué hora arriba un diluvio, con lluvias y ráfagas: las zonas en alerta roja y naranja por tormentas fuertes",
-   "link": "https://www.c5n.com/sociedad/a-que-hora-arriba-un-diluvio-lluvias-y-rafagas-las-zonas-alerta-roja-y-naranja-tormentas-fuertes-n257504",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-18T23:35:02.344157+00:00"
-  },
   {
    "titulo": "Otro nombre que se aleja de Racing como posible refuerzo",
    "link": "https://www.ole.com.ar/racing/racing-pellegrini-barros-schelotto_0_0KLY3m00Af.html",
@@ -6054,6 +6012,12 @@
    "link": "https://www.clarin.com/deportes/seleccion-cerro-gira-asia-amistosos-2027-desafio-cautivar-publico-messi_0_jtuU5lDkeT.html",
    "categoria": "deportes",
    "cuando": "2026-12-22T23:33:27.747755+00:00"
+  },
+  {
+   "titulo": "Un periodista deportivo de La Plata sufrió un grave accidente y necesita ayuda para su recuperación",
+   "link": "https://www.0221.com.ar/la-plata/un-periodista-deportivo-la-plata-sufrio-un-grave-accidente-y-necesita-ayuda-su-recuperacion-n139409",
+   "categoria": "local",
+   "cuando": "2026-12-22T23:36:56.727808+00:00"
   }
  ]
 }
