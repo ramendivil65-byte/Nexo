@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T23:35:43.117591+00:00",
+  "actualizado": "2026-12-23T23:40:55.908039+00:00",
   "categorias": {
     "politica": [
       {
@@ -24,11 +24,11 @@
         "fecha": "Wed, 23 Dec 2026 15:51:00 -0300"
       },
       {
-        "titulo": "\"Vamos, levantamos\": el abruto y tenso final de la entrevista de Pedro Rosemblat a Javier Milei",
-        "link": "https://www.c5n.com/politica/vamos-levantamos-el-abruto-y-tenso-final-la-entrevista-pedro-rosemblat-javier-milei-n257959",
-        "imagen": "",
+        "titulo": "Diputados: piden frenar la importación de autos eléctricos e híbridos chinos",
+        "link": "https://www.c5n.com/politica/diputados-piden-frenar-la-importacion-autos-electricos-e-hibridos-chinos-n257965",
+        "imagen": "https://media.c5n.com/p/9b450d03942e0943a277b9fd30f33de9/adjuntos/326/imagenes/000/418/0000418177/1200x675/smart/autos-chinos.jpeg",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 19:45:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 20:34:00 -0300"
       },
       {
         "titulo": "Jubilados, los casos LIBRA y ANDIS, Malvinas y un áspero cierre: lo que dejó la entrevista de Pedro Rosemblat a Javier Milei",
@@ -66,11 +66,11 @@
         "fecha": "Wed, 23 Dec 2026 15:41:00 -0300"
       },
       {
-        "titulo": "Tensión en Casa Rosada: un hombre bloqueó el auto de Pedro Rosemblat tras la entrevista con Javier Milei",
-        "link": "https://www.c5n.com/politica/tension-casa-rosada-un-hombre-bloqueo-el-auto-pedro-rosemblat-la-entrevista-javier-milei-n257952",
-        "imagen": "",
+        "titulo": "\"Vamos, levantamos\": el abruto y tenso final de la entrevista de Pedro Rosemblat a Javier Milei",
+        "link": "https://www.c5n.com/politica/vamos-levantamos-el-abruto-y-tenso-final-la-entrevista-pedro-rosemblat-javier-milei-n257959",
+        "imagen": "https://media.c5n.com/p/8471d13294ba6d8f2eb1142ecb90eff7/adjuntos/326/imagenes/000/418/0000418162/milei-pedro-cierre.jpg",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 19:01:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 19:45:00 -0300"
       },
       {
         "titulo": "El kirchnerismo bonaerense le pidió a Magario convocar al Senado para tratar pliegos judiciales",
@@ -175,11 +175,11 @@
     ],
     "deportes": [
       {
-        "titulo": "Cristiano Ronaldo le dio un nuevo título al Al-Nassr: cuántos goles le faltan para los 1.000",
-        "link": "https://www.ambito.com/deportes/cristiano-ronaldo-le-dio-un-nuevo-titulo-al-al-nassr-cuantos-goles-le-faltan-los-1000-n6359282",
-        "imagen": "https://media.ambito.com/p/b45c0481c26fc1c30bee45a7e38ced9d/adjuntos/239/imagenes/043/853/0043853504/1200x675/731x530:751x550/cristiano-ronaldo-supercopa-arabia-2026.jpg",
+        "titulo": "12 argentinos fueron catalogados como los mejores futbolistas sub 20 del mundo: cuatro de ellos ocupan el primer lugar de su perfil",
+        "link": "https://www.ambito.com/deportes/12-argentinos-fueron-catalogados-como-los-mejores-futbolistas-sub-20-del-mundo-cuatro-ellos-ocupan-el-primer-lugar-su-perfil-n6359317",
+        "imagen": "https://media.ambito.com/p/c18a9d206c05b62c8450524790c1be7f/adjuntos/239/imagenes/043/853/0043853686/1200x675/946x272:966x292/top-4-argentinos-cies-ovando-aranda-flores-andrada.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 23 Dec 2026 20:33:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 20:35:00 -0300"
       },
       {
         "titulo": "Faustino Oro, ganador del Olimpia de Oro: por qué el joven prodigio del ajedrez hizo méritos para un reconocimiento inevitable",
@@ -231,6 +231,13 @@
         "fecha": "Wed, 23 Dec 2026 22:17:31 GMT"
       },
       {
+        "titulo": "Lejos de Gimnasia, Augusto Max encontró un nuevo destino y vuelve al club donde se formó",
+        "link": "https://www.0221.com.ar/gimnasia/lejos-gimnasia-augusto-max-encontro-un-nuevo-destino-y-vuelve-al-club-donde-se-formo-n139471",
+        "imagen": "https://media.0221.com.ar/p/21e63b346b02e0153ee9c0abf4c083e7/adjuntos/357/imagenes/100/309/0100309587/1200x630/958x651:978x671/augusto-max-refuerzo-san-martin-tucuman-mercado-pases-1.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Wed, 23 Dec 2026 20:31:00 -0300"
+      },
+      {
         "titulo": "Estudiantes avanzó por Agustín Marchesín y Alexander Medina dio el visto bueno para su llegada",
         "link": "https://www.0221.com.ar/estudiantes/estudiantes-avanzo-agustin-marchesin-y-alexander-medina-dio-el-visto-bueno-su-llegada-n139469",
         "imagen": "https://media.0221.com.ar/p/2798a448333b6b9a762ad6bee80a4b3a/adjuntos/357/imagenes/100/309/0100309575/1200x630/948x589:968x609/agustin-marchesin-estudiantes-mercado-pases.png",
@@ -245,18 +252,11 @@
         "fecha": "Wed, 23 Dec 2026 19:30:00 -0300"
       },
       {
-        "titulo": "La camiseta de Estudiantes sigue en el despacho de Javier Milei y volvió a quedar en escena",
-        "link": "https://www.0221.com.ar/estudiantes/la-camiseta-estudiantes-sigue-el-despacho-javier-milei-y-volvio-quedar-escena-n139461",
-        "imagen": "https://media.0221.com.ar/p/947c815bf537a66787a3bcc8031def69/adjuntos/357/imagenes/100/309/0100309563/1200x630/780x279:800x299/javier-milei-pedro-rosemblat-camiseta-estudiantes-casa-rosada.jpeg",
-        "fuente": "0221 Deportes",
-        "fecha": "Wed, 23 Dec 2026 17:47:00 -0300"
-      },
-      {
-        "titulo": "Las fuertes declaraciones de Diego Milito en la presentación de Guillermo Barros Schelotto en Racing: la revelación para 2027",
-        "link": "https://www.ambito.com/deportes/las-fuertes-declaraciones-diego-milito-la-presentacion-guillermo-barros-schelotto-racing-la-revelacion-2027-n6359261",
-        "imagen": "",
+        "titulo": "Cristiano Ronaldo le dio un nuevo título al Al-Nassr: cuántos goles le faltan para los 1.000",
+        "link": "https://www.ambito.com/deportes/cristiano-ronaldo-le-dio-un-nuevo-titulo-al-al-nassr-cuantos-goles-le-faltan-los-1000-n6359282",
+        "imagen": "https://media.ambito.com/p/b45c0481c26fc1c30bee45a7e38ced9d/adjuntos/239/imagenes/043/853/0043853504/1200x675/731x530:751x550/cristiano-ronaldo-supercopa-arabia-2026.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 23 Dec 2026 17:47:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 20:33:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -275,11 +275,11 @@
         "fecha": "Wed, 23 Dec 2026 20:31:00 -0300"
       },
       {
-        "titulo": "Córdoba: condenaron a 19 años de cárcel a una mujer trans por abusar de siete presas y ordenaron anular su cambio de nombre y sexo",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/cordoba-condenaron-a-19-anos-de-carcel-a-una-mujer-trans-por-abusar-de-siete-presas-y-ordenaron-anular-su-cambio-de-nombre-y-sexo/",
-        "imagen": "https://www.infobae.com/resizer/v2/HIR4SZHVCJAKZFPADTXM3H3HNY.jpg?auth=46cc0de3e406ba8912a2652152acefa5a6dee34ccbb88e122b9e8cfc4bb651e0&smart=true&width=1980&height=1080",
+        "titulo": "Una patente robada activó una persecución que terminó con dos detenidos armados y con chalecos policiales en Ituzaingó",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/una-patente-robada-activo-una-persecucion-que-termino-con-dos-detenidos-armados-y-con-chalecos-policiales-en-ituzaingo/",
+        "imagen": "https://www.infobae.com/resizer/v2/DZ5PKFLS7NB6PDCMBHGNJFFICU.jpg?auth=db9dda13d449245061a1ebcf4f5f60534a1cdaeab1ed8ffffc4c08f291ddb246&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 23:20:26 +0000"
+        "fecha": "Wed, 23 Dec 2026 23:33:17 +0000"
       },
       {
         "titulo": "Pánico en la ruta: un operativo de control terminó con un tiroteo entre gendarmes y narcos cerca de San Antonio de Areco",
@@ -296,11 +296,11 @@
         "fecha": "Wed, 23 Dec 2026 20:23:00 -0300"
       },
       {
-        "titulo": "Polémica en Chaco: lo detuvieron por una violenta entradera a una jubilada y quedó libre tras un acuerdo económico con la víctima",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/polemica-en-chaco-lo-detuvieron-por-una-violenta-entradera-a-una-jubilada-y-quedo-libre-tras-un-acuerdo-economico-con-la-victima/",
-        "imagen": "https://www.infobae.com/resizer/v2/QHQZWJXATFCQDMIWEH7TKZK76M.jpg?auth=d5cae6de1cac9d6a9fb0d72b7d775706f01b716a4c2044fbe4dd86692dc1e7bf&smart=true&width=1920&height=1080",
+        "titulo": "Córdoba: condenaron a 19 años de cárcel a una mujer trans por abusar de siete presas y ordenaron anular su cambio de nombre y sexo",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/cordoba-condenaron-a-19-anos-de-carcel-a-una-mujer-trans-por-abusar-de-siete-presas-y-ordenaron-anular-su-cambio-de-nombre-y-sexo/",
+        "imagen": "https://www.infobae.com/resizer/v2/HIR4SZHVCJAKZFPADTXM3H3HNY.jpg?auth=46cc0de3e406ba8912a2652152acefa5a6dee34ccbb88e122b9e8cfc4bb651e0&smart=true&width=1980&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 22:08:34 +0000"
+        "fecha": "Wed, 23 Dec 2026 23:20:26 +0000"
       },
       {
         "titulo": "Por unanimidad, el Consejo de la Magistratura rechazó el jury a la jueza que declaró inconstitucional la baja de la edad de imputabilidad en la Ciudad",
@@ -317,11 +317,11 @@
         "fecha": "Wed, 23 Dec 2026 19:27:00 -0300"
       },
       {
-        "titulo": "Fuga y persecución en el Acceso Oeste: cayeron tres hombres con un revólver, cocaína, dólares y pesos",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/fuga-y-persecucion-en-el-acceso-oeste-cayeron-tres-hombres-con-un-revolver-cocaina-dolares-y-pesos/",
-        "imagen": "https://www.infobae.com/resizer/v2/RFREE5VUK5GSHN7XHHYVS4SJHA.jpg?auth=ddd9da641538a71b6902db21f408aa5c06cbb39cb470b5e0b413c8c541856999&smart=true&width=1920&height=1080",
+        "titulo": "Polémica en Chaco: lo detuvieron por una violenta entradera a una jubilada y quedó libre tras un acuerdo económico con la víctima",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/polemica-en-chaco-lo-detuvieron-por-una-violenta-entradera-a-una-jubilada-y-quedo-libre-tras-un-acuerdo-economico-con-la-victima/",
+        "imagen": "https://www.infobae.com/resizer/v2/QHQZWJXATFCQDMIWEH7TKZK76M.jpg?auth=d5cae6de1cac9d6a9fb0d72b7d775706f01b716a4c2044fbe4dd86692dc1e7bf&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 21:19:34 +0000"
+        "fecha": "Wed, 23 Dec 2026 22:08:34 +0000"
       },
       {
         "titulo": "La sorpresiva decisión en medio del juicio por homicidio y lesiones al médico Aníbal Lotocki que disparó la polémica",
@@ -338,11 +338,11 @@
         "fecha": "Wed, 23 Dec 2026 18:34:00 -0300"
       },
       {
-        "titulo": "Detuvieron a tres sospechosos por el envío de un paquete explosivo a una sucursal de Mercado Libre: tenían otro artefacto casero",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/detuvieron-a-tres-sospechosos-por-el-envio-de-un-paquete-explosivo-a-una-sucursal-de-mercado-libre-tenian-otro-artefacto-casero/",
-        "imagen": "https://www.infobae.com/resizer/v2/KAYFWIEY5ND6RNJRY6RDQJ3F6U.jpg?auth=ab6215948d96bc84367c835a630050408a234db2ad05208ecc2bda589bb25424&smart=true&width=1280&height=960",
+        "titulo": "Fuga y persecución en el Acceso Oeste: cayeron tres hombres con un revólver, cocaína, dólares y pesos",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/fuga-y-persecucion-en-el-acceso-oeste-cayeron-tres-hombres-con-un-revolver-cocaina-dolares-y-pesos/",
+        "imagen": "https://www.infobae.com/resizer/v2/RFREE5VUK5GSHN7XHHYVS4SJHA.jpg?auth=ddd9da641538a71b6902db21f408aa5c06cbb39cb470b5e0b413c8c541856999&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 19:42:28 +0000"
+        "fecha": "Wed, 23 Dec 2026 21:19:34 +0000"
       }
     ],
     "internacional": [
@@ -356,7 +356,7 @@
       {
         "titulo": "Scott Bessent confirmó que Estados Unidos y China extendieron la tregua arancelaria",
         "link": "https://www.c5n.com/mundo/scott-bessent-confirmo-que-estados-unidos-y-china-extendieron-la-tregua-arancelaria-n257960",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ab9c63384bc6244aab32fcc56f8b8c73/adjuntos/326/imagenes/000/418/0000418175/1200x675/smart/trump-y-xi-jimping.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 20:29:00 -0300"
       },
@@ -384,7 +384,7 @@
       {
         "titulo": "Desbaratan en Brasil un plan para realizar una serie de atentados durante la asunción de Lula da Silva",
         "link": "https://www.c5n.com/mundo/desbaratan-brasil-un-plan-realizar-una-serie-atentados-la-asuncion-lula-da-silva-n257949",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/8e6add7077599cf2c902b255569f10c8/adjuntos/326/imagenes/000/401/0000401323/1200x675/smart/lula-planalto.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 18:49:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Trágico alud en Perú: asciende a 54 el número de muertos y a 60 el de desaparecidos",
         "link": "https://www.c5n.com/mundo/tragico-alud-peru-asciende-54-el-numero-muertos-y-60-el-desaparecidos-n257947",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/7f13a7683d2bc69d3f25921677a95aa4/adjuntos/326/imagenes/000/418/0000418093/1200x675/smart/peru-alud.png",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 18:23:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Wed, 23 Dec 2026 11:10:00 -0300"
       },
       {
-        "titulo": "Claude ya puede guardar tus contraseñas e iniciar sesión por ti: qué riesgos reconoce Anthropic",
-        "link": "https://www.infobae.com/tecno/2026/12/23/claude-ya-puede-guardar-tus-contrasenas-e-iniciar-sesion-por-ti-que-riesgos-reconoce-anthropic/",
-        "imagen": "https://www.infobae.com/resizer/v2/EJ73V5T77ZBTBHHXFFRUTHJIKI.JPG?auth=e4e4f5348acfee936a453dffcf895ba4cdb58af489c04916c309719575cf624c&smart=true&width=4000&height=2668",
+        "titulo": "¿Jugar GTA fomenta conductas criminales? Esto encontró un estudio",
+        "link": "https://www.infobae.com/tecno/2026/12/23/jugar-gta-fomenta-conductas-criminales-esto-encontro-un-estudio/",
+        "imagen": "https://www.infobae.com/resizer/v2/TZTIAMABEVA4PCVFDVLI44CSCY.JPG?auth=6845dabfd53a08a1d65e23001ded2991b2d4df34256810d102ae7a8adc873918&smart=true&width=5671&height=3783",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 23:18:17 +0000"
+        "fecha": "Wed, 23 Dec 2026 23:36:51 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -545,13 +545,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
-      },
-      {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
@@ -568,11 +561,11 @@
         "fecha": "Tue, 22 Dec 2026 19:06:00 -0300"
       },
       {
-        "titulo": "Maratón de Las Guerreras K-pop en Navidad: así puedes encontrar todo su contenido adicional en Netflix",
-        "link": "https://www.infobae.com/tecno/2026/12/23/maraton-de-las-guerreras-k-pop-en-navidad-asi-puedes-encontrar-todo-su-contenido-adicional-en-netflix/",
-        "imagen": "https://www.infobae.com/resizer/v2/O3VHA7ECNJH35OW3FRVRBMX7QY.jpg?auth=a914e4de966ecc000ac9e70a1288706cbc7959974642c9a095776e56c53a0938&smart=true&width=1920&height=1080",
+        "titulo": "Claude ya puede guardar tus contraseñas e iniciar sesión por ti: qué riesgos reconoce Anthropic",
+        "link": "https://www.infobae.com/tecno/2026/12/23/claude-ya-puede-guardar-tus-contrasenas-e-iniciar-sesion-por-ti-que-riesgos-reconoce-anthropic/",
+        "imagen": "https://www.infobae.com/resizer/v2/EJ73V5T77ZBTBHHXFFRUTHJIKI.JPG?auth=e4e4f5348acfee936a453dffcf895ba4cdb58af489c04916c309719575cf624c&smart=true&width=4000&height=2668",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 23:14:03 +0000"
+        "fecha": "Wed, 23 Dec 2026 23:18:17 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -580,13 +573,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
-      },
-      {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/7d54019607532313684406c28f7e49ff/adjuntos/326/imagenes/000/417/0000417470/1200x675/smart/dario-amodei-antrhopic.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 18:09:00 -0300"
+      },
+      {
+        "titulo": "Maratón de Las Guerreras K-pop en Navidad: así puedes encontrar todo su contenido adicional en Netflix",
+        "link": "https://www.infobae.com/tecno/2026/12/23/maraton-de-las-guerreras-k-pop-en-navidad-asi-puedes-encontrar-todo-su-contenido-adicional-en-netflix/",
+        "imagen": "https://www.infobae.com/resizer/v2/O3VHA7ECNJH35OW3FRVRBMX7QY.jpg?auth=a914e4de966ecc000ac9e70a1288706cbc7959974642c9a095776e56c53a0938&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Tecno",
+        "fecha": "Wed, 23 Dec 2026 23:14:03 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Por deudas, el plantel de Gimnasia postergó el comienzo de la pretemporada en Estancia Chica",
-        "link": "https://www.eldia.com/deportes/por-deudas-el-plantel-de-gimnasia-postergo-el-comienzo-de-la-pretemporada-en-estancia-chica-deportes_1798067849",
+        "titulo": "Agrarias de la UNLP: se suman testimonios y cuestionamientos tras la denuncia contra el vicedecano",
+        "link": "https://www.eldia.com/la-ciudad/agrarias-de-la-unlp-se-suman-testimonios-y-cuestionamientos-tras-la-denuncia-contra-el-vicedecano-la-ciudad_1798068230",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 23:17:36 GMT"
+        "fecha": "Wed, 23 Dec 2026 23:23:58 GMT"
       },
       {
         "titulo": "Video: un micro chocó un auto estacionado en La Plata y el chofer siguió su recorrido sin parar",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "\"Bilardista\": la camiseta de Estudiantes volvió a aparecer en el despacho de Milei",
-        "link": "https://www.eldia.com/politica-y-economia/bilardista-la-camiseta-de-estudiantes-volvio-a-aparecer-en-el-despacho-de-milei-politica-y-economia_1798066506",
+        "titulo": "Ángel de Brito sorprendió al confirmar que abandona el streaming",
+        "link": "https://www.eldia.com/espectaculos/angel-de-brito-sorprendio-al-confirmar-que-abandona-el-streaming-espectaculos_1798067239",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 22:55:46 GMT"
+        "fecha": "Wed, 23 Dec 2026 23:07:19 GMT"
       },
       {
         "titulo": "La historia del periodista de La Plata que fue entrenador, dirigente y hoy atraviesa un difícil momento",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Los mercados tuvieron su rueda de paz navideña",
-        "link": "https://www.eldia.com/politica-y-economia/los-mercados-tuvieron-su-rueda-de-paz-navidena-politica-y-economia_1798065870",
+        "titulo": "Causa Hotesur - Los Sauces: por qué la UIF acusó a Cristina Kirchner de liderar una asociación ilícita",
+        "link": "https://www.eldia.com/politica-y-economia/causa-hotesur-los-sauces-por-que-la-uif-acuso-a-cristina-kirchner-de-liderar-una-asociacion-ilicita-politica-y-economia_1798066120",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 22:46:29 GMT"
+        "fecha": "Wed, 23 Dec 2026 22:49:16 GMT"
       }
     ]
   }
