@@ -1,74 +1,66 @@
 {
-  "actualizado": "2026-12-23T09:24:05.450203+00:00",
+  "actualizado": "2026-12-23T18:27:41.973826+00:00",
   "merval": {
     "subas": [
       {
-        "simbolo": "YPF",
-        "porcentaje": 3.89262
-      },
-      {
-        "simbolo": "BBAR",
-        "porcentaje": 2.7478
+        "simbolo": "CRESY",
+        "porcentaje": 3.20665
       },
       {
         "simbolo": "TX",
-        "porcentaje": 1.44342
-      },
-      {
-        "simbolo": "SUPV",
-        "porcentaje": 1.39616
-      },
-      {
-        "simbolo": "PAM",
-        "porcentaje": 1.08063
+        "porcentaje": 1.23316
       }
     ],
     "bajas": [
       {
-        "simbolo": "CRESY",
-        "porcentaje": -0.94117557
+        "simbolo": "SUPV",
+        "porcentaje": -3.5284
+      },
+      {
+        "simbolo": "YPF",
+        "porcentaje": -3.42377
+      },
+      {
+        "simbolo": "BBAR",
+        "porcentaje": -3.24738
       },
       {
         "simbolo": "BMA",
-        "porcentaje": -0.36047421
+        "porcentaje": -1.63625
+      },
+      {
+        "simbolo": "GGAL",
+        "porcentaje": -1.10701
       }
     ]
   },
   "dowjones": {
     "subas": [
       {
-        "simbolo": "HD",
-        "porcentaje": 0.87922973
+        "simbolo": "NVDA",
+        "porcentaje": 2.55689
       },
       {
-        "simbolo": "MCD",
-        "porcentaje": 0.84179692
-      },
-      {
-        "simbolo": "KO",
-        "porcentaje": 0.53890925
+        "simbolo": "CAT",
+        "porcentaje": 1.33897
       },
       {
         "simbolo": "JPM",
-        "porcentaje": 0.5131917
+        "porcentaje": 0.57398374
       },
       {
-        "simbolo": "MSFT",
-        "porcentaje": 0.032695504
+        "simbolo": "MCD",
+        "porcentaje": 0.38392319
+      },
+      {
+        "simbolo": "KO",
+        "porcentaje": 0.3591351
       }
     ],
     "bajas": [
       {
-        "simbolo": "NVDA",
-        "porcentaje": -4.60267
-      },
-      {
-        "simbolo": "CAT",
-        "porcentaje": -1.22455
-      },
-      {
-        "simbolo": "AAPL",
-        "porcentaje": -0.13742324
+        "simbolo": "MSFT",
+        "porcentaje": -0.095880164
       }
     ]
   }
