@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-23T20:50:56.843704+00:00",
+  "actualizado": "2026-12-23T20:55:43.475450+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "Javier Milei: \"la postura de EEUU sobre Malvinas está fuera de lo normal\"",
         "link": "https://www.ambito.com/politica/javier-milei-la-postura-eeuu-malvinas-esta-fuera-lo-normal-n6359285",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/7eba8cd3ed792a5be4783124df165be2/adjuntos/239/imagenes/043/853/0043853552/1200x675/smart/milei-casa-rosada.jpg",
         "fuente": "Ámbito",
         "fecha": "Wed, 23 Dec 2026 17:39:00 -0300"
       },
@@ -28,14 +28,14 @@
         "link": "https://www.c5n.com/politica/entrevista-javier-milei-pedro-rosemblat-en-vivo-miercoles-23-diciembre-2026",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 17:45:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 17:49:00 -0300"
       },
       {
-        "titulo": "El tenso cruce entre Milei y Rosemblat cuando hablaron de la causa ANDIS: “Gracias a vos le cantaron alta coimera a mi hermana”",
-        "link": "https://www.infobae.com/politica/2026/12/23/el-tenso-cruce-entre-milei-y-rosemblat-cuando-hablaron-de-la-causa-andis-gracias-a-vos-le-cantaron-alta-coimera-a-mi-hermana/",
-        "imagen": "https://www.infobae.com/resizer/v2/KF7NLWVI6ZHVTMCKGKPO64CHBQ.jpg?auth=7208c33028cf06ed5723340f145ef8d85c1c3ff5f750317bb7aca514d20a88fb&smart=true&width=2000&height=1333",
+        "titulo": "Milei con Rosemblat: “Fue un error el tuit de LIBRA, pero no recibí plata para hacerlo”",
+        "link": "https://www.infobae.com/politica/2026/12/23/entrevista-a-milei-de-pedro-rosemblat-en-vivo-a-que-hora-es-como-verla-y-que-temas-abordara/",
+        "imagen": "https://www.infobae.com/resizer/v2/YMLLTQVWYFBKFCD7YBWENKCDNA.jpg?auth=2165b528b661b5300dc305ecfa8d441e8bd53b9b6395006e6de32a56318769c9&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 20:46:38 +0000"
+        "fecha": "Wed, 23 Dec 2026 20:52:11 +0000"
       },
       {
         "titulo": "Milei a Rosemblat: «A los jubilados no se les pega»",
@@ -66,18 +66,18 @@
         "fecha": "Wed, 23 Dec 2026 15:41:00 -0300"
       },
       {
-        "titulo": "La chicana de Pedro Rosemblat a Javier Milei sobre las elecciones: \"En algún momento perderán\"",
-        "link": "https://www.c5n.com/politica/la-chicana-pedro-rosemblat-javier-milei-las-elecciones-en-algun-momento-perderan-n257942",
+        "titulo": "Javier Milei dudó al definir \"patria\" durante la entrevista con Pedro Rosemblat: a qué la redujo",
+        "link": "https://www.c5n.com/politica/javier-milei-dudo-al-definir-patria-la-entrevista-pedro-rosemblat-que-la-redujo-n257943",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 17:10:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 17:48:00 -0300"
       },
       {
-        "titulo": "Javier Milei: “Reconozco que fue un error pensar que la guerra en Medio Oriente iba a ser más corta”",
-        "link": "https://www.infobae.com/politica/2026/12/23/javier-milei-admitio-un-error-con-respecto-a-la-guerra-en-medio-oriente-crei-que-iba-a-ser-mas-corta/",
-        "imagen": "https://www.infobae.com/resizer/v2/6DIUYCXSOJEUZDTLDJZ3E3Y6SY.jpg?auth=538413ebf67482685e87b4a0e52914ea01620a172adc972dc60aa101ac99bbf9&smart=true&width=1893&height=1065",
+        "titulo": "El tenso cruce entre Milei y Rosemblat cuando hablaron de la causa ANDIS: “Gracias a vos le cantaron alta coimera a mi hermana”",
+        "link": "https://www.infobae.com/politica/2026/12/23/el-tenso-cruce-entre-milei-y-rosemblat-cuando-hablaron-de-la-causa-andis-gracias-a-vos-le-cantaron-alta-coimera-a-mi-hermana/",
+        "imagen": "https://www.infobae.com/resizer/v2/KF7NLWVI6ZHVTMCKGKPO64CHBQ.jpg?auth=7208c33028cf06ed5723340f145ef8d85c1c3ff5f750317bb7aca514d20a88fb&smart=true&width=2000&height=1333",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 20:44:37 +0000"
+        "fecha": "Wed, 23 Dec 2026 20:46:38 +0000"
       },
       {
         "titulo": "Alerta en escuelas porteñas: el 100% de los edificios relevados incumple tareas obligatorias de mantenimiento",
@@ -175,11 +175,11 @@
     ],
     "deportes": [
       {
-        "titulo": "Guillermo Barros Schelotto inicia su ciclo en Racing: qué dijo en su presentación",
-        "link": "https://www.ambito.com/deportes/guillermo-barros-schelotto-inicia-su-ciclo-racing-presentacion-oficial-y-primera-practica-n6358968",
-        "imagen": "https://media.ambito.com/p/06ac27efa12c6e879ac615bc14282bfb/adjuntos/239/imagenes/043/852/0043852997/1200x675/952x223:972x243/guillermo-barros-schelotto-racing.jpg",
+        "titulo": "Las fuertes declaraciones de Diego Milito en la presentación de Guillermo Barros Schelotto en Racing: la revelación para 2027",
+        "link": "https://www.ambito.com/deportes/las-fuertes-declaraciones-diego-milito-la-presentacion-guillermo-barros-schelotto-racing-la-revelacion-2027-n6359261",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Wed, 23 Dec 2026 15:56:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 17:47:00 -0300"
       },
       {
         "titulo": "Faustino Oro, ganador del Olimpia de Oro: por qué el joven prodigio del ajedrez hizo méritos para un reconocimiento inevitable",
@@ -200,7 +200,7 @@
         "link": "https://www.infobae.com/deportes/2026/12/23/newells-y-real-madrid-disputaran-un-partido-de-leyendas-en-rosario-los-detalles/",
         "imagen": "https://www.infobae.com/resizer/v2/ULVMPWVCUVFHNE3H4AGHDKKLL4.png?auth=d972d2f87dc6baa0d41da5b44c3af0cd23de92adbf1f27335d4d4fc44c7b4445&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 20:45:54 +0000"
+        "fecha": "Wed, 23 Dec 2026 20:52:00 +0000"
       },
       {
         "titulo": "Cómo está Aníbal Moreno a un mes de su operación y ¿llega a la pretemporada de River?",
@@ -214,7 +214,7 @@
         "link": "https://www.eldia.com/deportes/marchesin-esta-muy-cerca-de-ser-jugador-de-estudiantes-deportes_1798057867",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Wed, 23 Dec 2026 20:31:21 GMT"
+        "fecha": "Wed, 23 Dec 2026 20:51:24 GMT"
       },
       {
         "titulo": "Tras el escándalo, Faustino Oro recibirá el Olimpia de Oro: “Fue un lamentable error”",
@@ -231,6 +231,13 @@
         "fecha": "Wed, 23 Dec 2026 19:12:43 GMT"
       },
       {
+        "titulo": "La camiseta de Estudiantes sigue en el despacho de Javier Milei y volvió a quedar en escena",
+        "link": "https://www.0221.com.ar/estudiantes/la-camiseta-estudiantes-sigue-el-despacho-javier-milei-y-volvio-quedar-escena-n139461",
+        "imagen": "https://media.0221.com.ar/p/947c815bf537a66787a3bcc8031def69/adjuntos/357/imagenes/100/309/0100309563/1200x630/780x279:800x299/javier-milei-pedro-rosemblat-camiseta-estudiantes-casa-rosada.jpeg",
+        "fuente": "0221 Deportes",
+        "fecha": "Wed, 23 Dec 2026 17:47:00 -0300"
+      },
+      {
         "titulo": "Video: la respuesta de Guillermo Barros Schelotto sobre los rumores que vinculan a su hijo con Racing",
         "link": "https://www.0221.com.ar/gimnasia/video-la-respuesta-guillermo-barros-schelotto-los-rumores-que-vinculan-su-hijo-racing-n139457",
         "imagen": "https://media.0221.com.ar/p/731e3687549ced93f4360bee6ef50fa0/adjuntos/357/imagenes/100/309/0100309556/1200x630/535x315:555x335/nicolas-y-guillermo-barros-schelott-bosqueo.jpg",
@@ -245,18 +252,11 @@
         "fecha": "Wed, 23 Dec 2026 16:10:00 -0300"
       },
       {
-        "titulo": "Se pone al día: Gimnasia anunció la fecha del pago a sus empleados",
-        "link": "https://www.0221.com.ar/gimnasia/se-pone-al-dia-gimnasia-anuncio-la-fecha-del-pago-sus-empleados-n139447",
-        "imagen": "https://media.0221.com.ar/p/f134d06debbcec403c55db0e36b2a8d3/adjuntos/357/imagenes/100/255/0100255062/1200x630/1119x392:1139x412/sede-gimnasia.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Wed, 23 Dec 2026 14:44:00 -0300"
-      },
-      {
-        "titulo": "Escándalo en el tenis: suspendieron por siete años a un jugador japonés Akira Santillan por doping y manipulación de controles",
-        "link": "https://www.ambito.com/deportes/escandalo-el-tenis-suspendieron-siete-anos-un-jugador-japones-akira-santillan-doping-y-manipulacion-controles-n6359088",
-        "imagen": "https://media.ambito.com/p/a72873177902af39edb1574023c47104/adjuntos/239/imagenes/043/851/0043851941/1200x675/smart/akira-santillan.jpg",
+        "titulo": "Guillermo Barros Schelotto inicia su ciclo en Racing: qué dijo en su presentación",
+        "link": "https://www.ambito.com/deportes/guillermo-barros-schelotto-inicia-su-ciclo-racing-presentacion-oficial-y-primera-practica-n6358968",
+        "imagen": "https://media.ambito.com/p/06ac27efa12c6e879ac615bc14282bfb/adjuntos/239/imagenes/043/852/0043852997/1200x675/952x223:972x243/guillermo-barros-schelotto-racing.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 23 Dec 2026 12:15:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 15:56:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -442,7 +442,7 @@
       {
         "titulo": "Los mejores memes de la entrevista de Pedro Rosemblat a Javier Milei",
         "link": "https://www.c5n.com/ratingcero/los-mejores-memes-la-entrevista-pedro-rosemblat-javier-milei-n257932",
-        "imagen": "https://media.c5n.com/p/8cc9b607687b846b705e76c82b17b370/adjuntos/326/imagenes/000/418/0000418035/1200x675/smart/los-mejores-memes-milei-y-pedro-rosemblat.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 17:32:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Duelo de looks en la Casa Rosada: qué eligieron vestir Javier Milei y Pedro Rosemblat para la entrevista",
         "link": "https://www.c5n.com/ratingcero/duelo-looks-la-casa-rosada-que-eligieron-vestir-javier-milei-y-pedro-rosemblat-la-entrevista-n257939",
-        "imagen": "https://media.c5n.com/p/4e511c348db9bf81419d2e5ee8a9ebb3/adjuntos/326/imagenes/000/418/0000418049/1200x675/smart/pedro-y-milei.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 17:28:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Noviazgo bomba: Luck Ra habría iniciado un romance con una exparticipante de Gran Hermano",
         "link": "https://www.c5n.com/ratingcero/noviazgo-bomba-luck-ra-habria-iniciado-un-romance-una-exparticipante-gran-hermano-n257934",
-        "imagen": "https://media.c5n.com/p/3741f918afcbda6dafab01b4062a285f/adjuntos/326/imagenes/000/418/0000418030/1200x675/smart/luckra-y-titi.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 16:52:52 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/7d54019607532313684406c28f7e49ff/adjuntos/326/imagenes/000/417/0000417470/1200x675/smart/dario-amodei-antrhopic.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 18:09:00 -0300"
-      },
-      {
-        "titulo": "Récord de robos de criptomonedas en 2026: más de USD 10.000 millones",
-        "link": "https://www.infobae.com/tecno/2026/12/23/record-de-robos-de-criptomonedas-en-2026-mas-de-usd-10000-millones/",
-        "imagen": "https://www.infobae.com/resizer/v2/YE5DKABTPNBAPEB6FLS4VPAOD4.JPG?auth=a682ac12fa6f3a39681d9d3850404d61778723ed09b82d1e7ed6f7c9907e0907&smart=true&width=4641&height=3094",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 20:19:47 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
