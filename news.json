@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T04:41:01.512848+00:00",
+  "actualizado": "2026-12-23T04:45:58.158266+00:00",
   "categorias": {
     "politica": [
       {
@@ -210,6 +210,13 @@
         "fecha": "Wed, 23 Dec 2026 02:13:07 +0000"
       },
       {
+        "titulo": "Excursionistas y Arsenal, los rivales",
+        "link": "https://www.eldia.com/deportes/se-sorteo-el-fixture-de-la-copa-argentina-estudiantes-y-gimnasia-tienen-sus-rivales-confirmados-deportes_1797965698",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Wed, 23 Dec 2026 04:36:39 GMT"
+      },
+      {
         "titulo": "El paso de Alberto Poletti en fotos",
         "link": "https://www.eldia.com/deportes/el-paso-de-alberto-poletti-en-fotos-deportes_1797976490",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Tue, 22 Dec 2026 21:05:27 GMT"
-      },
-      {
-        "titulo": "Boca avanzó por Tiago Palacios pero Estudiantes no aceptó la oferta",
-        "link": "https://www.eldia.com/deportes/boca-avanzo-por-tiago-palacios-pero-estudiantes-no-acepto-la-oferta-deportes_1797972141",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Tue, 22 Dec 2026 20:42:36 GMT"
       },
       {
         "titulo": "Estudiantes espera una oferta de Boca por Tiago Palacios cercana a los 6 millones de dólares",
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Intel busca ganar terreno en China con un negocio de chips de IA por más de u$s20.000 millones",
         "link": "https://www.ambito.com/tecnologia/intel-busca-ganar-terreno-china-un-negocio-chips-ia-mas-us20000-millones-n6358514",
         "imagen": "https://media.ambito.com/p/cef520dfa70adabcb89881a64e3e8b46/adjuntos/239/imagenes/043/848/0043848265/1200x675/2363x925:2383x945/pentium_e2220_with_intel_i945gc_chipset.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "SpaceX lanzó Starship y enfrenta el desafío de recuperar el cohete completo por primera vez",
         "link": "https://www.ambito.com/tecnologia/spacex-lanzo-starship-y-enfrenta-el-desafio-recuperar-el-cohete-completo-primera-vez-n6358465",
         "imagen": "",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/5cd3d87bb99277ab52fa3ce61a79ad65/adjuntos/326/imagenes/000/417/0000417342/1200x675/smart/casamiento-ia.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 12:54:00 -0300"
-      },
-      {
-        "titulo": "Cómo pasar la memoria y el historial de ChatGPT o Claude a Gemini paso a paso",
-        "link": "https://www.infobae.com/tecno/2026/12/23/como-pasar-la-memoria-y-el-historial-de-chatgpt-o-claude-a-gemini-paso-a-paso/",
-        "imagen": "https://www.infobae.com/resizer/v2/S7HFQANAPFH35BYTCJBE4JOBUA.jpeg?auth=fb22719aaf6ffc3816b7977061ace66d25324cb40419cb846ef6f4d2f2ee23bc&smart=true&width=2720&height=1530",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 02:56:01 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
