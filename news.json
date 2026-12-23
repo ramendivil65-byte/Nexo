@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T22:10:58.969703+00:00",
+  "actualizado": "2026-12-23T22:14:54.692488+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Tensión en Casa Rosada: un hombre bloqueó el auto de Pedro Rosemblat tras la entrevista con Javier Milei",
         "link": "https://www.c5n.com/politica/tension-casa-rosada-un-hombre-bloqueo-el-auto-pedro-rosemblat-la-entrevista-javier-milei-n257952",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/15b9e55ffbe3884ff30bac17029c94ed/adjuntos/326/imagenes/000/418/0000418108/pedro-casa-rosada.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 19:01:00 -0300"
       },
@@ -35,7 +35,7 @@
         "link": "https://www.infobae.com/politica/2026/12/23/pedro-rosemblat-le-recrimino-a-javier-milei-sus-dichos-contra-lali-esposito-y-la-entrevista-tuvo-un-final-abrupto/",
         "imagen": "https://www.infobae.com/resizer/v2/CM2WAIDFEVGYVGWB5KQPIRL54I.jpg?auth=40466ea5ec0b4d608c7c3fb092da1d84ae91b3293b6ab772bdd134f5f0d84893&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 22:04:30 +0000"
+        "fecha": "Wed, 23 Dec 2026 22:11:51 +0000"
       },
       {
         "titulo": "Libertad de expresión y discursos de odio: un debate que reunió a Pablo Grillo y Julia Mengolini",
@@ -68,7 +68,7 @@
       {
         "titulo": "Javier Milei-Pedro Rosemblat: cuánta gente siguió la transmisión de la entrevista entre el Presidente y el conductor",
         "link": "https://www.c5n.com/politica/javier-milei-pedro-rosemblat-cuanta-gente-siguio-la-transmision-la-entrevista-el-presidente-y-el-conductor-n257935",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/cd12080e9d98ed42d446dff9f40ea625/adjuntos/326/imagenes/000/418/0000418025/1200x675/smart/pedro-milei.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 18:53:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Wed, 23 Dec 2026 11:10:00 -0300"
       },
       {
-        "titulo": "El personaje de GTA 6 que desató amenazas en la vida real contra su actor",
-        "link": "https://www.infobae.com/tecno/2026/12/23/el-personaje-de-gta-6-que-desato-amenazas-en-la-vida-real-contra-su-actor/",
-        "imagen": "https://www.infobae.com/resizer/v2/YEPNVNMZYJAOFMEBDZYM47WZCA.jpg?auth=eaec9deb7a890b547d7d13e5a2734b26f898ed78cba65d8c2c0d7cc083703ef4&smart=true&width=3840&height=2160",
+        "titulo": "“Los modelos ya son más inteligentes que las personas”: OpenAI pide una agencia federal para regular la IA",
+        "link": "https://www.infobae.com/tecno/2026/12/23/los-modelos-ya-son-mas-inteligentes-que-las-personas-openai-pide-una-agencia-federal-para-regular-la-ia/",
+        "imagen": "https://www.infobae.com/resizer/v2/KB54ZD6PHNF5HKZBK6DAKD3AHY.JPG?auth=c21eeba5be12fe513307e28db587e8afe0b073abd0d6dc94e29b065fd41b02ad&smart=true&width=5500&height=3673",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 22:00:00 +0000"
+        "fecha": "Wed, 23 Dec 2026 22:10:46 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -568,11 +568,11 @@
         "fecha": "Tue, 22 Dec 2026 19:06:00 -0300"
       },
       {
-        "titulo": "La carta secreta de Elon Musk a Tesla: 6 mandamientos radicales para ser más productivo",
-        "link": "https://www.infobae.com/tecno/2026/12/23/la-carta-secreta-de-elon-musk-a-tesla-6-mandamientos-radicales-para-ser-mas-productivo/",
-        "imagen": "https://www.infobae.com/resizer/v2/SIPIZ2Z3BVA57CE5CH7JOMFNXY.JPG?auth=e05b8c0bb68a39f65e45ac909ce56c6fd8fcfd13b1814cfa709d6c36daf3c865&smart=true&width=5596&height=3731",
+        "titulo": "El personaje de GTA 6 que desató amenazas en la vida real contra su actor",
+        "link": "https://www.infobae.com/tecno/2026/12/23/el-personaje-de-gta-6-que-desato-amenazas-en-la-vida-real-contra-su-actor/",
+        "imagen": "https://www.infobae.com/resizer/v2/YEPNVNMZYJAOFMEBDZYM47WZCA.jpg?auth=eaec9deb7a890b547d7d13e5a2734b26f898ed78cba65d8c2c0d7cc083703ef4&smart=true&width=3840&height=2160",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 21:49:19 +0000"
+        "fecha": "Wed, 23 Dec 2026 22:00:00 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Fuerte cruce entre Milei y Rosemblat por Lali Espósito: \"Le va bárbaro con mi gobierno\" y \"le hicieron una canallada\"",
-        "link": "https://www.eldia.com/politica-y-economia/fuerte-cruce-entre-milei-y-rosemblat-por-lali-esposito-le-va-barbaro-con-mi-gobierno-y-no-vive-del-estado-politica-y-economia_1798062884",
+        "titulo": "Con las Fiestas, la solidaridad dice también su presente",
+        "link": "https://www.eldia.com/opinion/con-las-fiestas-la-solidaridad-dice-tambien-su-presente-opinion_1798062358",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 21:58:55 GMT"
+        "fecha": "Wed, 23 Dec 2026 21:45:58 GMT"
       },
       {
         "titulo": "La historia del periodista de La Plata que fue entrenador, dirigente y hoy atraviesa un difícil momento",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "El Pincha ganó el clásico y festejó el campeonato",
-        "link": "https://www.eldia.com/deportes/el-pincha-gano-el-clasico-y-festejo-el-campeonato-deportes_1798062008",
+        "titulo": "Soledad Silveyra habló sobre la eutanasia y contó que le gustaría decidir cómo será el final de su vida",
+        "link": "https://www.eldia.com/espectaculos/soledad-silveyra-hablo-sobre-la-eutanasia-y-conto-que-le-gustaria-decidir-como-sera-el-final-de-su-vida-espectaculos_1798061771",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 21:40:10 GMT"
+        "fecha": "Wed, 23 Dec 2026 21:40:27 GMT"
       },
       {
         "titulo": "¿Cuáles son los servicios que dará el nuevo hospital veterinario que inauguró la Municipalidad de La Plata?",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Acusan a cinco personas de reclutar jóvenes sin techo para combatir por Rusia",
-        "link": "https://www.eldia.com/informacion-general/acusan-a-cinco-personas-de-reclutar-jovenes-sin-techo-para-combatir-por-rusia-informacion-general_1798061591",
+        "titulo": "Milei con Rosemblat | Jubilaciones, Perón, Malvinas y la causa Libra: las principales frases en la entrevista",
+        "link": "https://www.eldia.com/politica-y-economia/milei-con-rosemblat-jubilaciones-peron-malvinas-y-la-causa-libra-las-principales-frases-en-la-entrevista-politica-y-economia_1798060847",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 21:33:15 GMT"
+        "fecha": "Wed, 23 Dec 2026 21:21:40 GMT"
       }
     ]
   }
