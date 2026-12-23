@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-23T22:55:45.441073+00:00",
+  "actualizado": "2026-12-23T23:01:40.793270+00:00",
   "categorias": {
     "politica": [
       {
         "titulo": "Javier Milei admitió que la economía está en \"recesión técnica\", pero descartó un estancamiento",
         "link": "https://www.ambito.com/politica/mano-mano-javier-milei-y-pedro-rosemblat-casa-rosada-que-hora-es-la-entrevista-y-como-verla-vivo-n6358980",
-        "imagen": "https://media.ambito.com/p/804d9baad03e6068add4e86ec2476c72/adjuntos/239/imagenes/043/853/0043853149/1200x675/smart/image.png",
+        "imagen": "",
         "fuente": "Ámbito",
         "fecha": "Wed, 23 Dec 2026 19:15:00 -0300"
       },
@@ -38,7 +38,7 @@
         "fecha": "Wed, 23 Dec 2026 22:48:12 +0000"
       },
       {
-        "titulo": "El gremio de prensa y de reporteros gráficos respondió a las acusaciones de Milei",
+        "titulo": "El gremio de prensa y el de reporteros gráficos respondieron a las acusaciones de Milei",
         "link": "https://www.tiempoar.com.ar/ta_article/prensa-reporteros-graficos-milei/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
@@ -203,11 +203,11 @@
         "fecha": "Wed, 23 Dec 2026 22:05:35 +0000"
       },
       {
-        "titulo": "Mercado de pases: Guillermo llegó a Racing con un refuerzo",
-        "link": "https://www.ole.com.ar/futbol-primera/racing-mercado-pases-refuerzo-enzo-diaz-sao-paulo_0_rKiZkGLgtz.html",
-        "imagen": "https://www.ole.com.ar/images/2025/02/05/6FYwff1Ff_1200x630__1.jpg",
+        "titulo": "Oficial: Gustavo Quinteros es el nuevo entrenador de Vélez",
+        "link": "https://www.ole.com.ar/futbol-primera/oficial-gustavo-quinteros-nuevo-entrenador-dt-velez_0_c3aWJQeEwk.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/17/FrPt17aiS_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Wed, 23 Dec 2026 22:32:48 +0000"
+        "fecha": "Wed, 23 Dec 2026 22:42:13 +0000"
       },
       {
         "titulo": "Los nuevos egresados de la Escuela Perdernera",
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Una investigación de la UNLaM analiza cómo la IA podría optimizar el gasto público social",
+        "link": "https://www.ctys.com.ar/una-investigacion-de-la-unlam-analiza-como-la-ia-podria-optimizar-el-gasto-publico-social/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 18 Dec 2026 17:08:46 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
+        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/7d54019607532313684406c28f7e49ff/adjuntos/326/imagenes/000/417/0000417470/1200x675/smart/dario-amodei-antrhopic.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 18:09:00 -0300"
-      },
-      {
-        "titulo": "“Los modelos ya son más inteligentes que las personas”: OpenAI pide una agencia federal para regular la IA",
-        "link": "https://www.infobae.com/tecno/2026/12/23/los-modelos-ya-son-mas-inteligentes-que-las-personas-openai-pide-una-agencia-federal-para-regular-la-ia/",
-        "imagen": "https://www.infobae.com/resizer/v2/KB54ZD6PHNF5HKZBK6DAKD3AHY.JPG?auth=c21eeba5be12fe513307e28db587e8afe0b073abd0d6dc94e29b065fd41b02ad&smart=true&width=5500&height=3673",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 22:19:28 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Los mercados tuvieron su rueda de paz navideña",
-        "link": "https://www.eldia.com/politica-y-economia/los-mercados-tuvieron-su-rueda-de-paz-navidena-politica-y-economia_1798065870",
+        "titulo": "Causa Hotesur - Los Sauces: por qué la UIF acusó a Cristina Kirchner de liderar una asociación ilícita",
+        "link": "https://www.eldia.com/politica-y-economia/causa-hotesur-los-sauces-por-que-la-uif-acuso-a-cristina-kirchner-de-liderar-una-asociacion-ilicita-politica-y-economia_1798066120",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 22:46:29 GMT"
+        "fecha": "Wed, 23 Dec 2026 22:49:16 GMT"
       },
       {
         "titulo": "La historia del periodista de La Plata que fue entrenador, dirigente y hoy atraviesa un difícil momento",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Los nuevos egresados de la Escuela Perdernera",
-        "link": "https://www.eldia.com/deportes/los-nuevos-egresados-de-la-escuela-perdernera-deportes_1798064646",
+        "titulo": "Mañana los bancos abrirán sus puertas",
+        "link": "https://www.eldia.com/politica-y-economia/manana-los-bancos-abriran-sus-puertas-politica-y-economia_1798065740",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 22:24:10 GMT"
+        "fecha": "Wed, 23 Dec 2026 22:42:20 GMT"
       },
       {
         "titulo": "¿Cuáles son los servicios que dará el nuevo hospital veterinario que inauguró la Municipalidad de La Plata?",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Fuerte cruce entre Milei y Rosemblat por Lali Espósito: \"Le va bárbaro con mi gobierno\" y \"le hicieron una canallada\"",
-        "link": "https://www.eldia.com/politica-y-economia/fuerte-cruce-entre-milei-y-rosemblat-por-lali-esposito-le-va-barbaro-con-mi-gobierno-y-no-vive-del-estado-politica-y-economia_1798062884",
+        "titulo": "Sorteo Gordo de Navidad 2026",
+        "link": "https://www.eldia.com/informacion-general/sorteo-gordo-de-navidad-2026-informacion-general_1798064193",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 21:58:55 GMT"
+        "fecha": "Wed, 23 Dec 2026 22:16:36 GMT"
       }
     ]
   }
