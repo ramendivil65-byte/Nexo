@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T02:31:18.238052+00:00",
+  "actualizado": "2026-12-23T02:35:47.215956+00:00",
   "categorias": {
     "politica": [
       {
@@ -442,7 +442,7 @@
       {
         "titulo": "Clint Eastwood, el actor y director que reinventó el cine clásico y se convirtió en una leyenda de Hollywood",
         "link": "https://www.c5n.com/ratingcero/clint-eastwood-el-actor-y-director-que-reinvento-el-cine-clasico-y-se-convirtio-una-leyenda-hollywood-n257869",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/f1ed8ec9eb1fc2fda103fca20c02a247/adjuntos/326/imagenes/000/315/0000315181/1200x675/smart/clint-eastwood.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 23:26:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "De qué murió Clint Eastwood, legendario actor y director estadounidense",
         "link": "https://www.c5n.com/ratingcero/de-que-murio-clint-eastwood-legendario-actor-y-director-estadounidense-n257868",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/f3eaa353eb0a6bf488167bc6a6570fa7/adjuntos/326/imagenes/000/417/0000417754/1200x675/smart/clint-eastwood.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 23:09:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Murió Clint Eastwood: la leyenda de Hollywood tenía 96 años",
         "link": "https://www.c5n.com/ratingcero/murio-clint-eastwood-la-leyenda-hollywood-tenia-96-anos-n257866",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/414e36b2f288899cb8dd554780ada071/adjuntos/326/imagenes/000/395/0000395501/1200x675/smart/clint-eastwood.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 22:47:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Intel busca ganar terreno en China con un negocio de chips de IA por más de u$s20.000 millones",
         "link": "https://www.ambito.com/tecnologia/intel-busca-ganar-terreno-china-un-negocio-chips-ia-mas-us20000-millones-n6358514",
         "imagen": "https://media.ambito.com/p/cef520dfa70adabcb89881a64e3e8b46/adjuntos/239/imagenes/043/848/0043848265/1200x675/2363x925:2383x945/pentium_e2220_with_intel_i945gc_chipset.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "SpaceX lanzó Starship y enfrenta el desafío de recuperar el cohete completo por primera vez",
         "link": "https://www.ambito.com/tecnologia/spacex-lanzo-starship-y-enfrenta-el-desafio-recuperar-el-cohete-completo-primera-vez-n6358465",
         "imagen": "",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/5cd3d87bb99277ab52fa3ce61a79ad65/adjuntos/326/imagenes/000/417/0000417342/1200x675/smart/casamiento-ia.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 12:54:00 -0300"
-      },
-      {
-        "titulo": "Apple reconoció que violó la ley de Corea del Sur por obligar a usar su sistema de pago",
-        "link": "https://www.infobae.com/tecno/2026/12/23/apple-reconocio-que-violo-la-ley-de-corea-del-sur-por-obligar-a-usar-su-sistema-de-pago/",
-        "imagen": "https://www.infobae.com/resizer/v2/PHCHN5TSPZGIVN6GNR3PNRZOTQ.JPG?auth=ffd345b74bbe46b67903bb8dd0d8bf44564d7c2bf51df4fb0b0e064925613962&smart=true&width=3500&height=2334",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 02:01:40 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
