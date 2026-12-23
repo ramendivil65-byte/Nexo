@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T06:31:16.975336+00:00",
+  "actualizado": "2026-12-23T06:36:04.003322+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Intel busca ganar terreno en China con un negocio de chips de IA por más de u$s20.000 millones",
         "link": "https://www.ambito.com/tecnologia/intel-busca-ganar-terreno-china-un-negocio-chips-ia-mas-us20000-millones-n6358514",
         "imagen": "https://media.ambito.com/p/cef520dfa70adabcb89881a64e3e8b46/adjuntos/239/imagenes/043/848/0043848265/1200x675/2363x925:2383x945/pentium_e2220_with_intel_i945gc_chipset.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "SpaceX lanzó Starship y enfrenta el desafío de recuperar el cohete completo por primera vez",
         "link": "https://www.ambito.com/tecnologia/spacex-lanzo-starship-y-enfrenta-el-desafio-recuperar-el-cohete-completo-primera-vez-n6358465",
         "imagen": "",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/5cd3d87bb99277ab52fa3ce61a79ad65/adjuntos/326/imagenes/000/417/0000417342/1200x675/smart/casamiento-ia.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 12:54:00 -0300"
+      },
+      {
+        "titulo": "Bono de USD 1.000 de Uber para hijos de conductores: requisitos, países incluidos y la letra pequeña que debes revisar",
+        "link": "https://www.infobae.com/tecno/2026/12/23/bono-de-usd-1000-de-uber-para-hijos-de-conductores-requisitos-paises-incluidos-y-la-letra-pequena-que-debes-revisar/",
+        "imagen": "https://www.infobae.com/resizer/v2/MTVGXDXOPRCFFFMO7WL2XAXZIA.JPG?auth=57cec448ae9150350a4112a2775228a62cc40b914c05404b5dd15ce81a29b1e9&smart=true&width=3000&height=1688",
+        "fuente": "Infobae Tecno",
+        "fecha": "Wed, 23 Dec 2026 04:32:58 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
