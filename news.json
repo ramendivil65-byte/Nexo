@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T10:16:15.512755+00:00",
+  "actualizado": "2026-12-23T10:20:56.491613+00:00",
   "categorias": {
     "politica": [
       {
@@ -124,11 +124,11 @@
         "fecha": "Tue, 22 Dec 2026 18:48:05 +0000"
       },
       {
-        "titulo": "Javier Milei explicó por qué su programa económico evitó \"una catástrofe muchísimo peor que la del 2001-2002\"",
-        "link": "https://www.ambito.com/economia/javier-milei-explico-que-su-programa-economico-evito-una-catastrofe-muchisimo-peor-que-la-del-2001-2002-n6358894",
-        "imagen": "https://media.ambito.com/p/1e44c5e16d8b1129ddf556c5764402fa/adjuntos/239/imagenes/043/850/0043850672/1200x675/smart/milei-captura-cadena.jpg",
+        "titulo": "La inversión privada se hundió 16,8% desde inicios de 2025, su mayor caída en dos décadas: qué esperar en 2027",
+        "link": "https://www.ambito.com/economia/la-inversion-privada-se-hundio-168-inicios-2025-su-mayor-caida-dos-decadas-que-esperar-2027-n6358766",
+        "imagen": "https://media.ambito.com/p/278e054c98c487a5cb6f87590dfac583/adjuntos/239/imagenes/043/780/0043780030/1200x675/2250x2026:2270x2046/construccion-belgrano-propiedades.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 23 Dec 2026 00:06:10 -0300"
+        "fecha": "Wed, 23 Dec 2026 07:00:00 -0300"
       },
       {
         "titulo": "La privatización de AySA ya es un hecho: los nuevos dueños pagaron cash US$ 340 millones",
@@ -163,7 +163,7 @@
         "link": "https://www.ambito.com/economia/el-gobierno-concreto-la-venta-aysa-us340-millones-n6358895",
         "imagen": "https://media.ambito.com/p/12422de54e5c7587c8a049499d92af90/adjuntos/239/imagenes/043/040/0043040954/aysajpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Tue, 22 Dec 2026 22:22:43 -0300"
+        "fecha": "Tue, 22 Dec 2026 22:10:55 -0300"
       },
       {
         "titulo": "Las tenencias de los argentinos en dólares aumentaron 4,3% en un año",
@@ -270,7 +270,7 @@
       {
         "titulo": "Cortes en el AMBA: a qué hora vuelve la luz",
         "link": "https://www.c5n.com/sociedad/cortes-el-amba-que-hora-vuelve-la-luz-n257873",
-        "imagen": "https://media.c5n.com/p/54ff9b14d8642cf8b7738bc20835ab5e/adjuntos/326/imagenes/000/314/0000314473/1200x675/smart/cortes-luz.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 00:15:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Cortes de luz en el AMBA: casi 40.000 usuarios afectados en plena ola de calor",
         "link": "https://www.c5n.com/sociedad/cortes-luz-el-amba-casi-40000-usuarios-afectados-plena-ola-calor-n257872",
-        "imagen": "https://media.c5n.com/p/50d3d7fcbcc9fd2dd35106a9a4ad867c/adjuntos/326/imagenes/000/246/0000246900/1200x675/smart/cortes-luz-caba-electricidad.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 00:08:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Qué es el \"reto marrón\", el escatológico desafío viral que se puso de moda en algunos clubes de Rosario",
         "link": "https://www.c5n.com/sociedad/que-es-el-reto-marron-el-escatologico-desafio-viral-que-se-puso-moda-algunos-clubes-rosario-n257863",
-        "imagen": "https://media.c5n.com/p/3c4b5399b4528acd9d406e14739021a6/adjuntos/326/imagenes/000/417/0000417732/1200x675/smart/piletas-clubes-rosario.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 22:28:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "La tristeza de Guillermo Coppola tras las condenas por la muerte de Diego Maradona: \"Es un día de mierda\"",
         "link": "https://www.c5n.com/sociedad/la-tristeza-guillermo-coppola-las-condenas-la-muerte-diego-maradona-es-un-dia-mierda-n257848",
-        "imagen": "https://media.c5n.com/p/f9ef1eabc7b97077dcf94abebfd07479/adjuntos/326/imagenes/000/417/0000417613/1200x675/smart/diego-maradona-y-guillermo-coppola.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 20:48:00 -0300"
       },
@@ -465,7 +465,7 @@
         "link": "https://www.ambito.com/espectaculos/murio-clint-eastwood-los-96-anos-actor-y-director-que-se-convirtio-leyenda-hollywood-n6358908",
         "imagen": "https://media.ambito.com/p/e41ebac03ab79f26b64e83e6a807fb53/adjuntos/239/imagenes/043/297/0043297543/clint-eastwood.png",
         "fuente": "Ámbito",
-        "fecha": "Tue, 22 Dec 2026 23:37:00 -0300"
+        "fecha": "Tue, 22 Dec 2026 23:41:09 -0300"
       },
       {
         "titulo": "Murió Clint Eastwood: cuáles fueron las últimas películas como director y actor",
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Un antiviral contra la gripe es eficaz si se toma dentro de los dos días de los síntomas, pero no mejora la supervivencia en casos críticos",
+        "link": "https://www.infobae.com/salud/2026/12/17/tamiflu-no-mejora-la-supervivencia-de-pacientes-con-influenza-en-estado-critico-y-podria-aumentar-el-riesgo-de-muerte/",
+        "imagen": "https://www.infobae.com/resizer/v2/NEJMFH5D7FAQVIFY4SDZZ6UU6I.jpg?auth=e50aa93734aebae4417e07a73cbf3b72e749804218bc5bf97f35dfef8b4d7390&smart=true&width=4378&height=2462",
+        "fuente": "Infobae Salud",
+        "fecha": "Wed, 23 Dec 2026 10:18:24 +0000"
+      },
+      {
         "titulo": "Cuáles son los 7 beneficios de incorporar los garbanzos a la dieta diaria según la ciencia",
         "link": "https://www.infobae.com/salud/2026/12/23/cuales-son-los-7-beneficios-de-incorporar-los-garbanzos-a-la-dieta-diaria-segun-la-ciencia/",
         "imagen": "https://www.infobae.com/resizer/v2/CDHELPZYWZALLIHOYS5VHH5ZGA.png?auth=c56ba056a9c9278b8ba6ce794f2b95b14fccc60e0e004736edcf3fb69647abac&smart=true&width=2752&height=1536",
@@ -810,13 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/U3322RCSDNC5FFMHOF6P3D3LDU.png?auth=579a9de86090fad1acac900f52231c3187ed2e159c21755f663772890999e472&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Tue, 22 Dec 2026 18:41:40 +0000"
-      },
-      {
-        "titulo": "Las lecciones médicas del caso Maradona: el peligro de tratar al mito y descuidar al paciente",
-        "link": "https://www.infobae.com/salud/2026/12/22/las-lecciones-medicas-del-caso-maradona-el-peligro-de-tratar-al-mito-y-descuidar-al-paciente/",
-        "imagen": "https://www.infobae.com/resizer/v2/TLYZOCYY7LOQLOIMWST6ADOZEM.jpg?auth=8f60d749b87c7a43f9499f5efaf55f70936fa65704915250615ea91300fd8db3&smart=true&width=800&height=555",
-        "fuente": "Infobae Salud",
-        "fecha": "Tue, 22 Dec 2026 17:38:38 +0000"
       }
     ],
     "local": [
