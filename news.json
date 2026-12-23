@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T12:40:59.961400+00:00",
+  "actualizado": "2026-12-23T12:45:58.328146+00:00",
   "categorias": {
     "politica": [
       {
@@ -442,7 +442,7 @@
       {
         "titulo": "Fueron pareja, se separaron tras una fuerte crisis y ahora volvieron a intentarlo: \"Por tercera vez\"",
         "link": "https://www.c5n.com/ratingcero/fueron-pareja-se-separaron-una-fuerte-crisis-y-ahora-volvieron-intentarlo-por-tercera-vez-n257886",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/5f3ff09371832b306b97a3185fd71895/adjuntos/326/imagenes/000/417/0000417810/1200x675/smart/leuco-martinez.png",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 09:19:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "La emotiva despedida de Arnold Schwarzenegger a Clint Eastwood: \"El hombre en la pantalla se convirtió en mi amigo\"",
         "link": "https://www.c5n.com/ratingcero/la-emotiva-despedida-arnold-schwarzenegger-clint-eastwood-el-hombre-la-pantalla-se-convirtio-mi-amigo-n257888",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/7f4e6227512d5c97e8083faaa39565eb/adjuntos/326/imagenes/000/417/0000417814/1200x675/smart/clint-eastwood-y-arnold-schwarzenegger.png",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 09:16:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Se conocieron las últimas fotos familiares de Clint Eastwood antes de su muerte",
         "link": "https://www.c5n.com/ratingcero/se-conocieron-las-ultimas-fotos-familiares-clint-eastwood-antes-su-muerte-n257885",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/dd68bbd0af39752eb159d4609f1b9b71/adjuntos/326/imagenes/000/417/0000417809/1200x675/smart/clint-eastwood.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 08:54:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Intel busca ganar terreno en China con un negocio de chips de IA por más de u$s20.000 millones",
         "link": "https://www.ambito.com/tecnologia/intel-busca-ganar-terreno-china-un-negocio-chips-ia-mas-us20000-millones-n6358514",
         "imagen": "https://media.ambito.com/p/cef520dfa70adabcb89881a64e3e8b46/adjuntos/239/imagenes/043/848/0043848265/1200x675/2363x925:2383x945/pentium_e2220_with_intel_i945gc_chipset.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "SpaceX lanzó Starship y enfrenta el desafío de recuperar el cohete completo por primera vez",
         "link": "https://www.ambito.com/tecnologia/spacex-lanzo-starship-y-enfrenta-el-desafio-recuperar-el-cohete-completo-primera-vez-n6358465",
         "imagen": "",
@@ -587,29 +601,15 @@
         "imagen": "https://media.c5n.com/p/5cd3d87bb99277ab52fa3ce61a79ad65/adjuntos/326/imagenes/000/417/0000417342/1200x675/smart/casamiento-ia.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 12:54:00 -0300"
-      },
-      {
-        "titulo": "Se filtran los diseños del iPhone 18, iPhone 18e y iPhone Air 2 antes de su lanzamiento",
-        "link": "https://www.infobae.com/tecno/2026/12/23/se-filtran-los-disenos-del-iphone-18-iphone-18e-y-iphone-air-2-antes-de-su-lanzamiento/",
-        "imagen": "https://www.infobae.com/resizer/v2/AGLHCF5BFBBTJGKZXJD2D7I67I.png?auth=d76296c2c626f7a5009600792098c4bc5ea5f3bbf56206bdcdc7bff5601e0cea&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 11:51:47 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
       {
-        "titulo": "Chevrolet tendrá una nueva pick-up compacta basada en Captiva que va por Maverick, Rampage y Niagara",
-        "link": "https://parabrisas.perfil.com/noticias/autos/chevrolet-pick-up-compacta-captiva-maverick-rampage-niagara-montana-argentina-2028-hibrida-brasil.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/chevrolet-captiva-pick-up-2379737.jpg",
+        "titulo": "Stellantis lanzó el Summer Car Show 2027 en la Costa Atlántica: sedes, fechas, horarios y todos los autos exhibidos",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/stellantis-lanzo-el-summer-car-show-2027-en-la-costa-atlantica-sedes-fechas-horarios-y-todos-los-autos-exhibidos.phtml",
+        "imagen": "https://fotos.perfil.com/2026/01/26/trim/540/304/summer-car-show-2175517.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Wed, 23 Dec 2026 03:01:00 GMT"
+        "fecha": "Wed, 23 Dec 2026 12:27:28 GMT"
       },
       {
         "titulo": "Casi $60.000 de multa por no llevar matafuegos vigente o balizas: qué dice la ley",
@@ -619,9 +619,9 @@
         "fecha": "2026-12-23T09:16:43-03:00"
       },
       {
-        "titulo": "Alpine presentó la fecha de lanzamiento del A527: el nuevo auto de Franco Colapinto para la F1 2027",
-        "link": "https://parabrisas.perfil.com/noticias/formula-1/alpine-fecha-de-lanzamiento-a527-nuevo-auto-franco-colapinto-f1-2027-gucci.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/gucci-racing-alpine-formula-one-team-2379739.jpg",
+        "titulo": "Chevrolet tendrá una nueva pick-up compacta basada en Captiva que va por Maverick, Rampage y Niagara",
+        "link": "https://parabrisas.perfil.com/noticias/autos/chevrolet-pick-up-compacta-captiva-maverick-rampage-niagara-montana-argentina-2028-hibrida-brasil.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/chevrolet-captiva-pick-up-2379737.jpg",
         "fuente": "Parabrisas",
         "fecha": "Wed, 23 Dec 2026 03:01:00 GMT"
       },
@@ -633,11 +633,11 @@
         "fecha": "2026-12-22T20:59:16-03:00"
       },
       {
-        "titulo": "Así son las nuevas Moto Morini Rumble 350 y Sport 350",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/asi-son-las-nuevas-moto-morini-rumble-350-y-sport-350.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/22/trim/540/304/asi-son-las-nuevas-moto-morini-rumble-350-y-sport-350-2379171.jpg",
+        "titulo": "Alpine presentó la fecha de lanzamiento del A527: el nuevo auto de Franco Colapinto para la F1 2027",
+        "link": "https://parabrisas.perfil.com/noticias/formula-1/alpine-fecha-de-lanzamiento-a527-nuevo-auto-franco-colapinto-f1-2027-gucci.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/gucci-racing-alpine-formula-one-team-2379739.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Tue, 22 Dec 2026 09:48:19 GMT"
+        "fecha": "Wed, 23 Dec 2026 03:01:00 GMT"
       },
       {
         "titulo": "Cambian los seguros de autos y motos en la Argentina: cómo funciona la nueva cobertura de destrucción total",
@@ -647,11 +647,11 @@
         "fecha": "2026-12-22T12:41:36-03:00"
       },
       {
-        "titulo": "Chevrolet presentará la Traverse y la Suburban en Argentina",
-        "link": "https://parabrisas.perfil.com/noticias/autos/chevrolet-traverse-suburban-argentina-2027-suv-carilo-full-size-premium-verano.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/22/trim/540/304/chevrolet-traverse-y-suburban-2379168.jpg",
+        "titulo": "Así son las nuevas Moto Morini Rumble 350 y Sport 350",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/asi-son-las-nuevas-moto-morini-rumble-350-y-sport-350.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/22/trim/540/304/asi-son-las-nuevas-moto-morini-rumble-350-y-sport-350-2379171.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Tue, 22 Dec 2026 03:01:00 GMT"
+        "fecha": "Tue, 22 Dec 2026 09:48:19 GMT"
       },
       {
         "titulo": "El cartel en rutas y peajes que muchos confunden con contramano y exige detener el auto por completo",
@@ -661,11 +661,11 @@
         "fecha": "2026-12-22T10:17:15-03:00"
       },
       {
-        "titulo": "Auto del Año 2027 en Argentina: estos son los siete modelos finalistas que buscan quedarse con el premio más esperado",
-        "link": "https://parabrisas.perfil.com/noticias/autos/auto-del-ano-2027-en-argentina-estos-son-los-siete-modelos-finalistas-que-buscan-quedarse-con-el-premio-mas-esperado.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/22/trim/540/304/grupo-premia-2379569.jpg",
+        "titulo": "Chevrolet presentará la Traverse y la Suburban en Argentina",
+        "link": "https://parabrisas.perfil.com/noticias/autos/chevrolet-traverse-suburban-argentina-2027-suv-carilo-full-size-premium-verano.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/22/trim/540/304/chevrolet-traverse-y-suburban-2379168.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Tue, 22 Dec 2026 03:00:00 GMT"
+        "fecha": "Tue, 22 Dec 2026 03:01:00 GMT"
       },
       {
         "titulo": "La falla que puede recalentar el motor del auto en minutos: cuatro señales para detectarla a tiempo",
@@ -675,11 +675,11 @@
         "fecha": "2026-12-22T08:51:42-03:00"
       },
       {
-        "titulo": "Ford Argentina reinauguró la Escuela N° 3 de Nonogasta en La Rioja: ya son 35 las instituciones remodeladas",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/ford-argentina-reinauguro-la-escuela-n-3-de-nonogasta-en-la-rioja-ya-son-35-las-instituciones-remodeladas.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/21/trim/540/304/ford-argentina-reinauguro-la-escuela-n-3-de-nonogasta-en-la-rioja-ya-son-35-las-instituciones-remodeladas-2378895.jpg",
+        "titulo": "Auto del Año 2027 en Argentina: estos son los siete modelos finalistas que buscan quedarse con el premio más esperado",
+        "link": "https://parabrisas.perfil.com/noticias/autos/auto-del-ano-2027-en-argentina-estos-son-los-siete-modelos-finalistas-que-buscan-quedarse-con-el-premio-mas-esperado.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/22/trim/540/304/grupo-premia-2379569.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Mon, 21 Dec 2026 15:24:47 GMT"
+        "fecha": "Tue, 22 Dec 2026 03:00:00 GMT"
       },
       {
         "titulo": "Juan José Ebenezer, mecánico: “Si vas manejando y se revienta un neumático, lo que tenés que hacer es agarrar el volante firme y no pisar el pedal de freno de golpe”",
@@ -791,16 +791,16 @@
         "fecha": "Wed, 23 Dec 2026 10:18:24 +0000"
       },
       {
-        "titulo": "Cuáles son los 7 beneficios de incorporar los garbanzos a la dieta diaria según la ciencia",
-        "link": "https://www.infobae.com/salud/2026/12/23/cuales-son-los-7-beneficios-de-incorporar-los-garbanzos-a-la-dieta-diaria-segun-la-ciencia/",
-        "imagen": "https://www.infobae.com/resizer/v2/CDHELPZYWZALLIHOYS5VHH5ZGA.png?auth=c56ba056a9c9278b8ba6ce794f2b95b14fccc60e0e004736edcf3fb69647abac&smart=true&width=2752&height=1536",
+        "titulo": "5 alimentos con más proteína que el huevo para controlar la glucosa",
+        "link": "https://www.infobae.com/salud/2026/12/23/5-alimentos-con-mas-proteina-que-el-huevo-para-controlar-la-glucosa/",
+        "imagen": "https://www.infobae.com/resizer/v2/UD2OPL7YYNBRJMDCFFGJRZZ7QI.png?auth=d0a8ccceb955a35dd88e5392ac533dd6ca9e3fd3f342028ea427615587645053&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Wed, 23 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "5 alimentos con más proteína que el huevo para controlar la glucosa",
-        "link": "https://www.infobae.com/salud/2026/12/23/5-alimentos-con-mas-proteina-que-el-huevo-para-controlar-la-glucosa/",
-        "imagen": "https://www.infobae.com/resizer/v2/UD2OPL7YYNBRJMDCFFGJRZZ7QI.png?auth=d0a8ccceb955a35dd88e5392ac533dd6ca9e3fd3f342028ea427615587645053&smart=true&width=2752&height=1536",
+        "titulo": "Cuáles son los 7 beneficios de incorporar los garbanzos a la dieta diaria según la ciencia",
+        "link": "https://www.infobae.com/salud/2026/12/23/cuales-son-los-7-beneficios-de-incorporar-los-garbanzos-a-la-dieta-diaria-segun-la-ciencia/",
+        "imagen": "https://www.infobae.com/resizer/v2/CDHELPZYWZALLIHOYS5VHH5ZGA.png?auth=c56ba056a9c9278b8ba6ce794f2b95b14fccc60e0e004736edcf3fb69647abac&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Wed, 23 Dec 2026 09:00:01 +0000"
       },
