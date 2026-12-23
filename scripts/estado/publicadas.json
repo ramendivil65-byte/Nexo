@@ -1,18 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Nintendo mostrará el 22 de diciembre de 2026 las primeras imágenes de la película de Zelda",
-   "link": "https://www.infobae.com/tecno/2026/12/19/nintendo-mostrara-el-22-de-diciembre-2026-las-primeras-imagenes-de-la-pelicula-de-zelda/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-19T00:06:40.757232+00:00"
-  },
-  {
-   "titulo": "La causa contra Manuel Adorni cambia de fuero: la Justicia descartó el enriquecimiento ilícito y remitió la investigación por una posible evasión fiscal",
-   "link": "https://www.ambito.com/politica/la-causa-contra-manuel-adorni-cambia-fuero-la-justicia-descarto-el-enriquecimiento-ilicito-y-remitio-la-investigacion-una-posible-evasion-fiscal-n6357620",
-   "categoria": "politica",
-   "cuando": "2026-12-19T00:11:34.060658+00:00"
-  },
   {
    "titulo": "Honduras cierra acuerdo económico con el FMI y recibirá un desembolso de USD 120 millones",
    "link": "https://www.infobae.com/honduras/2026/12/19/honduras-cierra-acuerdo-economico-con-el-fmi-y-recibira-un-desembolso-de-usd-120-millones/",
@@ -6084,6 +6072,30 @@
    "link": "https://www.ambito.com/politica/javier-milei-aseguro-que-la-economia-sufrio-dos-shocks-2026-y-destaco-la-resiliencia-su-gobierno-n6358877",
    "categoria": "politica",
    "cuando": "2026-12-23T00:07:28.872775+00:00"
+  },
+  {
+   "titulo": "El naufragio del Halima frente a Cuba dejó un arrecife destruido y baterías de litio en el fondo del mar",
+   "link": "https://www.infobae.com/cuba/2026/12/23/el-naufragio-del-halima-frente-a-cuba-dejo-un-arrecife-destruido-y-baterias-de-litio-en-el-fondo-del-mar/",
+   "categoria": "internacional",
+   "cuando": "2026-12-23T00:12:13.485175+00:00"
+  },
+  {
+   "titulo": "Javier Milei: \"Argentina contará con u$s120.000 millones en 2027 ante cualquier intento de desestabilización cambiaria\"",
+   "link": "https://www.ambito.com/economia/javier-milei-argentina-contara-us120000-millones-2027-cualquier-intento-desestabilizacion-cambiaria-n6358880",
+   "categoria": "economia",
+   "cuando": "2026-12-23T00:12:37.113164+00:00"
+  },
+  {
+   "titulo": "Nueve países de la OEA contra el régimen de Nicaragua: visitas diplomáticas, consultas con exiliados y un plazo hasta enero de 2027",
+   "link": "https://www.infobae.com/nicaragua/2026/12/23/nueve-paises-de-la-oea-contra-el-regimen-de-nicaragua-visitas-diplomaticas-consultas-con-exiliados-y-un-plazo-hasta-enero-de-2027/",
+   "categoria": "internacional",
+   "cuando": "2026-12-23T00:13:01.573037+00:00"
+  },
+  {
+   "titulo": "Milei anunció un “muro” de USD 120.000 millones para evitar turbulencias con el dólar en 2027: los seis pilares que lo componen",
+   "link": "https://www.infobae.com/economia/2026/12/23/milei-anuncio-un-muro-de-usd-120000-millones-para-evitar-turbulencias-con-el-dolar-en-2027-los-seis-pilares-que-lo-componen/",
+   "categoria": "economia",
+   "cuando": "2026-12-23T00:13:24.661563+00:00"
   }
  ]
 }
