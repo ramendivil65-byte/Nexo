@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T22:20:58.132809+00:00",
+  "actualizado": "2026-12-23T22:25:47.222549+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Tensión en Casa Rosada: un hombre bloqueó el auto de Pedro Rosemblat tras la entrevista con Javier Milei",
         "link": "https://www.c5n.com/politica/tension-casa-rosada-un-hombre-bloqueo-el-auto-pedro-rosemblat-la-entrevista-javier-milei-n257952",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/15b9e55ffbe3884ff30bac17029c94ed/adjuntos/326/imagenes/000/418/0000418108/pedro-casa-rosada.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 19:01:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Javier Milei-Pedro Rosemblat: cuánta gente siguió la transmisión de la entrevista entre el Presidente y el conductor",
         "link": "https://www.c5n.com/politica/javier-milei-pedro-rosemblat-cuanta-gente-siguio-la-transmision-la-entrevista-el-presidente-y-el-conductor-n257935",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/cd12080e9d98ed42d446dff9f40ea625/adjuntos/326/imagenes/000/418/0000418025/1200x675/smart/pedro-milei.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 18:53:00 -0300"
       },
@@ -203,11 +203,18 @@
         "fecha": "Wed, 23 Dec 2026 22:05:35 +0000"
       },
       {
-        "titulo": "Di Carlo, tajante contra las SAD: del legado de su abuelo al estatuto de River",
-        "link": "https://www.ole.com.ar/river-plate/river-stefanodicarlo-sad-estatuto-osvaldotitidicarlo-juansebastianveron-claudiochiquitapia_0_veoJKcbyYu.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/23/OLH1lIpye_1200x630__1.jpg",
+        "titulo": "Se queda el 10: Marcelino Moreno acordó su continuidad en Lanús y firmará por tres años más",
+        "link": "https://www.ole.com.ar/lanus/lanus-marcelino-moreno-renovacion_0_HU64RVK4PG.html",
+        "imagen": "https://www.ole.com.ar/images/2026/09/22/kutM0Uxyj_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Wed, 23 Dec 2026 21:13:53 +0000"
+        "fecha": "Wed, 23 Dec 2026 22:13:40 +0000"
+      },
+      {
+        "titulo": "Los nuevos egresados de la Escuela Perdernera",
+        "link": "https://www.eldia.com/deportes/los-nuevos-egresados-de-la-escuela-perdernera-deportes_1798064646",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Wed, 23 Dec 2026 22:24:10 GMT"
       },
       {
         "titulo": "El Pincha ganó el clásico y festejó el campeonato",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Wed, 23 Dec 2026 20:51:24 GMT"
-      },
-      {
-        "titulo": "Tras el escándalo, Faustino Oro recibirá el Olimpia de Oro: “Fue un lamentable error”",
-        "link": "https://www.eldia.com/deportes/tras-la-polemica-faustino-oro-recibira-el-olimpia-de-oro-fue-un-lamentable-error-deportes_1798056204",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Wed, 23 Dec 2026 20:03:36 GMT"
       },
       {
         "titulo": "La camiseta de Estudiantes sigue en el despacho de Javier Milei y volvió a quedar en escena",
@@ -440,11 +440,11 @@
         "fecha": "Wed, 23 Dec 2026 16:51:00 -0300"
       },
       {
-        "titulo": "Murió el \"gran nariz argentino\": quién era Bernardo Conti, el hombre que conquistó el mundo de la perfumería",
-        "link": "https://www.c5n.com/ratingcero/murio-el-gran-nariz-argentino-quien-era-bernardo-conti-el-hombre-que-conquisto-el-mundo-la-perfumeria-n257944",
-        "imagen": "https://media.c5n.com/p/b0abfd5a54fd46d73a3cb45aee183124/adjuntos/326/imagenes/000/418/0000418089/1200x675/smart/bernardo-conti.jpg",
+        "titulo": "Cristiano Ronaldo y Georgina Rodríguez mostraron su casa navideña: peluches, mesa floral y regalos",
+        "link": "https://www.c5n.com/ratingcero/cristiano-ronaldo-y-georgina-rodriguez-mostraron-su-casa-navidena-peluches-mesa-floral-y-regalos-n257945",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 18:05:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 19:23:00 -0300"
       },
       {
         "titulo": "Qué hacer en Buenos Aires y en los centros turísticos este fin de semana navideño: más de 50 planes para disfrutar del viernes 25 al domingo 27, con recitales, teatro, cine, streaming y muestras",
@@ -454,11 +454,11 @@
         "fecha": "Wed, 23 Dec 2026 19:22:51 +0000"
       },
       {
-        "titulo": "Ángel de Brito confirmó su salida de Bondi después de tres años: \"No hubo acuerdo\"",
-        "link": "https://www.infobae.com/teleshow/2026/12/23/angel-de-brito-confirmo-su-salida-de-bondi-despues-de-tres-anos-no-hubo-acuerdo/",
-        "imagen": "https://www.infobae.com/resizer/v2/E2SDZQOIPNAOFBU57TE5O4HOQQ.jpg?auth=274173c3bb8576e47f5fe957d4bbc1727f460004bd41db0eb2907322b91def9b&smart=true&width=588&height=320",
+        "titulo": "La foto de Facundo Arana y María Susini juntos de compras navideñas que causó impacto en las redes",
+        "link": "https://www.infobae.com/teleshow/2026/12/23/la-foto-de-facundo-arana-y-maria-susini-juntos-de-compras-navidenas-que-causo-impacto-en-las-redes/",
+        "imagen": "https://www.infobae.com/resizer/v2/4UWF2WLX7BF6PLW754VMR6QFJM.jpg?auth=3e9fbb1b2d625f1d3a6c5e6b99da00367c0d49b42cb8ea545a1ad1c457c585e7&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 21:49:24 +0000"
+        "fecha": "Wed, 23 Dec 2026 22:25:09 +0000"
       },
       {
         "titulo": "La miniserie de Netflix de 5 capítulos que se puede ver en una noche y es puro thriller nórdico",
@@ -468,11 +468,11 @@
         "fecha": "Wed, 23 Dec 2026 15:00:00 -0300"
       },
       {
-        "titulo": "Los mejores memes de la entrevista de Pedro Rosemblat a Javier Milei",
-        "link": "https://www.c5n.com/ratingcero/los-mejores-memes-la-entrevista-pedro-rosemblat-javier-milei-n257932",
-        "imagen": "https://media.c5n.com/p/8cc9b607687b846b705e76c82b17b370/adjuntos/326/imagenes/000/418/0000418035/1200x675/smart/los-mejores-memes-milei-y-pedro-rosemblat.jpg",
+        "titulo": "Murió el \"gran nariz argentino\": quién era Bernardo Conti, el hombre que conquistó el mundo de la perfumería",
+        "link": "https://www.c5n.com/ratingcero/murio-el-gran-nariz-argentino-quien-era-bernardo-conti-el-hombre-que-conquisto-el-mundo-la-perfumeria-n257944",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 17:32:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 18:05:00 -0300"
       },
       {
         "titulo": "Martín Karadagian vuelve a la pantalla: harán una serie sobre su vida y una película animada de \"Titanes en el Ring\"",
@@ -482,11 +482,11 @@
         "fecha": "Wed, 23 Dec 2026 17:46:10 +0000"
       },
       {
-        "titulo": "Luck Ra habría iniciado un romance con una exparticipante de Gran Hermano: la reacción del cantante",
-        "link": "https://www.infobae.com/teleshow/2026/12/23/luck-ra-habria-iniciado-un-romance-con-una-exparticipante-de-gran-hermano-la-reaccion-del-cantante/",
-        "imagen": "https://www.infobae.com/resizer/v2/FJQ6SJVQK5DEFO2H3DOGGX7FRQ.png?auth=d2d266b39fec4a0ececb30317aab4b572521d4383cc36f662a8fba1deb28d162&smart=true&width=1920&height=1080",
+        "titulo": "Ángel de Brito confirmó su salida de Bondi después de tres años: \"No hubo acuerdo\"",
+        "link": "https://www.infobae.com/teleshow/2026/12/23/angel-de-brito-confirmo-su-salida-de-bondi-despues-de-tres-anos-no-hubo-acuerdo/",
+        "imagen": "https://www.infobae.com/resizer/v2/E2SDZQOIPNAOFBU57TE5O4HOQQ.jpg?auth=274173c3bb8576e47f5fe957d4bbc1727f460004bd41db0eb2907322b91def9b&smart=true&width=588&height=320",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 21:19:23 +0000"
+        "fecha": "Wed, 23 Dec 2026 21:49:24 +0000"
       },
       {
         "titulo": "Bam Margera de \"Jackass\" fue detenido tras ser hallado inconsciente dentro de su vehículo",
@@ -496,11 +496,11 @@
         "fecha": "Wed, 23 Dec 2026 14:36:00 -0300"
       },
       {
-        "titulo": "Duelo de looks en la Casa Rosada: qué eligieron vestir Javier Milei y Pedro Rosemblat para la entrevista",
-        "link": "https://www.c5n.com/ratingcero/duelo-looks-la-casa-rosada-que-eligieron-vestir-javier-milei-y-pedro-rosemblat-la-entrevista-n257939",
-        "imagen": "https://media.c5n.com/p/4e511c348db9bf81419d2e5ee8a9ebb3/adjuntos/326/imagenes/000/418/0000418049/1200x675/smart/pedro-y-milei.png",
+        "titulo": "Los mejores memes de la entrevista de Pedro Rosemblat a Javier Milei",
+        "link": "https://www.c5n.com/ratingcero/los-mejores-memes-la-entrevista-pedro-rosemblat-javier-milei-n257932",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 17:28:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 17:32:00 -0300"
       },
       {
         "titulo": "Avengers en números: los millones detrás del fenómeno mundial de Marvel",
@@ -510,11 +510,11 @@
         "fecha": "Wed, 23 Dec 2026 17:09:38 +0000"
       },
       {
-        "titulo": "La ambientación de la boda de Tini Stoessel y Rodrigo de Paul inspirada en una película: velas, arañas de cristal y enredaderas",
-        "link": "https://www.infobae.com/teleshow/2026/12/23/la-ambientacion-de-la-boda-de-tini-stoessel-y-rodrigo-de-paul-inspirada-en-una-pelicula-velas-aranas-de-cristal-y-enredaderas/",
-        "imagen": "https://www.infobae.com/resizer/v2/OATD5GU3OBHZVHK5BNBIKJYOME.png?auth=ba490015e95fc0360d5dccc1fc38d17cc1628400c177582ed8b0b96ded33f9eb&smart=true&width=1920&height=1080",
+        "titulo": "Luck Ra habría iniciado un romance con una exparticipante de Gran Hermano: la reacción del cantante",
+        "link": "https://www.infobae.com/teleshow/2026/12/23/luck-ra-habria-iniciado-un-romance-con-una-exparticipante-de-gran-hermano-la-reaccion-del-cantante/",
+        "imagen": "https://www.infobae.com/resizer/v2/FJQ6SJVQK5DEFO2H3DOGGX7FRQ.png?auth=d2d266b39fec4a0ececb30317aab4b572521d4383cc36f662a8fba1deb28d162&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 20:44:25 +0000"
+        "fecha": "Wed, 23 Dec 2026 21:19:23 +0000"
       }
     ],
     "tecnologia": [
@@ -537,7 +537,7 @@
         "link": "https://www.infobae.com/tecno/2026/12/23/los-modelos-ya-son-mas-inteligentes-que-las-personas-openai-pide-una-agencia-federal-para-regular-la-ia/",
         "imagen": "https://www.infobae.com/resizer/v2/KB54ZD6PHNF5HKZBK6DAKD3AHY.JPG?auth=c21eeba5be12fe513307e28db587e8afe0b073abd0d6dc94e29b065fd41b02ad&smart=true&width=5500&height=3673",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 22:16:31 +0000"
+        "fecha": "Wed, 23 Dec 2026 22:19:28 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -545,13 +545,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
-      },
-      {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/7d54019607532313684406c28f7e49ff/adjuntos/326/imagenes/000/417/0000417470/1200x675/smart/dario-amodei-antrhopic.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 18:09:00 -0300"
+      },
+      {
+        "titulo": "La carta secreta de Elon Musk a Tesla: 6 mandamientos radicales para ser más productivo",
+        "link": "https://www.infobae.com/tecno/2026/12/23/la-carta-secreta-de-elon-musk-a-tesla-6-mandamientos-radicales-para-ser-mas-productivo/",
+        "imagen": "https://www.infobae.com/resizer/v2/SIPIZ2Z3BVA57CE5CH7JOMFNXY.JPG?auth=e05b8c0bb68a39f65e45ac909ce56c6fd8fcfd13b1814cfa709d6c36daf3c865&smart=true&width=5596&height=3731",
+        "fuente": "Infobae Tecno",
+        "fecha": "Wed, 23 Dec 2026 21:49:19 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Fuerte cruce entre Milei y Rosemblat por Lali Espósito: \"Le va bárbaro con mi gobierno\" y \"le hicieron una canallada\"",
-        "link": "https://www.eldia.com/politica-y-economia/fuerte-cruce-entre-milei-y-rosemblat-por-lali-esposito-le-va-barbaro-con-mi-gobierno-y-no-vive-del-estado-politica-y-economia_1798062884",
+        "titulo": "Sorteo Gordo de Navidad 2026",
+        "link": "https://www.eldia.com/informacion-general/sorteo-gordo-de-navidad-2026-informacion-general_1798064193",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 21:58:55 GMT"
+        "fecha": "Wed, 23 Dec 2026 22:16:36 GMT"
       },
       {
         "titulo": "La historia del periodista de La Plata que fue entrenador, dirigente y hoy atraviesa un difícil momento",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "El Pincha ganó el clásico y festejó el campeonato",
-        "link": "https://www.eldia.com/deportes/el-pincha-gano-el-clasico-y-festejo-el-campeonato-deportes_1798062008",
+        "titulo": "Con las Fiestas, la solidaridad dice también su presente",
+        "link": "https://www.eldia.com/opinion/con-las-fiestas-la-solidaridad-dice-tambien-su-presente-opinion_1798062358",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 22:17:31 GMT"
+        "fecha": "Wed, 23 Dec 2026 21:45:58 GMT"
       },
       {
         "titulo": "¿Cuáles son los servicios que dará el nuevo hospital veterinario que inauguró la Municipalidad de La Plata?",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Acusan a cinco personas de reclutar jóvenes sin techo para combatir por Rusia",
-        "link": "https://www.eldia.com/informacion-general/acusan-a-cinco-personas-de-reclutar-jovenes-sin-techo-para-combatir-por-rusia-informacion-general_1798061591",
+        "titulo": "Qué quiso decir Soledad Silveyra sobre la eutanasia y el final de su vida",
+        "link": "https://www.eldia.com/espectaculos/soledad-silveyra-hablo-sobre-la-eutanasia-y-conto-que-le-gustaria-decidir-como-sera-el-final-de-su-vida-espectaculos_1798061771",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 21:33:15 GMT"
+        "fecha": "Wed, 23 Dec 2026 22:22:19 GMT"
       }
     ]
   }
