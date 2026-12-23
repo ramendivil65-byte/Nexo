@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-23T20:35:46.376282+00:00",
+  "actualizado": "2026-12-23T20:40:58.262896+00:00",
   "categorias": {
     "politica": [
       {
-        "titulo": "Javier Milei dijo que \"tomar deuda es inmoral\" y aseguró haberla bajado",
-        "link": "https://www.ambito.com/politica/mano-mano-javier-milei-y-pedro-rosemblat-casa-rosada-que-hora-es-la-entrevista-y-como-verla-vivo-n6358980",
-        "imagen": "https://media.ambito.com/p/804d9baad03e6068add4e86ec2476c72/adjuntos/239/imagenes/043/853/0043853149/1200x675/smart/image.png",
+        "titulo": "Javier Milei: \"la postura de EEUU sobre Malvinas está fuera de lo normal\"",
+        "link": "https://www.ambito.com/politica/javier-milei-la-postura-eeuu-malvinas-esta-fuera-lo-normal-n6359285",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Wed, 23 Dec 2026 17:30:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 17:39:00 -0300"
       },
       {
         "titulo": "“No se bancan que alguien que viene de tan abajo haya llegado a donde llegó”: Milei apuntó contra “el gorilaje argentino” por las críticas a su gobierno",
@@ -26,9 +26,9 @@
       {
         "titulo": "Javier Milei con Pedro Rosemblat en Casa Rosada, EN VIVO: entrevista, frases y minuto a minuto",
         "link": "https://www.c5n.com/politica/entrevista-javier-milei-pedro-rosemblat-en-vivo-miercoles-23-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/9830e1f43e1be71919c17a62df532c8a/adjuntos/326/imagenes/000/418/0000418075/milei-pedro-1.jpg",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 17:34:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 17:37:00 -0300"
       },
       {
         "titulo": "Milei con Rosemblat: “Si decidís estar en el mercado informal, después no te podés quejar si no tenés jubilación”",
@@ -45,11 +45,11 @@
         "fecha": "Wed, 23 Dec 2026 19:30:37 +0000"
       },
       {
-        "titulo": "Presupuesto 2027: las universidades celebraron la sanción y destacó el aumento de fondos",
-        "link": "https://www.ambito.com/politica/presupuesto-2027-las-universidades-celebraron-la-sancion-y-destaco-el-aumento-fondos-n6359207",
-        "imagen": "",
+        "titulo": "Javier Milei dijo que \"tomar deuda es inmoral\" y aseguró haberla bajado",
+        "link": "https://www.ambito.com/politica/mano-mano-javier-milei-y-pedro-rosemblat-casa-rosada-que-hora-es-la-entrevista-y-como-verla-vivo-n6358980",
+        "imagen": "https://media.ambito.com/p/804d9baad03e6068add4e86ec2476c72/adjuntos/239/imagenes/043/853/0043853149/1200x675/smart/image.png",
         "fuente": "Ámbito",
-        "fecha": "Wed, 23 Dec 2026 16:57:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 17:30:00 -0300"
       },
       {
         "titulo": "Causa ANDIS: el juez Lijo citó nuevamente a indagatoria a Diego Spagnuolo",
@@ -68,7 +68,7 @@
       {
         "titulo": "La chicana de Pedro Rosemblat a Javier Milei sobre las elecciones: \"En algún momento perderán\"",
         "link": "https://www.c5n.com/politica/la-chicana-pedro-rosemblat-javier-milei-las-elecciones-en-algun-momento-perderan-n257942",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/d341a5c8805fbe17c03e1b11da4e5b2d/adjuntos/326/imagenes/000/417/0000417968/1200x675/smart/javier-milei-pedro-rosemblat.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 17:10:00 -0300"
       },
@@ -210,6 +210,13 @@
         "fecha": "Wed, 23 Dec 2026 18:33:00 +0000"
       },
       {
+        "titulo": "Marchesín está muy cerca de ser jugador de Estudiantes",
+        "link": "https://www.eldia.com/deportes/marchesin-esta-muy-cerca-de-ser-jugador-de-estudiantes-deportes_1798057867",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Wed, 23 Dec 2026 20:31:21 GMT"
+      },
+      {
         "titulo": "Tras el escándalo, Faustino Oro recibirá el Olimpia de Oro: “Fue un lamentable error”",
         "link": "https://www.eldia.com/deportes/tras-la-polemica-faustino-oro-recibira-el-olimpia-de-oro-fue-un-lamentable-error-deportes_1798056204",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Wed, 23 Dec 2026 19:12:43 GMT"
-      },
-      {
-        "titulo": "El nombre de Horner comienza a hacer ruido en Ferrari",
-        "link": "https://www.eldia.com/deportes/svitolina-volvio-a-hablar-de-su-divorcio-con-monfils-que-conmovio-al-tenis-deportes_1798045670",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Wed, 23 Dec 2026 17:28:16 GMT"
       },
       {
         "titulo": "Video: la respuesta de Guillermo Barros Schelotto sobre los rumores que vinculan a su hijo con Racing",
@@ -270,7 +270,7 @@
       {
         "titulo": "Invasión de alacranes en el AMBA por el calor: qué hacer y qué no cuando pican",
         "link": "https://www.c5n.com/sociedad/invasion-alacranes-el-amba-el-calor-que-hacer-y-que-no-cuando-pican-n257926",
-        "imagen": "https://media.c5n.com/p/1c11d8c2cdeadb8a7a6878af9455764d/adjuntos/326/imagenes/000/418/0000418006/1200x675/smart/alacran.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 15:47:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Quién es \"Eugenio\", uno de los rusos detenidos por enviar indigentes a la guerra con Ucrania",
         "link": "https://www.c5n.com/sociedad/quien-es-eugenio-uno-los-rusos-detenidos-enviar-indigentes-la-guerra-ucrania-n257918",
-        "imagen": "https://media.c5n.com/p/67d0cfe2036947157b9f7dd6b1d144e3/adjuntos/326/imagenes/000/417/0000417982/1200x675/smart/eugenio-evgueni-khlynin-reclutador-rusia-ucrania.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 14:00:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Santa Cruz: vecinos de Península de Magallanes pidieron anular la autorización de un megaproyecto turístico",
         "link": "https://www.c5n.com/sociedad/santa-cruz-vecinos-peninsula-magallanes-pidieron-anular-la-autorizacion-un-megaproyecto-turistico-n257909",
-        "imagen": "https://media.c5n.com/p/fef540e311ab16df4254002a07c35bbf/adjuntos/326/imagenes/000/417/0000417935/1200x675/smart/magallanes4.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 12:42:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Siguen en el podio: los nombres más elegidos por los argentinos en 2026",
         "link": "https://www.c5n.com/sociedad/siguen-el-podio-los-nombres-mas-elegidos-los-argentinos-2026-n257907",
-        "imagen": "https://media.c5n.com/p/41a110391e325e745ec2bdd80c282466/adjuntos/326/imagenes/000/417/0000417929/1200x675/smart/bebe.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 12:31:00 -0300"
       },
@@ -442,7 +442,7 @@
       {
         "titulo": "Los mejores memes de la entrevista de Pedro Rosemblat a Javier Milei",
         "link": "https://www.c5n.com/ratingcero/los-mejores-memes-la-entrevista-pedro-rosemblat-javier-milei-n257932",
-        "imagen": "https://media.c5n.com/p/8cc9b607687b846b705e76c82b17b370/adjuntos/326/imagenes/000/418/0000418035/1200x675/smart/los-mejores-memes-milei-y-pedro-rosemblat.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 17:32:44 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Duelo de looks en la Casa Rosada: qué eligieron vestir Javier Milei y Pedro Rosemblat para la entrevista",
         "link": "https://www.c5n.com/ratingcero/duelo-looks-la-casa-rosada-que-eligieron-vestir-javier-milei-y-pedro-rosemblat-la-entrevista-n257939",
-        "imagen": "https://media.c5n.com/p/4e511c348db9bf81419d2e5ee8a9ebb3/adjuntos/326/imagenes/000/418/0000418049/1200x675/smart/pedro-y-milei.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 17:28:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Noviazgo bomba: Luck Ra habría iniciado un romance con una exparticipante de Gran Hermano",
         "link": "https://www.c5n.com/ratingcero/noviazgo-bomba-luck-ra-habria-iniciado-un-romance-una-exparticipante-gran-hermano-n257934",
-        "imagen": "https://media.c5n.com/p/3741f918afcbda6dafab01b4062a285f/adjuntos/326/imagenes/000/418/0000418030/1200x675/smart/luckra-y-titi.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 16:52:52 -0300"
       },
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Marchesín está muy cerca de ser jugador de Estudiantes",
-        "link": "https://www.eldia.com/deportes/marchesin-esta-muy-cerca-de-ser-jugador-de-estudiantes-deportes_1798057867",
+        "titulo": "Vitel toné sin anchoas: cómo preparar una versión más suave del tradicional",
+        "link": "https://www.eldia.com/gourmet/vitel-tone-sin-anchoas-como-preparar-una-version-mas-suave-del-tradicional-gourmet_1798058224",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 20:31:21 GMT"
+        "fecha": "Wed, 23 Dec 2026 20:37:04 GMT"
       },
       {
         "titulo": "Votaron la licencia de Julio Alak en una sesión del Concejo Deliberante que duró solo tres minutos",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Tras el escándalo, Faustino Oro recibirá el Olimpia de Oro: “Fue un lamentable error”",
-        "link": "https://www.eldia.com/deportes/tras-la-polemica-faustino-oro-recibira-el-olimpia-de-oro-fue-un-lamentable-error-deportes_1798056204",
+        "titulo": "Qué vinos prefieren los argentinos: las tendencias que marcaron 2026",
+        "link": "https://www.eldia.com/gourmet/que-vinos-prefieren-los-argentinos-las-tendencias-que-marcaron-2026-gourmet_1798058194",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 20:03:36 GMT"
+        "fecha": "Wed, 23 Dec 2026 20:36:34 GMT"
       },
       {
         "titulo": "Un grupo de ceramistas de La Plata regaló tazas a niños internados en el Hospital de Niños",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Dolor en el automovilismo: murió el ex piloto de TC Pista Ricardo Degoumois a sus 27 años",
-        "link": "https://www.eldia.com/deportes/dolor-en-el-automovilismo-murio-el-ex-piloto-de-tc-pista-ricardo-degoumois-a-sus-27-anos-deportes_1798053158",
+        "titulo": "Milei dijo que el “gorilaje” no se banca “que sea rubio pero negro de mier…”",
+        "link": "https://www.eldia.com/politica-y-economia/milei-dijo-que-el-gorilaje-no-se-banca-que-sea-rubio-pero-negro-de-mier-politica-y-economia_1798058056",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 19:12:43 GMT"
+        "fecha": "Wed, 23 Dec 2026 20:35:21 GMT"
       }
     ]
   }
