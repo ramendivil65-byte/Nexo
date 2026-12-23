@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T19:05:48.735157+00:00",
+  "actualizado": "2026-12-23T19:11:01.530952+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Javier Milei con Pedro Rosemblat en Casa Rosada, EN VIVO: entrevista, frases y minuto a minuto",
         "link": "https://www.c5n.com/politica/entrevista-javier-milei-pedro-rosemblat-en-vivo-miercoles-23-diciembre-2026",
-        "imagen": "https://media.c5n.com/p/dee15365d1a1ef0c0c1bafd6da42bb94/adjuntos/326/imagenes/000/417/0000417995/1200x675/smart/milei-pedro.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 15:54:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Así llegaba Pedro Rosemblat a Casa Rosada para entrevistar a Javier Milei",
         "link": "https://www.c5n.com/politica/asi-llegaba-pedro-rosemblat-casa-rosada-entrevistar-javier-milei-n257931",
-        "imagen": "https://media.c5n.com/p/9de951451915ea607bdb965ab1a8fda7/adjuntos/326/imagenes/000/418/0000418009/1200x675/smart/pedro-rosemblat-casa-rosada.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 15:32:00 -0300"
       },
@@ -231,6 +231,13 @@
         "fecha": "Wed, 23 Dec 2026 16:20:48 GMT"
       },
       {
+        "titulo": "Guillermo Barros Schelotto fue presentado en Racing y ya tiene fecha para enfrentar a Gimnasia en el Bosque",
+        "link": "https://www.0221.com.ar/gimnasia/guillermo-barros-schelotto-fue-presentado-racing-y-ya-tiene-fecha-enfrentar-gimnasia-el-bosque-n139453",
+        "imagen": "https://media.0221.com.ar/p/d630502c3ecc31ebf7c1b7c36888dba6/adjuntos/357/imagenes/100/309/0100309551/1200x630/1008x658:1028x678/guillermo-barros-schelotto-gimnasia-racing.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Wed, 23 Dec 2026 16:10:00 -0300"
+      },
+      {
         "titulo": "Se pone al día: Gimnasia anunció la fecha del pago a sus empleados",
         "link": "https://www.0221.com.ar/gimnasia/se-pone-al-dia-gimnasia-anuncio-la-fecha-del-pago-sus-empleados-n139447",
         "imagen": "https://media.0221.com.ar/p/f134d06debbcec403c55db0e36b2a8d3/adjuntos/357/imagenes/100/255/0100255062/1200x630/1119x392:1139x412/sede-gimnasia.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/79140e522642b28ca19ca3c6d8a1a6a2/adjuntos/357/imagenes/100/133/0100133731/1200x630/1858x1718:1878x1738/estudiantes-defensa-y-justicia-rodriguezjpg.jpg",
         "fuente": "0221 Deportes",
         "fecha": "Wed, 23 Dec 2026 14:15:00 -0300"
-      },
-      {
-        "titulo": "El \"Plan B\" de Boca para Tiago Palacios mientras Estudiantes espera la oferta final",
-        "link": "https://www.0221.com.ar/estudiantes/el-plan-b-boca-tiago-palacios-mientras-estudiantes-espera-la-oferta-final-n139432",
-        "imagen": "https://media.0221.com.ar/p/40dc394bf95e109af1f3eedb683886a8/adjuntos/357/imagenes/100/256/0100256338/1200x630/smart/estudiantes-argentinos-palacios.jpg",
-        "fuente": "0221 Deportes",
-        "fecha": "Wed, 23 Dec 2026 11:44:00 -0300"
       },
       {
         "titulo": "Escándalo en el tenis: suspendieron por siete años a un jugador japonés Akira Santillan por doping y manipulación de controles",
@@ -368,11 +368,11 @@
         "fecha": "Wed, 23 Dec 2026 18:31:54 +0000"
       },
       {
-        "titulo": "Cómo será el centro de datos flotante que Noruega pondrá a prueba desde 2027 ante la demanda energética de la IA",
-        "link": "https://www.infobae.com/america/mundo/2026/12/23/como-sera-el-centro-de-datos-flotante-que-noruega-pondra-a-prueba-desde-2027-ante-la-demanda-energetica-de-la-ia/",
-        "imagen": "https://www.infobae.com/resizer/v2/RJHOTEQS4NEQ7KRQA5RET6U2EM.png?auth=9377de26a0ce79b5d741f249494c939f6cbf6bf41d2d7ded8ae9c6af1d8b30e8&smart=true&width=843&height=471",
+        "titulo": "La última superluna de 2026: a qué hora se puede ver hoy en la Argentina",
+        "link": "https://www.infobae.com/america/ciencia-america/2026/12/23/la-ultima-superluna-de-2026-a-que-hora-se-puede-ver-hoy-en-la-argentina/",
+        "imagen": "https://www.infobae.com/resizer/v2/AAKROQMMJRAOPIXRSEJWRE747M.jpeg?auth=84ade5c11cded81a2fe85aed33590d73bdd70881ada7406143eaaf413354f19d&smart=true&width=1600&height=900",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 18:54:50 +0000"
+        "fecha": "Wed, 23 Dec 2026 18:59:30 +0000"
       },
       {
         "titulo": "Flávio Bolsonaro acusó a la Justicia brasileña de buscar destruir la reputación de su familia",
@@ -396,11 +396,11 @@
         "fecha": "Wed, 23 Dec 2026 17:19:15 +0000"
       },
       {
-        "titulo": "El Salvador registra casi 1,500 emergencias por quemaduras y el 30% afecta a niños antes de las celebraciones navideñas",
-        "link": "https://www.infobae.com/el-salvador/2026/12/23/el-salvador-registra-casi-1500-emergencias-por-quemaduras-y-el-30-afecta-a-ninos-antes-de-las-celebraciones-navidenas/",
-        "imagen": "https://www.infobae.com/resizer/v2/MQIN3VEQFBGSPHOSBSXBUSMJ4E.jpeg?auth=5f7b9ead4ed6ff5b8742cfe7417877e96a38d7aa067911dfe9b1fa74c3ec01b4&smart=true&width=1600&height=996",
+        "titulo": "Cómo será el centro de datos flotante que Noruega pondrá a prueba desde 2027 ante la demanda energética de la IA",
+        "link": "https://www.infobae.com/america/mundo/2026/12/23/como-sera-el-centro-de-datos-flotante-que-noruega-pondra-a-prueba-desde-2027-ante-la-demanda-energetica-de-la-ia/",
+        "imagen": "https://www.infobae.com/resizer/v2/RJHOTEQS4NEQ7KRQA5RET6U2EM.png?auth=9377de26a0ce79b5d741f249494c939f6cbf6bf41d2d7ded8ae9c6af1d8b30e8&smart=true&width=843&height=471",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 18:53:11 +0000"
+        "fecha": "Wed, 23 Dec 2026 18:54:50 +0000"
       },
       {
         "titulo": "Israel planea eximir a los ultraortodoxos del Ejército mientras registra 15.000 espacios vacíos en sus filas",
@@ -424,11 +424,11 @@
         "fecha": "Wed, 23 Dec 2026 17:09:54 +0000"
       },
       {
-        "titulo": "En Panamá 44 privadas de libertad apuestan a la educación como una oportunidad para cambiar sus vidas",
-        "link": "https://www.infobae.com/panama/2026/12/23/en-panama-44-privadas-de-libertad-apuestan-a-la-educacion-como-una-oportunidad-para-cambiar-sus-vidas/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZQ5NOAXMOZDLHIKFMDDTSTSA34.jpeg?auth=f378f54f64e490385d2f914d7439183394e587f0ec93d777a8a9fb18740a18aa&smart=true&width=701&height=545",
+        "titulo": "El Salvador registra casi 1,500 emergencias por quemaduras y el 30% afecta a niños antes de las celebraciones navideñas",
+        "link": "https://www.infobae.com/el-salvador/2026/12/23/el-salvador-registra-casi-1500-emergencias-por-quemaduras-y-el-30-afecta-a-ninos-antes-de-las-celebraciones-navidenas/",
+        "imagen": "https://www.infobae.com/resizer/v2/MQIN3VEQFBGSPHOSBSXBUSMJ4E.jpeg?auth=5f7b9ead4ed6ff5b8742cfe7417877e96a38d7aa067911dfe9b1fa74c3ec01b4&smart=true&width=1600&height=996",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 18:50:07 +0000"
+        "fecha": "Wed, 23 Dec 2026 18:53:11 +0000"
       }
     ],
     "espectaculos": [
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "Votaron la licencia de Julio Alak en una sesión del Concejo Deliberante que duró solo tres minutos",
-        "link": "https://www.0221.com.ar/la-plata/votaron-la-licencia-julio-alak-una-sesion-del-concejo-deliberante-que-duro-solo-tres-minutos-n139430",
-        "imagen": "https://media.0221.com.ar/p/39c3d0fa666b0c02c3cc75519e435b4b/adjuntos/357/imagenes/100/268/0100268947/1200x630/728x513:748x533/apertura-sesiones-julio-alak-1.jpeg",
+        "titulo": "¿Cuáles son los servicios que dará el nuevo hospital veterinario que inauguró la Municipalidad de La Plata?",
+        "link": "https://www.0221.com.ar/la-plata/cuales-son-los-servicios-que-dara-el-nuevo-hospital-veterinario-que-inauguro-la-municipalidad-la-plata-n139448",
+        "imagen": "https://media.0221.com.ar/p/1bcf368cfd5daea2d4263a4496374cc6/adjuntos/357/imagenes/100/244/0100244481/1200x630/smart/clinica-hospital-veterinario1.jpg",
         "fuente": "0221",
-        "fecha": "Wed, 23 Dec 2026 15:05:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 16:03:00 -0300"
       },
       {
         "titulo": "Dos científicas egresadas de la UNLP quedaron entre las 100 más influyentes del mundo",
@@ -849,11 +849,11 @@
         "fecha": "Wed, 23 Dec 2026 18:12:12 GMT"
       },
       {
-        "titulo": "Un grupo de ceramistas de La Plata regaló tazas a niños internados en el Hospital de Niños",
-        "link": "https://www.0221.com.ar/la-plata/un-grupo-ceramistas-la-plata-regalo-tazas-ninos-internados-el-hospital-ninos-n139441",
-        "imagen": "https://media.0221.com.ar/p/72eb4f7cc2a4fb8935efe6c5dd034825/adjuntos/357/imagenes/100/309/0100309538/1200x630/481x561:501x581/whatsapp-image-2026-12-23-at-11838-pm-1.jpeg",
+        "titulo": "Votaron la licencia de Julio Alak en una sesión del Concejo Deliberante que duró solo tres minutos",
+        "link": "https://www.0221.com.ar/la-plata/votaron-la-licencia-julio-alak-una-sesion-del-concejo-deliberante-que-duro-solo-tres-minutos-n139430",
+        "imagen": "https://media.0221.com.ar/p/39c3d0fa666b0c02c3cc75519e435b4b/adjuntos/357/imagenes/100/268/0100268947/1200x630/728x513:748x533/apertura-sesiones-julio-alak-1.jpeg",
         "fuente": "0221",
-        "fecha": "Wed, 23 Dec 2026 13:51:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 15:05:00 -0300"
       },
       {
         "titulo": "La UNLP tendrá más de $633 millones de presupuesto para 2027 tras la aprobación del Congreso",
@@ -877,11 +877,11 @@
         "fecha": "Wed, 23 Dec 2026 17:56:09 GMT"
       },
       {
-        "titulo": "Abrieron la inscripción para los cursos de la Escuela Taller Municipal de Arte",
-        "link": "https://www.0221.com.ar/la-plata/abrieron-la-inscripcion-los-cursos-la-escuela-taller-municipal-arte-n139436",
-        "imagen": "https://media.0221.com.ar/p/f25e87a0d4f53ca39941cea011b9ccfb/adjuntos/357/imagenes/100/152/0100152482/1200x630/smart/escuela-taller-artejpg.jpg",
+        "titulo": "Un grupo de ceramistas de La Plata regaló tazas a niños internados en el Hospital de Niños",
+        "link": "https://www.0221.com.ar/la-plata/un-grupo-ceramistas-la-plata-regalo-tazas-ninos-internados-el-hospital-ninos-n139441",
+        "imagen": "https://media.0221.com.ar/p/72eb4f7cc2a4fb8935efe6c5dd034825/adjuntos/357/imagenes/100/309/0100309538/1200x630/481x561:501x581/whatsapp-image-2026-12-23-at-11838-pm-1.jpeg",
         "fuente": "0221",
-        "fecha": "Wed, 23 Dec 2026 13:39:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 13:51:00 -0300"
       },
       {
         "titulo": "¿Y si contribuimos a cambiar la naturalización de la violencia?",
