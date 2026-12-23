@@ -1,7 +1,49 @@
 {
-  "actualizado": "2026-12-23T20:11:22.397258+00:00",
+  "actualizado": "2026-12-23T20:15:58.720643+00:00",
   "categorias": {
     "politica": [
+      {
+        "titulo": "Javier Milei: \"Tomar deuda es completamente inmoral\"",
+        "link": "https://www.ambito.com/politica/mano-mano-javier-milei-y-pedro-rosemblat-casa-rosada-que-hora-es-la-entrevista-y-como-verla-vivo-n6358980",
+        "imagen": "https://media.ambito.com/p/804d9baad03e6068add4e86ec2476c72/adjuntos/239/imagenes/043/853/0043853149/1200x675/smart/image.png",
+        "fuente": "Ámbito",
+        "fecha": "Wed, 23 Dec 2026 17:10:00 -0300"
+      },
+      {
+        "titulo": "“No se bancan que alguien que viene de tan abajo haya llegado a donde llegó”: Milei apuntó contra “el gorilaje argentino” por las críticas a su gobierno",
+        "link": "https://www.clarin.com/politica/bancan-alguien-viene-abajo-llegado-llego-milei-apunto-gorilaje-argentino-criticas-gobierno_0_cq3gBwOYik.html",
+        "imagen": "https://www.clarin.com/img/2026/12/23/VusH9xgel_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Wed, 23 Dec 2026 19:40:43 +0000"
+      },
+      {
+        "titulo": "Francia adelantó las elecciones presidenciales de 2027 tras las críticas por su coincidencia con el Día del Trabajador",
+        "link": "https://www.ambito.com/mundo/francia-adelanto-las-elecciones-presidenciales-2027-las-criticas-su-coincidencia-el-dia-del-trabajador-n6359234",
+        "imagen": "https://media.ambito.com/p/105b960f579aefc8643cf0bd0f7de154/adjuntos/239/imagenes/043/203/0043203918/emmanuel-macron.jpg",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Wed, 23 Dec 2026 15:51:00 -0300"
+      },
+      {
+        "titulo": "Javier Milei con Pedro Rosemblat en Casa Rosada, EN VIVO: entrevista, frases y minuto a minuto",
+        "link": "https://www.c5n.com/politica/entrevista-javier-milei-pedro-rosemblat-en-vivo-miercoles-23-diciembre-2026",
+        "imagen": "",
+        "fuente": "C5N",
+        "fecha": "Wed, 23 Dec 2026 17:15:00 -0300"
+      },
+      {
+        "titulo": "Milei con Rosemblat: “Si decidís estar en el mercado informal, después no te podés quejar si no tenés jubilación”",
+        "link": "https://www.infobae.com/politica/2026/12/23/entrevista-a-milei-de-pedro-rosemblat-en-vivo-a-que-hora-es-como-verla-y-que-temas-abordara/",
+        "imagen": "https://www.infobae.com/resizer/v2/YMLLTQVWYFBKFCD7YBWENKCDNA.jpg?auth=2165b528b661b5300dc305ecfa8d441e8bd53b9b6395006e6de32a56318769c9&smart=true&width=1920&height=1080",
+        "fuente": "Infobae",
+        "fecha": "Wed, 23 Dec 2026 20:09:38 +0000"
+      },
+      {
+        "titulo": "Milei a Rosemblat: «A los jubilados no se les pega»",
+        "link": "https://www.tiempoar.com.ar/ta_article/milei-a-rosemblat-a-los-jubilados-no-se-les-pega/",
+        "imagen": "",
+        "fuente": "Tiempo Argentino",
+        "fecha": "Wed, 23 Dec 2026 19:30:37 +0000"
+      },
       {
         "titulo": "Presupuesto 2027: las universidades celebraron la sanción y destacó el aumento de fondos",
         "link": "https://www.ambito.com/politica/presupuesto-2027-las-universidades-celebraron-la-sancion-y-destaco-el-aumento-fondos-n6359207",
@@ -17,48 +59,6 @@
         "fecha": "Wed, 23 Dec 2026 17:29:07 +0000"
       },
       {
-        "titulo": "Francia adelantó las elecciones presidenciales de 2027 tras las críticas por su coincidencia con el Día del Trabajador",
-        "link": "https://www.ambito.com/mundo/francia-adelanto-las-elecciones-presidenciales-2027-las-criticas-su-coincidencia-el-dia-del-trabajador-n6359234",
-        "imagen": "https://media.ambito.com/p/105b960f579aefc8643cf0bd0f7de154/adjuntos/239/imagenes/043/203/0043203918/emmanuel-macron.jpg",
-        "fuente": "Ámbito Mundo",
-        "fecha": "Wed, 23 Dec 2026 15:51:00 -0300"
-      },
-      {
-        "titulo": "Javier Milei con Pedro Rosemblat en Casa Rosada, EN VIVO: entrevista, frases y minuto a minuto",
-        "link": "https://www.c5n.com/politica/entrevista-javier-milei-pedro-rosemblat-en-vivo-miercoles-23-diciembre-2026",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 17:08:00 -0300"
-      },
-      {
-        "titulo": "Milei admitió un error con respecto a la guerra en Medio Oriente: “Creí que iba a ser más corta”",
-        "link": "https://www.infobae.com/politica/2026/12/23/entrevista-a-milei-de-pedro-rosemblat-en-vivo-a-que-hora-es-como-verla-y-que-temas-abordara/",
-        "imagen": "https://www.infobae.com/resizer/v2/YMLLTQVWYFBKFCD7YBWENKCDNA.jpg?auth=2165b528b661b5300dc305ecfa8d441e8bd53b9b6395006e6de32a56318769c9&smart=true&width=1920&height=1080",
-        "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 20:00:22 +0000"
-      },
-      {
-        "titulo": "Milei a Rosemblat: «A los jubilados no se les pega»",
-        "link": "https://www.tiempoar.com.ar/ta_article/milei-a-rosemblat-a-los-jubilados-no-se-les-pega/",
-        "imagen": "",
-        "fuente": "Tiempo Argentino",
-        "fecha": "Wed, 23 Dec 2026 19:30:37 +0000"
-      },
-      {
-        "titulo": "Javier Milei: \"Tomar deuda es completamente inmoral\"",
-        "link": "https://www.ambito.com/politica/mano-mano-javier-milei-y-pedro-rosemblat-casa-rosada-que-hora-es-la-entrevista-y-como-verla-vivo-n6358980",
-        "imagen": "https://media.ambito.com/p/804d9baad03e6068add4e86ec2476c72/adjuntos/239/imagenes/043/853/0043853149/1200x675/smart/image.png",
-        "fuente": "Ámbito",
-        "fecha": "Wed, 23 Dec 2026 16:45:00 -0300"
-      },
-      {
-        "titulo": "Intento de atentado contra YPF: el video del courier que entregó el paquete y el vínculo de los acusados con anarquistas alemanes",
-        "link": "https://www.clarin.com/politica/intento-atentado-ypf-video-courier-entrego-paquete-vinculo-anarquistas-alemanes_0_akLbP9Ee9K.html",
-        "imagen": "https://www.clarin.com/img/2026/12/23/MQi2b7wpJ_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Wed, 23 Dec 2026 17:17:41 +0000"
-      },
-      {
         "titulo": "Flávio Bolsonaro acusó a la Justicia brasileña de buscar destruir la reputación de su familia",
         "link": "https://www.ambito.com/mundo/flavio-bolsonaro-acuso-la-justicia-brasilena-buscar-destruir-la-reputacion-su-familia-n6359197",
         "imagen": "https://media.ambito.com/p/7f41ff9fa33eefc5ab2dd409a4f4c628/adjuntos/239/imagenes/043/682/0043682869/flavio-bolsonaro-elecciones.jpg",
@@ -66,11 +66,11 @@
         "fecha": "Wed, 23 Dec 2026 15:41:00 -0300"
       },
       {
-        "titulo": "Javier Milei con Pedro Rosemblat: \"Si decidís la informalidad, no te podés quejar si no tenés jubilación\"",
-        "link": "https://www.c5n.com/politica/javier-milei-pedro-rosemblat-si-decidis-la-informalidad-no-te-podes-quejar-si-no-tenes-jubilacion-n257940",
+        "titulo": "La chicana de Pedro Rosemblat a Javier Milei sobre las elecciones: \"En algún momento perderán\"",
+        "link": "https://www.c5n.com/politica/la-chicana-pedro-rosemblat-javier-milei-las-elecciones-en-algun-momento-perderan-n257942",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 16:56:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 17:10:00 -0300"
       },
       {
         "titulo": "“Perdió la sorpresa”: el Gobierno le baja el tono al video de Bullrich y asegura que busca llamar la atención",
@@ -105,7 +105,7 @@
       {
         "titulo": "El Gobierno postergó hasta febrero la actualización de impuestos a los combustibles",
         "link": "https://www.c5n.com/economia/el-gobierno-postergo-febrero-la-actualizacion-impuestos-los-combustibles-n257880",
-        "imagen": "https://media.c5n.com/p/da9964a74ad201a3e19051295ea0e30f/adjuntos/326/imagenes/000/020/0000020580/1200x675/smart/surtidores-nafta-gasoil-estacion-servicio-combustibles.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 08:09:00 -0300"
       },
@@ -182,11 +182,11 @@
         "fecha": "Wed, 23 Dec 2026 15:56:00 -0300"
       },
       {
-        "titulo": "Faustino Oro recibirá el Olimpia de Oro 2026 tras la polémica con Paredes: \"Fue un lamentable e involuntario error\"",
-        "link": "https://www.clarin.com/deportes/faustino-oro-recibira-olimpia-oro-2026-polemica-paredes-lamentable-involuntario-error_0_m1viURkxO4.html",
-        "imagen": "https://www.clarin.com/img/2026/12/22/KCZUs7w9M_1200x630__1.jpg",
+        "titulo": "Faustino Oro, ganador del Olimpia de Oro: por qué el joven prodigio del ajedrez hizo méritos para un reconocimiento inevitable",
+        "link": "https://www.clarin.com/deportes/faustino-oro-ganador-olimpia-oro-joven-prodigio-ajedrez-hizo-meritos-reconocimiento-inevitable_0_0ouHazTalK.html",
+        "imagen": "https://www.clarin.com/img/2026/12/21/gcnuH86KC_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 23 Dec 2026 19:06:20 +0000"
+        "fecha": "Wed, 23 Dec 2026 19:29:15 +0000"
       },
       {
         "titulo": "La Navidad llegó a La Fórmula 1: el regalo argentino que Franco Colapinto le hizo a su amigo invisible",
@@ -361,11 +361,11 @@
         "fecha": "Wed, 23 Dec 2026 13:44:00 -0300"
       },
       {
-        "titulo": "El Parlamento de España inicia una nueva era en medio de tensiones entre el Partido Popular y Vox",
-        "link": "https://www.clarin.com/mundo/parlamento-espana-inicia-nueva-medio-tensiones-partido-popular-vox_0_eFBI7ovpMw.html",
-        "imagen": "https://www.clarin.com/img/2026/12/23/jkHD-Yr0k_1200x630__1.jpg",
+        "titulo": "Un sueldo por un turrón: los cubanos eligen entre Navidad o Fin de Año por la crisis",
+        "link": "https://www.clarin.com/mundo/sueldo-turron-cubanos-eligen-navidad-fin-ano-crisis_0_fmovrIJpGo.html",
+        "imagen": "https://www.clarin.com/img/2026/12/23/KIhkX5i7c_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 23 Dec 2026 18:31:54 +0000"
+        "fecha": "Wed, 23 Dec 2026 19:31:54 +0000"
       },
       {
         "titulo": "Honduras decomisa pólvora valorada en 124 mil dólares en operativos contra su comercialización durante Navidad",
@@ -389,11 +389,11 @@
         "fecha": "Wed, 23 Dec 2026 11:32:00 -0300"
       },
       {
-        "titulo": "Inédita decisión en Francia: cambiaron las fechas de las elecciones presidenciales de 2027 tras una ola de críticas",
-        "link": "https://www.clarin.com/mundo/inedita-decision-francia-cambiaron-fechas-elecciones-presidenciales-2027-ola-criticas_0_ZxGxI6JRHI.html",
-        "imagen": "https://www.clarin.com/img/2026/12/23/Q32BaeJ8C_1200x630__1.jpg",
+        "titulo": "El Parlamento de España inicia una nueva era en medio de tensiones entre el Partido Popular y Vox",
+        "link": "https://www.clarin.com/mundo/parlamento-espana-inicia-nueva-medio-tensiones-partido-popular-vox_0_eFBI7ovpMw.html",
+        "imagen": "https://www.clarin.com/img/2026/12/23/jkHD-Yr0k_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 23 Dec 2026 17:19:15 +0000"
+        "fecha": "Wed, 23 Dec 2026 18:31:54 +0000"
       },
       {
         "titulo": "La crisis educativa que opaca el aniversario 65 de la Campaña de Alfabetización en Cuba, con más de un millón de alumnos afectados",
@@ -417,11 +417,11 @@
         "fecha": "Tue, 22 Dec 2026 20:25:22 -0300"
       },
       {
-        "titulo": "Chile: el presidente Kast echó al jefe de petrolera estatal chilena por nexos con la minera que contaminó el río Mapocho",
-        "link": "https://www.clarin.com/mundo/chile-presidente-kast-echo-jefe-petrolera-estatal-chilena-nexos-minera-contamino-rio-mapocho_0_GrxqpgHznQ.html",
-        "imagen": "https://www.clarin.com/img/2026/12/23/y7oZNe8bP_1200x630__1.jpg",
+        "titulo": "Inédita decisión en Francia: cambiaron las fechas de las elecciones presidenciales de 2027 tras una ola de críticas",
+        "link": "https://www.clarin.com/mundo/inedita-decision-francia-cambiaron-fechas-elecciones-presidenciales-2027-ola-criticas_0_ZxGxI6JRHI.html",
+        "imagen": "https://www.clarin.com/img/2026/12/23/Q32BaeJ8C_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 23 Dec 2026 17:09:54 +0000"
+        "fecha": "Wed, 23 Dec 2026 17:19:15 +0000"
       },
       {
         "titulo": "La superluna alcanzará su máxima iluminación sobre Guatemala este 23 de diciembre",
@@ -442,7 +442,7 @@
       {
         "titulo": "Noviazgo bomba: Luck Ra habría iniciado un romance con una exparticipante de Gran Hermano",
         "link": "https://www.c5n.com/ratingcero/noviazgo-bomba-luck-ra-habria-iniciado-un-romance-una-exparticipante-gran-hermano-n257934",
-        "imagen": "https://media.c5n.com/p/3741f918afcbda6dafab01b4062a285f/adjuntos/326/imagenes/000/418/0000418030/1200x675/smart/luckra-y-titi.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 16:52:52 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "\"Qué mal les hizo...\", Moria Casán discutió con la madre de Tini Stoessel por mensaje",
         "link": "https://www.c5n.com/ratingcero/que-mal-les-hizo-moria-casan-discutio-la-madre-tini-stoessel-mensaje-n257933",
-        "imagen": "https://media.c5n.com/p/f9088ee1599fc17290b9677d2485cead/adjuntos/326/imagenes/000/418/0000418033/1200x675/smart/moria-casan-mariana-muzlera.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 16:48:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Wanda Nara y Duki visitaron a los chicos del Hospital Garrahan: \"El regalo más lindo, sus sonrisas\"",
         "link": "https://www.c5n.com/ratingcero/wanda-nara-y-duki-visitaron-los-chicos-del-hospital-garrahan-el-regalo-mas-lindo-sus-sonrisas-n257921",
-        "imagen": "https://media.c5n.com/p/2fdca5e5ffe53d696ae6556b48e8c437/adjuntos/326/imagenes/000/418/0000418012/1200x675/smart/wanda-nara-y-duki.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 16:03:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Wed, 23 Dec 2026 11:10:00 -0300"
       },
       {
-        "titulo": "¿Viajas esta Navidad? El truco de Google Maps para compartir ubicación en vivo y avisar que llegaste bien",
-        "link": "https://www.infobae.com/tecno/2026/12/23/viajas-esta-navidad-el-truco-de-google-maps-para-compartir-ubicacion-en-vivo-y-avisar-que-llegaste-bien/",
-        "imagen": "https://www.infobae.com/resizer/v2/FP2MOAMZFNFDFCW26CE6TDQ2TU.jpg?auth=745c91afe2dd1d014af85a8a2ebcc4f0f355ffcc98521b549bba234e3fe94d1d&smart=true&width=1920&height=1280",
+        "titulo": "Qué tienen en común Bill Gates, Zuckerberg, Sam Altman y Steve Jobs en su paso por la universidad",
+        "link": "https://www.infobae.com/tecno/2026/12/23/que-tienen-en-comun-bill-gates-zuckerberg-sam-altman-y-steve-jobs-en-su-paso-por-la-universidad/",
+        "imagen": "https://www.infobae.com/resizer/v2/4XXVSIHYCBBA5NYYJRNA35OH64.jpg?auth=e5f39aac50b88e8839d850b3b6057fde7ee525251cc6c8a3386ed7b8f4871610&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 19:55:25 +0000"
+        "fecha": "Wed, 23 Dec 2026 20:10:00 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
@@ -561,11 +568,11 @@
         "fecha": "Tue, 22 Dec 2026 19:06:00 -0300"
       },
       {
-        "titulo": "Cómo obtener el bono de 1.000 dólares que da Uber a los hijos de conductores",
-        "link": "https://www.infobae.com/tecno/2026/12/23/como-obtener-el-bono-de-1000-dolares-que-da-uber-a-los-hijos-de-conductores/",
-        "imagen": "https://www.infobae.com/resizer/v2/YU3S4CR52AHXVAHAR3FSJX7KGM.jpg?auth=28443dff1695617df3583a31dc52b7cc8de731ee5fd7fc87e5ea34d207eb7559&smart=true&width=4500&height=2952",
+        "titulo": "¿Viajas esta Navidad? El truco de Google Maps para compartir ubicación en vivo y avisar que llegaste bien",
+        "link": "https://www.infobae.com/tecno/2026/12/23/viajas-esta-navidad-el-truco-de-google-maps-para-compartir-ubicacion-en-vivo-y-avisar-que-llegaste-bien/",
+        "imagen": "https://www.infobae.com/resizer/v2/FP2MOAMZFNFDFCW26CE6TDQ2TU.jpg?auth=745c91afe2dd1d014af85a8a2ebcc4f0f355ffcc98521b549bba234e3fe94d1d&smart=true&width=1920&height=1280",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 19:49:13 +0000"
+        "fecha": "Wed, 23 Dec 2026 19:55:25 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -573,6 +580,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
+      },
+      {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/7d54019607532313684406c28f7e49ff/adjuntos/326/imagenes/000/417/0000417470/1200x675/smart/dario-amodei-antrhopic.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 18:09:00 -0300"
-      },
-      {
-        "titulo": "Instagram explica por qué etiqueta como “contenido de IA” fotos que no fueron generadas con inteligencia artificial",
-        "link": "https://www.infobae.com/tecno/2026/12/23/instagram-explica-por-que-etiqueta-como-contenido-de-ia-fotos-que-no-fueron-generadas-con-inteligencia-artificial/",
-        "imagen": "https://www.infobae.com/resizer/v2/QEUD45K42ZAFTDKP2ANWZG2GSA.JPG?auth=3c3088a290c0a3fd76cf4e3a090725a4583400649523afb63e5a46cdd2986341&smart=true&width=3000&height=2001",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 19:42:01 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
