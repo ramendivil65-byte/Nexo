@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T00:55:50.716632+00:00",
+  "actualizado": "2026-12-23T01:01:30.733773+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "En cadena nacional, Javier Milei reconoció que los argentinos tuvieron que \"soportar 18 meses difíciles\"",
         "link": "https://www.c5n.com/politica/en-cadena-nacional-javier-milei-reconocio-que-los-argentinos-tuvieron-que-soportar-18-meses-dificiles-n257855",
-        "imagen": "https://media.c5n.com/p/d73a4c07a0d232e11cd47ee85a38e61d/adjuntos/326/imagenes/000/417/0000417657/1200x675/smart/milei-cadena-nacional.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 21:33:00 -0300"
       },
@@ -35,7 +35,7 @@
         "link": "https://www.infobae.com/politica/2026/12/23/diputados-hizo-modificaciones-a-la-ley-de-ludopatia-ii-y-debera-volver-al-senado/",
         "imagen": "https://www.infobae.com/resizer/v2/UY3INHCUQNC2DJ7J654ZJUCILA.JPG?auth=8d4eb6ad25c48a1d8794649033785815aafe286d669c5948956f0fec6955462a&smart=true&width=5472&height=3648",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 00:51:14 +0000"
+        "fecha": "Wed, 23 Dec 2026 00:57:18 +0000"
       },
       {
         "titulo": "Radio sin vos",
@@ -68,7 +68,7 @@
       {
         "titulo": "Cayó el rating de la cadena nacional de Javier Milei: cuántos apagaron o cambiaron durante el mensaje",
         "link": "https://www.c5n.com/politica/cayo-el-rating-la-cadena-nacional-javier-milei-cuantos-apagaron-o-cambiaron-el-mensaje-n257858",
-        "imagen": "https://media.c5n.com/p/69c55cc64e213214838b239f34f4f36c/adjuntos/326/imagenes/000/417/0000417695/milei-cadena.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 21:25:00 -0300"
       },
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Intel busca ganar terreno en China con un negocio de chips de IA por más de u$s20.000 millones",
         "link": "https://www.ambito.com/tecnologia/intel-busca-ganar-terreno-china-un-negocio-chips-ia-mas-us20000-millones-n6358514",
         "imagen": "https://media.ambito.com/p/cef520dfa70adabcb89881a64e3e8b46/adjuntos/239/imagenes/043/848/0043848265/1200x675/2363x925:2383x945/pentium_e2220_with_intel_i945gc_chipset.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "SpaceX lanzó Starship y enfrenta el desafío de recuperar el cohete completo por primera vez",
         "link": "https://www.ambito.com/tecnologia/spacex-lanzo-starship-y-enfrenta-el-desafio-recuperar-el-cohete-completo-primera-vez-n6358465",
         "imagen": "",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/5cd3d87bb99277ab52fa3ce61a79ad65/adjuntos/326/imagenes/000/417/0000417342/1200x675/smart/casamiento-ia.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 12:54:00 -0300"
+      },
+      {
+        "titulo": "Anthropic permite usar Claude el doble hasta el 3 de enero de 2027: a qué planes aplica",
+        "link": "https://www.infobae.com/tecno/2026/12/22/anthropic-permite-usar-claude-el-doble-hasta-el-3-de-enero-de-2027-a-que-planes-aplica/",
+        "imagen": "https://www.infobae.com/resizer/v2/DCV3A7V2NFA7VE7BKIDRATDXAY.JPG?auth=a95def601b92b154c95cb282cefdcafb3c5c333c50a37c1d16ba7517303b23f2&smart=true&width=4000&height=2667",
+        "fuente": "Infobae Tecno",
+        "fecha": "Tue, 22 Dec 2026 23:49:06 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
