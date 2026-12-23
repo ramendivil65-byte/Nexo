@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T23:21:13.804403+00:00",
+  "actualizado": "2026-12-23T23:25:59.621417+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "\"Vamos, levantamos\": el abruto y tenso final de la entrevista de Pedro Rosemblat a Javier Milei",
         "link": "https://www.c5n.com/politica/vamos-levantamos-el-abruto-y-tenso-final-la-entrevista-pedro-rosemblat-javier-milei-n257959",
-        "imagen": "https://media.c5n.com/p/8471d13294ba6d8f2eb1142ecb90eff7/adjuntos/326/imagenes/000/418/0000418162/milei-pedro-cierre.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 19:45:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Tensión en Casa Rosada: un hombre bloqueó el auto de Pedro Rosemblat tras la entrevista con Javier Milei",
         "link": "https://www.c5n.com/politica/tension-casa-rosada-un-hombre-bloqueo-el-auto-pedro-rosemblat-la-entrevista-javier-milei-n257952",
-        "imagen": "https://media.c5n.com/p/15b9e55ffbe3884ff30bac17029c94ed/adjuntos/326/imagenes/000/418/0000418108/pedro-casa-rosada.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 19:01:00 -0300"
       },
@@ -210,6 +210,13 @@
         "fecha": "Wed, 23 Dec 2026 23:00:26 +0000"
       },
       {
+        "titulo": "Por deudas, el plantel de Gimnasia postergó el comienzo de la pretemporada en Estancia Chica",
+        "link": "https://www.eldia.com/deportes/por-deudas-el-plantel-de-gimnasia-postergo-el-comienzo-de-la-pretemporada-en-estancia-chica-deportes_1798067849",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Wed, 23 Dec 2026 23:17:36 GMT"
+      },
+      {
         "titulo": "Los nuevos egresados de la Escuela Perdernera",
         "link": "https://www.eldia.com/deportes/los-nuevos-egresados-de-la-escuela-perdernera-deportes_1798064646",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Wed, 23 Dec 2026 22:17:31 GMT"
-      },
-      {
-        "titulo": "Marchesín está muy cerca de ser jugador de Estudiantes",
-        "link": "https://www.eldia.com/deportes/marchesin-esta-muy-cerca-de-ser-jugador-de-estudiantes-deportes_1798057867",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Wed, 23 Dec 2026 20:51:24 GMT"
       },
       {
         "titulo": "Estudiantes avanzó por Agustín Marchesín y Alexander Medina dio el visto bueno para su llegada",
@@ -268,18 +268,18 @@
         "fecha": "Wed, 23 Dec 2026 16:52:54 +0000"
       },
       {
-        "titulo": "Femicidio de Nanci Godoy: liberaron a uno de los detenidos acusado de falso testimonio",
-        "link": "https://www.c5n.com/sociedad/femicidio-nanci-godoy-liberaron-uno-los-detenidos-acusado-falso-testimonio-n257953",
+        "titulo": "Alerta de diluvio, con lluvias y tormentas en el AMBA: a qué hora se larga y qué pasa en Nochebuena y Navidad",
+        "link": "https://www.c5n.com/sociedad/alerta-diluvio-lluvias-y-tormentas-el-amba-que-hora-se-larga-y-que-pasa-nochebuena-y-navidad-n257962",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 19:27:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 20:23:00 -0300"
       },
       {
-        "titulo": "Córdoba: condenaron a 19 años de prisión a una presa por abusar de siete compañeras y ordenaron revertir su cambio de género",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/cordoba-condenaron-a-19-anos-de-prision-a-una-presa-por-abusar-de-siete-companeras-y-ordenaron-revertir-su-cambio-de-genero/",
+        "titulo": "Córdoba: condenaron a 19 años de cárcel a una mujer trans por abusar de siete presas y ordenaron anular su cambio de nombre y sexo",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/cordoba-condenaron-a-19-anos-de-carcel-a-una-mujer-trans-por-abusar-de-siete-presas-y-ordenaron-anular-su-cambio-de-nombre-y-sexo/",
         "imagen": "https://www.infobae.com/resizer/v2/HIR4SZHVCJAKZFPADTXM3H3HNY.jpg?auth=46cc0de3e406ba8912a2652152acefa5a6dee34ccbb88e122b9e8cfc4bb651e0&smart=true&width=1980&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 23:15:07 +0000"
+        "fecha": "Wed, 23 Dec 2026 23:20:26 +0000"
       },
       {
         "titulo": "Pánico en la ruta: un operativo de control terminó con un tiroteo entre gendarmes y narcos cerca de San Antonio de Areco",
@@ -289,11 +289,11 @@
         "fecha": "Wed, 23 Dec 2026 16:28:13 +0000"
       },
       {
-        "titulo": "Navidad y Año Nuevo: cómo funcionarán los servicios en la Ciudad de Buenos Aires",
-        "link": "https://www.c5n.com/sociedad/navidad-y-ano-nuevo-como-funcionaran-los-servicios-la-ciudad-buenos-aires-n257946",
+        "titulo": "Femicidio de Nanci Godoy: liberaron a uno de los detenidos acusado de falso testimonio",
+        "link": "https://www.c5n.com/sociedad/femicidio-nanci-godoy-liberaron-uno-los-detenidos-acusado-falso-testimonio-n257953",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 18:34:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 19:27:00 -0300"
       },
       {
         "titulo": "Polémica en Chaco: lo detuvieron por una violenta entradera a una jubilada y quedó libre tras un acuerdo económico con la víctima",
@@ -310,11 +310,11 @@
         "fecha": "Wed, 23 Dec 2026 12:19:00 +0000"
       },
       {
-        "titulo": "La Noche de los Shoppings 2026: dónde y hasta qué hora abren los comercios este miércoles",
-        "link": "https://www.c5n.com/sociedad/la-noche-los-shoppings-2026-donde-y-que-hora-abren-los-comercios-este-miercoles-n257936",
+        "titulo": "Navidad y Año Nuevo: cómo funcionarán los servicios en la Ciudad de Buenos Aires",
+        "link": "https://www.c5n.com/sociedad/navidad-y-ano-nuevo-como-funcionaran-los-servicios-la-ciudad-buenos-aires-n257946",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 17:56:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 18:34:00 -0300"
       },
       {
         "titulo": "Fuga y persecución en el Acceso Oeste: cayeron tres hombres con un revólver, cocaína, dólares y pesos",
@@ -331,11 +331,11 @@
         "fecha": "Wed, 23 Dec 2026 09:01:51 +0000"
       },
       {
-        "titulo": "Invasión de alacranes en el AMBA por el calor: qué hacer y qué no cuando pican",
-        "link": "https://www.c5n.com/sociedad/invasion-alacranes-el-amba-el-calor-que-hacer-y-que-no-cuando-pican-n257926",
+        "titulo": "La Noche de los Shoppings 2026: dónde y hasta qué hora abren los comercios este miércoles",
+        "link": "https://www.c5n.com/sociedad/la-noche-los-shoppings-2026-donde-y-que-hora-abren-los-comercios-este-miercoles-n257936",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 23 Dec 2026 15:47:00 -0300"
+        "fecha": "Wed, 23 Dec 2026 17:56:00 -0300"
       },
       {
         "titulo": "Detuvieron a tres sospechosos por el envío de un paquete explosivo a una sucursal de Mercado Libre: tenían otro artefacto casero",
@@ -533,11 +533,11 @@
         "fecha": "Wed, 23 Dec 2026 11:10:00 -0300"
       },
       {
-        "titulo": "Maratón de Las Guerreras K-pop en Navidad: así puedes encontrar todo su contenido adicional en Netflix",
-        "link": "https://www.infobae.com/tecno/2026/12/23/maraton-de-las-guerreras-k-pop-en-navidad-asi-puedes-encontrar-todo-su-contenido-adicional-en-netflix/",
-        "imagen": "https://www.infobae.com/resizer/v2/O3VHA7ECNJH35OW3FRVRBMX7QY.jpg?auth=a914e4de966ecc000ac9e70a1288706cbc7959974642c9a095776e56c53a0938&smart=true&width=1920&height=1080",
+        "titulo": "Claude ya puede guardar tus contraseñas e iniciar sesión por ti: qué riesgos reconoce Anthropic",
+        "link": "https://www.infobae.com/tecno/2026/12/23/claude-ya-puede-guardar-tus-contrasenas-e-iniciar-sesion-por-ti-que-riesgos-reconoce-anthropic/",
+        "imagen": "https://www.infobae.com/resizer/v2/EJ73V5T77ZBTBHHXFFRUTHJIKI.JPG?auth=e4e4f5348acfee936a453dffcf895ba4cdb58af489c04916c309719575cf624c&smart=true&width=4000&height=2668",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 23:14:03 +0000"
+        "fecha": "Wed, 23 Dec 2026 23:18:17 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -568,11 +568,11 @@
         "fecha": "Tue, 22 Dec 2026 19:06:00 -0300"
       },
       {
-        "titulo": "Cómo juntar a los personajes de Las Guerreras K-pop en el universo del Grinch para enviar por WhatsApp",
-        "link": "https://www.infobae.com/tecno/2026/12/23/como-juntar-a-los-personajes-de-las-guerreras-k-pop-en-el-universo-del-grinch-para-enviar-por-whatsapp/",
-        "imagen": "https://www.infobae.com/resizer/v2/W7XFKBAJ7NEYPPGJCZLWST44W4.jpg?auth=6ab146f225be55aef507c1033128ba9ab6dff6e5e90c491b3b4544221e30938b&smart=true&width=1920&height=1080",
+        "titulo": "Maratón de Las Guerreras K-pop en Navidad: así puedes encontrar todo su contenido adicional en Netflix",
+        "link": "https://www.infobae.com/tecno/2026/12/23/maraton-de-las-guerreras-k-pop-en-navidad-asi-puedes-encontrar-todo-su-contenido-adicional-en-netflix/",
+        "imagen": "https://www.infobae.com/resizer/v2/O3VHA7ECNJH35OW3FRVRBMX7QY.jpg?auth=a914e4de966ecc000ac9e70a1288706cbc7959974642c9a095776e56c53a0938&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Wed, 23 Dec 2026 22:35:27 +0000"
+        "fecha": "Wed, 23 Dec 2026 23:14:03 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Ángel de Brito sorprendió al confirmar que abandona el streaming",
-        "link": "https://www.eldia.com/espectaculos/angel-de-brito-sorprendio-al-confirmar-que-abandona-el-streaming-espectaculos_1798067239",
+        "titulo": "Por deudas, el plantel de Gimnasia postergó el comienzo de la pretemporada en Estancia Chica",
+        "link": "https://www.eldia.com/deportes/por-deudas-el-plantel-de-gimnasia-postergo-el-comienzo-de-la-pretemporada-en-estancia-chica-deportes_1798067849",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 23:07:19 GMT"
+        "fecha": "Wed, 23 Dec 2026 23:17:36 GMT"
       },
       {
         "titulo": "Video: un micro chocó un auto estacionado en La Plata y el chofer siguió su recorrido sin parar",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Causa Hotesur - Los Sauces: por qué la UIF acusó a Cristina Kirchner de liderar una asociación ilícita",
-        "link": "https://www.eldia.com/politica-y-economia/causa-hotesur-los-sauces-por-que-la-uif-acuso-a-cristina-kirchner-de-liderar-una-asociacion-ilicita-politica-y-economia_1798066120",
+        "titulo": "\"Bilardista\": la camiseta de Estudiantes volvió a aparecer en el despacho de Milei",
+        "link": "https://www.eldia.com/politica-y-economia/bilardista-la-camiseta-de-estudiantes-volvio-a-aparecer-en-el-despacho-de-milei-politica-y-economia_1798066506",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 22:49:16 GMT"
+        "fecha": "Wed, 23 Dec 2026 22:55:46 GMT"
       },
       {
         "titulo": "La historia del periodista de La Plata que fue entrenador, dirigente y hoy atraviesa un difícil momento",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Mañana los bancos abrirán sus puertas",
-        "link": "https://www.eldia.com/politica-y-economia/manana-los-bancos-abriran-sus-puertas-politica-y-economia_1798065740",
+        "titulo": "Los mercados tuvieron su rueda de paz navideña",
+        "link": "https://www.eldia.com/politica-y-economia/los-mercados-tuvieron-su-rueda-de-paz-navidena-politica-y-economia_1798065870",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 23 Dec 2026 22:42:20 GMT"
+        "fecha": "Wed, 23 Dec 2026 22:46:29 GMT"
       }
     ]
   }
