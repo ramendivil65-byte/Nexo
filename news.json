@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T05:50:59.735072+00:00",
+  "actualizado": "2026-12-24T05:55:44.471464+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,29 +601,15 @@
         "imagen": "https://media.c5n.com/p/7d54019607532313684406c28f7e49ff/adjuntos/326/imagenes/000/417/0000417470/1200x675/smart/dario-amodei-antrhopic.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 18:09:00 -0300"
-      },
-      {
-        "titulo": "SpaceX compraría chips de Nvidia por USD 250.000 millones en 2027, un tercio de las ventas previstas de la empresa",
-        "link": "https://www.infobae.com/tecno/2026/12/24/spacex-compraria-chips-de-nvidia-por-usd-250000-millones-en-2027-un-tercio-de-las-ventas-previstas-de-la-empresa/",
-        "imagen": "https://www.infobae.com/resizer/v2/5TD6TPROCVDDLLRAWUQ6KKE6QI.JPG?auth=16b3996eb2fc7a7686c7fe4f4441154fcad4ae04142c289ad540d2fd08004ae3&smart=true&width=3424&height=2283",
-        "fuente": "Infobae Tecno",
-        "fecha": "Thu, 24 Dec 2026 03:10:07 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
       {
-        "titulo": "Así es la nueva VOGE SR450X que debuta en el verano argentino: motor bicilíndrico de 398 cc y 42 CV",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/asi-es-la-nueva-voge-sr450x-que-debuta-en-el-verano-argentino-motor-bicilindrico-de-398-cc-y-42-cv.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/asi-es-la-nueva-voge-sr450x-que-debuta-en-el-verano-argentino-motor-bicilindrico-de-398-cc-y-42-cv-2380083.jpg",
+        "titulo": "Hyundai Bayon: el nuevo SUV compacto que se fabricará en Brasil y llegaría a la Argentina",
+        "link": "https://parabrisas.perfil.com/noticias/autos/hyundai-bayon-nuevo-suv-compacto-fabricara-brasil-llegaria-argentina-creta-2027-febrero.phtml",
+        "imagen": "https://fotos.perfil.com/2026/10/13/trim/540/304/hyundai-bayon-2346927.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Wed, 23 Dec 2026 17:24:36 GMT"
+        "fecha": "Thu, 24 Dec 2026 03:01:00 GMT"
       },
       {
         "titulo": "Jesús Alloza, mecánico: “Si al arrancar el auto lo acelerás, estás destrozando tu motor, y ese desgaste se acumula cada día”",
@@ -619,11 +619,11 @@
         "fecha": "2026-12-23T21:24:45-03:00"
       },
       {
-        "titulo": "Estos son los candidatos al “Auto del Año” en la Argentina",
-        "link": "https://parabrisas.perfil.com/noticias/autos/estos-son-los-candidatos-al-auto-del-ano-en-la-argentina.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/premios-pia-2026-2379913.jpeg",
+        "titulo": "Así es la nueva VOGE SR450X que debuta en el verano argentino: motor bicilíndrico de 398 cc y 42 CV",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/asi-es-la-nueva-voge-sr450x-que-debuta-en-el-verano-argentino-motor-bicilindrico-de-398-cc-y-42-cv.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/asi-es-la-nueva-voge-sr450x-que-debuta-en-el-verano-argentino-motor-bicilindrico-de-398-cc-y-42-cv-2380083.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Wed, 23 Dec 2026 14:46:20 GMT"
+        "fecha": "Wed, 23 Dec 2026 17:24:36 GMT"
       },
       {
         "titulo": "Tiene una franja roja en diagonal y advierte un cambio en el camino: qué significa esta señal",
@@ -633,11 +633,11 @@
         "fecha": "2026-12-23T13:42:03-03:00"
       },
       {
-        "titulo": "Yamaha presentó la nueva XTZ 150 en Argentina: Precio y detalles",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/yamaha-presento-la-nueva-xtz-150-en-argentina-precio-y-detalles.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/yamaha-presento-la-nueva-xtz-150-en-argentina-precio-y-detalles-2379827.jpg",
+        "titulo": "Estos son los candidatos al “Auto del Año” en la Argentina",
+        "link": "https://parabrisas.perfil.com/noticias/autos/estos-son-los-candidatos-al-auto-del-ano-en-la-argentina.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/premios-pia-2026-2379913.jpeg",
         "fuente": "Parabrisas",
-        "fecha": "Wed, 23 Dec 2026 12:41:12 GMT"
+        "fecha": "Wed, 23 Dec 2026 14:46:20 GMT"
       },
       {
         "titulo": "Montana vs. Niagara vs. Toro: cuánto cuestan las tres pick-ups compactas en diciembre de 2026",
@@ -647,11 +647,11 @@
         "fecha": "2026-12-23T12:12:03-03:00"
       },
       {
-        "titulo": "Stellantis lanzó el Summer Car Show 2027 en la Costa Atlántica: sedes, fechas, horarios y todos los autos exhibidos",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/stellantis-lanzo-el-summer-car-show-2027-en-la-costa-atlantica-sedes-fechas-horarios-y-todos-los-autos-exhibidos.phtml",
-        "imagen": "https://fotos.perfil.com/2026/01/26/trim/540/304/summer-car-show-2175517.jpg",
+        "titulo": "Yamaha presentó la nueva XTZ 150 en Argentina: Precio y detalles",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/yamaha-presento-la-nueva-xtz-150-en-argentina-precio-y-detalles.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/yamaha-presento-la-nueva-xtz-150-en-argentina-precio-y-detalles-2379827.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Wed, 23 Dec 2026 12:27:28 GMT"
+        "fecha": "Wed, 23 Dec 2026 12:41:12 GMT"
       },
       {
         "titulo": "Casi $60.000 de multa por no llevar matafuegos vigente o balizas: qué dice la ley",
@@ -661,11 +661,11 @@
         "fecha": "2026-12-23T09:16:43-03:00"
       },
       {
-        "titulo": "Chevrolet tendrá una nueva pick-up compacta basada en Captiva que va por Maverick, Rampage y Niagara",
-        "link": "https://parabrisas.perfil.com/noticias/autos/chevrolet-pick-up-compacta-captiva-maverick-rampage-niagara-montana-argentina-2028-hibrida-brasil.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/chevrolet-captiva-pick-up-2379737.jpg",
+        "titulo": "Stellantis lanzó el Summer Car Show 2027 en la Costa Atlántica: sedes, fechas, horarios y todos los autos exhibidos",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/stellantis-lanzo-el-summer-car-show-2027-en-la-costa-atlantica-sedes-fechas-horarios-y-todos-los-autos-exhibidos.phtml",
+        "imagen": "https://fotos.perfil.com/2026/01/26/trim/540/304/summer-car-show-2175517.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Wed, 23 Dec 2026 03:01:00 GMT"
+        "fecha": "Wed, 23 Dec 2026 12:27:28 GMT"
       },
       {
         "titulo": "Juan José Ebenezer, mecánico: “Para abrir una tapa del combustible que está trabada, tenés que irte al baúl”",
@@ -675,9 +675,9 @@
         "fecha": "2026-12-22T20:59:16-03:00"
       },
       {
-        "titulo": "Alpine presentó la fecha de lanzamiento del A527: el nuevo auto de Franco Colapinto para la F1 2027",
-        "link": "https://parabrisas.perfil.com/noticias/formula-1/alpine-fecha-de-lanzamiento-a527-nuevo-auto-franco-colapinto-f1-2027-gucci.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/gucci-racing-alpine-formula-one-team-2379739.jpg",
+        "titulo": "Chevrolet tendrá una nueva pick-up compacta basada en Captiva que va por Maverick, Rampage y Niagara",
+        "link": "https://parabrisas.perfil.com/noticias/autos/chevrolet-pick-up-compacta-captiva-maverick-rampage-niagara-montana-argentina-2028-hibrida-brasil.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/chevrolet-captiva-pick-up-2379737.jpg",
         "fuente": "Parabrisas",
         "fecha": "Wed, 23 Dec 2026 03:01:00 GMT"
       },
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "VIDEO | Otra madrugada de ruidos y riesgos por las motos",
-        "link": "https://www.eldia.com/la-ciudad/video-otra-noche-de-motos-piruetas-y-maniobras-peligrosas-en-el-estacionamiento-de-un-hipermercado-en-la-plata-la-ciudad_1798048514",
+        "titulo": "Con las heladeras llenas para las Fiestas, varias horas sin luz",
+        "link": "https://www.eldia.com/la-ciudad/con-las-heladeras-llenas-para-las-fiestas-varias-horas-sin-luz-la-ciudad_1798091671",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 05:45:03 GMT"
+        "fecha": "Thu, 24 Dec 2026 05:54:31 GMT"
       },
       {
         "titulo": "Video: un micro chocó un auto estacionado en La Plata y el chofer siguió su recorrido sin parar",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "En Plaza Moreno, la “Navidad de todos”",
-        "link": "https://www.eldia.com/la-ciudad/todo-listo-para-la-cena-solidaria-de-navidad-en-plaza-moreno-esperan-a-4-000-personas-la-ciudad_1798026940",
+        "titulo": "Con el costo de la nafta en alza, cada vez más automovilistas miran al GNC",
+        "link": "https://www.eldia.com/la-ciudad/con-el-costo-de-la-nafta-en-alza-cada-vez-mas-automovilistas-miran-al-gnc-la-ciudad_1798091611",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 05:46:56 GMT"
+        "fecha": "Thu, 24 Dec 2026 05:53:31 GMT"
       },
       {
         "titulo": "La historia del periodista de La Plata que fue entrenador, dirigente y hoy atraviesa un difícil momento",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "VIDEO | A los tiros contra cuatro motochorros sobre la 122",
-        "link": "https://www.eldia.com/policiales/video-asaltaron-a-un-ex-agente-de-inteligencia-en-la-122-y-se-defendio-a-los-tiros-policiales_1798054555",
+        "titulo": "Los alcances del asueto y el feriado",
+        "link": "https://www.eldia.com/la-ciudad/los-alcances-del-asueto-y-el-feriado-la-ciudad_1798091551",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 05:31:06 GMT"
+        "fecha": "Thu, 24 Dec 2026 05:52:31 GMT"
       }
     ]
   }
