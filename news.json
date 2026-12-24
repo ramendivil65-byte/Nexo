@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T05:01:31.840892+00:00",
+  "actualizado": "2026-12-24T05:05:48.232919+00:00",
   "categorias": {
     "politica": [
       {
@@ -110,11 +110,11 @@
         "fecha": "Wed, 23 Dec 2026 19:40:00 -0300"
       },
       {
-        "titulo": "El riesgo país volvió a acercarse a los 800 puntos y las acciones argentinas cortaron la racha alcista",
-        "link": "https://www.infobae.com/economia/2026/12/23/el-riesgo-pais-volvio-a-acercarse-a-los-800-puntos-y-las-acciones-argentinas-cortaron-la-racha-alcista/",
-        "imagen": "https://www.infobae.com/resizer/v2/UCW3SYZM65F5PLEJ37NPUMWMDM.JPG?auth=635df59fbaebfdc057a6a6a3d2ca33f9b835414daf621a8bbbfbf0fb0d9d0a44&smart=true&width=6000&height=4000",
+        "titulo": "El Banco Central cierra 2026 con compra récord de dólares, pero una gran incógnita se cierne sobre el año electoral",
+        "link": "https://www.infobae.com/economia/2026/12/24/el-banco-central-cierra-2026-con-compra-record-de-dolares-pero-una-gran-incognita-se-cierne-sobre-el-ano-electoral/",
+        "imagen": "https://www.infobae.com/resizer/v2/DMKWRNRX2NEJXHSYTMIUH3TXGM.JPG?auth=e16b79657c4b53544fdf000b0c69aa9ad5866368d63a679ef0a50a6a28b72cc5&smart=true&width=3500&height=2216",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 21:49:47 +0000"
+        "fecha": "Thu, 24 Dec 2026 04:59:13 +0000"
       },
       {
         "titulo": "Sindicatos de prensa de todo el país llevan la lucha por Estatuto del Periodista a la justicia",
@@ -145,11 +145,11 @@
         "fecha": "Wed, 23 Dec 2026 17:16:00 -0300"
       },
       {
-        "titulo": "Nuevo RIGI para minería de cobre: solicitaron el ingreso al régimen del proyecto Taca Taca con una inversión de USD 5.600 millones",
-        "link": "https://www.infobae.com/economia/2026/12/23/nuevo-rigi-para-mineria-de-cobre-solicitaron-el-ingreso-al-regimen-del-proyecto-taca-taca-con-una-inversion-de-usd-5600-millones/",
-        "imagen": "https://www.infobae.com/resizer/v2/4MRW3BXBERFAZK4OTBMANUCD3I.jpg?auth=0bb24db1f084802fa728841f4fa91034f1802d3dfaa7692d42e8d64ff11d556e&smart=true&width=1920&height=1080",
+        "titulo": "A días del inicio del año electoral, cómo está compuesto el “muro” del Gobierno para calmar el mercado en 2027",
+        "link": "https://www.infobae.com/economia/2026/12/24/a-dias-del-inicio-del-ano-electoral-como-esta-compuesto-el-muro-del-gobierno-para-calmar-el-mercado-en-2027/",
+        "imagen": "https://www.infobae.com/resizer/v2/IGJD4BRAWZAGPPIVCXJMTRU2MY.JPG?auth=fa9ef155da90a7fdb669122b0c1181e2059b73b2f5ddaea126a2af025c467a67&smart=true&width=4627&height=3085",
         "fuente": "Infobae",
-        "fecha": "Wed, 23 Dec 2026 21:49:11 +0000"
+        "fecha": "Thu, 24 Dec 2026 04:58:53 +0000"
       },
       {
         "titulo": "Tres de cada cuatro argentinos pasarán el verano en casa porque no les alcanza",
@@ -210,25 +210,25 @@
         "fecha": "Thu, 24 Dec 2026 02:11:31 +0000"
       },
       {
+        "titulo": "Todos los caminos conducen a Marchesín",
+        "link": "https://www.eldia.com/deportes/marchesin-esta-muy-cerca-de-ser-jugador-de-estudiantes-deportes_1798057867",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Thu, 24 Dec 2026 04:58:02 GMT"
+      },
+      {
+        "titulo": "El Senior ganó el clásico y salió campeón",
+        "link": "https://www.eldia.com/deportes/el-pincha-gano-el-clasico-y-festejo-el-campeonato-deportes_1798062008",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Thu, 24 Dec 2026 04:56:34 GMT"
+      },
+      {
         "titulo": "Por deudas, el plantel de Gimnasia postergó el comienzo de la pretemporada en Estancia Chica",
         "link": "https://www.eldia.com/deportes/por-deudas-el-plantel-de-gimnasia-postergo-el-comienzo-de-la-pretemporada-en-estancia-chica-deportes_1798067849",
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Wed, 23 Dec 2026 23:17:36 GMT"
-      },
-      {
-        "titulo": "Los nuevos egresados de la Escuela Perdernera",
-        "link": "https://www.eldia.com/deportes/los-nuevos-egresados-de-la-escuela-perdernera-deportes_1798064646",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Wed, 23 Dec 2026 22:24:10 GMT"
-      },
-      {
-        "titulo": "El Pincha ganó el clásico y festejó el campeonato",
-        "link": "https://www.eldia.com/deportes/el-pincha-gano-el-clasico-y-festejo-el-campeonato-deportes_1798062008",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Wed, 23 Dec 2026 22:17:31 GMT"
       },
       {
         "titulo": "Lejos de Gimnasia, Augusto Max encontró un nuevo destino y vuelve al club donde se formó",
@@ -777,6 +777,20 @@
     ],
     "vida_sana": [
       {
+        "titulo": "El desafío del Parkinson hacia 2027: diagnosticar antes y vivir con más autonomía",
+        "link": "https://www.infobae.com/salud/2026/12/24/el-desafio-del-parkinson-hacia-2027-diagnosticar-antes-y-vivir-con-mas-autonomia/",
+        "imagen": "https://www.infobae.com/resizer/v2/37IZPEB4ZZEMNA7ZJEQF4IODTM.png?auth=400e259a30a63238013d5dc54b87b778044207797ceb6f2125a44c15dabdb230&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Thu, 24 Dec 2026 05:00:00 +0000"
+      },
+      {
+        "titulo": "Cómo el mandato de la delgadez extrema afecta el bienestar emocional en la infancia y la adolescencia",
+        "link": "https://www.infobae.com/salud/2026/12/24/como-el-mandato-de-la-delgadez-extrema-afecta-el-bienestar-emocional-de-ninos-ninas-y-adolescentes/",
+        "imagen": "https://www.infobae.com/resizer/v2/QYFSVR35XZBPNKSVBQ3VVQEQ3Q.png?auth=4580b6c45f617ee1143cc5029090c084d8221f515712f0ae4b5efd25269c9a08&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Thu, 24 Dec 2026 05:00:00 +0000"
+      },
+      {
         "titulo": "La gerontóloga que advierte contra la infantilización en Navidad: cómo las familias pueden facilitar la autonomía de sus mayores en las reuniones",
         "link": "https://www.infobae.com/generacion-silver/2026/12/24/la-gerontologa-que-advierte-contra-la-infantilizacion-en-navidad-como-las-familias-pueden-facilitar-la-autonomia-de-sus-mayores-en-las-reuniones/",
         "imagen": "https://www.infobae.com/resizer/v2/S3NS422E6VFZHCSJQEFXACYCOY.png?auth=7607ba2a80dca15fd06349604cc609a930e34e779df55920dc03ca9295825825&smart=true&width=2752&height=1536",
@@ -803,20 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/EM4DUOXBXNA4NKBS4NKVXK3DNA.jpg?auth=9f129df34fabb1ebe9707e96a118944e62c8d1190ed8e760b80e57e8242a7e5a&smart=true&width=1000&height=548",
         "fuente": "Infobae Salud",
         "fecha": "Wed, 23 Dec 2026 17:15:23 +0000"
-      },
-      {
-        "titulo": "¿Busca médico de familia? Los expertos le explican cómo encontrarlo",
-        "link": "https://www.infobae.com/salud/2026/12/23/busca-medico-de-familia-los-expertos-le-explican-como-encontrarlo/",
-        "imagen": "https://www.infobae.com/resizer/v2/XNJFCJDUTBBSLDRG5VI43D7TEQ.jpg?auth=f0cb51c9ebe6e1c200f5e50b1882d21eb60fee2210cdad066968c1d1d3bfd277&smart=true&width=1200&height=800",
-        "fuente": "Infobae Salud",
-        "fecha": "Wed, 23 Dec 2026 16:45:17 +0000"
-      },
-      {
-        "titulo": "Un tratamiento combinado podría ayudar a controlar el lupus más rápidamente, según un estudio",
-        "link": "https://www.infobae.com/salud/2026/12/23/un-tratamiento-combinado-podria-ayudar-a-controlar-el-lupus-mas-rapidamente-segun-un-estudio/",
-        "imagen": "https://www.infobae.com/resizer/v2/B3CVU4CUVBFXVHMC5ZWYPEFLFY.jpg?auth=30003834abacf08ecbf269d1e8aff84ed46a6efae477c7766ec502836cffc244&smart=true&width=1200&height=797",
-        "fuente": "Infobae Salud",
-        "fecha": "Wed, 23 Dec 2026 16:00:46 +0000"
       }
     ],
     "local": [
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Todos los caminos conducen a Marchesín",
-        "link": "https://www.eldia.com/deportes/marchesin-esta-muy-cerca-de-ser-jugador-de-estudiantes-deportes_1798057867",
+        "titulo": "El plantel tripero finalmente volverá el 2/1",
+        "link": "https://www.eldia.com/deportes/por-deudas-el-plantel-de-gimnasia-postergo-el-comienzo-de-la-pretemporada-en-estancia-chica-deportes_1798067849",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 04:58:02 GMT"
+        "fecha": "Thu, 24 Dec 2026 05:02:44 GMT"
       },
       {
         "titulo": "Video: un micro chocó un auto estacionado en La Plata y el chofer siguió su recorrido sin parar",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Los mejores estrenos y clásicos para maratonear estas fiestas",
-        "link": "https://www.eldia.com/espectaculos/los-mejores-estrenos-y-clasicos-para-maratonear-estas-fiestas-espectaculos_1798087973",
+        "titulo": "El Senior ganó el clásico y salió campeón",
+        "link": "https://www.eldia.com/deportes/el-pincha-gano-el-clasico-y-festejo-el-campeonato-deportes_1798062008",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 04:52:53 GMT"
+        "fecha": "Thu, 24 Dec 2026 04:56:34 GMT"
       },
       {
         "titulo": "La historia del periodista de La Plata que fue entrenador, dirigente y hoy atraviesa un difícil momento",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "El último gran héroe del cine clásico",
-        "link": "https://www.eldia.com/espectaculos/el-ultimo-gran-heroe-del-cine-clasico-espectaculos_1798087853",
+        "titulo": "La vida por el cine: Clint Eastwood en 10 películas",
+        "link": "https://www.eldia.com/espectaculos/la-vida-por-el-cine-clint-eastwood-en-10-peliculas-espectaculos_1798087913",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 04:50:53 GMT"
+        "fecha": "Thu, 24 Dec 2026 04:51:53 GMT"
       }
     ]
   }
