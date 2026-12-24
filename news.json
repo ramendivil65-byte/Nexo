@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T21:45:56.975920+00:00",
+  "actualizado": "2026-12-24T21:50:53.945715+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/a60e67fd7174122a4c18c5d9ab3c4945/adjuntos/326/imagenes/000/417/0000417510/1200x675/smart/lucia-y-jason-gta-6-2.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 19:06:00 -0300"
+      },
+      {
+        "titulo": "Papá Noel en vivo 2026: sigue su recorrido por el mundo con el mapa de Google",
+        "link": "https://www.infobae.com/tecno/2026/12/24/papa-noel-en-vivo-2026-sigue-su-recorrido-por-el-mundo-con-el-mapa-de-google/",
+        "imagen": "https://www.infobae.com/resizer/v2/BU7ZQSHQCFDYDJHXZMFDUNK7QM.png?auth=2853ff88e47c361b63ec2bc98d0d96c797fb6df8f98c9640f695947f39ccb208&smart=true&width=911&height=440",
+        "fuente": "Infobae Tecno",
+        "fecha": "Thu, 24 Dec 2026 21:21:49 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "La Plata: llegó a la Legislatura la crisis del centro de discapacidad por una deuda de casi $800 millones de IOMA",
-        "link": "https://www.eldia.com/la-ciudad/la-plata-llego-a-la-legislatura-la-crisis-del-centro-de-discapacidad-por-una-deuda-de-casi-800-millones-de-ioma-la-ciudad_1798146934",
+        "titulo": "\"Lo estamos esperando en la cancha\": pedido de justicia por el adolescente al que le fracturaron el cráneo en Ensenada",
+        "link": "https://www.eldia.com/policiales/lo-estamos-esperando-en-la-cancha-pedido-de-justicia-por-el-adolescente-al-que-le-fracturaron-el-craneo-en-ensenada-policiales_1798147537",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 21:15:34 GMT"
+        "fecha": "Thu, 24 Dec 2026 21:27:17 GMT"
       },
       {
         "titulo": "Así será la nueva Plaza Perón de La Plata: juegos, circuitos deportivos, senderos y más",
@@ -870,11 +870,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Cruce inesperado entre Momo y Maurito Stendel tras el terrible nocaut",
-        "link": "https://www.eldia.com/espectaculos/cruce-inesperado-entre-momo-y-maurito-stendel-tras-el-terrible-nocaut-espectaculos_1798145287",
+        "titulo": "Guardavidas de Berisso se declararon en alerta y reclaman mejoras salariales y más seguridad",
+        "link": "https://www.eldia.com/la-ciudad/guardavidas-de-berisso-se-declararon-en-alerta-y-reclaman-mejoras-salariales-y-mas-seguridad-la-ciudad_1798146216",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 20:48:07 GMT"
+        "fecha": "Thu, 24 Dec 2026 21:03:36 GMT"
       },
       {
         "titulo": "La crisis de un centro de discapacidad de La Plata por las deudas de IOMA llegó a la Legislatura",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "El petróleo cae por debajo de los US$88 en medio de una mayor circulación de crudo en el Golfo Pérsico",
-        "link": "https://www.eldia.com/informacion-general/el-petroleo-cae-por-debajo-de-los-us-88-en-medio-de-una-mayor-circulacion-de-crudo-en-el-golfo-persico-informacion-general_1798144282",
+        "titulo": "Vaca Muerta, agua y frío, la llave para Argentina para atraer el negocio de la inteligencia artificial",
+        "link": "https://www.eldia.com/politica-y-economia/vaca-muerta-agua-y-frio-la-llave-para-argentina-para-atraer-el-negocio-de-la-inteligencia-artificial-politica-y-economia_1798145266",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 20:31:22 GMT"
+        "fecha": "Thu, 24 Dec 2026 20:47:46 GMT"
       }
     ]
   }
