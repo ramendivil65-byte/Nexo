@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T09:20:57.548728+00:00",
+  "actualizado": "2026-12-24T09:25:57.623523+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/7d54019607532313684406c28f7e49ff/adjuntos/326/imagenes/000/417/0000417470/1200x675/smart/dario-amodei-antrhopic.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 18:09:00 -0300"
+      },
+      {
+        "titulo": "¿Y si los agentes de inteligencia artificial empiezan a hablar entre sí en un lenguaje que no entendemos?",
+        "link": "https://www.infobae.com/tecno/2026/12/24/y-si-los-agentes-de-inteligencia-artificial-empiezan-a-hablar-entre-si-en-un-lenguaje-que-no-entendemos/",
+        "imagen": "https://www.infobae.com/resizer/v2/BTNIOXNM3VB7XNIAG47TBDL4E4.png?auth=fdf9b69066e9e80cb4c67b1df24cfa7d270bcca4f5f27f7f127da122f1379ffd&smart=true&width=1536&height=1024",
+        "fuente": "Infobae Tecno",
+        "fecha": "Thu, 24 Dec 2026 04:46:14 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -777,9 +777,16 @@
     ],
     "vida_sana": [
       {
-        "titulo": "8 frutas que pueden ayudar en el cuidado de los riñones, según un experto",
-        "link": "https://www.infobae.com/salud/2026/12/24/8-frutas-que-pueden-ayudar-en-el-cuidado-de-los-rinones-segun-un-experto/",
-        "imagen": "https://www.infobae.com/resizer/v2/LUU632IB4JGI3MJMIMQE6PB6XA.png?auth=8a1fd926a1a818156fd7cfdde88817e03319acac6f6881b9ee823d76e89f1ef6&smart=true&width=2752&height=1536",
+        "titulo": "Vitamina K: cuáles son sus beneficios para la salud y qué alimentos aportan este nutriente",
+        "link": "https://www.infobae.com/salud/2026/12/24/vitamina-k-cuales-son-sus-beneficios-para-la-salud-y-que-alimentos-aportan-este-nutriente/",
+        "imagen": "https://www.infobae.com/resizer/v2/Q6NAM4TFDBCWLH62RRDIIKBJNE.png?auth=7426febdfeafeded0f9c9b90e59fa388ccdecb06352db6b53e60cba44a8e9414&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
+      },
+      {
+        "titulo": "Las tres claves para disfrutar las comidas de Navidad y Año Nuevo sin malestares digestivos: los hábitos que conviene incorporar",
+        "link": "https://www.infobae.com/salud/2026/12/24/las-tres-claves-para-disfrutar-las-comidas-de-navidad-y-ano-nuevo-sin-malestares-digestivos-los-habitos-que-conviene-incorporar/",
+        "imagen": "https://www.infobae.com/resizer/v2/XRYX7PKRKNFTFDN4GJP2ILWS6E.png?auth=508c44773b2855895cffa5944f6e2fe7a844b041b085f847bce5b6bbc3d0affd&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       },
@@ -791,16 +798,9 @@
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Vitamina K: cuáles son sus beneficios para la salud y qué alimentos aportan este nutriente",
-        "link": "https://www.infobae.com/salud/2026/12/24/vitamina-k-cuales-son-sus-beneficios-para-la-salud-y-que-alimentos-aportan-este-nutriente/",
-        "imagen": "https://www.infobae.com/resizer/v2/Q6NAM4TFDBCWLH62RRDIIKBJNE.png?auth=7426febdfeafeded0f9c9b90e59fa388ccdecb06352db6b53e60cba44a8e9414&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "Las tres claves para disfrutar las comidas de Navidad y Año Nuevo sin malestares digestivos: los hábitos que conviene incorporar",
-        "link": "https://www.infobae.com/salud/2026/12/24/las-tres-claves-para-disfrutar-las-comidas-de-navidad-y-ano-nuevo-sin-malestares-digestivos-los-habitos-que-conviene-incorporar/",
-        "imagen": "https://www.infobae.com/resizer/v2/XRYX7PKRKNFTFDN4GJP2ILWS6E.png?auth=508c44773b2855895cffa5944f6e2fe7a844b041b085f847bce5b6bbc3d0affd&smart=true&width=2752&height=1536",
+        "titulo": "8 frutas que pueden ayudar en el cuidado de los riñones, según un experto",
+        "link": "https://www.infobae.com/salud/2026/12/24/8-frutas-que-pueden-ayudar-en-el-cuidado-de-los-rinones-segun-un-experto/",
+        "imagen": "https://www.infobae.com/resizer/v2/LUU632IB4JGI3MJMIMQE6PB6XA.png?auth=8a1fd926a1a818156fd7cfdde88817e03319acac6f6881b9ee823d76e89f1ef6&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       },
