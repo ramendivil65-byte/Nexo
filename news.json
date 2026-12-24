@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T13:40:58.902556+00:00",
+  "actualizado": "2026-12-24T13:46:12.304540+00:00",
   "categorias": {
     "politica": [
       {
@@ -179,7 +179,7 @@
         "link": "https://www.ambito.com/deportes/conmocion-el-automovilismo-murio-ricardo-degoumois-expiloto-tc-pista-y-tc-mouras-n6359378",
         "imagen": "https://media.ambito.com/p/5eb5332a8d1f14da2d85cf810d03e3ca/adjuntos/239/imagenes/043/853/0043853890/1200x675/826x289:846x309/ricardo-degoumois.jpg",
         "fuente": "Ámbito",
-        "fecha": "Thu, 24 Dec 2026 08:27:26 -0300"
+        "fecha": "Thu, 24 Dec 2026 08:27:00 -0300"
       },
       {
         "titulo": "El peor año de Julián Alvarez: los números que encienden las alarmas en Atlético de Madrid y el pedido navideño de Diego Simeone",
@@ -191,7 +191,7 @@
       {
         "titulo": "Alarma en Boca: la oferta millonaria que llegó para llevarse a una figura clave del equipo",
         "link": "https://www.c5n.com/deportes/alarma-boca-la-oferta-millonaria-que-llego-llevarse-una-figura-clave-del-equipo-n257986",
-        "imagen": "https://media.c5n.com/p/7a73de7c0653d16444c6637eb1c166be/adjuntos/326/imagenes/000/418/0000418237/1200x675/smart/boca.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 24 Dec 2026 09:47:00 -0300"
       },
@@ -210,6 +210,13 @@
         "fecha": "Thu, 24 Dec 2026 12:48:51 +0000"
       },
       {
+        "titulo": "Para Colapinto, Papá Noel llegó por adelantado",
+        "link": "https://www.eldia.com/deportes/para-colapinto-papa-noel-llego-por-adelantado-deportes_1798119528",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Thu, 24 Dec 2026 13:38:48 GMT"
+      },
+      {
         "titulo": "Vélez confirmó el regreso de Quinteros: \"Hay historias que merecen otro capítulo\"",
         "link": "https://www.eldia.com/deportes/velez-confirmo-el-regreso-de-quinteros-hay-historias-que-merecen-otro-capitulo-deportes_1798117785",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Thu, 24 Dec 2026 07:38:46 GMT"
-      },
-      {
-        "titulo": "Todos los caminos conducen a Marchesín",
-        "link": "https://www.eldia.com/deportes/marchesin-esta-muy-cerca-de-ser-jugador-de-estudiantes-deportes_1798057867",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Thu, 24 Dec 2026 07:39:32 GMT"
       },
       {
         "titulo": "Tricolores y su sueño de Navidad: las voces de su historia detrás del ascenso",
@@ -368,11 +368,11 @@
         "fecha": "Thu, 24 Dec 2026 07:03:28 +0000"
       },
       {
-        "titulo": "Gobierno uruguayo busca acordar con la oposición y estudia ampliar el rol de Defensa ante el aumento de homicidios",
-        "link": "https://www.infobae.com/america/america-latina/2026/12/24/gobierno-uruguayo-busca-acordar-con-la-oposicion-y-estudia-ampliar-el-rol-de-defensa-ante-el-aumento-de-homicidios/",
-        "imagen": "https://www.infobae.com/resizer/v2/WUBRAZQENJHQZPOYOWNWVPZM7I.jpeg?auth=1ff673f0e9dda565a0fc8b3f22d19087b21eb088d236e66d43f13c7edf1cc6d1&smart=true&width=5539&height=3693",
+        "titulo": "Fundación Proa celebra sus 30 años con muestras de Marina Abramović y Maurizio Cattelan, y una ampliación edilicia",
+        "link": "https://www.infobae.com/cultura/2026/12/24/fundacion-proa-celebra-sus-30-anos-con-muestras-de-marina-abramovic-y-maurizio-cattelan-y-una-ampliacion-edilicia/",
+        "imagen": "https://www.infobae.com/resizer/v2/JC3X5A4QYJFV3E7ZU6BJBKQ5PA.png?auth=9f544b922f7e7a39eb7dfdbb8ef94f15bafb2f3d2a63682397144182c61fe7e7&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Thu, 24 Dec 2026 13:33:19 +0000"
+        "fecha": "Thu, 24 Dec 2026 13:41:29 +0000"
       },
       {
         "titulo": "Desbarataron un plan de atentados contra instituciones públicas en Brasil durante la asunción de Lula",
@@ -396,11 +396,11 @@
         "fecha": "Thu, 24 Dec 2026 02:16:27 +0000"
       },
       {
-        "titulo": "Fundación Proa celebra sus 30 años con muestras de Marina Abramović y Maurizio Cattelan y una ampliación edilicia",
-        "link": "https://www.infobae.com/cultura/2026/12/24/fundacion-proa-celebra-sus-30-anos-con-muestras-de-marina-abramovic-y-maurizio-cattelan-y-una-ampliacion-edilicia/",
-        "imagen": "https://www.infobae.com/resizer/v2/JC3X5A4QYJFV3E7ZU6BJBKQ5PA.png?auth=9f544b922f7e7a39eb7dfdbb8ef94f15bafb2f3d2a63682397144182c61fe7e7&smart=true&width=2752&height=1536",
+        "titulo": "Gobierno uruguayo busca acordar con la oposición y estudia ampliar el rol de Defensa ante el aumento de homicidios",
+        "link": "https://www.infobae.com/america/america-latina/2026/12/24/gobierno-uruguayo-busca-acordar-con-la-oposicion-y-estudia-ampliar-el-rol-de-defensa-ante-el-aumento-de-homicidios/",
+        "imagen": "https://www.infobae.com/resizer/v2/WUBRAZQENJHQZPOYOWNWVPZM7I.jpeg?auth=1ff673f0e9dda565a0fc8b3f22d19087b21eb088d236e66d43f13c7edf1cc6d1&smart=true&width=5539&height=3693",
         "fuente": "Infobae",
-        "fecha": "Thu, 24 Dec 2026 13:30:51 +0000"
+        "fecha": "Thu, 24 Dec 2026 13:33:19 +0000"
       },
       {
         "titulo": "La advertencia de Hillary Clinton que alimenta las versiones de una pronta incursión de EEUU en Cuba",
@@ -442,7 +442,7 @@
       {
         "titulo": "\"No se les renovó contrato\": las figuras de ESPN que se irán del canal de manera abrupta",
         "link": "https://www.c5n.com/ratingcero/no-se-les-renovo-contrato-las-figuras-espn-que-se-iran-del-canal-manera-abrupta-n257989",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/aa7ddd35334ba9d1f83b91449bcc320c/adjuntos/326/imagenes/000/418/0000418239/1200x675/smart/conductores-espn.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 24 Dec 2026 10:30:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "El lamentable estado de Amanda Bynes, la exestrella de Nickelodeon: las imágenes que causaron preocupación",
         "link": "https://www.c5n.com/ratingcero/el-lamentable-estado-amanda-bynes-la-exestrella-nickelodeon-las-imagenes-que-causaron-preocupacion-n257983",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/cc8277d51f09621dd253027a012c9099/adjuntos/326/imagenes/000/418/0000418232/1200x675/smart/amanda-bynes.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 24 Dec 2026 09:04:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "A qué hora se estrena la nueva serie de Harry Potter en la Argentina",
         "link": "https://www.c5n.com/ratingcero/a-que-hora-se-estrena-la-nueva-serie-harry-potter-la-argentina-n257159",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2714f4b75f20ab5d3b1a74d7cca0879f/adjuntos/326/imagenes/000/414/0000414746/serie-harry-potter-1.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 24 Dec 2026 08:46:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Wed, 23 Dec 2026 11:10:00 -0300"
       },
       {
-        "titulo": "Trabajar con MrBeast es posible: hay 92 ofertas, vacantes remotas y salarios de hasta USD 231.000 al año",
-        "link": "https://www.infobae.com/tecno/2026/12/24/trabajar-con-mrbeast-es-posible-hay-92-ofertas-vacantes-remotas-y-salarios-de-hasta-usd-231000-al-ano/",
-        "imagen": "https://www.infobae.com/resizer/v2/3SRHSFRGIBGSVERRXQSXUNPAS4.jpg?auth=1dd3d940d3dece297783dcc335e4c91ce729da81e7cf5f9bbaa1ee8d216654f2&smart=true&width=1920&height=1080",
+        "titulo": "Papá Noel en vivo 2026: sigue su recorrido por el mundo con el mapa de Google",
+        "link": "https://www.infobae.com/tecno/2026/12/24/papa-noel-en-vivo-2026-sigue-su-recorrido-por-el-mundo-con-el-mapa-de-google/",
+        "imagen": "https://www.infobae.com/resizer/v2/BU7ZQSHQCFDYDJHXZMFDUNK7QM.png?auth=2853ff88e47c361b63ec2bc98d0d96c797fb6df8f98c9640f695947f39ccb208&smart=true&width=911&height=440",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 24 Dec 2026 13:25:09 +0000"
+        "fecha": "Thu, 24 Dec 2026 13:44:00 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -568,11 +568,11 @@
         "fecha": "Tue, 22 Dec 2026 19:06:00 -0300"
       },
       {
-        "titulo": "Papá Noel en vivo 2026: sigue su recorrido por el mundo con el mapa de Google",
-        "link": "https://www.infobae.com/tecno/2026/12/24/papa-noel-en-vivo-2026-sigue-su-recorrido-por-el-mundo-con-el-mapa-de-google/",
-        "imagen": "https://www.infobae.com/resizer/v2/BU7ZQSHQCFDYDJHXZMFDUNK7QM.png?auth=2853ff88e47c361b63ec2bc98d0d96c797fb6df8f98c9640f695947f39ccb208&smart=true&width=911&height=440",
+        "titulo": "La mitad de las conexiones móviles de América Latina serán 5G en 2030, estiman los expertos",
+        "link": "https://www.infobae.com/tecno/2026/12/24/la-mitad-de-las-conexiones-moviles-de-america-latina-seran-5g-en-2030-estiman-los-expertos/",
+        "imagen": "https://www.infobae.com/resizer/v2/YUGNO577V5AQBCPIHJTQJQEORQ.jpg?auth=c910f752635695a41ce287bd12c545bee882146bdf9a24caece13506eb331a4a&smart=true&width=1920&height=1079",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 24 Dec 2026 13:09:47 +0000"
+        "fecha": "Thu, 24 Dec 2026 13:40:02 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -612,11 +612,11 @@
         "fecha": "Thu, 24 Dec 2026 13:11:12 GMT"
       },
       {
-        "titulo": "Con $45 millones, qué 0 km podés comprar en diciembre: un auto nacional, un SUV híbrido o una pick-up",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/24/con-45-millones-que-0-km-podes-comprar-en-diciembre-un-auto-nacional-un-suv-hibrido-o-una-pick-up/",
-        "imagen": "https://tn.com.ar/resizer/v2/3UYZKJ62PVE7PJOJSKBR75OB3Q.jpeg?auth=0a1fa77cd2d39fcc6805a902ece962b5db59b6881a6a80a99d40061ca27005cf",
+        "titulo": "Portabicicletas trasero: cuánto cuesta la multa por tapar la patente o las luces en diciembre de 2026",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/24/portabicicletas-en-la-ruta-la-multa-millonaria-por-llevar-la-patente-tapada-y-cuando-pueden-impedirte-seguir/",
+        "imagen": "https://tn.com.ar/resizer/v2/76STJD7WMBGNXOFFU5NRSFEQSY.jpeg?auth=99393d54541b959888d07c9f33f2b4d4cbc060f8e953654362c90cf1ae83aec3",
         "fuente": "TN Autos",
-        "fecha": "2026-12-24T09:28:47-03:00"
+        "fecha": "2026-12-24T10:35:39-03:00"
       },
       {
         "titulo": "Hyundai Bayon: el nuevo SUV compacto que se fabricará en Brasil y llegaría a la Argentina",
@@ -626,11 +626,11 @@
         "fecha": "Thu, 24 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Por qué no se puede escanear el código QR pegado al surtidor y cómo pagar correctamente con billeteras virtuales",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/24/por-que-no-se-puede-escanear-el-codigo-qr-pegado-al-surtidor-y-como-pagar-correctamente-con-billeteras-virtuales/",
-        "imagen": "https://tn.com.ar/resizer/v2/PIQA4NBPIJHGZI3F37ZJXLVUYU.png?auth=eaf5b0c1ce4fc70eec1909ceaec24eedf52f7777c4e28ef32df6c3d355f4407c",
+        "titulo": "Con $45 millones, qué 0 km podés comprar en diciembre: un auto nacional, un SUV híbrido o una pick-up",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/24/con-45-millones-que-0-km-podes-comprar-en-diciembre-un-auto-nacional-un-suv-hibrido-o-una-pick-up/",
+        "imagen": "https://tn.com.ar/resizer/v2/3UYZKJ62PVE7PJOJSKBR75OB3Q.jpeg?auth=0a1fa77cd2d39fcc6805a902ece962b5db59b6881a6a80a99d40061ca27005cf",
         "fuente": "TN Autos",
-        "fecha": "2026-12-24T09:10:06-03:00"
+        "fecha": "2026-12-24T09:28:47-03:00"
       },
       {
         "titulo": "Así es la nueva VOGE SR450X que debuta en el verano argentino: motor bicilíndrico de 398 cc y 42 CV",
@@ -640,11 +640,11 @@
         "fecha": "Wed, 23 Dec 2026 17:24:36 GMT"
       },
       {
-        "titulo": "Jesús Alloza, mecánico: “Si al arrancar el auto lo acelerás, estás destrozando tu motor, y ese desgaste se acumula cada día”",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/23/jesus-alloza-mecanico-si-al-arrancar-el-auto-lo-aceleras-estas-destrozando-tu-motor-y-ese-desgaste-se-acumula-cada-dia/",
-        "imagen": "https://tn.com.ar/resizer/v2/VMCJO4YFLZA55FSOLNDIU3EO3M.png?auth=f6cad9548ebac9e125e2eead8e1ddec2dd99b5b64795e7d1920b1acc61fd7a5e",
+        "titulo": "Por qué no se puede escanear el código QR pegado al surtidor y cómo pagar correctamente con billeteras virtuales",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/24/por-que-no-se-puede-escanear-el-codigo-qr-pegado-al-surtidor-y-como-pagar-correctamente-con-billeteras-virtuales/",
+        "imagen": "https://tn.com.ar/resizer/v2/PIQA4NBPIJHGZI3F37ZJXLVUYU.png?auth=eaf5b0c1ce4fc70eec1909ceaec24eedf52f7777c4e28ef32df6c3d355f4407c",
         "fuente": "TN Autos",
-        "fecha": "2026-12-23T21:24:45-03:00"
+        "fecha": "2026-12-24T09:10:06-03:00"
       },
       {
         "titulo": "Estos son los candidatos al “Auto del Año” en la Argentina",
@@ -654,11 +654,11 @@
         "fecha": "Wed, 23 Dec 2026 14:46:20 GMT"
       },
       {
-        "titulo": "Tiene una franja roja en diagonal y advierte un cambio en el camino: qué significa esta señal",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/23/tiene-una-franja-roja-en-diagonal-y-advierte-un-cambio-en-el-camino-que-significa-esta-senal/",
-        "imagen": "https://tn.com.ar/resizer/v2/ZBN75TGB5VGXXJ6D6FMSSRJOXQ.jpeg?auth=1edd2d7fed6ca06b130046df400fbb573f4ac6db68c7d21a1b1b08901cd86c1b",
+        "titulo": "Jesús Alloza, mecánico: “Si al arrancar el auto lo acelerás, estás destrozando tu motor, y ese desgaste se acumula cada día”",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/23/jesus-alloza-mecanico-si-al-arrancar-el-auto-lo-aceleras-estas-destrozando-tu-motor-y-ese-desgaste-se-acumula-cada-dia/",
+        "imagen": "https://tn.com.ar/resizer/v2/VMCJO4YFLZA55FSOLNDIU3EO3M.png?auth=f6cad9548ebac9e125e2eead8e1ddec2dd99b5b64795e7d1920b1acc61fd7a5e",
         "fuente": "TN Autos",
-        "fecha": "2026-12-23T13:42:03-03:00"
+        "fecha": "2026-12-23T21:24:45-03:00"
       },
       {
         "titulo": "Yamaha presentó la nueva XTZ 150 en Argentina: Precio y detalles",
@@ -668,11 +668,11 @@
         "fecha": "Wed, 23 Dec 2026 12:41:12 GMT"
       },
       {
-        "titulo": "Montana vs. Niagara vs. Toro: cuánto cuestan las tres pick-ups compactas en diciembre de 2026",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/23/montana-vs-niagara-vs-toro-cuanto-cuestan-las-tres-pick-ups-compactas-en-diciembre-de-2026/",
-        "imagen": "https://tn.com.ar/resizer/v2/MXLRQOIAYBHFXGF32JZI7326WU.jpeg?auth=5a3ec03a4d52dcfc806785a12bddf3114204cc2e4eea4d6cb10d4fd1ffba2683",
+        "titulo": "Tiene una franja roja en diagonal y advierte un cambio en el camino: qué significa esta señal",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/23/tiene-una-franja-roja-en-diagonal-y-advierte-un-cambio-en-el-camino-que-significa-esta-senal/",
+        "imagen": "https://tn.com.ar/resizer/v2/ZBN75TGB5VGXXJ6D6FMSSRJOXQ.jpeg?auth=1edd2d7fed6ca06b130046df400fbb573f4ac6db68c7d21a1b1b08901cd86c1b",
         "fuente": "TN Autos",
-        "fecha": "2026-12-23T12:12:03-03:00"
+        "fecha": "2026-12-23T13:42:03-03:00"
       },
       {
         "titulo": "Stellantis lanzó el Summer Car Show 2027 en la Costa Atlántica: sedes, fechas, horarios y todos los autos exhibidos",
@@ -682,11 +682,11 @@
         "fecha": "Wed, 23 Dec 2026 12:27:28 GMT"
       },
       {
-        "titulo": "Casi $60.000 de multa por no llevar matafuegos vigente o balizas: qué dice la ley",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/23/casi-60000-de-multa-por-no-llevar-matafuegos-vigente-o-balizas-que-dice-la-ley/",
-        "imagen": "https://tn.com.ar/resizer/v2/67MENADBORCPLESRGR5OE65ESY.jpeg?auth=0e747d39af0ec194c7189d4c75074118e9103f2c00936aabce14dd1175e5853a",
+        "titulo": "Montana vs. Niagara vs. Toro: cuánto cuestan las tres pick-ups compactas en diciembre de 2026",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/23/montana-vs-niagara-vs-toro-cuanto-cuestan-las-tres-pick-ups-compactas-en-diciembre-de-2026/",
+        "imagen": "https://tn.com.ar/resizer/v2/MXLRQOIAYBHFXGF32JZI7326WU.jpeg?auth=5a3ec03a4d52dcfc806785a12bddf3114204cc2e4eea4d6cb10d4fd1ffba2683",
         "fuente": "TN Autos",
-        "fecha": "2026-12-23T09:16:43-03:00"
+        "fecha": "2026-12-23T12:12:03-03:00"
       }
     ],
     "turismo": [
@@ -812,20 +812,20 @@
         "fecha": "Thu, 24 Dec 2026 11:50:11 +0000"
       },
       {
-        "titulo": "Qué comer antes de entrenar según el tipo de ejercicio",
-        "link": "https://www.infobae.com/salud/2026/12/24/que-comer-antes-de-entrenar-segun-el-tipo-de-ejercicio/",
-        "imagen": "https://www.infobae.com/resizer/v2/GWHLWNB23FED3CMHYIXHXTNF7M.png?auth=3bb4692d17bb92866146cfdc505a0d03996431593c431fad69cc2446b1d8d0d8&smart=true&width=1408&height=768",
+        "titulo": "Por qué la grasa abdominal puede resistirse al ejercicio y la dieta, según los expertos",
+        "link": "https://www.infobae.com/salud/2026/12/24/por-que-la-grasa-abdominal-puede-resistirse-al-ejercicio-y-la-dieta-segun-los-expertos/",
+        "imagen": "https://www.infobae.com/resizer/v2/XOQTO5T4YZDQVOOKCFDBHMH5FM.png?auth=6822c50800b21673968e9bc25e5929683e71db0d66d43825e3a40366896589ce&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       }
     ],
     "local": [
       {
-        "titulo": "Un emblemático palacio de La Plata fue incorporado al patrimonio histórico de la provincia",
-        "link": "https://www.0221.com.ar/la-plata/un-emblematico-palacio-la-plata-fue-incorporado-al-patrimonio-historico-la-provincia-n139402",
-        "imagen": "https://media.0221.com.ar/p/7853d936de6d0b6908c97a13f08e3df3/adjuntos/357/imagenes/100/309/0100309583/1200x630/smart/palacio-gibert-7.jpeg",
+        "titulo": "Avanzan las obras del Parque Saavedra y ya habilitaron una mano de calle 68",
+        "link": "https://www.0221.com.ar/la-plata/avanzan-las-obras-del-parque-saavedra-y-ya-habilitaron-una-mano-calle-68-n139475",
+        "imagen": "https://media.0221.com.ar/p/953dc6e120fb24032d8e5b158a82b2da/adjuntos/357/imagenes/100/309/0100309595/1200x630/smart/parque-saavedra-obras.jpeg",
         "fuente": "0221",
-        "fecha": "Thu, 24 Dec 2026 09:51:00 -0300"
+        "fecha": "Thu, 24 Dec 2026 10:35:00 -0300"
       },
       {
         "titulo": "Dos científicas egresadas de la UNLP quedaron entre las 100 más influyentes del mundo",
@@ -842,18 +842,18 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Vélez confirmó el regreso de Quinteros: \"Hay historias que merecen otro capítulo\"",
-        "link": "https://www.eldia.com/deportes/velez-confirmo-el-regreso-de-quinteros-hay-historias-que-merecen-otro-capitulo-deportes_1798117785",
+        "titulo": "Para Colapinto, Papá Noel llegó por adelantado",
+        "link": "https://www.eldia.com/deportes/para-colapinto-papa-noel-llego-por-adelantado-deportes_1798119528",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 13:09:45 GMT"
+        "fecha": "Thu, 24 Dec 2026 13:38:48 GMT"
       },
       {
-        "titulo": "¿Cómo funcionarán los servicios municipales en La Plata durante el asueto del 24 y el feriado de Navidad?",
-        "link": "https://www.0221.com.ar/la-plata/como-funcionaran-los-servicios-municipales-la-plata-el-asueto-del-24-y-el-feriado-navidad-n139474",
-        "imagen": "https://media.0221.com.ar/p/73002c34bb930ac4159a4a54a74ed81d/adjuntos/357/imagenes/100/263/0100263641/1200x630/2040x1288:2060x1308/camion-recolector-recoleccion-residuos-esur.jpg",
+        "titulo": "Un emblemático palacio de La Plata fue incorporado al patrimonio histórico de la provincia",
+        "link": "https://www.0221.com.ar/la-plata/un-emblematico-palacio-la-plata-fue-incorporado-al-patrimonio-historico-la-provincia-n139402",
+        "imagen": "https://media.0221.com.ar/p/7853d936de6d0b6908c97a13f08e3df3/adjuntos/357/imagenes/100/309/0100309583/1200x630/smart/palacio-gibert-7.jpeg",
         "fuente": "0221",
-        "fecha": "Thu, 24 Dec 2026 08:35:00 -0300"
+        "fecha": "Thu, 24 Dec 2026 09:51:00 -0300"
       },
       {
         "titulo": "La UNLP tendrá más de $633 millones de presupuesto para 2027 tras la aprobación del Congreso",
@@ -870,18 +870,18 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Cayó un búnker en Quilmes: drone, armas y más de $184 mil en Villa Luján",
-        "link": "https://www.eldia.com/quilmes/cayo-un-bunker-en-quilmes-drone-armas-y-mas-de-184-mil-en-villa-lujan-quilmes_1798115820",
+        "titulo": "Milei le pidió a su Gabinete que se tomen enero para descansar y lanzó una advertencia",
+        "link": "https://www.eldia.com/politica-y-economia/milei-le-pidio-a-su-gabinete-que-se-tomen-enero-para-descansar-y-lanzo-una-advertencia-politica-y-economia_1798117707",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 12:39:27 GMT"
+        "fecha": "Thu, 24 Dec 2026 13:09:07 GMT"
       },
       {
-        "titulo": "¿Cena adentro o al aire libre? Así estará el clima en La Plata durante la Nochebuena",
-        "link": "https://www.0221.com.ar/la-plata/cena-adentro-o-al-aire-libre-asi-estara-el-clima-la-plata-la-nochebuena-n139472",
-        "imagen": "https://media.0221.com.ar/p/820175bd5eaddda8a25d75dab17fd3c3/adjuntos/357/imagenes/100/258/0100258903/1200x630/smart/arbolito-navidad.jpg",
+        "titulo": "¿Cómo funcionarán los servicios municipales en La Plata durante el asueto del 24 y el feriado de Navidad?",
+        "link": "https://www.0221.com.ar/la-plata/como-funcionaran-los-servicios-municipales-la-plata-el-asueto-del-24-y-el-feriado-navidad-n139474",
+        "imagen": "https://media.0221.com.ar/p/73002c34bb930ac4159a4a54a74ed81d/adjuntos/357/imagenes/100/263/0100263641/1200x630/2040x1288:2060x1308/camion-recolector-recoleccion-residuos-esur.jpg",
         "fuente": "0221",
-        "fecha": "Thu, 24 Dec 2026 08:05:00 -0300"
+        "fecha": "Thu, 24 Dec 2026 08:35:00 -0300"
       },
       {
         "titulo": "¿Y si contribuimos a cambiar la naturalización de la violencia?",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Comenzó la tregua por Navidad entre Ucrania y Rusia",
-        "link": "https://www.eldia.com/el-mundo/comenzo-la-tregua-por-navidad-entre-ucrania-y-rusia-el-mundo_1798114735",
+        "titulo": "Oscuridad y árboles sin podar: la esquina es \"una boca de lobo\"",
+        "link": "https://www.eldia.com/la-ciudad/oscuridad-y-arboles-sin-podar-la-esquina-es-una-boca-de-lobo-la-ciudad_1798116420",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 12:19:02 GMT"
+        "fecha": "Thu, 24 Dec 2026 12:47:03 GMT"
       }
     ]
   }
