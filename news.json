@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T11:05:48.293677+00:00",
+  "actualizado": "2026-12-24T11:10:54.673998+00:00",
   "categorias": {
     "politica": [
       {
@@ -424,9 +424,9 @@
         "fecha": "Wed, 23 Dec 2026 22:41:56 +0000"
       },
       {
-        "titulo": "Científicos encuentran en un lago suizo pruebas de que había vida hace 2.700 millones de años",
-        "link": "https://www.infobae.com/america/ciencia-america/2026/12/24/cientificos-encuentran-en-un-lago-suizo-pruebas-de-que-habia-vida-hace-2700-millones-de-anos/",
-        "imagen": "https://www.infobae.com/resizer/v2/MEKQKJFVCZEOZOSUYQ5QYYAP2I.png?auth=1b63c63146a46c684f0fed1c1ebf4a9fb4882e80ed8e613923ba47d70fefeca2&smart=true&width=2752&height=1536",
+        "titulo": "Un estudio asegura que los primeros humanos emigraron desde África hace 100.000 años, pero desaparecieron",
+        "link": "https://www.infobae.com/america/ciencia-america/2026/12/24/un-estudio-asegura-que-los-primeros-humanos-emigraron-desde-africa-hace-100000-anos-pero-desaparecieron/",
+        "imagen": "https://www.infobae.com/resizer/v2/XFCCVZ7FDZDONPJ5D32GVKOOMA.png?auth=4f9c6626d1d63a9321e3ef1bd785e03b63280503b973c2acff3d32adf0805842&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       }
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/7d54019607532313684406c28f7e49ff/adjuntos/326/imagenes/000/417/0000417470/1200x675/smart/dario-amodei-antrhopic.png",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 18:09:00 -0300"
+      },
+      {
+        "titulo": "Tres meses después, el ciberataque a Amadeus ya supera los 900.000 registros comprometidos",
+        "link": "https://www.infobae.com/tecno/2026/12/24/tres-meses-despues-el-ciberataque-a-amadeus-ya-supera-los-900000-registros-comprometidos/",
+        "imagen": "https://www.infobae.com/resizer/v2/BPPHBI3URZCXBKIP62BOOZSWIU.JPG?auth=2c9381b6a1598afb4d38f19d50bf19a9cc2b2ad47a4a2fda8b63a2236e556799&smart=true&width=5064&height=2849",
+        "fuente": "Infobae Tecno",
+        "fecha": "Thu, 24 Dec 2026 10:18:40 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -777,30 +777,16 @@
     ],
     "vida_sana": [
       {
-        "titulo": "Qué ejercicios ayudan a cuidar el corazón y cuánto tiempo recomiendan hacerlos por semana",
-        "link": "https://www.infobae.com/salud/2026/12/24/que-ejercicios-ayudan-a-cuidar-el-corazon-y-cuanto-tiempo-recomiendan-hacerlos-por-semana/",
-        "imagen": "https://www.infobae.com/resizer/v2/AS6S72HDEZGTDCJV7F5EABB3YY.png?auth=43b821d64f1598b9d9b4089dca590c00062774f7d7ac83ad79214183313549fc&smart=true&width=2752&height=1536",
+        "titulo": "Vitamina K: cuáles son sus beneficios para la salud y qué alimentos aportan este nutriente",
+        "link": "https://www.infobae.com/salud/2026/12/24/vitamina-k-cuales-son-sus-beneficios-para-la-salud-y-que-alimentos-aportan-este-nutriente/",
+        "imagen": "https://www.infobae.com/resizer/v2/Q6NAM4TFDBCWLH62RRDIIKBJNE.png?auth=7426febdfeafeded0f9c9b90e59fa388ccdecb06352db6b53e60cba44a8e9414&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Por qué la grasa abdominal puede resistirse al ejercicio y la dieta, según los expertos",
-        "link": "https://www.infobae.com/salud/2026/12/24/por-que-la-grasa-abdominal-puede-resistirse-al-ejercicio-y-la-dieta-segun-los-expertos/",
-        "imagen": "https://www.infobae.com/resizer/v2/XOQTO5T4YZDQVOOKCFDBHMH5FM.png?auth=6822c50800b21673968e9bc25e5929683e71db0d66d43825e3a40366896589ce&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "Qué comer antes de entrenar según el tipo de ejercicio",
-        "link": "https://www.infobae.com/salud/2026/12/24/que-comer-antes-de-entrenar-segun-el-tipo-de-ejercicio/",
-        "imagen": "https://www.infobae.com/resizer/v2/GWHLWNB23FED3CMHYIXHXTNF7M.png?auth=3bb4692d17bb92866146cfdc505a0d03996431593c431fad69cc2446b1d8d0d8&smart=true&width=1408&height=768",
-        "fuente": "Infobae Salud",
-        "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "8 frutas que pueden ayudar en el cuidado de los riñones, según un experto",
-        "link": "https://www.infobae.com/salud/2026/12/24/8-frutas-que-pueden-ayudar-en-el-cuidado-de-los-rinones-segun-un-experto/",
-        "imagen": "https://www.infobae.com/resizer/v2/LUU632IB4JGI3MJMIMQE6PB6XA.png?auth=8a1fd926a1a818156fd7cfdde88817e03319acac6f6881b9ee823d76e89f1ef6&smart=true&width=2752&height=1536",
+        "titulo": "Las tres claves para disfrutar las comidas de Navidad y Año Nuevo sin malestares digestivos: los hábitos que conviene incorporar",
+        "link": "https://www.infobae.com/salud/2026/12/24/las-tres-claves-para-disfrutar-las-comidas-de-navidad-y-ano-nuevo-sin-malestares-digestivos-los-habitos-que-conviene-incorporar/",
+        "imagen": "https://www.infobae.com/resizer/v2/XRYX7PKRKNFTFDN4GJP2ILWS6E.png?auth=508c44773b2855895cffa5944f6e2fe7a844b041b085f847bce5b6bbc3d0affd&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       },
@@ -812,9 +798,23 @@
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Vitamina K: cuáles son sus beneficios para la salud y qué alimentos aportan este nutriente",
-        "link": "https://www.infobae.com/salud/2026/12/24/vitamina-k-cuales-son-sus-beneficios-para-la-salud-y-que-alimentos-aportan-este-nutriente/",
-        "imagen": "https://www.infobae.com/resizer/v2/Q6NAM4TFDBCWLH62RRDIIKBJNE.png?auth=7426febdfeafeded0f9c9b90e59fa388ccdecb06352db6b53e60cba44a8e9414&smart=true&width=2752&height=1536",
+        "titulo": "8 frutas que pueden ayudar en el cuidado de los riñones, según un experto",
+        "link": "https://www.infobae.com/salud/2026/12/24/8-frutas-que-pueden-ayudar-en-el-cuidado-de-los-rinones-segun-un-experto/",
+        "imagen": "https://www.infobae.com/resizer/v2/LUU632IB4JGI3MJMIMQE6PB6XA.png?auth=8a1fd926a1a818156fd7cfdde88817e03319acac6f6881b9ee823d76e89f1ef6&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
+      },
+      {
+        "titulo": "Qué comer antes de entrenar según el tipo de ejercicio",
+        "link": "https://www.infobae.com/salud/2026/12/24/que-comer-antes-de-entrenar-segun-el-tipo-de-ejercicio/",
+        "imagen": "https://www.infobae.com/resizer/v2/GWHLWNB23FED3CMHYIXHXTNF7M.png?auth=3bb4692d17bb92866146cfdc505a0d03996431593c431fad69cc2446b1d8d0d8&smart=true&width=1408&height=768",
+        "fuente": "Infobae Salud",
+        "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
+      },
+      {
+        "titulo": "Por qué la grasa abdominal puede resistirse al ejercicio y la dieta, según los expertos",
+        "link": "https://www.infobae.com/salud/2026/12/24/por-que-la-grasa-abdominal-puede-resistirse-al-ejercicio-y-la-dieta-segun-los-expertos/",
+        "imagen": "https://www.infobae.com/resizer/v2/XOQTO5T4YZDQVOOKCFDBHMH5FM.png?auth=6822c50800b21673968e9bc25e5929683e71db0d66d43825e3a40366896589ce&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       }
@@ -842,11 +842,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Rosada Milei y Rosemblat: 2 horas a puro cruces, chicanas y polémicas",
-        "link": "https://www.eldia.com/politica-y-economia/tensa-entrevista-en-la-casa-rosada-politica-y-economia_1798107060",
+        "titulo": "Día Mundial de las Natillas: el postre de las abuelas con espíritu navideño",
+        "link": "https://www.eldia.com/informacion-general/dia-mundial-de-las-natillas-el-postre-de-las-abuelas-que-atraviesa-generaciones-informacion-general_1798110112",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 11:02:30 GMT"
+        "fecha": "Thu, 24 Dec 2026 11:08:55 GMT"
       },
       {
         "titulo": "Cuestionan que Julio Alak reduzca los recursos para Control Urbano y reclaman más seguridad en La Plata",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "El calvario de un platense para renovar el registro de conducir",
-        "link": "https://www.eldia.com/la-ciudad/el-calvario-de-un-platense-para-renovar-el-registro-de-conducir-la-ciudad_1798107946",
+        "titulo": "¿Mesa adentro o mesa afuera? Cómo estará el tiempo en La Plata para Nochebuena y Navidad",
+        "link": "https://www.eldia.com/la-ciudad/como-estara-el-tiempo-en-la-plata-para-nochebuena-y-navidad-la-ciudad_1798109280",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 10:25:56 GMT"
+        "fecha": "Thu, 24 Dec 2026 11:00:05 GMT"
       },
       {
         "titulo": "El SMN emitió un alerta amarillo por tormentas en La Plata y hay preocupación por las lluvias en Nochebuena",
@@ -898,11 +898,11 @@
         "fecha": "Fri, 18 Dec 2026 11:50:00 -0300"
       },
       {
-        "titulo": "Fuerte cruce entre Milei y Rosemblat por Lali Espósito: \"Le va bárbaro con mi gobierno\" y \"le hicieron una canallada\"",
-        "link": "https://www.eldia.com/politica-y-economia/fuerte-cruce-entre-milei-y-rosemblat-por-lali-esposito-le-va-barbaro-con-mi-gobierno-y-no-vive-del-estado-politica-y-economia_1798062884",
+        "titulo": "No Te Va Gustar vuelve a La Plata con su nuevo disco: cuándo toca y cómo conseguir entradas",
+        "link": "https://www.eldia.com/marcasytendencias/no-te-va-gustar-vuelve-a-la-plata-con-su-nuevo-disco-cuando-toca-y-como-conseguir-entradas-marcasytendencias_1798095600",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 24 Dec 2026 06:50:56 GMT"
+        "fecha": "Thu, 24 Dec 2026 00:33:48 GMT"
       }
     ]
   }
