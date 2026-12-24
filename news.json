@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T11:31:16.231971+00:00",
+  "actualizado": "2026-12-24T11:35:44.279804+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "\"Arriesguen un poco más\": Pedro Rosemblat apuntó contra los que criticaron su entrevista a Javier Milei",
         "link": "https://www.c5n.com/politica/arriesguen-un-poco-mas-pedro-rosemblat-apunto-contra-los-que-criticaron-su-entrevista-javier-milei-n257970",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/87ddb0ae3e0fd30d3cbeb20d3cc62a8c/adjuntos/326/imagenes/000/418/0000418044/1200x675/smart/pedro-rosemblat.jpeg",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 21:10:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Diputados: piden frenar la importación de autos eléctricos e híbridos chinos",
         "link": "https://www.c5n.com/politica/diputados-piden-frenar-la-importacion-autos-electricos-e-hibridos-chinos-n257965",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/9b450d03942e0943a277b9fd30f33de9/adjuntos/326/imagenes/000/418/0000418177/1200x675/smart/autos-chinos.jpeg",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 20:34:00 -0300"
       },
@@ -105,7 +105,7 @@
       {
         "titulo": "¿Hay bancos el 24 y 31 de diciembre? Qué se sabe del asueto para los trabajadores en las Fiestas",
         "link": "https://www.c5n.com/economia/hay-bancos-el-24-y-31-diciembre-que-se-sabe-del-asueto-los-trabajadores-las-fiestas-n257957",
-        "imagen": "https://media.c5n.com/p/53778f3aa0b50f3d8110e63a5325d47b/adjuntos/326/imagenes/000/418/0000418129/1200x675/smart/billetes-banco.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 19:40:00 -0300"
       },
@@ -177,7 +177,7 @@
       {
         "titulo": "Conmoción en el automovilismo: murió Ricardo Degoumois, expiloto de TC Pista y TC Mouras",
         "link": "https://www.ambito.com/deportes/conmocion-el-automovilismo-murio-ricardo-degoumois-expiloto-tc-pista-y-tc-mouras-n6359378",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/5eb5332a8d1f14da2d85cf810d03e3ca/adjuntos/239/imagenes/043/853/0043853890/1200x675/826x289:846x309/ricardo-degoumois.jpg",
         "fuente": "Ámbito",
         "fecha": "Thu, 24 Dec 2026 08:27:26 -0300"
       },
@@ -458,7 +458,7 @@
         "link": "https://www.infobae.com/teleshow/2026/12/24/el-mensaje-de-angel-de-brito-para-sus-seguidores-luego-de-su-sorpresiva-salida-de-lam/",
         "imagen": "https://www.infobae.com/resizer/v2/BUCO3KNDXBBZVCNQG3WY4PXUPQ.jpg?auth=1597ea77bb72e8f0d55661afd0cb3553ef187721bdc0d8187018a0a7501c5ca5&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 24 Dec 2026 11:13:40 +0000"
+        "fecha": "Thu, 24 Dec 2026 11:31:52 +0000"
       },
       {
         "titulo": "La miniserie de Netflix de 5 capítulos que se puede ver en una noche y es puro thriller nórdico",
@@ -533,11 +533,11 @@
         "fecha": "Wed, 23 Dec 2026 11:10:00 -0300"
       },
       {
-        "titulo": "Microsoft publicó las mediciones de su qubit topológico y varios físicos dudan de que funcione como dice",
-        "link": "https://www.infobae.com/tecno/2026/12/24/microsoft-publico-las-mediciones-de-su-qubit-topologico-y-varios-fisicos-dudan-de-que-funcione-como-dice/",
-        "imagen": "https://www.infobae.com/resizer/v2/MYNCXEZCKZGPVFGGLZTJRBMRJ4.JPG?auth=89f72748e7ba7584928eba66f3c6be756b8d22744d6314122000d7a01a9dd5f7&smart=true&width=6814&height=3833",
+        "titulo": "Phishing: cómo detectar si los datos de una cuenta circulan en internet y qué hacer para protegerla",
+        "link": "https://www.infobae.com/tecno/2026/12/24/phishing-como-detectar-si-los-datos-de-una-cuenta-circulan-en-internet-y-que-hacer-para-protegerla/",
+        "imagen": "https://www.infobae.com/resizer/v2/PDKLTTJC45FSRDNVYLASNJPKBQ.png?auth=4558647ff433ca8afe4a0f0f5d330c0205ff675c9b2b4f2a1120ed121017f2ab&smart=true&width=2752&height=1536",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 24 Dec 2026 11:14:22 +0000"
+        "fecha": "Thu, 24 Dec 2026 11:31:00 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -568,11 +568,11 @@
         "fecha": "Tue, 22 Dec 2026 19:06:00 -0300"
       },
       {
-        "titulo": "Hackeo en Singapur: accedieron a los datos de 1,1 millones de pacientes y el ministro sospecha de una IA",
-        "link": "https://www.infobae.com/tecno/2026/12/24/hackeo-en-singapur-accedieron-a-los-datos-de-11-millones-de-pacientes-y-el-ministro-sospecha-de-una-ia/",
-        "imagen": "https://www.infobae.com/resizer/v2/SMTRZZC625CN3MF2XYX32DPA44.png?auth=c3b2d107fff8286cf6dd766b736a4f072c882c4ccad8a4244dcd45fcec00f8fa&smart=true&width=2752&height=1536",
+        "titulo": "Microsoft publicó las mediciones de su qubit topológico y varios físicos dudan de que funcione como dice",
+        "link": "https://www.infobae.com/tecno/2026/12/24/microsoft-publico-las-mediciones-de-su-qubit-topologico-y-varios-fisicos-dudan-de-que-funcione-como-dice/",
+        "imagen": "https://www.infobae.com/resizer/v2/MYNCXEZCKZGPVFGGLZTJRBMRJ4.JPG?auth=89f72748e7ba7584928eba66f3c6be756b8d22744d6314122000d7a01a9dd5f7&smart=true&width=6814&height=3833",
         "fuente": "Infobae Tecno",
-        "fecha": "Thu, 24 Dec 2026 11:13:07 +0000"
+        "fecha": "Thu, 24 Dec 2026 11:14:22 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -784,16 +784,16 @@
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "8 frutas que pueden ayudar en el cuidado de los riñones, según un experto",
-        "link": "https://www.infobae.com/salud/2026/12/24/8-frutas-que-pueden-ayudar-en-el-cuidado-de-los-rinones-segun-un-experto/",
-        "imagen": "https://www.infobae.com/resizer/v2/LUU632IB4JGI3MJMIMQE6PB6XA.png?auth=8a1fd926a1a818156fd7cfdde88817e03319acac6f6881b9ee823d76e89f1ef6&smart=true&width=2752&height=1536",
+        "titulo": "Por qué la grasa abdominal puede resistirse al ejercicio y la dieta, según los expertos",
+        "link": "https://www.infobae.com/salud/2026/12/24/por-que-la-grasa-abdominal-puede-resistirse-al-ejercicio-y-la-dieta-segun-los-expertos/",
+        "imagen": "https://www.infobae.com/resizer/v2/XOQTO5T4YZDQVOOKCFDBHMH5FM.png?auth=6822c50800b21673968e9bc25e5929683e71db0d66d43825e3a40366896589ce&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Dolor de espalda en niños y adolescentes: cómo distinguir una molestia muscular de un cuadro más complejo",
-        "link": "https://www.infobae.com/salud/2026/12/24/dolor-de-espalda-en-ninos-y-adolescentes-como-distinguir-una-molestia-muscular-de-un-cuadro-mas-complejo/",
-        "imagen": "https://www.infobae.com/resizer/v2/SF4KZLXOJ5EZFBXWYT2K7SY5D4.png?auth=9abc4e1f5796a11d2fd5b8992ea875e66b66e08e6561855ad42b31d10491343a&smart=true&width=2185&height=1229",
+        "titulo": "Qué ejercicios ayudan a cuidar el corazón y cuánto tiempo recomiendan hacerlos por semana",
+        "link": "https://www.infobae.com/salud/2026/12/24/que-ejercicios-ayudan-a-cuidar-el-corazon-y-cuanto-tiempo-recomiendan-hacerlos-por-semana/",
+        "imagen": "https://www.infobae.com/resizer/v2/AS6S72HDEZGTDCJV7F5EABB3YY.png?auth=43b821d64f1598b9d9b4089dca590c00062774f7d7ac83ad79214183313549fc&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       },
@@ -812,9 +812,9 @@
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Por qué la grasa abdominal puede resistirse al ejercicio y la dieta, según los expertos",
-        "link": "https://www.infobae.com/salud/2026/12/24/por-que-la-grasa-abdominal-puede-resistirse-al-ejercicio-y-la-dieta-segun-los-expertos/",
-        "imagen": "https://www.infobae.com/resizer/v2/XOQTO5T4YZDQVOOKCFDBHMH5FM.png?auth=6822c50800b21673968e9bc25e5929683e71db0d66d43825e3a40366896589ce&smart=true&width=2752&height=1536",
+        "titulo": "Dolor de espalda en niños y adolescentes: cómo distinguir una molestia muscular de un cuadro más complejo",
+        "link": "https://www.infobae.com/salud/2026/12/24/dolor-de-espalda-en-ninos-y-adolescentes-como-distinguir-una-molestia-muscular-de-un-cuadro-mas-complejo/",
+        "imagen": "https://www.infobae.com/resizer/v2/SF4KZLXOJ5EZFBXWYT2K7SY5D4.png?auth=9abc4e1f5796a11d2fd5b8992ea875e66b66e08e6561855ad42b31d10491343a&smart=true&width=2185&height=1229",
         "fuente": "Infobae Salud",
         "fecha": "Thu, 24 Dec 2026 09:00:01 +0000"
       }
