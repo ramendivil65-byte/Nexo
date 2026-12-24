@@ -1,36 +1,36 @@
 {
-  "actualizado": "2026-12-23T18:27:41.973826+00:00",
+  "actualizado": "2026-12-24T09:40:38.764755+00:00",
   "merval": {
     "subas": [
       {
         "simbolo": "CRESY",
-        "porcentaje": 3.20665
+        "porcentaje": 2.85035
       },
       {
         "simbolo": "TX",
-        "porcentaje": 1.23316
+        "porcentaje": 1.043444
       }
     ],
     "bajas": [
       {
         "simbolo": "SUPV",
-        "porcentaje": -3.5284
-      },
-      {
-        "simbolo": "YPF",
-        "porcentaje": -3.42377
+        "porcentaje": -3.44234
       },
       {
         "simbolo": "BBAR",
-        "porcentaje": -3.24738
+        "porcentaje": -2.96084
+      },
+      {
+        "simbolo": "YPF",
+        "porcentaje": -2.86822
       },
       {
         "simbolo": "BMA",
-        "porcentaje": -1.63625
+        "porcentaje": -1.52935
       },
       {
         "simbolo": "GGAL",
-        "porcentaje": -1.10701
+        "porcentaje": -1.38377
       }
     ]
   },
@@ -38,30 +38,25 @@
     "subas": [
       {
         "simbolo": "NVDA",
-        "porcentaje": 2.55689
+        "porcentaje": 4.35782
       },
       {
         "simbolo": "CAT",
-        "porcentaje": 1.33897
+        "porcentaje": 2.10336
       },
       {
         "simbolo": "JPM",
-        "porcentaje": 0.57398374
-      },
-      {
-        "simbolo": "MCD",
-        "porcentaje": 0.38392319
+        "porcentaje": 0.48454967
       },
       {
         "simbolo": "KO",
-        "porcentaje": 0.3591351
+        "porcentaje": 0.33233015
+      },
+      {
+        "simbolo": "MCD",
+        "porcentaje": 0.32756601
       }
     ],
-    "bajas": [
-      {
-        "simbolo": "MSFT",
-        "porcentaje": -0.095880164
-      }
-    ]
+    "bajas": []
   }
 }
