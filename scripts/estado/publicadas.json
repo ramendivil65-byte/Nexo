@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Talleres va por otro regreso: Kudelka, el principal candidato para reemplazar a De Felippe",
-   "link": "https://www.ole.com.ar/futbol-primera/talleres-otro-regreso-kudelka-principal-candidato-reemplazar-de-felippe_0_SydsBLksqn.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-21T15:06:38.993445+00:00"
-  },
   {
    "titulo": "El nuevo modelo abierto de Meta lidera su categoría en programación pero se niega a responder varias preguntas",
    "link": "https://www.infobae.com/tecno/2026/12/21/el-nuevo-modelo-abierto-de-meta-lidera-su-categoria-en-programacion-pero-se-niega-a-responder-varias-preguntas/",
@@ -4770,6 +4764,18 @@
    "link": "https://www.0221.com.ar/deportes/el-saludo-estudiantes-y-gimnasia-sus-hinchas-navidad-n139505",
    "categoria": "deportes",
    "cuando": "2026-12-25T15:02:33.753149+00:00"
+  },
+  {
+   "titulo": "El cartel amarillo con una cruz negra no da prioridad: qué regla hay que respetar en una esquina",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/25/el-cartel-amarillo-con-una-cruz-negra-no-da-prioridad-que-regla-hay-que-respetar-en-una-esquina/",
+   "categoria": "autos",
+   "cuando": "2026-12-25T15:11:50.061464+00:00"
+  },
+  {
+   "titulo": "China amenazó a Trump con que habrá graves represalias si restringe la exportación de chips avanzados de IA",
+   "link": "https://www.infobae.com/america/mundo/2026/12/25/china-amenazo-a-trump-con-que-habra-graves-represalias-si-restringe-la-exportacion-de-chips-avanzados-de-ia/",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T15:12:13.632572+00:00"
   }
  ]
 }
