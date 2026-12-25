@@ -1,36 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Uruguay registró cinco homicidios el fin de semana y se encamina a cerrar uno de sus años más violentos",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/21/uruguay-registro-cinco-homicidios-el-fin-de-semana-y-se-encamina-a-cerrar-uno-de-sus-anos-mas-violentos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-21T13:41:54.158857+00:00"
-  },
-  {
-   "titulo": "Para fortalecer su liquidez, el Banco Central ejecutó casi u$s1.800 millones del swap con China",
-   "link": "https://www.c5n.com/economia/para-fortalecer-su-liquidez-el-banco-central-ejecuto-casi-us1800-millones-del-swap-china-n257681",
-   "categoria": "economia",
-   "cuando": "2026-12-21T13:42:18.630037+00:00"
-  },
-  {
-   "titulo": "Un gran regreso: Berizzo es el nuevo técnico de Newell's",
-   "link": "https://www.ole.com.ar/newells-old-boys/berizzo-nuevo-tecnico-newells_0_IILibbZEE2.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-21T13:42:43.307404+00:00"
-  },
-  {
-   "titulo": "La lágrimas de Xuxa y Sasha en el momento más emotivo de la despedida de la artista en el Maracaná",
-   "link": "https://www.infobae.com/teleshow/2026/12/21/la-lagrimas-de-xuxa-y-sasha-en-el-momento-mas-emotivo-de-la-despedida-de-la-artista-en-el-maracana/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-21T13:43:06.374837+00:00"
-  },
-  {
-   "titulo": "Cómo hacer que la batería del celular dure más durante un corte de luz",
-   "link": "https://www.infobae.com/tecno/2026/12/21/como-hacer-que-la-bateria-del-celular-dure-mas-durante-un-corte-de-luz/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-21T13:43:30.131011+00:00"
-  },
   {
    "titulo": "Robaron en una casa de La Plata y huyeron minutos antes de que la familia regrese",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/robaron-en-una-casa-de-la-plata-y-huyeron-minutos-antes-de-que-la-familia-regrese/",
@@ -4950,6 +4920,24 @@
    "link": "https://www.c5n.com/sociedad/decima-navidad-solidaria-frente-al-congreso-mas-5-mil-personas-compartieron-la-nochebuena-n258043",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-25T13:44:43.988996+00:00"
+  },
+  {
+   "titulo": "Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón",
+   "link": "https://www.infobae.com/salud/2026/12/25/hipertension-arritmias-e-insuficiencia-cardiaca-como-afecta-el-calor-extremo-al-corazon/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-25T13:46:45.611143+00:00"
+  },
+  {
+   "titulo": "Subsidios a la luz y el gas para clubes de barrio: cómo es el trámite para pedirlos y qué plazo fijó el Gobierno",
+   "link": "https://www.infobae.com/economia/2026/12/24/subsidios-a-la-luz-y-el-gas-para-clubes-de-barrio-como-es-el-tramite-para-pedirlo-y-que-plazo-fijo-el-gobierno/",
+   "categoria": "economia",
+   "cuando": "2026-12-25T13:47:08.963587+00:00"
+  },
+  {
+   "titulo": "La Navidad a pura sonrisa de Lali Espósito y Pedro Rosemblat: el mensaje para sus seguidores",
+   "link": "https://www.infobae.com/teleshow/2026/12/25/la-navidad-a-pura-sonrisa-de-lali-esposito-y-pedro-rosemblat-el-mensaje-para-sus-seguidores/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-25T13:47:32.578888+00:00"
   }
  ]
 }
