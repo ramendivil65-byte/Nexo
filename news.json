@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T21:40:56.951604+00:00",
+  "actualizado": "2026-12-25T21:46:05.505058+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "River y Flamengo acordaron extender el préstamo de una joya juvenil por un año más",
         "link": "https://www.c5n.com/deportes/river-y-flamengo-acordaron-extender-el-prestamo-una-joya-juvenil-un-ano-mas-n258085",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/716a0f57632beb1fefa8cddf64b2c7d4/adjuntos/326/imagenes/000/418/0000418778/1200x675/smart/juan-sayago.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:37:00 -0300"
       },
@@ -442,7 +442,7 @@
       {
         "titulo": "China Suárez frena a Martín Cirio en la Justicia por sus dichos sobre su familia: qué dijo",
         "link": "https://www.c5n.com/ratingcero/china-suarez-frena-martin-cirio-la-justicia-sus-dichos-su-familia-que-dijo-n258079",
-        "imagen": "https://media.c5n.com/p/5af5eecb9a0f249b2b72a86195dc0bf5/adjuntos/326/imagenes/000/418/0000418776/1200x675/smart/la-restriccion-alcanza-los-menores-y-al-bebe-que-espera-mauro-icardi.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:15:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Duelo navideño: blanco etéreo vs. rojo al límite, ¿quién ganó el duelo de estilo?",
         "link": "https://www.c5n.com/ratingcero/duelo-navideno-blanco-etereo-vs-rojo-al-limite-quien-gano-el-duelo-estilo-n258075",
-        "imagen": "https://media.c5n.com/p/72905f4ed81aaf84090c652022c22241/adjuntos/326/imagenes/000/418/0000418753/1200x675/smart/looks-navidenos.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:00:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Preocupación por la salud de Pity Álvarez: lo trasladaron a un instituto de alta complejidad",
         "link": "https://www.c5n.com/ratingcero/preocupacion-la-salud-pity-alvarez-lo-trasladaron-un-instituto-alta-complejidad-n258077",
-        "imagen": "https://media.c5n.com/p/d044d571691ddc3cc1777bb13c9f142f/adjuntos/326/imagenes/000/418/0000418752/1200x675/smart/pity-alvarez-.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 17:20:00 -0300"
       },
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Cómo retomar el entrenamiento después de las fiestas: 6 claves para volver sin exigencias ni culpa",
+        "link": "https://www.infobae.com/salud/2026/12/25/como-retomar-el-entrenamiento-despues-de-las-fiestas-6-claves-para-volver-sin-exigencias-ni-culpa/",
+        "imagen": "https://www.infobae.com/resizer/v2/FKQRRWSI2RBKHDSEDWSHJCXL2Q.png?auth=11f9e67160d4c9a4ffbd2bb525147a95f585aece848e6bc3f408b7b0c819c490&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 25 Dec 2026 21:39:23 +0000"
+      },
+      {
         "titulo": "El sarampión volvió a cruzar fronteras en 2026: el desafío pendiente de lograr su erradicación global",
         "link": "https://www.infobae.com/salud/2026/12/25/el-sarampion-volvio-a-cruzar-fronteras-en-2026-el-desafio-pendiente-de-lograr-su-erradicacion-global/",
         "imagen": "https://www.infobae.com/resizer/v2/JLMIFYI6DRGR7OWGUZXYNEFJJ4.jpg?auth=7f564c92b3d9c93dd3c037feee498b6e80889ea0c1a6a8f3c2e4191d6d8600d7&smart=true&width=1920&height=1080",
@@ -805,16 +812,9 @@
         "fecha": "Fri, 25 Dec 2026 14:38:55 +0000"
       },
       {
-        "titulo": "Enfermedades pulmonares crónicas: 6 hábitos que pueden ayudar a controlar los síntomas y mejorar la calidad de vida",
-        "link": "https://www.infobae.com/salud/2026/12/25/enfermedades-pulmonares-cronicas-6-habitos-que-pueden-ayudar-a-controlar-los-sintomas-y-mejorar-la-calidad-de-vida/",
-        "imagen": "https://www.infobae.com/resizer/v2/U3TMTBDJK5A5DCORCDEEC4EGXE.png?auth=37086a455bebcdc8e769fcd96639a67fef73ec26b4d72a88fa90ee64db02fb71&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 25 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "No importa la cantidad: el impacto del cigarrillo en la salud cardiovascular",
-        "link": "https://www.infobae.com/salud/2026/12/25/no-importa-la-cantidad-el-impacto-del-cigarrillo-en-la-salud-cardiovascular/",
-        "imagen": "https://www.infobae.com/resizer/v2/P5DGRZH4VFDWBODJQZUNDLK4BA.png?auth=2d280b201e0ce327c7d815fd036f50e95e0b569d810c48aecdcdd0d23970c0f1&smart=true&width=2752&height=1536",
+        "titulo": "Nutricionistas y entrenadores detallaron 12 comidas ricas en proteínas para favorecer el crecimiento muscular",
+        "link": "https://www.infobae.com/salud/2026/12/25/nutricionistas-y-entrenadores-detallaron-12-comidas-ricas-en-proteinas-para-favorecer-el-crecimiento-muscular/",
+        "imagen": "https://www.infobae.com/resizer/v2/35XTOCRK2VEWXJMB2PLF4CXJE4.png?auth=f0425c91a8905fac6bd12028f0c38f80a93ce88b04f70e99ac99508287f6a6f3&smart=true&width=1015&height=607",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 25 Dec 2026 09:00:01 +0000"
       }
@@ -823,7 +823,7 @@
       {
         "titulo": "Elevan a naranja el alerta para La Plata y la región por fuertes tormentas y ráfagas de hasta 100 km/h",
         "link": "https://www.0221.com.ar/la-plata/elevan-naranja-el-alerta-la-plata-y-la-region-fuertes-tormentas-y-rafagas-100-kmh-n139533",
-        "imagen": "https://media.0221.com.ar/p/de90a3a2500da33ec3f54215ecae30dd/adjuntos/357/imagenes/100/287/0100287201/1200x630/2239x1217:2259x1237/tormenta-1.jpeg",
+        "imagen": "https://media.0221.com.ar/p/f3de89c9588be2fd16c7533915542300/adjuntos/357/imagenes/100/309/0100309114/1200x630/1159x1665:1179x1685/clima-lluvias-1.jpg",
         "fuente": "0221",
         "fecha": "Fri, 25 Dec 2026 18:37:00 -0300"
       },
