@@ -1,60 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Rodrigo Paz: “Estoy metiendo a la cárcel a todo el mundo”",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/21/rodrigo-paz-estoy-metiendo-a-la-carcel-a-todo-el-mundo/",
-   "categoria": "internacional",
-   "cuando": "2026-12-21T13:56:54.867551+00:00"
-  },
-  {
-   "titulo": "Sin las cerealeras y con Manzano entre los interesados, el Gobierno recibió cuatro ofertas por el Belgrano Cargas",
-   "link": "https://www.clarin.com/economia/cerealeras-manzano-interesados-gobierno-recibio-ofertas-belgrano-cargas_0_MgGErHQfPR.html",
-   "categoria": "economia",
-   "cuando": "2026-12-21T13:57:20.457800+00:00"
-  },
-  {
-   "titulo": "River empieza a darle forma al 2027: la reunión clave entre Ponzio y Di Carlo y el amistoso con Messi",
-   "link": "https://www.ambito.com/deportes/river-empieza-darle-forma-al-2027-la-reunion-clave-ponzio-y-di-carlo-y-el-amistoso-messi-n6358104",
-   "categoria": "deportes",
-   "cuando": "2026-12-21T13:57:44.365334+00:00"
-  },
-  {
-   "titulo": "El dolor de Ricardo Darín por la muerte de Raúl Padovani: “Te voy a extrañar Kokito”",
-   "link": "https://www.infobae.com/teleshow/2026/12/21/el-dolor-de-ricardo-darin-por-la-muerte-de-raul-padovani-te-voy-a-extranar-kokito/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-21T13:58:08.135343+00:00"
-  },
-  {
-   "titulo": "Qué es Artex, la temible herramienta de IA que está potenciando los hackeos a gran escala",
-   "link": "https://www.c5n.com/tecnologia/que-es-artex-la-temible-herramienta-ia-que-esta-potenciando-los-hackeos-gran-escala-n257679",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-21T13:58:31.580547+00:00"
-  },
-  {
-   "titulo": "Asesinaron a un hincha de un club de fútbol de Salta en un tiroteo y analizan una posible disputa de la barra",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/asesinaron-a-un-hincha-de-un-club-de-futbol-de-salta-en-un-tiroteo-y-analizan-una-posible-disputa-de-la-barra/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-21T13:58:57.428346+00:00"
-  },
-  {
-   "titulo": "Marine Le Pen mantendrá la ayuda militar a Ucrania, pero no sumará un euro más al gasto de cooperación",
-   "link": "https://www.ambito.com/mundo/marine-le-pen-mantendra-la-ayuda-militar-ucrania-pero-no-sumara-un-euro-mas-al-gasto-cooperacion-n6358093",
-   "categoria": "politica",
-   "cuando": "2026-12-21T13:59:22.110176+00:00"
-  },
-  {
-   "titulo": "Propaganda narco y lavado de dinero: la trama detrás de los crímenes de influencers en México",
-   "link": "https://www.clarin.com/mundo/propaganda-narco-lavado-dinero-trama-detras-crimenes-influencers-mexico_0_Pxi5e5CnDO.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-21T13:59:45.120373+00:00"
-  },
-  {
-   "titulo": "El Banco Central confirmó que activó US$ 1.800 millones del swap chino para pagar los bonos en enero",
-   "link": "https://www.clarin.com/economia/banco-central-confirmo-activo-us-1800-millones-swap-monedas-china_0_qT4uJBVMpO.html",
-   "categoria": "economia",
-   "cuando": "2026-12-21T14:00:08.478327+00:00"
-  },
   {
    "titulo": "La Ley de Ludopatía entra en vigencia y pone en vilo al fútbol argentino: qué pasará con los contratos millonarios y el impacto en la Libertadores",
    "link": "https://www.clarin.com/deportes/ley-ludopatia-entra-vigencia-pone-vilo-futbol-argentino-pasara-contratos-millonarios-impacto-libertadores_0_zmlL420GzU.html",
@@ -4932,6 +4878,24 @@
    "link": "https://www.c5n.com/ratingcero/cuantos-capitulos-tiene-la-primera-temporada-la-nueva-serie-harry-potter-n257740",
    "categoria": "espectaculos",
    "cuando": "2026-12-25T13:58:16.698196+00:00"
+  },
+  {
+   "titulo": "No importa la cantidad: el impacto del cigarrillo en la salud cardiovascular",
+   "link": "https://www.infobae.com/salud/2026/12/25/no-importa-la-cantidad-el-impacto-del-cigarrillo-en-la-salud-cardiovascular/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-25T14:02:20.844044+00:00"
+  },
+  {
+   "titulo": "La UE y la OTAN condenaron la incursión del misil ruso en Finlandia y lo calificaron como una nueva “temeridad” de Moscú",
+   "link": "https://www.infobae.com/america/mundo/2026/12/25/la-ue-y-la-otan-condenaron-la-incursion-del-misil-ruso-en-finlandia-y-lo-calificaron-como-una-nueva-temeridad-de-moscu/",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T14:02:44.298273+00:00"
+  },
+  {
+   "titulo": "El mejor aporte para el retiro es el tiempo",
+   "link": "https://www.infobae.com/opinion/2026/12/25/el-mejor-aporte-para-el-retiro-es-el-tiempo/",
+   "categoria": "economia",
+   "cuando": "2026-12-25T14:03:07.221472+00:00"
   }
  ]
 }
