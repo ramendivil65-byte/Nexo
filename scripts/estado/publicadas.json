@@ -1,30 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "¿Cuánto bajarán los precios de los combustibles en El Salvador durante el cierre de 2026?",
-   "link": "https://www.infobae.com/el-salvador/2026/12/21/cuanto-bajaran-los-precios-de-los-combustibles-en-el-salvador-durante-el-cierre-de-2026/",
-   "categoria": "internacional",
-   "cuando": "2026-12-21T14:41:54.352142+00:00"
-  },
-  {
-   "titulo": "\"Harry Potter y la piedra filosofal\": qué dicen las primeras reacciones sobre la nueva serie de HBO",
-   "link": "https://www.ambito.com/espectaculos/harry-potter-y-la-piedra-filosofal-que-dicen-las-primeras-reacciones-la-nueva-serie-hbo-n6358138",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-21T14:42:18.197009+00:00"
-  },
-  {
-   "titulo": "El gasto de los hogares crecería en Guatemala, El Salvador y Panamá al cierre de 2026, según informe",
-   "link": "https://www.infobae.com/el-salvador/2026/12/21/el-gasto-de-los-hogares-creceria-en-guatemala-el-salvador-y-panama-al-cierre-de-2026-segun-informe/",
-   "categoria": "internacional",
-   "cuando": "2026-12-21T14:42:43.056975+00:00"
-  },
-  {
-   "titulo": "El canciller francés entró brevemente en Gaza, la primera visita de un ministro de Exteriores extranjero desde que comenzó la guerra",
-   "link": "https://www.infobae.com/america/mundo/2026/12/21/el-canciller-frances-entro-brevemente-en-gaza-la-primera-visita-de-un-ministro-de-exteriores-extranjero-desde-que-comenzo-la-guerra/",
-   "categoria": "internacional",
-   "cuando": "2026-12-21T14:43:06.641845+00:00"
-  },
   {
    "titulo": "La desocupación también aumentó en la Ciudad de Buenos Aires: fue de 6,8% y afecta a 120 mil personas",
    "link": "https://www.clarin.com/economia/desocupacion-aumento-ciudad-buenos-aires-68-afecta-120-mil-personas_0_yBmhRFoTIs.html",
@@ -4854,6 +4830,18 @@
    "link": "https://www.infobae.com/politica/2026/12/25/en-su-saludo-por-navidad-milei-dijo-que-la-inflacion-se-aproxima-a-su-inevitable-final-y-realizo-un-arenga-con-tono-electoral/",
    "categoria": "politica",
    "cuando": "2026-12-25T14:42:04.003969+00:00"
+  },
+  {
+   "titulo": "Llegó en Batimovil, terminó en el hospital: el brutal KO que sufrió Jake Paul en su regreso al ring tras sufrir una fractura de mandíbula",
+   "link": "https://www.infobae.com/deportes/2026/12/25/el-brutal-ko-que-sufrio-jake-paul-ante-cedric-doumbe-del-golpe-en-la-mandibula-que-lo-derrumbo-al-cruce-con-un-rapero/",
+   "categoria": "deportes",
+   "cuando": "2026-12-25T14:46:54.845555+00:00"
+  },
+  {
+   "titulo": "Un hombre de La Plata bailaba en la terraza durante los festejos de Navidad, se cayó y terminó en el hospital",
+   "link": "https://www.0221.com.ar/la-plata/un-hombre-la-plata-bailaba-la-terraza-los-festejos-navidad-se-cayo-y-termino-el-hospital-n139508",
+   "categoria": "local",
+   "cuando": "2026-12-25T14:47:18.247828+00:00"
   }
  ]
 }
