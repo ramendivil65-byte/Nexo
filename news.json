@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T12:50:55.303326+00:00",
+  "actualizado": "2026-12-25T12:55:46.583458+00:00",
   "categorias": {
     "politica": [
       {
@@ -270,7 +270,7 @@
       {
         "titulo": "Avellaneda: asesinaron a balazos a un hombre de 60 años que se resistió a un robo",
         "link": "https://www.c5n.com/sociedad/avellaneda-asesinaron-balazos-un-hombre-60-anos-que-se-resistio-un-robo-n258044",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/28bf11c87c0b83b7015af976cdd37680/adjuntos/326/imagenes/000/418/0000418571/1200x675/smart/avellaneda.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 09:48:00 -0300"
       },
@@ -279,7 +279,7 @@
         "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/avellaneda-asesinaron-a-balazos-a-un-hombre-de-60-anos-que-se-resistio-al-robo-de-su-moto/",
         "imagen": "https://www.infobae.com/resizer/v2/3PUJO4VLGFEIVOTQOGUXWA2OFM.jpg?auth=77433f4f2e60000c4afef7c9acdb8a79dbc01b0bf07e05c6634626829bf4e013&smart=true&width=1920&height=1081",
         "fuente": "Infobae",
-        "fecha": "Fri, 25 Dec 2026 12:34:37 +0000"
+        "fecha": "Fri, 25 Dec 2026 12:48:36 +0000"
       },
       {
         "titulo": "La banda del peaje: un ex policía santafesino y un ex jefe comunal detrás de 842 kilos de cocaína y un tiroteo de película",
@@ -291,7 +291,7 @@
       {
         "titulo": "Décima Navidad Solidaria frente al Congreso: más de 5 mil personas compartieron la Nochebuena",
         "link": "https://www.c5n.com/sociedad/decima-navidad-solidaria-frente-al-congreso-mas-5-mil-personas-compartieron-la-nochebuena-n258043",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/58ebeded47fdef4766de593b87fbea72/adjuntos/326/imagenes/000/418/0000418561/1200x675/smart/navidad-solidaria-congreso-2026.png",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 09:24:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Navidad con alerta roja y tormentas: cuándo conviene armar la mesa afuera",
         "link": "https://www.c5n.com/sociedad/clima-alertas-pronostico-smn-25-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/bd7e30617b760206a99bd6d8638868c1/adjuntos/326/imagenes/000/418/0000418559/1200x675/smart/cena-brindis-almuerzo-navidad-nochebuena-mesa.jpeg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 09:01:00 -0300"
       },
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/a60e67fd7174122a4c18c5d9ab3c4945/adjuntos/326/imagenes/000/417/0000417510/1200x675/smart/lucia-y-jason-gta-6-2.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 22 Dec 2026 19:06:00 -0300"
+      },
+      {
+        "titulo": "Qué es Geminiforce: ahora la IA de Google integra los datos de clientes de Salesforce en Workspace",
+        "link": "https://www.infobae.com/tecno/2026/12/25/que-es-geminiforce-ahora-la-ia-de-google-integra-los-datos-de-clientes-de-salesforce-en-workspace/",
+        "imagen": "https://www.infobae.com/resizer/v2/76PSM4FHFJHG5BD5W6QCOBZSHE.png?auth=01ee60b635c927a1bb5017569d86bf7f77855f8d38806d4b996e9da89392a6c5&smart=true&width=720&height=392",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 25 Dec 2026 12:00:00 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "Una niña de 13 años fue atropellada por una moto durante los festejos de Navidad",
-        "link": "https://www.eldia.com/policiales/una-nina-de-13-anos-fue-atropellada-por-una-moto-durante-los-festejos-de-navidad-policiales_1798201080",
+        "titulo": "Por los cortes de luz de Edelap, en numerosos barrios de La Plata brindaron a oscuras en medio del calor agobiante",
+        "link": "https://www.eldia.com/la-ciudad/por-los-cortes-de-luz-de-edelap-en-numerosos-barrios-de-la-plata-brindaron-a-oscuras-en-medio-del-calor-agobiante-la-ciudad_1798203024",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 25 Dec 2026 12:20:32 GMT"
+        "fecha": "Fri, 25 Dec 2026 12:50:24 GMT"
       },
       {
         "titulo": "Navidad con calor y tormentas en La Plata: ¿a qué hora llegarían las lluvias?",
@@ -870,11 +870,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Habilitan reintegros de hasta 30% por viajes al exterior en medio de la carga impositiva interna",
-        "link": "https://www.eldia.com/politica-y-economia/habilitan-reintegros-de-hasta-30-por-viajes-al-exterior-en-medio-de-la-carga-impositiva-interna-politica-y-economia_1798200159",
+        "titulo": "Una niña de 13 años fue atropellada por una moto durante los festejos de Navidad",
+        "link": "https://www.eldia.com/policiales/una-nina-de-13-anos-fue-atropellada-por-una-moto-durante-los-festejos-de-navidad-policiales_1798201080",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 25 Dec 2026 12:21:22 GMT"
+        "fecha": "Fri, 25 Dec 2026 12:20:32 GMT"
       },
       {
         "titulo": "La historia de Aramis, el nene de 10 años de La Plata que deslumbra con su viola y bandoneón en pleno centro",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "El Gobierno busca cerrar internas antes del comienzo del año electoral",
-        "link": "https://www.eldia.com/politica-y-economia/el-gobierno-busca-cerrar-internas-antes-del-comienzo-del-ano-electoral-politica-y-economia_1798199417",
+        "titulo": "Habilitan reintegros de hasta 30% por viajes al exterior en medio de la carga impositiva interna",
+        "link": "https://www.eldia.com/politica-y-economia/habilitan-reintegros-de-hasta-30-por-viajes-al-exterior-en-medio-de-la-carga-impositiva-interna-politica-y-economia_1798200159",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 25 Dec 2026 11:50:17 GMT"
+        "fecha": "Fri, 25 Dec 2026 12:21:22 GMT"
       }
     ]
   }
