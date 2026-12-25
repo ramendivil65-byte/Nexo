@@ -1,24 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Privatización del Belgrano Cargas: cuatro consorcios se presentaron para operar la red de carga más extensa del país",
-   "link": "https://www.infobae.com/economia/2026/12/21/privatizacion-del-belgrano-cargas-cuatro-consorcios-se-presentaron-para-operar-la-red-de-carga-mas-extensa-del-pais/",
-   "categoria": "economia",
-   "cuando": "2026-12-21T14:06:58.981905+00:00"
-  },
-  {
-   "titulo": "Mirtha Legrand se despide hoy de la televisión: a qué hora es su último programa",
-   "link": "https://www.c5n.com/ratingcero/mirtha-legrand-se-despide-hoy-la-television-que-hora-es-su-ultimo-programa-n257684",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-21T14:07:25.635246+00:00"
-  },
-  {
-   "titulo": "YouTube suma a su contador público de vistas a las personas que miran juntas en un televisor",
-   "link": "https://www.infobae.com/tecno/2026/12/21/youtube-suma-a-su-contador-publico-de-vistas-a-las-personas-que-miran-juntas-en-un-televisor/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-21T14:07:50.838873+00:00"
-  },
   {
    "titulo": "Robaba a pacientes en consultorios médicos de CABA y fue detenido por un increíble descuido",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/robaba-a-pacientes-en-consultorios-medicos-de-caba-y-fue-detenido-por-un-increible-descuido/",
@@ -4842,6 +4824,12 @@
    "link": "https://www.infobae.com/opinion/2026/12/25/el-mejor-aporte-para-el-retiro-es-el-tiempo/",
    "categoria": "economia",
    "cuando": "2026-12-25T14:03:07.221472+00:00"
+  },
+  {
+   "titulo": "Perdió el control del auto, chocó con una camioneta y terminó en una plaza a metros de los juegos de los chicos",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/perdio-el-control-del-auto-choco-con-una-camioneta-y-termino-en-una-plaza-a-metros-de-los-juegos-de-los-chicos/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-25T14:11:59.736977+00:00"
   }
  ]
 }
