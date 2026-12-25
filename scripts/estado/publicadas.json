@@ -1,24 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Robaron en una casa de La Plata y huyeron minutos antes de que la familia regrese",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/robaron-en-una-casa-de-la-plata-y-huyeron-minutos-antes-de-que-la-familia-regrese/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-21T13:46:45.142436+00:00"
-  },
-  {
-   "titulo": "El 44% de los argentinos cree que su año personal y familiar empeoró y crece el agotamiento",
-   "link": "https://www.infobae.com/sociedad/2026/12/21/el-44-de-los-argentinos-cree-que-su-ano-personal-y-familiar-empeoro-y-crece-el-agotamiento/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-21T13:47:09.277345+00:00"
-  },
-  {
-   "titulo": "Javier Milei confirmó que Santilli será candidato a gobernador bonaerense, dijo que la pobreza es de 32% y reconoció que el 2026 fue “muy duro”",
-   "link": "https://www.infobae.com/politica/2026/12/21/javier-milei-confirmo-que-santilli-sera-candidato-a-gobernador-bonaerense-y-reconocio-es-cierto-que-este-ano-crecimos-menos-de-lo-esperado/",
-   "categoria": "politica",
-   "cuando": "2026-12-21T13:47:32.428776+00:00"
-  },
   {
    "titulo": "Israel cancela el plan de rodear con cocodrilos del Nilo una cárcel con presos palestinos",
    "link": "https://www.clarin.com/mundo/israel-cancela-plan-rodear-cocodrilos-nilo-carcel-presos-palestinos_0_geqx9OqsHv.html",
@@ -4938,6 +4920,24 @@
    "link": "https://www.infobae.com/teleshow/2026/12/25/la-navidad-a-pura-sonrisa-de-lali-esposito-y-pedro-rosemblat-el-mensaje-para-sus-seguidores/",
    "categoria": "espectaculos",
    "cuando": "2026-12-25T13:47:32.578888+00:00"
+  },
+  {
+   "titulo": "Si te regalaron un celular en Navidad: qué revisar antes de abrirlo o cambiarlo",
+   "link": "https://www.infobae.com/tecno/2026/12/25/si-te-regalaron-un-celular-en-navidad-que-revisar-antes-de-abrirlo-o-cambiarlo/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-25T13:51:55.063861+00:00"
+  },
+  {
+   "titulo": "Esperaba la absolución y lo condenaron a 4 años: el revés que sufrió el psicólogo Carlos Díaz en el juicio por la muerte de Maradona",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/esperaba-la-absolucion-y-lo-condenaron-a-4-anos-el-reves-que-sufrio-el-psicologo-carlos-diaz-en-el-juicio-por-la-muerte-de-maradona/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-25T13:52:18.966337+00:00"
+  },
+  {
+   "titulo": "El precio del oro tocó fondo en 2026: las predicciones de los estrategas sobre su evolución para el próximo año",
+   "link": "https://www.infobae.com/economia/2026/12/25/el-precio-del-oro-toco-fondo-en-2026-las-predicciones-de-los-estrategas-sobre-su-evolucion-para-el-proximo-ano/",
+   "categoria": "economia",
+   "cuando": "2026-12-25T13:52:42.829413+00:00"
   }
  ]
 }
