@@ -1,36 +1,6 @@
 {
- "siguiente": 1,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "La desocupación también aumentó en la Ciudad de Buenos Aires: fue de 6,8% y afecta a 120 mil personas",
-   "link": "https://www.clarin.com/economia/desocupacion-aumento-ciudad-buenos-aires-68-afecta-120-mil-personas_0_yBmhRFoTIs.html",
-   "categoria": "economia",
-   "cuando": "2026-12-21T14:46:48.298267+00:00"
-  },
-  {
-   "titulo": "Caruso Lombardi es furor en Inglaterra con su fórmula para salvar del descenso al Manchester United: \"Si no me gusta un jugador, lo saco por más que sea Diego\"",
-   "link": "https://www.clarin.com/deportes/caruso-lombardi-furor-inglaterra-formula-salvar-descenso-manchester-united-gusta-jugador-saco-diego_0_wu508SqHbj.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-21T14:47:11.518582+00:00"
-  },
-  {
-   "titulo": "Duró cinco años creando un videojuego, pero se lo clonaron en 20 minutos con ChatGPT y lo están regalando",
-   "link": "https://www.infobae.com/tecno/2026/12/21/duro-cinco-anos-creando-un-videojuego-pero-se-lo-clonaron-en-20-minutos-con-chatgpt-y-lo-estan-regalando/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-21T14:47:38.884842+00:00"
-  },
-  {
-   "titulo": "Tensión en el Puente Pueyrredón y el Acceso Oeste entre la Policía y organizaciones sociales, en medio de la jornada de protesta de la CGT",
-   "link": "https://www.clarin.com/politica/tension-puente-pueyrredon-policia-organizaciones-sociales-medio-jornada-protesta-cgt_0_l0X6x3iQja.html",
-   "categoria": "politica",
-   "cuando": "2026-12-21T14:48:02.030033+00:00"
-  },
-  {
-   "titulo": "Sujeto acusado de homicidio murió en un intercambio de disparos con la Policía dominicana",
-   "link": "https://www.infobae.com/republica-dominicana/2026/12/21/sujeto-acusado-de-homicidio-murio-en-un-intercambio-de-disparos-con-la-policia-dominicana/",
-   "categoria": "internacional",
-   "cuando": "2026-12-21T14:48:26.576829+00:00"
-  },
   {
    "titulo": "Gimnasia comenzó a regularizar los salarios y apunta a un cambio de escenario en 2027",
    "link": "https://www.0221.com.ar/gimnasia/gimnasia-comenzo-regularizar-los-salarios-y-apunta-un-cambio-escenario-2027-n139307",
@@ -4842,6 +4812,12 @@
    "link": "https://www.0221.com.ar/la-plata/un-hombre-la-plata-bailaba-la-terraza-los-festejos-navidad-se-cayo-y-termino-el-hospital-n139508",
    "categoria": "local",
    "cuando": "2026-12-25T14:47:18.247828+00:00"
+  },
+  {
+   "titulo": "Los argentinos que vayan de vacaciones a Río de Janeiro deberán pagar un nuevo impuesto al turismo: cuánto costará por día",
+   "link": "https://www.infobae.com/economia/2026/12/25/los-argentinos-que-vayan-de-vacaciones-a-rio-de-janeiro-deberan-pagar-un-nuevo-impuesto-al-turismo-cuanto-costara-por-dia/",
+   "categoria": "economia",
+   "cuando": "2026-12-25T14:51:42.427351+00:00"
   }
  ]
 }
