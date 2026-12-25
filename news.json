@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T16:35:45.301657+00:00",
+  "actualizado": "2026-12-25T16:40:56.572464+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "En un mensaje por las Fiestas, Javier Milei le agradeció a los argentinos por \"su enorme esfuerzo y entrega\"",
         "link": "https://www.c5n.com/politica/en-un-mensaje-las-fiestas-javier-milei-le-agradecio-los-argentinos-su-enorme-esfuerzo-y-entrega-n258056",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/266c41bd73b4310e63b931490f772bed/adjuntos/326/imagenes/000/418/0000418645/1200x675/smart/javier-milei-mensaje-fin-ano-2026.jpeg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 13:09:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Javier Milei recibió la Navidad en Olivos tras una semana agitada y libera al Gabinete para enero",
         "link": "https://www.c5n.com/politica/javier-milei-recibio-la-navidad-olivos-una-semana-agitada-y-libera-al-gabinete-enero-n258019",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/f7a825ccf44834fda5dc4af2d82a9c30/adjuntos/326/imagenes/000/418/0000418554/1200x675/smart/javier-milei-olivos.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 00:27:00 -0300"
       },
@@ -200,7 +200,7 @@
         "link": "https://www.infobae.com/deportes/2026/12/25/nico-paz-y-su-novia-emma-ramirez-pasaron-navidad-en-finlandia-el-album-con-las-espectaculares-fotos/",
         "imagen": "https://www.infobae.com/resizer/v2/BL4XP244ONAVRBMSS5NFPT4XAA.png?auth=49d1f4f57d9bdf89a5117d7abeeaac8f8b55a4d3d16b3c8d6eec58ac5816151e&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Fri, 25 Dec 2026 16:29:37 +0000"
+        "fecha": "Fri, 25 Dec 2026 16:33:11 +0000"
       },
       {
         "titulo": "Jugará en Primera en 2027, pero el club se convirtió en un polvorín porque abandonará una disciplina que lo hizo múltiples veces campeón",
@@ -231,6 +231,13 @@
         "fecha": "Fri, 25 Dec 2026 10:53:19 GMT"
       },
       {
+        "titulo": "Tras la polémica por los premios Olimpia, Faustino Oro hizo su descargo",
+        "link": "https://www.0221.com.ar/deportes/tras-la-polemica-los-premios-olimpia-faustino-oro-hizo-su-descargo-n139507",
+        "imagen": "https://media.0221.com.ar/p/a316380c10f009ad72cdccde836e25d6/adjuntos/357/imagenes/100/307/0100307210/1200x630/smart/campeonato-argentino-ajedrez-faustino-oro-6.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Fri, 25 Dec 2026 13:33:00 -0300"
+      },
+      {
         "titulo": "El saludo de Estudiantes y de Gimnasia para sus hinchas por Navidad",
         "link": "https://www.0221.com.ar/deportes/el-saludo-estudiantes-y-gimnasia-sus-hinchas-navidad-n139505",
         "imagen": "https://media.0221.com.ar/p/9743169af394ef2aa22502eebe081c03/adjuntos/357/imagenes/100/307/0100307694/1200x630/smart/arbolito-navidad-la-municipalidad-9.jpeg",
@@ -243,13 +250,6 @@
         "imagen": "",
         "fuente": "0221 Deportes",
         "fecha": "Fri, 25 Dec 2026 11:50:00 -0300"
-      },
-      {
-        "titulo": "Video: así fue la primera experiencia de Franco Colapinto al volante de un Turismo Carretera",
-        "link": "https://www.0221.com.ar/deportes/video-asi-fue-la-primera-experiencia-franco-colapinto-al-volante-un-turismo-carretera-n139491",
-        "imagen": "https://media.0221.com.ar/p/e01cc7fe21def5248fa9f373ca8278c9/adjuntos/357/imagenes/100/305/0100305167/1200x630/1442x602:1462x622/franco-colapinto.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Thu, 24 Dec 2026 16:25:00 -0300"
       },
       {
         "titulo": "Luto en el deporte argentino: murió Georgina Melatini, referente del surf adaptado",
@@ -279,7 +279,7 @@
         "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/uruguay-un-muerto-y-dos-heridos-luego-de-una-balacera-en-la-rambla-de-punta-del-este/",
         "imagen": "https://www.infobae.com/resizer/v2/MF6UU2AKXVBEFMI4VK6FGC74VA.jpg?auth=54cd8ae4bc8e59f337361e0191ac24d4ea584ceba5ff6dd437e400f05df58409&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Fri, 25 Dec 2026 16:10:37 +0000"
+        "fecha": "Fri, 25 Dec 2026 16:33:04 +0000"
       },
       {
         "titulo": "El \"milagro\" de Angelina en Navidad: una bala perdida la hirió en la cabeza hace un año y ahora podrá celebrar con su familia, pero \"adentro\"",
@@ -442,7 +442,7 @@
       {
         "titulo": "El regreso de Harry Potter: por qué la historia despierta tantas pasiones después de 30 años",
         "link": "https://www.c5n.com/ratingcero/el-regreso-harry-potter-que-la-historia-despierta-tantas-pasiones-despues-30-anos-n257961",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a7940f90b68d5304136011f3f81bb4a7/adjuntos/326/imagenes/000/418/0000418209/1200x675/smart/harry-potter-libro-pelicula-y-serie.png",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 13:31:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Se separaron tras 19 años, enfrentaron una fuerte crisis y ahora volvieron a estar juntos inesperadamente",
         "link": "https://www.c5n.com/ratingcero/se-separaron-19-anos-enfrentaron-una-fuerte-crisis-y-ahora-volvieron-estar-juntos-inesperadamente-n258054",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/de1944b32801594103c3d4ae0ee1c8bb/adjuntos/326/imagenes/000/418/0000418637/1200x675/smart/facundo-arana-y-maria-susini.png",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 12:17:00 -0300"
       },
@@ -805,16 +805,16 @@
         "fecha": "Fri, 25 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón",
-        "link": "https://www.infobae.com/salud/2026/12/25/hipertension-arritmias-e-insuficiencia-cardiaca-como-afecta-el-calor-extremo-al-corazon/",
-        "imagen": "https://www.infobae.com/resizer/v2/4WDYQ33QRVFBLH6OG4DDHB4C74.png?auth=4fe39bc58ddf6421fc9b9eb2a0465925cf68a5e9392246e1d1beef0a4c03ac54&smart=true&width=2752&height=1536",
+        "titulo": "Hipertensión arterial: cómo iniciar una rutina de ejercicio sin exigir de más al corazón",
+        "link": "https://www.infobae.com/salud/2026/12/25/hipertension-arterial-como-iniciar-una-rutina-de-ejercicio-sin-exigir-de-mas-al-corazon/",
+        "imagen": "https://www.infobae.com/resizer/v2/GGR2J5W2JNBP5O5GJC3S3PNKF4.png?auth=d63e639e6ca81783a2c9b86d1ea848e600403542b35d5b43687d206032a7cf8a&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 25 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "¿Cuántos pasos se necesitan para quemar cada comida y bebida de las fiestas?",
-        "link": "https://www.infobae.com/salud/2026/12/25/cuantos-pasos-se-necesitan-para-quemar-cada-comida-y-bebida-de-las-fiestas/",
-        "imagen": "https://www.infobae.com/resizer/v2/UEEJ3A4A2ZA4NGO7LP4QQPIMHI.png?auth=f0d9041759e9f9f82724bfc05363e27672b5c067a2dbc7c02dc1f47d5df0457e&smart=true&width=2752&height=1536",
+        "titulo": "Insulina y glucosa: qué revela cada una sobre la salud metabólica, según un experto",
+        "link": "https://www.infobae.com/salud/2026/12/25/insulina-y-glucosa-que-revela-cada-una-sobre-la-salud-metabolica-segun-un-experto/",
+        "imagen": "https://www.infobae.com/resizer/v2/YSTFAO7RNBE67CTI477ZTEIQOQ.png?auth=c31ac2521d50e326efa841c252bb26f5fd63b9638558b8c6b0f9ad3bc871bb16&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 25 Dec 2026 09:00:01 +0000"
       }
