@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Calentó 263 litros de agua a 75,5°C con solo 10,5 kilos de leña y compartió el diseño de su caldera",
-   "link": "https://www.infobae.com/america/ciencia-america/2026/12/21/calento-263-litros-de-agua-a-755-c-con-solo-105-kilos-de-lena-y-compartio-el-diseno-de-su-caldera/",
-   "categoria": "internacional",
-   "cuando": "2026-12-21T14:36:49.657950+00:00"
-  },
-  {
-   "titulo": "Una editorial musical demandó a Suno y Anthropic por entrenar IA con sus canciones: pide más de USD 1.000 millones",
-   "link": "https://www.infobae.com/tecno/2026/12/21/una-editorial-musical-demando-a-suno-y-anthropic-por-entrenar-ia-con-sus-canciones-pide-mas-de-usd-1000-millones/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-21T14:37:16.571791+00:00"
-  },
   {
    "titulo": "¿Cuánto bajarán los precios de los combustibles en El Salvador durante el cierre de 2026?",
    "link": "https://www.infobae.com/el-salvador/2026/12/21/cuanto-bajaran-los-precios-de-los-combustibles-en-el-salvador-durante-el-cierre-de-2026/",
@@ -4854,6 +4842,18 @@
    "link": "https://www.infobae.com/el-salvador/2026/12/25/racha-de-incendios-en-el-salvador-empana-la-nochebuena-y-el-amanecer-de-navidad/",
    "categoria": "internacional",
    "cuando": "2026-12-25T14:33:21.269532+00:00"
+  },
+  {
+   "titulo": "Navidad en la Ciudad: se registraron 23 conductores positivos de alcoholemia y 17 heridos por piroctecnia",
+   "link": "https://www.c5n.com/sociedad/navidad-la-ciudad-se-registraron-23-conductores-positivos-alcoholemia-y-17-heridos-piroctecnia-n258049",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-25T14:41:41.325494+00:00"
+  },
+  {
+   "titulo": "En su saludo por Navidad, Milei dijo que la inflación se aproxima a su \"inevitable final\" y realizó un arenga con tono electoral",
+   "link": "https://www.infobae.com/politica/2026/12/25/en-su-saludo-por-navidad-milei-dijo-que-la-inflacion-se-aproxima-a-su-inevitable-final-y-realizo-un-arenga-con-tono-electoral/",
+   "categoria": "politica",
+   "cuando": "2026-12-25T14:42:04.003969+00:00"
   }
  ]
 }
