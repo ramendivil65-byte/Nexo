@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T22:35:45.440456+00:00",
+  "actualizado": "2026-12-25T22:40:54.635516+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "La NBA se transformó en Disney: la increíble versión animada del partido entre Spurs y Knicks",
         "link": "https://www.c5n.com/deportes/la-nba-se-transformo-disney-la-increible-version-animada-del-partido-spurs-y-knicks-n258088",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/e77ecddd57421af330c96690a2502ddb/adjuntos/326/imagenes/000/418/0000418786/1200x675/smart/nba-disney.png",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 19:32:00 -0300"
       },
@@ -270,7 +270,7 @@
       {
         "titulo": "La Navidad más cruda con Milei: \"Papá Noel no me trajo nada\", dijeron los chicos",
         "link": "https://www.c5n.com/sociedad/la-navidad-mas-cruda-milei-papa-noel-no-me-trajo-nada-dijeron-los-chicos-n258084",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a3955a801210cd077e640791f72fd7b7/adjuntos/326/videos/000/418/0000418785/1200x675/smart/papa-noel-medio-la-recesion-milei.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 19:25:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "\"Me fallaron los frenos\": chocó alcoholizado contra una camioneta y terminó en una plaza de Recoleta",
         "link": "https://www.c5n.com/sociedad/me-fallaron-los-frenos-choco-alcoholizado-contra-una-camioneta-y-termino-una-plaza-recoleta-n258074",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a92cb34ac80e8950fcb3cc4b6c691268/adjuntos/326/imagenes/000/418/0000418764/1200x675/smart/perdio-el-control-del-vehiculo-y-choco-una-plaza-recoleta.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:01:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Detuvieron a un ex olímpico argentino: lo interceptaron en una avioneta con 480 kilos de cocaína",
         "link": "https://www.c5n.com/sociedad/detuvieron-un-ex-olimpico-argentino-lo-interceptaron-una-avioneta-480-kilos-cocaina-n258083",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/6eacbc49d6d45c0eaee3be45b47c8c6e/adjuntos/326/imagenes/000/418/0000418772/1200x675/smart/operativo-cordoba.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 17:58:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/2c48b74a8a6a0c85f35029689b53aaa3/adjuntos/326/imagenes/000/417/0000417911/1200x675/smart/tarjeta-navidena.png",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 11:10:00 -0300"
-      },
-      {
-        "titulo": "Límites en Game Pass: por qué Italia abrió una investigación contra Microsoft y Xbox Cloud Gaming",
-        "link": "https://www.infobae.com/tecno/2026/12/25/microsoft-bajo-investigacion-por-limitar-las-horas-de-juego-en-la-nube-de-xbox-game-pass/",
-        "imagen": "https://www.infobae.com/resizer/v2/IF7ITQWHK5ERRBDVLTYMSSE5RI.JPG?auth=29bedc5472a4c46b87115e9616429ae178b4e84d579d77a469e0e3a03271f15b&smart=true&width=6305&height=4204",
-        "fuente": "Infobae Tecno",
-        "fecha": "Fri, 25 Dec 2026 20:43:19 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -812,9 +812,9 @@
         "fecha": "Fri, 25 Dec 2026 14:38:55 +0000"
       },
       {
-        "titulo": "Enfermedades pulmonares crónicas: 6 hábitos que pueden ayudar a controlar los síntomas y mejorar la calidad de vida",
-        "link": "https://www.infobae.com/salud/2026/12/25/enfermedades-pulmonares-cronicas-6-habitos-que-pueden-ayudar-a-controlar-los-sintomas-y-mejorar-la-calidad-de-vida/",
-        "imagen": "https://www.infobae.com/resizer/v2/U3TMTBDJK5A5DCORCDEEC4EGXE.png?auth=37086a455bebcdc8e769fcd96639a67fef73ec26b4d72a88fa90ee64db02fb71&smart=true&width=2752&height=1536",
+        "titulo": "Hipertensión arterial: cómo iniciar una rutina de ejercicio sin exigir de más al corazón",
+        "link": "https://www.infobae.com/salud/2026/12/25/hipertension-arterial-como-iniciar-una-rutina-de-ejercicio-sin-exigir-de-mas-al-corazon/",
+        "imagen": "https://www.infobae.com/resizer/v2/GGR2J5W2JNBP5O5GJC3S3PNKF4.png?auth=d63e639e6ca81783a2c9b86d1ea848e600403542b35d5b43687d206032a7cf8a&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 25 Dec 2026 09:00:01 +0000"
       }
