@@ -1,48 +1,6 @@
 {
- "siguiente": 1,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Cómo ganar masa muscular con calistenia: los ejercicios que permiten entrenar brazos, piernas y abdomen con el propio peso",
-   "link": "https://www.infobae.com/salud/2026/12/21/como-ganar-masa-muscular-con-calistenia-los-ejercicios-que-permiten-entrenar-brazos-piernas-y-abdomen-con-el-propio-peso/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-21T13:32:10.665221+00:00"
-  },
-  {
-   "titulo": "Falleció Juan Pablo Baylac, el último vocero de Fernando de la Rúa",
-   "link": "https://www.c5n.com/politica/fallecio-juan-pablo-baylac-el-ultimo-vocero-fernando-la-rua-n257680",
-   "categoria": "politica",
-   "cuando": "2026-12-21T13:32:34.354166+00:00"
-  },
-  {
-   "titulo": "Tras cancelar el estreno de ‘Duna’, China acusó al dalái lama de “actividades separatistas”",
-   "link": "https://www.infobae.com/cultura/2026/12/21/tras-cancelar-el-estreno-de-duna-china-acuso-al-dalai-lama-de-actividades-separatistas/",
-   "categoria": "internacional",
-   "cuando": "2026-12-21T13:32:57.624184+00:00"
-  },
-  {
-   "titulo": "El trabajo por cuenta propia ya no alcanza para compensar la destrucción de empleos asalariados",
-   "link": "https://www.infobae.com/economia/2026/12/21/el-trabajo-por-cuenta-propia-ya-no-alcanza-para-compensar-la-destruccion-de-empleos-asalariados/",
-   "categoria": "economia",
-   "cuando": "2026-12-21T13:33:21.504288+00:00"
-  },
-  {
-   "titulo": "Post título, hubo cumbre Ponzio-Di Carlo: balance del 2026 y lo que se viene",
-   "link": "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-stefano-di-carlo-reunion-cumbre-futuro-refuerzos-mercado-2027_0_Fy7sSZVy0e.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-21T13:33:46.645646+00:00"
-  },
-  {
-   "titulo": "El duro comunicado de La Federación Argentina de Box contra el evento de Párense de Manos",
-   "link": "https://www.ambito.com/espectaculos/el-duro-comunicado-la-federacion-argentina-box-contra-el-evento-parense-manos-n6358097",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-21T13:37:00.941655+00:00"
-  },
-  {
-   "titulo": "Salió de su casa para ayudar a su hermano durante un tiroteo y murió tras recibir varios disparos: hay dos jóvenes detenidos",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/salio-de-su-casa-para-ayudar-a-su-hermano-durante-un-tiroteo-y-murio-tras-recibir-varios-disparos-hay-dos-jovenes-detenidos/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-21T13:37:25.719374+00:00"
-  },
   {
    "titulo": "Cómo afrontar el duelo en Navidad y honrar la memoria de los seres queridos que ya no están",
    "link": "https://www.infobae.com/salud/2026/12/21/como-afrontar-el-duelo-en-navidad-y-honrar-la-memoria-de-los-seres-queridos-que-ya-no-estan/",
@@ -4920,6 +4878,42 @@
    "link": "https://www.0221.com.ar/la-plata/la-historia-aramis-el-nene-10-anos-la-plata-que-deslumbra-su-viola-y-bandoneon-pleno-centro-n139493",
    "categoria": "local",
    "cuando": "2026-12-25T13:37:16.777381+00:00"
+  },
+  {
+   "titulo": "Putin firmó el decreto de servicio militar obligatorio para 280.000 ciudadanos rusos en 2027",
+   "link": "https://www.infobae.com/america/mundo/2026/12/25/putin-firmo-el-decreto-de-servicio-militar-obligatorio-para-280000-ciudadanos-rusos-en-2027/",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T13:37:46.383194+00:00"
+  },
+  {
+   "titulo": "Antes de fin de año, el BCRA reforzó la intervención en el dólar futuro y la cobertura cambiaria alcanzó un récord en casi tres años",
+   "link": "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html",
+   "categoria": "economia",
+   "cuando": "2026-12-25T13:38:09.971202+00:00"
+  },
+  {
+   "titulo": "Wanda Nara celebró la Navidad junto a Martín Migueles con una foto en la intimidad: “Mi papito Noel”",
+   "link": "https://www.infobae.com/teleshow/2026/12/25/wanda-nara-celebro-la-navidad-junto-a-martin-migueles-con-una-foto-en-la-intimidad-mi-papito-noel/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-25T13:38:33.422119+00:00"
+  },
+  {
+   "titulo": "¿Te regalaron gafas inteligentes de Meta en Navidad? 5 funciones que debes activar hoy mismo",
+   "link": "https://www.infobae.com/tecno/2026/12/25/te-regalaron-gafas-inteligentes-de-meta-en-navidad-5-funciones-que-debes-activar-hoy-mismo/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-25T13:38:56.770383+00:00"
+  },
+  {
+   "titulo": "Panorama Internacional: Lula da Silva, el gran equilibrista",
+   "link": "https://www.clarin.com/mundo/panorama-internacional-lula-da-silva-gran-equilibrista_0_8N9YzxPvfs.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T13:39:19.910139+00:00"
+  },
+  {
+   "titulo": "El tráiler de \"Bridgerton\" ya da que hablar: cuándo se estrena la nueva temporada",
+   "link": "https://www.clarin.com/espectaculos/trailer-bridgerton-da-hablar-estrena-nueva-temporada_0_n681Cq4tpm.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-25T13:39:43.166419+00:00"
   }
  ]
 }
