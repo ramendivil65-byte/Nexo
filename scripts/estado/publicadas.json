@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Casa Rosada, en modo electoral: activa el armado con la mira puesta en la reelección de Javier Milei",
-   "link": "https://www.ambito.com/politica/casa-rosada-modo-electoral-activa-el-armado-la-mira-puesta-la-reeleccion-javier-milei-n6357973",
-   "categoria": "politica",
-   "cuando": "2026-12-21T03:06:27.967025+00:00"
-  },
-  {
-   "titulo": "Charlas de quincho: el delivery de Axel Kicillof, los objetos perdidos de Perón y el encuentro diplomático de Moria Casán",
-   "link": "https://www.ambito.com/politica/charlas-quincho-el-delivery-axel-kicillof-los-objetos-perdidos-peron-y-el-encuentro-diplomatico-moria-casan-n6357662",
-   "categoria": "politica",
-   "cuando": "2026-12-21T03:06:51.934170+00:00"
-  },
   {
    "titulo": "La madre de Tini Stoessel habló sobre la boda de la cantante con Rodrigo de Paul: “Su abuela decidió no asistir”",
    "link": "https://www.infobae.com/teleshow/2026/12/21/la-madre-de-tini-stoessel-hablo-sobre-la-boda-de-la-cantante-con-rodrigo-de-paul-su-abuela-decidio-no-asistir/",
@@ -4872,6 +4860,12 @@
    "link": "https://www.infobae.com/cuba/2026/12/25/el-gobierno-de-trinidad-y-tobago-reduce-sus-relaciones-diplomaticas-con-cuba-y-retira-personal-de-la-habana/",
    "categoria": "internacional",
    "cuando": "2026-12-25T02:56:33.385962+00:00"
+  },
+  {
+   "titulo": "Decirle “te quiero” a un agente de IA tiene consecuencias que no conoces en tareas complejas",
+   "link": "https://www.infobae.com/tecno/2026/12/25/decirle-te-quiero-a-un-agente-de-ia-tiene-consecuencias-que-no-conoces-en-tareas-complejas/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-25T03:11:47.840474+00:00"
   }
  ]
 }
