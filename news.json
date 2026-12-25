@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T22:40:54.635516+00:00",
+  "actualizado": "2026-12-25T22:46:07.902983+00:00",
   "categorias": {
     "politica": [
       {
@@ -231,6 +231,13 @@
         "fecha": "Fri, 25 Dec 2026 21:20:28 GMT"
       },
       {
+        "titulo": "Un club de Ecuador abrió negociaciones con Estudiantes por una promesa de las inferiores",
+        "link": "https://www.0221.com.ar/estudiantes/un-club-ecuador-abrio-negociaciones-estudiantes-una-promesa-las-inferiores-n139527",
+        "imagen": "https://media.0221.com.ar/p/0605c556a05fbd954bd2aa8fb5c76b52/adjuntos/357/imagenes/100/292/0100292477/1200x630/smart/estudiantes-sarmiento-formacion.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Fri, 25 Dec 2026 19:43:00 -0300"
+      },
+      {
         "titulo": "Se formó en Estudiantes, se destacó en el ascenso y podría jugar la Copa Libertadores en un club de Ecuador",
         "link": "https://www.0221.com.ar/estudiantes/se-formo-estudiantes-se-destaco-el-ascenso-y-podria-jugar-la-copa-libertadores-un-club-ecuador-n139528",
         "imagen": "https://media.0221.com.ar/p/cfe5bf37fbadf5820d2bcd897edb9858/adjuntos/357/imagenes/100/234/0100234110/1200x630/smart/aaron-spetalepng.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/843b2ca63bedbc8d1f63560ab292521e/adjuntos/357/imagenes/100/299/0100299992/1200x630/1043x455:1063x475/nacho-fernandez-gimnasia-huracan-festejo-gol.png",
         "fuente": "0221 Deportes",
         "fecha": "Fri, 25 Dec 2026 17:25:00 -0300"
-      },
-      {
-        "titulo": "Los posibles destinos de Gastón Benedetti y el club que toma la delantera para sacarlo de Estudiantes",
-        "link": "https://www.0221.com.ar/estudiantes/los-posibles-destinos-gaston-benedetti-y-el-club-que-toma-la-delantera-sacarlo-estudiantes-n139521",
-        "imagen": "https://media.0221.com.ar/p/c2e503b0f015a646203a23ae3a6e4483/adjuntos/357/imagenes/100/220/0100220865/1200x630/smart/estudiantes-belgrano-benedettijpg.jpg",
-        "fuente": "0221 Deportes",
-        "fecha": "Fri, 25 Dec 2026 16:44:00 -0300"
       },
       {
         "titulo": "Cuatro campeones del mundo con la Selección argentina compartieron la Nochebuena: quiénes fueron",
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/2c48b74a8a6a0c85f35029689b53aaa3/adjuntos/326/imagenes/000/417/0000417911/1200x675/smart/tarjeta-navidena.png",
         "fuente": "C5N",
         "fecha": "Wed, 23 Dec 2026 11:10:00 -0300"
+      },
+      {
+        "titulo": "Límites en Game Pass: por qué Italia abrió una investigación contra Microsoft y Xbox Cloud Gaming",
+        "link": "https://www.infobae.com/tecno/2026/12/25/microsoft-bajo-investigacion-por-limitar-las-horas-de-juego-en-la-nube-de-xbox-game-pass/",
+        "imagen": "https://www.infobae.com/resizer/v2/IF7ITQWHK5ERRBDVLTYMSSE5RI.JPG?auth=29bedc5472a4c46b87115e9616429ae178b4e84d579d77a469e0e3a03271f15b&smart=true&width=6305&height=4204",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 25 Dec 2026 20:43:19 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -812,9 +812,9 @@
         "fecha": "Fri, 25 Dec 2026 14:38:55 +0000"
       },
       {
-        "titulo": "Hipertensión arterial: cómo iniciar una rutina de ejercicio sin exigir de más al corazón",
-        "link": "https://www.infobae.com/salud/2026/12/25/hipertension-arterial-como-iniciar-una-rutina-de-ejercicio-sin-exigir-de-mas-al-corazon/",
-        "imagen": "https://www.infobae.com/resizer/v2/GGR2J5W2JNBP5O5GJC3S3PNKF4.png?auth=d63e639e6ca81783a2c9b86d1ea848e600403542b35d5b43687d206032a7cf8a&smart=true&width=2752&height=1536",
+        "titulo": "Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón",
+        "link": "https://www.infobae.com/salud/2026/12/25/hipertension-arritmias-e-insuficiencia-cardiaca-como-afecta-el-calor-extremo-al-corazon/",
+        "imagen": "https://www.infobae.com/resizer/v2/4WDYQ33QRVFBLH6OG4DDHB4C74.png?auth=4fe39bc58ddf6421fc9b9eb2a0465925cf68a5e9392246e1d1beef0a4c03ac54&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 25 Dec 2026 09:00:01 +0000"
       }
