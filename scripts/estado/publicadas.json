@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "La informalidad laboral llegó al 44,1% y afecta más a los jóvenes",
-   "link": "https://www.ambito.com/economia/la-informalidad-laboral-llego-al-441-y-afecta-mas-los-jovenes-n6358379",
-   "categoria": "economia",
-   "cuando": "2026-12-21T23:31:59.601500+00:00"
-  },
   {
    "titulo": "Devoción total: el encuentro de Juan Román Riquelme con estrellas internacionales en la despedida de Carlos Tevez",
    "link": "https://www.c5n.com/deportes/devocion-total-el-encuentro-juan-roman-riquelme-estrellas-internacionales-la-despedida-carlos-tevez-n257745",
@@ -4962,6 +4956,120 @@
    "link": "https://www.ambito.com/espectaculos/la-esposa-bruce-willis-hablo-la-salud-del-actor-y-revelo-una-triste-realidad-n6359558",
    "categoria": "espectaculos",
    "cuando": "2026-12-25T21:02:30.446585+00:00"
+  },
+  {
+   "titulo": "Sin volante ni pedales: ¿qué es el Cybercab y qué condiciones impone Tesla para venderlo?",
+   "link": "https://www.c5n.com/tecnologia/sin-volante-ni-pedales-que-es-el-cybercab-y-que-condiciones-impone-tesla-venderlo-n258097",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-25T23:36:48.534264+00:00"
+  },
+  {
+   "titulo": "Internaron al Pity Álvarez: se descompensó y debieron llevarlo a un centro de alta complejidad",
+   "link": "https://www.clarin.com/policiales/internaron-pity-alvarez-descompenso-clinica-privada-salud-mental-llevaron-hospital-tormu_0_tAYH9rg0SO.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-25T23:37:12.650149+00:00"
+  },
+  {
+   "titulo": "Cómo retomar el entrenamiento después de las fiestas: 6 claves para volver sin exigencias ni culpa",
+   "link": "https://www.infobae.com/salud/2026/12/25/como-retomar-el-entrenamiento-despues-de-las-fiestas-6-claves-para-volver-sin-exigencias-ni-culpa/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-25T23:37:36.653479+00:00"
+  },
+  {
+   "titulo": "La emotiva despedida para el hombre de La Plata que fue asesinado por su hijo: \"Su huella será imborrable\"",
+   "link": "https://www.0221.com.ar/la-plata/la-emotiva-despedida-el-hombre-la-plata-que-fue-asesinado-su-hijo-su-huella-sera-imborrable-n139535",
+   "categoria": "local",
+   "cuando": "2026-12-25T23:38:01.169234+00:00"
+  },
+  {
+   "titulo": "Javier Milei recibió a Fernando Iglesias en Olivos: hablaron sobre el país y le regaló un libro",
+   "link": "https://www.ambito.com/politica/javier-milei-recibio-fernando-iglesias-olivos-hablaron-el-pais-y-le-regalo-un-libro-n6359764",
+   "categoria": "politica",
+   "cuando": "2026-12-25T23:38:25.153583+00:00"
+  },
+  {
+   "titulo": "El Salvador: Una roca se desprende en el Parque Recreativo Los Chorros y deja al menos seis lesionados",
+   "link": "https://www.infobae.com/el-salvador/2026/12/25/una-roca-se-desprende-en-el-parque-recreativo-los-chorros-y-deja-al-menos-seis-lesionados/",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T23:38:49.387947+00:00"
+  },
+  {
+   "titulo": "Crédito caro en EEUU: la hipoteca a 30 años trepó a 7,21% y profundiza el estancamiento inmobiliario",
+   "link": "https://www.ambito.com/economia/credito-caro-eeuu-la-hipoteca-30-anos-trepo-721-y-profundiza-el-estancamiento-inmobiliario-n6359724",
+   "categoria": "economia",
+   "cuando": "2026-12-25T23:39:12.948387+00:00"
+  },
+  {
+   "titulo": "Más del Ascenso que de Primera: el Top 10 de los goleadores 2026 en todo el fútbol argentino y los dos asteriscos...",
+   "link": "https://www.ole.com.ar/futbol-primera/ranking-top-10-goleadores-futbolargentino-2026-asteriscos-martin-pino-tarragona-luis-silba-merentiel-alex-arce-modica-ronaldo-martinez-jordy-caicedo_0_26kARZ7qjE.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-25T23:39:35.948942+00:00"
+  },
+  {
+   "titulo": "El doloroso avance de la enfermedad de Bruce Willis: ya no puede decir su frase más icónica",
+   "link": "https://www.c5n.com/ratingcero/el-doloroso-avance-la-enfermedad-bruce-willis-ya-no-puede-decir-su-frase-mas-iconica-n258093",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-25T23:39:59.815576+00:00"
+  },
+  {
+   "titulo": "Tras sanción de la nueva ley contra la ludopatía en Argentina, Google prohibió anuncios de apuestas online",
+   "link": "https://www.infobae.com/tecno/2026/12/25/tras-la-sancion-de-la-nueva-ley-contra-la-ludopatia-en-argentina-google-prohibio-los-anuncios-de-apuestas-online/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-25T23:40:23.097483+00:00"
+  },
+  {
+   "titulo": "La Navidad más cruda con Milei: \"Papá Noel no me trajo nada\", dijeron los chicos",
+   "link": "https://www.c5n.com/sociedad/la-navidad-mas-cruda-milei-papa-noel-no-me-trajo-nada-dijeron-los-chicos-n258084",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-25T23:40:46.695916+00:00"
+  },
+  {
+   "titulo": "Elevan a naranja el alerta para La Plata y la región por fuertes tormentas y ráfagas de hasta 100 km/h",
+   "link": "https://www.0221.com.ar/la-plata/elevan-naranja-el-alerta-la-plata-y-la-region-fuertes-tormentas-y-rafagas-100-kmh-n139533",
+   "categoria": "local",
+   "cuando": "2026-12-25T23:41:09.850408+00:00"
+  },
+  {
+   "titulo": "Milei: aire triunfal, operativo reelección y las piezas que mueven otros",
+   "link": "https://www.clarin.com/politica/milei-aire-triunfal-operativo-reeleccion-piezas-mueven_0_staL4CVOA4.html",
+   "categoria": "politica",
+   "cuando": "2026-12-25T23:41:33.093934+00:00"
+  },
+  {
+   "titulo": "El papa León XIV pidió \"un despertar de las conciencias\" ante el avance de la inteligencia artificial y las guerras",
+   "link": "https://www.ambito.com/mundo/el-papa-leon-xiv-pidio-un-despertar-las-conciencias-el-avance-la-inteligencia-artificial-y-las-guerras-n6359754",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T23:41:57.355162+00:00"
+  },
+  {
+   "titulo": "Los apagones masivos en el Norte ya afectaron a al menos 10 provincias y crece el reclamo de gobernadores a Nación",
+   "link": "https://www.clarin.com/energia-y-mineria/apagones-masivos-norte-afectaron-10-provincias-crece-reclamo-gobernadores-gobierno_0_ERSgQQt74Z.html",
+   "categoria": "economia",
+   "cuando": "2026-12-25T23:42:21.372630+00:00"
+  },
+  {
+   "titulo": "Un club de Ecuador abrió negociaciones con Estudiantes por una promesa de las inferiores",
+   "link": "https://www.0221.com.ar/estudiantes/un-club-ecuador-abrio-negociaciones-estudiantes-una-promesa-las-inferiores-n139527",
+   "categoria": "deportes",
+   "cuando": "2026-12-25T23:42:44.478674+00:00"
+  },
+  {
+   "titulo": "Los dos guiños futboleros a la Argentina en el primer capítulo de la serie de Harry Potter",
+   "link": "https://www.c5n.com/ratingcero/los-dos-guinos-futboleros-la-argentina-el-primer-capitulo-la-serie-harry-potter-n258096",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-25T23:43:09.209843+00:00"
+  },
+  {
+   "titulo": "Dos provincias más confirmaron que no tendrán PASO en 2027 y ya son cuatro los distritos que las suspendieron",
+   "link": "https://www.clarin.com/politica/provincias-confirmaron-paso-2027-distritos-suspendieron_0_0nquwIBrXB.html",
+   "categoria": "politica",
+   "cuando": "2026-12-25T23:43:32.796932+00:00"
+  },
+  {
+   "titulo": "Guatemala registró su peor pico de contaminación del año durante la Nochebuena, según el instituto nacional de meteorología",
+   "link": "https://www.infobae.com/guatemala/2026/12/25/guatemala-registro-su-peor-pico-de-contaminacion-del-ano-durante-la-nochebuena-segun-el-instituto-nacional-de-meteorologia/",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T23:43:56.448781+00:00"
   }
  ]
 }
