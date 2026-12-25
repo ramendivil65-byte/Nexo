@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T14:05:46.088749+00:00",
+  "actualizado": "2026-12-25T14:11:15.917952+00:00",
   "categorias": {
     "politica": [
       {
@@ -268,6 +268,27 @@
         "fecha": "Fri, 25 Dec 2026 09:00:23 +0000"
       },
       {
+        "titulo": "Palermo: dio positivo en alcoholemia, discutió con los agentes y les arrojó sobras de asado",
+        "link": "https://www.c5n.com/sociedad/palermo-dio-positivo-alcoholemia-discutio-los-agentes-y-les-arrojo-sobras-asado-n258048",
+        "imagen": "",
+        "fuente": "C5N",
+        "fecha": "Fri, 25 Dec 2026 11:10:00 -0300"
+      },
+      {
+        "titulo": "Perdió el control del auto, chocó con una camioneta y terminó en una plaza a metros de los juegos de los chicos",
+        "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/perdio-el-control-del-auto-choco-con-una-camioneta-y-termino-en-una-plaza-a-metros-de-los-juegos-de-los-chicos/",
+        "imagen": "https://www.infobae.com/resizer/v2/OOUX6X5MEFDODD5PVLLWGP2A3A.png?auth=5172ff2a0a411dfde0cdbfb23a758730a2ead0d00fc71cb374bad127d88022f0&smart=true&width=540&height=290",
+        "fuente": "Infobae",
+        "fecha": "Fri, 25 Dec 2026 14:10:07 +0000"
+      },
+      {
+        "titulo": "La banda del peaje: un ex policía santafesino y un ex jefe comunal detrás de 842 kilos de cocaína y un tiroteo de película",
+        "link": "https://www.clarin.com/policiales/banda-peaje-ex-policia-santafesino-ex-jefe-comunal-detras-842-kilos-cocaina-tiroteo-pelicula_0_sFCcGd4NSV.html",
+        "imagen": "https://www.clarin.com/img/2026/12/24/hkpnqFQ0q_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Thu, 24 Dec 2026 16:35:36 +0000"
+      },
+      {
         "titulo": "Navidad fatal: un hombre mató a puñaladas a su papá después de discutir en Nochebuena",
         "link": "https://www.c5n.com/sociedad/navidad-fatal-un-hombre-mato-punaladas-su-papa-despues-discutir-nochebuena-n258047",
         "imagen": "",
@@ -282,14 +303,14 @@
         "fecha": "Fri, 25 Dec 2026 13:38:41 +0000"
       },
       {
-        "titulo": "La banda del peaje: un ex policía santafesino y un ex jefe comunal detrás de 842 kilos de cocaína y un tiroteo de película",
-        "link": "https://www.clarin.com/policiales/banda-peaje-ex-policia-santafesino-ex-jefe-comunal-detras-842-kilos-cocaina-tiroteo-pelicula_0_sFCcGd4NSV.html",
-        "imagen": "https://www.clarin.com/img/2026/12/24/hkpnqFQ0q_1200x630__1.jpg",
+        "titulo": "Cayó un policía bonaerense acusado de vender armas ilegales e integrar una banda que robaba vehículos de correos privados",
+        "link": "https://www.clarin.com/policiales/cayo-policia-bonaerense-acusado-vender-armas-ilegales-integrar-banda-robaba-vehiculos-correos-privados_0_EJ0HaaSgvy.html",
+        "imagen": "https://www.clarin.com/img/2026/12/24/FiE0MQOjj_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Thu, 24 Dec 2026 16:35:36 +0000"
+        "fecha": "Thu, 24 Dec 2026 16:33:26 +0000"
       },
       {
-        "titulo": "Tren Sarmiento no funciona en Navidad por un paro tras la muerte de un trabajador",
+        "titulo": "El tren Sarmiento reanudó su servicio tras más de cuatro horas de paro por la muerte de un trabajador",
         "link": "https://www.c5n.com/sociedad/tren-sarmiento-paro-navidad-muerte-trabajador-25-diciembre-2026",
         "imagen": "",
         "fuente": "C5N",
@@ -303,11 +324,11 @@
         "fecha": "Fri, 25 Dec 2026 13:28:36 +0000"
       },
       {
-        "titulo": "Cayó un policía bonaerense acusado de vender armas ilegales e integrar una banda que robaba vehículos de correos privados",
-        "link": "https://www.clarin.com/policiales/cayo-policia-bonaerense-acusado-vender-armas-ilegales-integrar-banda-robaba-vehiculos-correos-privados_0_EJ0HaaSgvy.html",
-        "imagen": "https://www.clarin.com/img/2026/12/24/FiE0MQOjj_1200x630__1.jpg",
+        "titulo": "Hallaron restos óseos en la casa de la mamá de Claudio Barrelier, el acusado por el femicidio de Agostina Vega en Córdoba",
+        "link": "https://www.clarin.com/policiales/hallaron-restos-oseos-casa-mama-claudio-barrelier-acusado-femicidio-agostina-vega-cordoba_0_tUquq9OShn.html",
+        "imagen": "https://www.clarin.com/img/2026/12/24/kw8edMLjY_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Thu, 24 Dec 2026 16:33:26 +0000"
+        "fecha": "Thu, 24 Dec 2026 13:45:18 +0000"
       },
       {
         "titulo": "Avellaneda: asesinaron a balazos a un hombre de 60 años que se resistió a un robo",
@@ -322,27 +343,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/UIS6QQ45KRCS5MQIM3T2IRDKT4.jpg?auth=47c1bcb5285c5232fc5e7945a72babb5f800627dffa40bad4a76bade478771d7&smart=true&width=1920&height=1081",
         "fuente": "Infobae",
         "fecha": "Fri, 25 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "Hallaron restos óseos en la casa de la mamá de Claudio Barrelier, el acusado por el femicidio de Agostina Vega en Córdoba",
-        "link": "https://www.clarin.com/policiales/hallaron-restos-oseos-casa-mama-claudio-barrelier-acusado-femicidio-agostina-vega-cordoba_0_tUquq9OShn.html",
-        "imagen": "https://www.clarin.com/img/2026/12/24/kw8edMLjY_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Thu, 24 Dec 2026 13:45:18 +0000"
-      },
-      {
-        "titulo": "Décima Navidad Solidaria frente al Congreso: más de 5 mil personas compartieron la Nochebuena",
-        "link": "https://www.c5n.com/sociedad/decima-navidad-solidaria-frente-al-congreso-mas-5-mil-personas-compartieron-la-nochebuena-n258043",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Fri, 25 Dec 2026 09:24:00 -0300"
-      },
-      {
-        "titulo": "Un tiroteo en Rosario dejó a dos heridos previo a la Nochebuena: hay siete detenidos",
-        "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/un-tiroteo-en-rosario-dejo-a-dos-heridos-previo-a-la-nochebuena-hay-siete-dos-detenidos/",
-        "imagen": "https://www.infobae.com/resizer/v2/Z7ILCD4BYJHJXAUGTDJVZCELNU.png?auth=b041cce3504a74d54f0bb7881302064242a5118ecf42d88d5aeb78a9c05b185e&smart=true&width=856&height=526",
-        "fuente": "Infobae",
-        "fecha": "Fri, 25 Dec 2026 06:04:15 +0000"
       }
     ],
     "internacional": [
@@ -537,7 +537,7 @@
         "link": "https://www.infobae.com/tecno/2026/12/25/como-crear-widgets-personalizados-para-iphone-y-android-sin-saber-programar-usando-claude/",
         "imagen": "https://www.infobae.com/resizer/v2/VSGPQO7BRZH2VFDPRLRWH4GZZQ.JPG?auth=ee0207499f74b3d27c34b769ed53cb56a635b5336cedb9642c648e5ea7baca06&smart=true&width=4000&height=2668",
         "fuente": "Infobae Tecno",
-        "fecha": "Fri, 25 Dec 2026 13:51:00 +0000"
+        "fecha": "Fri, 25 Dec 2026 14:08:28 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
