@@ -1,18 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Cómo afrontar el duelo en Navidad y honrar la memoria de los seres queridos que ya no están",
-   "link": "https://www.infobae.com/salud/2026/12/21/como-afrontar-el-duelo-en-navidad-y-honrar-la-memoria-de-los-seres-queridos-que-ya-no-estan/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-21T13:37:50.636648+00:00"
-  },
-  {
-   "titulo": "Paro de la CGT, en vivo: las últimas noticias de hoy, 21 de diciembre, minuto a minuto",
-   "link": "https://www.infobae.com/politica/2026/12/21/paro-de-la-cgt-en-vivo-las-ultimas-noticias-de-hoy-21-de-diciembre-minuto-a-minuto/",
-   "categoria": "politica",
-   "cuando": "2026-12-21T13:38:15.547972+00:00"
-  },
   {
    "titulo": "Uruguay registró cinco homicidios el fin de semana y se encamina a cerrar uno de sus años más violentos",
    "link": "https://www.infobae.com/america/america-latina/2026/12/21/uruguay-registro-cinco-homicidios-el-fin-de-semana-y-se-encamina-a-cerrar-uno-de-sus-anos-mas-violentos/",
@@ -4914,6 +4902,54 @@
    "link": "https://www.clarin.com/espectaculos/trailer-bridgerton-da-hablar-estrena-nueva-temporada_0_n681Cq4tpm.html",
    "categoria": "espectaculos",
    "cuando": "2026-12-25T13:39:43.166419+00:00"
+  },
+  {
+   "titulo": "Persecución y muerte en Avellaneda: asesinaron a balazos a un hombre de 60 años que se resistió al robo de su moto",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/avellaneda-asesinaron-a-balazos-a-un-hombre-de-60-anos-que-se-resistio-al-robo-de-su-moto/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-25T13:41:56.936840+00:00"
+  },
+  {
+   "titulo": "Hantavirus en Neuquén: un joven está internado en terapia intensiva y 15 médicos están bajo evaluación",
+   "link": "https://www.infobae.com/salud/ciencia/2026/12/25/hantavirus-en-neuquen-un-joven-esta-internado-en-terapia-intensiva-y-15-medicos-estan-bajo-evaluacion/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-25T13:42:20.566604+00:00"
+  },
+  {
+   "titulo": "Finlandia identificó que el objeto derribado en su territorio como un posible misil de crucero ruso Kh-101",
+   "link": "https://www.infobae.com/america/mundo/2026/12/25/finlandia-identifico-que-el-objeto-derribado-en-su-territorio-como-un-posible-misil-de-crucero-ruso-kh-101/",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T13:42:44.376797+00:00"
+  },
+  {
+   "titulo": "La música en primera persona: Una sorprendente carta de Navidad de Thom Yorke",
+   "link": "https://www.clarin.com/espectaculos/musica-primera-persona-sorprendente-carta-navidad-thom-yorke_0_7u6E42wwzW.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-25T13:43:08.849276+00:00"
+  },
+  {
+   "titulo": "Navidad fatal: un hombre mató a puñaladas a su papá después de discutir en Nochebuena",
+   "link": "https://www.c5n.com/sociedad/navidad-fatal-un-hombre-mato-punaladas-su-papa-despues-discutir-nochebuena-n258047",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-25T13:43:33.437233+00:00"
+  },
+  {
+   "titulo": "Una obra maravillosa para perderse en el laberinto natural más grande de Sudamérica",
+   "link": "https://www.clarin.com/espectaculos/obra-maravillosa-perderse-laberinto-natural-grande-sudamerica_0_HGyaAKWxCb.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-25T13:43:57.107252+00:00"
+  },
+  {
+   "titulo": "Tren Sarmiento no funciona en Navidad por un paro tras la muerte de un trabajador",
+   "link": "https://www.c5n.com/sociedad/tren-sarmiento-paro-navidad-muerte-trabajador-25-diciembre-2026",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-25T13:44:20.318220+00:00"
+  },
+  {
+   "titulo": "Décima Navidad Solidaria frente al Congreso: más de 5 mil personas compartieron la Nochebuena",
+   "link": "https://www.c5n.com/sociedad/decima-navidad-solidaria-frente-al-congreso-mas-5-mil-personas-compartieron-la-nochebuena-n258043",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-25T13:44:43.988996+00:00"
   }
  ]
 }
