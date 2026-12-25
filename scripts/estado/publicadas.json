@@ -1,24 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "El boom de OpenAI y Anthropic dispara el sector inmobiliario: empleados compran refugios de hasta USD 20 millones",
-   "link": "https://www.infobae.com/tecno/2026/12/21/el-boom-de-openai-y-anthropic-dispara-el-sector-inmobiliario-empleados-compran-refugios-de-hasta-usd-20-millones/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-21T14:57:00.779742+00:00"
-  },
-  {
-   "titulo": "Un estudio vincula la emigración masiva de Cuba con una crisis demográfica sin precedentes",
-   "link": "https://www.infobae.com/cuba/2026/12/21/un-estudio-vincula-la-emigracion-masiva-de-cuba-con-una-crisis-demografica-sin-precedentes/",
-   "categoria": "internacional",
-   "cuando": "2026-12-21T14:57:26.144105+00:00"
-  },
-  {
-   "titulo": "La gente de Central y un nuevo homenaje a la palomita de Aldo Poy: plaqueta por los 55 años y el histórico hit",
-   "link": "https://www.ole.com.ar/rosario-central/aldo-pedro-poy-gol-cabeza-palomita-homenaje-rosario-central_0_mtfZ6VMab1.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-21T14:57:49.854032+00:00"
-  },
   {
    "titulo": "Nuevo ataque incendiario mapuche en el sur de Chile: dos casas destruidas",
    "link": "https://www.infobae.com/america/america-latina/2026/12/21/nuevo-ataque-incendiario-mapuche-en-el-sur-de-chile-dos-casas-destruidas/",
@@ -4800,6 +4782,18 @@
    "link": "https://www.c5n.com/sociedad/video-asi-detuvieron-al-grinch-plena-meseta-rio-negro-n258051",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-25T14:57:13.425733+00:00"
+  },
+  {
+   "titulo": "Detuvieron a un ex deportista olímpico argentino en una causa por narcotráfico: la policía interceptó una avioneta con 480 kilos de cocaína",
+   "link": "https://www.infobae.com/deportes/2026/12/25/detuvieron-a-un-ex-deportista-olimpico-argentino-en-una-causa-por-narcotrafico-la-policia-intercepto-una-avioneta-con-480-kilos-de-cocaina/",
+   "categoria": "deportes",
+   "cuando": "2026-12-25T15:02:09.499730+00:00"
+  },
+  {
+   "titulo": "El saludo de Estudiantes y de Gimnasia para sus hinchas por Navidad",
+   "link": "https://www.0221.com.ar/deportes/el-saludo-estudiantes-y-gimnasia-sus-hinchas-navidad-n139505",
+   "categoria": "deportes",
+   "cuando": "2026-12-25T15:02:33.753149+00:00"
   }
  ]
 }
