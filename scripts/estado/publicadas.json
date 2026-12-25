@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "La PIA insiste con un nuevo recurso de queja para reclamar la reapertura de la causa $LIBRA",
-   "link": "https://www.infobae.com/politica/2026/12/21/la-pia-insiste-con-un-nuevo-recurso-de-queja-para-reclamar-la-reapertura-de-la-causa-libra/",
-   "categoria": "politica",
-   "cuando": "2026-12-21T23:46:59.890945+00:00"
-  },
   {
    "titulo": "Subió el dólar: en medio de un escaso monto de operaciones en el mercado de cambios, la divisa cerró en $1.655 en el Banco Nación",
    "link": "https://www.infobae.com/economia/2026/12/21/subio-el-dolar-con-un-escaso-monto-de-operaciones-en-el-mercado-de-cambios/",
@@ -5082,6 +5076,54 @@
    "link": "https://www.infobae.com/teleshow/2026/12/25/cande-ruggeri-penso-en-revelar-el-sexo-de-su-bebe-pero-freno-al-recordar-el-blooper-que-vivio-en-su-primer-embarazo/",
    "categoria": "espectaculos",
    "cuando": "2026-12-25T23:46:48.788266+00:00"
+  },
+  {
+   "titulo": "WhatsApp prueba los Stickers con sonido: permiten sumar audios de hasta 10 segundos en la versión beta",
+   "link": "https://www.c5n.com/tecnologia/whatsapp-prueba-los-stickers-sonido-permiten-sumar-audios-10-segundos-la-version-beta-n258092",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-25T23:47:34.295043+00:00"
+  },
+  {
+   "titulo": "Proyecto de Miguel Pichetto de paralizar importación de autos chinos recibe críticas de distribuidores: \"Es una opinión de hace 50 años\"",
+   "link": "https://www.ambito.com/politica/proyecto-miguel-pichetto-paralizar-importacion-autos-chinos-recibe-criticas-distribuidores-es-una-opinion-hace-50-anos-n6359765",
+   "categoria": "politica",
+   "cuando": "2026-12-25T23:47:58.893482+00:00"
+  },
+  {
+   "titulo": "Incendio se reactiva en barranco de la zona 7 y amenaza a 500 viviendas en Ciudad de Guatemala",
+   "link": "https://www.infobae.com/guatemala/2026/12/25/incendio-se-reactiva-en-barranco-de-la-zona-7-y-amenaza-a-500-viviendas-en-ciudad-de-guatemala/",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T23:48:21.794983+00:00"
+  },
+  {
+   "titulo": "Los nueve mejores episodios navideños de series que jamás giraron en torno al arbolito y las fiestas, y dónde verlos en este fin de semana largo",
+   "link": "https://www.clarin.com/espectaculos/mejores-episodios-navidenos-series-jamas-giraron-torno-arbolito-fiestas-verlos-fin-semana-largo_0_t4FFsAgAgr.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-25T23:48:44.769192+00:00"
+  },
+  {
+   "titulo": "Qué se descargó más en iPhone en 2026: asistentes de IA arriba y compras chinas en retroceso",
+   "link": "https://www.c5n.com/tecnologia/que-se-descargo-mas-iphone-2026-asistentes-ia-arriba-y-compras-chinas-retroceso-n258087",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-25T23:49:08.834697+00:00"
+  },
+  {
+   "titulo": "Oleada de hackeos en España: Iberia e Ikea también sufrieron filtraciones de datos de sus clientes",
+   "link": "https://www.clarin.com/mundo/oleada-hackeos-espana-iberia-ikea-sufrieron-filtraciones-datos-clientes_0_NnLVFzuURK.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T23:49:32.657962+00:00"
+  },
+  {
+   "titulo": "El nuevo logro de Denisse González en medio de su tratamiento: \"Hoy nos superamos una vez más\"",
+   "link": "https://www.infobae.com/teleshow/2026/12/25/el-nuevo-logro-de-denisse-gonzalez-en-medio-de-su-tratamiento-hoy-nos-superamos-una-vez-mas/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-25T23:49:55.317005+00:00"
+  },
+  {
+   "titulo": "Irán amenaza con paralizar la producción de petróleo y gas de Oriente Medio si Estados Unidos reanuda los ataques",
+   "link": "https://www.clarin.com/mundo/iran-amenaza-paralizar-produccion-petroleo-gas-oriente-medio-estados-unidos-reanuda-ataques_0_W8poON7A8D.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T23:50:18.644620+00:00"
   }
  ]
 }
