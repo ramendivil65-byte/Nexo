@@ -1,24 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "El nuevo modelo abierto de Meta lidera su categoría en programación pero se niega a responder varias preguntas",
-   "link": "https://www.infobae.com/tecno/2026/12/21/el-nuevo-modelo-abierto-de-meta-lidera-su-categoria-en-programacion-pero-se-niega-a-responder-varias-preguntas/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-21T15:11:47.469400+00:00"
-  },
-  {
-   "titulo": "El Gobierno minimizó la convocatoria al paro y cuestionó la representatividad de la CGT",
-   "link": "https://www.infobae.com/politica/2026/12/21/el-gobierno-minimizo-la-convocatoria-al-paro-y-cuestiono-la-representatividad-de-la-cgt/",
-   "categoria": "politica",
-   "cuando": "2026-12-21T15:12:11.212706+00:00"
-  },
-  {
-   "titulo": "El particular ranking de los mejores 10 pilotos de la historia de la Fórmula 1 que llamó la atención: en qué puesto quedó Fangio y una insólita ausencia",
-   "link": "https://www.infobae.com/deportes/2026/12/21/el-particular-ranking-de-los-mejores-10-pilotos-de-la-historia-de-la-formula-1-que-llamo-la-atencion-en-que-puesto-quedo-fangio-y-una-insolita-ausencia/",
-   "categoria": "deportes",
-   "cuando": "2026-12-21T15:12:37.689539+00:00"
-  },
   {
    "titulo": "Se filtraron los souvenirs de la boda de Tini Stoessel y Rodrigo De Paul: recuerdos especiales con mensajes y fotos",
    "link": "https://www.infobae.com/teleshow/2026/12/21/se-filtraron-los-souvenirs-de-la-boda-de-tini-stoessel-y-rodrigo-de-paul-recuerdos-especiales-con-mensajes-y-fotos/",
@@ -4776,6 +4758,24 @@
    "link": "https://www.infobae.com/america/mundo/2026/12/25/china-amenazo-a-trump-con-que-habra-graves-represalias-si-restringe-la-exportacion-de-chips-avanzados-de-ia/",
    "categoria": "internacional",
    "cuando": "2026-12-25T15:12:13.632572+00:00"
+  },
+  {
+   "titulo": "Javier Milei habilitó las vacaciones de sus ministros: pidió \"razonabilidad\" y él y Karina seguirán activos durante el verano",
+   "link": "https://www.clarin.com/politica/javier-milei-habilito-vacaciones-ministros-pidio-razonabilidad-karina-seguiran-activos-verano_0_ZAlNn9WtdK.html",
+   "categoria": "politica",
+   "cuando": "2026-12-25T15:16:47.200951+00:00"
+  },
+  {
+   "titulo": "Ecuador movilizó a casi 50.000 policías para reforzar la seguridad durante las fiestas de fin de año",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/25/ecuador-movilizo-a-casi-50000-policias-para-reforzar-la-seguridad-durante-las-fiestas-de-fin-de-ano/",
+   "categoria": "internacional",
+   "cuando": "2026-12-25T15:17:11.074649+00:00"
+  },
+  {
+   "titulo": "Javier Milei y sus medidas, EN VIVO: el Presidente compartió saludos por Navidad y todas la novedades, minuto a minuto",
+   "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-presidente-compartio-saludos-navidad-todas-novedades-minuto-minuto_0_rvhB5veJ8I.html",
+   "categoria": "politica",
+   "cuando": "2026-12-25T15:17:35.321915+00:00"
   }
  ]
 }
