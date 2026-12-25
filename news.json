@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T19:40:57.439852+00:00",
+  "actualizado": "2026-12-25T19:45:55.352019+00:00",
   "categorias": {
     "politica": [
       {
@@ -231,6 +231,13 @@
         "fecha": "Thu, 24 Dec 2026 23:52:27 GMT"
       },
       {
+        "titulo": "Los posibles destinos de Gastón Benedetti y el club que toma la delantera para sacarlo de Estudiantes",
+        "link": "https://www.0221.com.ar/estudiantes/los-posibles-destinos-gaston-benedetti-y-el-club-que-toma-la-delantera-sacarlo-estudiantes-n139521",
+        "imagen": "https://media.0221.com.ar/p/c2e503b0f015a646203a23ae3a6e4483/adjuntos/357/imagenes/100/220/0100220865/1200x630/smart/estudiantes-belgrano-benedettijpg.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Fri, 25 Dec 2026 16:44:00 -0300"
+      },
+      {
         "titulo": "El club que formó al exjugador de Gimnasia José Paradela bautizó un predio en su honor",
         "link": "https://www.0221.com.ar/gimnasia/el-club-que-formo-al-exjugador-gimnasia-jose-paradela-bautizo-un-predio-su-honor-n139512",
         "imagen": "https://media.0221.com.ar/p/fba34e9944f188d3bbe5b2853dd422b5/adjuntos/357/imagenes/100/309/0100309645/1200x630/smart/homenaje-jose-paradela-quiroga-1.jpg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/b35a82634e11cc52bcd91be963ee7382/adjuntos/357/imagenes/100/213/0100213757/1200x630/smart/estudiantes-central-cordoba-arzamendia-festejo-goljpg.jpg",
         "fuente": "0221 Deportes",
         "fecha": "Fri, 25 Dec 2026 15:36:00 -0300"
-      },
-      {
-        "titulo": "Tras la polémica por los premios Olimpia, Faustino Oro hizo su descargo",
-        "link": "https://www.0221.com.ar/deportes/tras-la-polemica-los-premios-olimpia-faustino-oro-hizo-su-descargo-n139507",
-        "imagen": "",
-        "fuente": "0221 Deportes",
-        "fecha": "Fri, 25 Dec 2026 13:33:00 -0300"
       },
       {
         "titulo": "Leandro Bolmaro recibió el alta tras su impactante caída y llevó tranquilidad: \"Fue un momento aterrador, pero por suerte estoy bien\"",
@@ -270,7 +270,7 @@
       {
         "titulo": "Alerta por hantavirus: un hombre fue internado en terapia intensiva en Neuquén y permanece en estado crítico",
         "link": "https://www.c5n.com/sociedad/alerta-hantavirus-un-hombre-fue-internado-terapia-intensiva-neuquen-y-permanece-estado-critico-n258072",
-        "imagen": "https://media.c5n.com/p/ce77ce5da19a64054ff73902dea82264/adjuntos/326/imagenes/000/382/0000382552/1200x675/smart/hantavirus.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 16:05:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Lo que no sabías y es obligatorio en Brasil este 2027: cuánto sale el nuevo impuesto al turismo",
         "link": "https://www.c5n.com/sociedad/lo-que-no-sabias-y-es-obligatorio-brasil-este-2027-cuanto-sale-el-nuevo-impuesto-al-turismo-n258071",
-        "imagen": "https://media.c5n.com/p/34da001becc648eb4d53bf2e10c2b1d1/adjuntos/326/imagenes/000/418/0000418745/1200x675/smart/rio-janeiro.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 15:59:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "A qué hora se terminan las tormentas fuertes en el Área Metropolitana de Buenos Aires",
         "link": "https://www.c5n.com/sociedad/a-que-hora-se-terminan-las-tormentas-fuertes-el-area-metropolitana-buenos-aires-n258066",
-        "imagen": "https://media.c5n.com/p/0c70af2110be9b63b6dda61cf44343f0/adjuntos/326/imagenes/000/418/0000418714/1200x675/smart/lluvia-amba.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 15:09:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Incendios forestales en Comodoro Rivadavia: al menos diez focos por el uso de pirotecnia en Navidad",
         "link": "https://www.c5n.com/sociedad/incendios-forestales-comodoro-rivadavia-navidad-viernes-25-12-2026",
-        "imagen": "https://media.c5n.com/p/be54bb9541cea8e856a2e3733e838b66/adjuntos/326/imagenes/000/418/0000418686/1200x675/smart/incendio-comodoro-rivadavia.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 14:56:00 -0300"
       },
@@ -812,9 +812,9 @@
         "fecha": "Fri, 25 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Hipertensión arterial: cómo iniciar una rutina de ejercicio sin exigir de más al corazón",
-        "link": "https://www.infobae.com/salud/2026/12/25/hipertension-arterial-como-iniciar-una-rutina-de-ejercicio-sin-exigir-de-mas-al-corazon/",
-        "imagen": "https://www.infobae.com/resizer/v2/GGR2J5W2JNBP5O5GJC3S3PNKF4.png?auth=d63e639e6ca81783a2c9b86d1ea848e600403542b35d5b43687d206032a7cf8a&smart=true&width=2752&height=1536",
+        "titulo": "Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón",
+        "link": "https://www.infobae.com/salud/2026/12/25/hipertension-arritmias-e-insuficiencia-cardiaca-como-afecta-el-calor-extremo-al-corazon/",
+        "imagen": "https://www.infobae.com/resizer/v2/4WDYQ33QRVFBLH6OG4DDHB4C74.png?auth=4fe39bc58ddf6421fc9b9eb2a0465925cf68a5e9392246e1d1beef0a4c03ac54&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 25 Dec 2026 09:00:01 +0000"
       }
@@ -842,11 +842,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "Una Navidad con mensajes de fuerte tono político",
-        "link": "https://www.eldia.com/politica-y-economia/una-navidad-con-mensajes-de-fuerte-tono-politico-politica-y-economia_1798225711",
+        "titulo": "Malvinas: Londres ratifica su aval a la explotación de recursos clave",
+        "link": "https://www.eldia.com/politica-y-economia/malvinas-londres-ratifica-su-aval-a-la-explotacion-de-recursos-clave-politica-y-economia_1798226680",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 25 Dec 2026 19:08:31 GMT"
+        "fecha": "Fri, 25 Dec 2026 19:24:40 GMT"
       },
       {
         "titulo": "Comenzaron las inspecciones de los muñecos de fin de año en La Plata y se acerca la entrega de permisos",
@@ -870,11 +870,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "“Lo derritió”: a bordo de un Mercedes-Benz superó el límite del aparato y se atrincheró",
-        "link": "https://www.eldia.com/informacion-general/lo-derritio-a-bordo-de-un-mercedes-benz-supero-el-limite-del-aparato-y-se-atrinchero-informacion-general_1798224772",
+        "titulo": "Marcelo Tinelli pasó Navidad con Soledad Aquino y sus hijas después de 30 años: “Persigan el amor verdadero”",
+        "link": "https://www.eldia.com/espectaculos/marcelo-tinelli-paso-navidad-con-soledad-aquino-y-sus-hijas-despues-de-30-anos-persigan-el-amor-verdadero-espectaculos_1798225570",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 25 Dec 2026 18:52:52 GMT"
+        "fecha": "Fri, 25 Dec 2026 19:15:54 GMT"
       },
       {
         "titulo": "Con operativos en la Autopista La Plata-Buenos Aires, controlaron más de 4.000 vehículos y labraron 85 multas",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 19 Dec 2026 10:31:00 -0300"
       },
       {
-        "titulo": "Casación rechazó los dos recursos de Juan Grabois y sigue su procesamiento",
-        "link": "https://www.eldia.com/politica-y-economia/casacion-rechazo-los-dos-recursos-de-juan-grabois-y-sigue-su-procesamiento-politica-y-economia_1798223563",
+        "titulo": "El ayuno después de Nochebuena: cuál es el error más frecuente para bajar \"la comilona\"",
+        "link": "https://www.eldia.com/informacion-general/el-ayuno-despues-de-nochebuena-cual-es-el-error-mas-frecuente-para-bajar-la-comilona-informacion-general_1798223900",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 25 Dec 2026 18:32:43 GMT"
+        "fecha": "Fri, 25 Dec 2026 18:38:35 GMT"
       }
     ]
   }
