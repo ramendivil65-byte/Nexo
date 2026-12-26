@@ -1,90 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Un reconocido exfutbolista reveló que tuvo un romance con la vicepresidenta Victoria Villarruel: \"Fue una linda relación\"",
-   "link": "https://www.c5n.com/ratingcero/un-reconocido-exfutbolista-revelo-que-tuvo-un-romance-la-vicepresidenta-victoria-villarruel-fue-una-linda-relacion-n257827",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-22T21:56:49.767979+00:00"
-  },
-  {
-   "titulo": "Apple eliminó relojes de StandBy en iPhone con iOS 27.3 y desata quejas de usuarios",
-   "link": "https://www.infobae.com/tecno/2026/12/22/apple-elimino-relojes-de-standby-en-iphone-con-ios-273-y-desata-quejas-de-usuarios/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-22T21:57:13.652609+00:00"
-  },
-  {
-   "titulo": "Auto del Año 2027 en Argentina: estos son los siete modelos finalistas que buscan quedarse con el premio más esperado",
-   "link": "https://parabrisas.perfil.com/noticias/autos/auto-del-ano-2027-en-argentina-estos-son-los-siete-modelos-finalistas-que-buscan-quedarse-con-el-premio-mas-esperado.phtml",
-   "categoria": "autos",
-   "cuando": "2026-12-22T21:57:37.092157+00:00"
-  },
-  {
-   "titulo": "Por qué los condenados por la muerte de Diego Maradona seguirán en libertad y qué restricciones les impusieron",
-   "link": "https://www.clarin.com/policiales/condenados-muerte-diego-maradona-seguiran-libertad-restricciones-impusieron_0_w0nzObGTeY.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-22T21:58:00.350384+00:00"
-  },
-  {
-   "titulo": "Alimentos y bebidas que conviene evitar antes de dormir para no despertar durante la noche",
-   "link": "https://www.infobae.com/salud/ciencia/2026/12/22/que-conviene-evitar-comer-o-beber-antes-de-dormir-para-no-despertar-durante-la-noche/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-22T21:58:24.358715+00:00"
-  },
-  {
-   "titulo": "La UNLP tendrá más de $633 millones de presupuesto para 2027 tras la aprobación del Congreso",
-   "link": "https://www.0221.com.ar/universidad/la-unlp-tendra-mas-633-millones-presupuesto-2027-la-aprobacion-del-congreso-n139407",
-   "categoria": "local",
-   "cuando": "2026-12-22T21:58:48.305452+00:00"
-  },
-  {
-   "titulo": "El Gobierno blindó su proyecto en Diputados y es ley el Presupuesto 2027",
-   "link": "https://www.ambito.com/politica/el-gobierno-busca-blindar-su-presupuesto-2027-diputados-necesita-que-no-haya-mas-cambios-n6358670",
-   "categoria": "politica",
-   "cuando": "2026-12-22T21:59:11.106071+00:00"
-  },
-  {
-   "titulo": "Inundaciones en Paraguay y Ecuador: más de 110 muertos y miles de damnificados por el impacto de El Niño",
-   "link": "https://www.ambito.com/mundo/inundaciones-paraguay-y-ecuador-mas-110-muertos-y-miles-damnificados-el-impacto-el-nino-n6358694",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T21:59:33.876838+00:00"
-  },
-  {
-   "titulo": "Jubilados y pensionados: qué pasará con los pagos de la ANSES por las Fiestas de fin de año",
-   "link": "https://www.c5n.com/economia/jubilados-y-pensionados-que-pasara-los-pagos-la-anses-las-fiestas-fin-ano-n257814",
-   "categoria": "economia",
-   "cuando": "2026-12-22T21:59:56.468225+00:00"
-  },
-  {
-   "titulo": "Por qué River deja el Camp y se muda a Cantilo para entrenarse: ¿cómo es el nuevo predio y qué pasará con el otro?",
-   "link": "https://www.ole.com.ar/river-plate/river-leonardoponzio-monumental-di-carlo_0_3Ou4qWkscx.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T22:00:21.682718+00:00"
-  },
-  {
-   "titulo": "Gracias Mirtha, la televisión abierta, una vez más, volvió a dar que hablar: y eso no lo logra cualquiera",
-   "link": "https://www.clarin.com/espectaculos/gracias-mirtha-television-abierta-vez-volvio-dar-hablar-logra_0_JUsU5Ryu2E.html",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-22T22:00:44.132186+00:00"
-  },
-  {
-   "titulo": "Un programa hecho en Python atacó 2.000 controladores industriales y a más de cien empresas de agua",
-   "link": "https://www.infobae.com/tecno/2026/12/22/un-programa-hecho-en-python-ataco-2000-controladores-industriales-y-a-mas-de-cien-empresas-de-agua/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-22T22:01:06.772687+00:00"
-  },
-  {
-   "titulo": "Julio Alak distinguió a más de 60 trabajadores municipales de La Plata por su trayectoria",
-   "link": "https://www.0221.com.ar/la-plata/julio-alak-distinguio-mas-60-trabajadores-municipales-la-plata-su-trayectoria-n139394",
-   "categoria": "local",
-   "cuando": "2026-12-22T22:01:29.871037+00:00"
-  },
-  {
-   "titulo": "Diputados reformó el régimen de cabotaje y de la Marina Mercante: qué impacto puede tener en las provincias",
-   "link": "https://www.ambito.com/politica/diputados-reformo-el-regimen-cabotaje-y-la-marina-mercante-que-impacto-puede-tener-las-provincias-n6358823",
-   "categoria": "politica",
-   "cuando": "2026-12-22T22:01:53.687496+00:00"
-  },
   {
    "titulo": "Tragedia en Perú: al menos 23 muertos y más de 100 heridos tras un alud de barro y piedras",
    "link": "https://www.c5n.com/mundo/tragedia-peru-al-menos-23-muertos-y-mas-100-heridos-un-alud-barro-y-piedras-n257816",
@@ -5550,6 +5466,24 @@
    "link": "https://www.infobae.com/tecno/2026/12/26/mas-poder-para-los-administradores-de-whatsapp-asi-funcionara-la-opcion-para-bloquear-estados-de-otros/",
    "categoria": "tecnologia",
    "cuando": "2026-12-26T21:57:18.129582+00:00"
+  },
+  {
+   "titulo": "Denunciaron ante la Justicia argentina a Nicolás Maduro y a Delcy Rodríguez por la detención de Germán Giuliani en Venezuela",
+   "link": "https://www.infobae.com/politica/2026/12/26/denunciaron-ante-la-justicia-argentina-a-nicolas-maduro-y-a-delcy-rodriguez-por-la-detencion-de-german-giuliani-en-venezuela/",
+   "categoria": "politica",
+   "cuando": "2026-12-26T22:02:20.897242+00:00"
+  },
+  {
+   "titulo": "Cande Molfese rompió el silencio tras quedar afuera de la boda de Tini Stoessel y sorprendió con su respuesta",
+   "link": "https://www.c5n.com/ratingcero/cande-molfese-rompio-el-silencio-quedar-afuera-la-boda-tini-stoessel-y-sorprendio-su-respuesta-n258146",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-26T22:02:44.681911+00:00"
+  },
+  {
+   "titulo": "El inesperado gesto que habría tenido Valentina Cervantes contra Lali Espósito: generó revuelo en las redes",
+   "link": "https://www.c5n.com/ratingcero/el-inesperado-gesto-que-habria-tenido-valentina-cervantes-contra-lali-esposito-genero-revuelo-las-redes-n258143",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-26T22:03:07.721688+00:00"
   }
  ]
 }
