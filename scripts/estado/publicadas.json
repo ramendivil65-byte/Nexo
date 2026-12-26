@@ -1,78 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 8,
  "publicadas": [
-  {
-   "titulo": "Cómo moderar los picos de glucosa durante las fiestas: el orden de las comidas y otros consejos",
-   "link": "https://www.infobae.com/salud/2026/12/22/como-moderar-los-picos-de-glucosa-durante-las-fiestas-el-orden-de-las-comidas-y-otros-consejos/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-22T14:37:10.934107+00:00"
-  },
-  {
-   "titulo": "La amenaza de mal clima sigue en La Plata y los expertos anticipan una noche con tormentas fuertes",
-   "link": "https://www.0221.com.ar/la-plata/la-amenaza-mal-clima-sigue-la-plata-y-los-expertos-anticipan-una-noche-tormentas-fuertes-n139350",
-   "categoria": "local",
-   "cuando": "2026-12-22T14:37:33.784849+00:00"
-  },
-  {
-   "titulo": "Italia: la oposición cerró un acuerdo para enfrentar a Giorgia Meloni y definirá su candidato en primarias",
-   "link": "https://www.ambito.com/mundo/italia-la-oposicion-cerro-un-acuerdo-enfrentar-giorgia-meloni-y-definira-su-candidato-primarias-n6358569",
-   "categoria": "politica",
-   "cuando": "2026-12-22T14:37:57.703248+00:00"
-  },
-  {
-   "titulo": "El ministro de Defensa de Israel da a la Junta de Paz de Trump 90 días para desarmar a Hamás",
-   "link": "https://www.clarin.com/new-york-times-international-weekly/ministro-defensa-israel-da-junta-paz-trump-90-dias-desarmar-hamas_0_9sn2vxJh9P.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T14:38:21.428134+00:00"
-  },
-  {
-   "titulo": "ANSES: quiénes cobran sus beneficios hoy, martes 22 de diciembre",
-   "link": "https://www.c5n.com/economia/anses-quienes-cobran-sus-beneficios-hoy-martes-22-diciembre-n257738",
-   "categoria": "economia",
-   "cuando": "2026-12-22T14:38:45.610448+00:00"
-  },
-  {
-   "titulo": "Con un Messi histórico, Argentina venció 2-0 a Austria y avanzó a los 16avos de final del Mundial 2026",
-   "link": "https://www.infobae.com/deportes/2026/06/22/argentina-vs-austria-en-vivo-por-el-mundial-2026-hora-formaciones-tv-y-todo-lo-que-hay-que-saber/",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T14:39:09.174740+00:00"
-  },
-  {
-   "titulo": "Murió Richard Portnow, reconocido actor de la serie \"Los Soprano\"",
-   "link": "https://www.ambito.com/espectaculos/murio-richard-portnow-reconocido-actor-la-serie-los-soprano-n6358552",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-22T14:39:32.412398+00:00"
-  },
-  {
-   "titulo": "Nuevo Guinness World Records: en video 110 robots bailando como humanos sin equivocarse",
-   "link": "https://www.infobae.com/tecno/2026/12/22/nuevo-guinness-world-records-en-video-110-robots-bailando-como-humanos-sin-equivocarse/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-22T14:39:55.699816+00:00"
-  },
-  {
-   "titulo": "La falla que puede recalentar el motor del auto en minutos: cuatro señales para detectarla a tiempo",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/22/la-falla-que-puede-recalentar-el-motor-del-auto-en-minutos-cuatro-senales-para-detectarla-a-tiempo/",
-   "categoria": "autos",
-   "cuando": "2026-12-22T14:40:18.369172+00:00"
-  },
-  {
-   "titulo": "Salió a comprar una cerveza, lo golpearon, lo atropellaron y murió: hay un hombre detenido y otros dos imputados",
-   "link": "https://www.clarin.com/policiales/salio-comprar-cerveza-golpearon-atropellaron-murio-hombre-detenido-imputados_0_qbDT7aQEz6.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-22T14:40:41.244237+00:00"
-  },
-  {
-   "titulo": "Un libro reconstruye la historia obrera en Propulsora Siderúrgica: del terrorismo de Estado a la tercerización",
-   "link": "https://www.0221.com.ar/la-plata/un-libro-reconstruye-la-historia-obrera-propulsora-siderurgica-del-terrorismo-estado-la-tercerizacion-n139053",
-   "categoria": "local",
-   "cuando": "2026-12-22T14:41:05.064983+00:00"
-  },
-  {
-   "titulo": "Una nueva encuesta marca empate entre La Libertad Avanza y el peronismo, pero 30% ve \"un futuro negro\"",
-   "link": "https://www.ambito.com/politica/una-nueva-encuesta-marca-empate-la-libertad-avanza-y-el-peronismo-pero-30-ve-un-futuro-negro-n6358217",
-   "categoria": "politica",
-   "cuando": "2026-12-22T14:41:27.957614+00:00"
-  },
   {
    "titulo": "El oligarca en el centro de los acuerdos de armas de Rusia con Irán",
    "link": "https://www.clarin.com/new-york-times-international-weekly/oligarca-centro-acuerdos-armas-rusia-iran_0_5OboYxuGwj.html",
@@ -5304,6 +5232,36 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/26/un-hombre-de-79-anos-apunalo-a-otro-de-77-en-un-geriatrico-por-una-discusion-por-el-control-remoto-del-televisor/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-26T14:31:57.544535+00:00"
+  },
+  {
+   "titulo": "\"Avengers: Doomsday\" supera los USD 1.277 millones y prepara el camino para la próxima película de Marvel",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/26/avengers-doomsday-supera-los-usd-1277-millones-y-prepara-el-camino-para-la-proxima-pelicula-de-marvel/",
+   "categoria": "internacional",
+   "cuando": "2026-12-26T14:41:53.350876+00:00"
+  },
+  {
+   "titulo": "Tomás Palacios será operado de una lesión en los meniscos: ¿cuándo vuelve?",
+   "link": "https://www.0221.com.ar/estudiantes/tomas-palacios-sera-operado-una-lesion-los-meniscos-cuando-vuelve-n139544",
+   "categoria": "deportes",
+   "cuando": "2026-12-26T14:42:17.995591+00:00"
+  },
+  {
+   "titulo": "La sensible reflexión de Sofía Jujuy tras la primera Navidad que pasó sin sus padres: “Armando mi propia familia”",
+   "link": "https://www.infobae.com/teleshow/2026/12/26/la-sensible-reflexion-de-sofia-jujuy-tras-la-primera-navidad-que-paso-sin-sus-padres-armando-mi-propia-familia/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-26T14:42:41.728673+00:00"
+  },
+  {
+   "titulo": "Un error de la app de Nvidia reescribe un archivo 30.000 veces y desgasta el SSD de la computadora",
+   "link": "https://www.infobae.com/tecno/2026/12/26/un-error-de-la-app-de-nvidia-reescribe-un-archivo-30000-veces-y-desgasta-el-ssd-de-la-computadora/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-26T14:43:06.164742+00:00"
+  },
+  {
+   "titulo": "TN Autos: este domingo probamos la nueva Toyota Hilux",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/26/este-domingo-en-tn-autos-probamos-la-nueva-toyota-hilux-argentina/",
+   "categoria": "autos",
+   "cuando": "2026-12-26T14:43:29.800663+00:00"
   }
  ]
 }
