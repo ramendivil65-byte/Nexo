@@ -1,72 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Tragedia en Perú: al menos 23 muertos y más de 100 heridos tras un alud de barro y piedras",
-   "link": "https://www.c5n.com/mundo/tragedia-peru-al-menos-23-muertos-y-mas-100-heridos-un-alud-barro-y-piedras-n257816",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T22:02:16.590606+00:00"
-  },
-  {
-   "titulo": "El dólar se mantiene en $ 1.655 y el riesgo país muestra una leve alza",
-   "link": "https://www.clarin.com/economia/dolar-mantiene-1655-riesgo-pais-muestra-leve-alza_0_bg0b9fCfpl.html",
-   "categoria": "economia",
-   "cuando": "2026-12-22T22:02:40.152231+00:00"
-  },
-  {
-   "titulo": "El historial que favorece a Estudiantes frente a Arsenal antes de su primer cruce por Copa Argentina",
-   "link": "https://www.0221.com.ar/estudiantes/el-historial-que-favorece-estudiantes-frente-arsenal-antes-su-primer-cruce-copa-argentina-n139396",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T22:03:03.798674+00:00"
-  },
-  {
-   "titulo": "La reacción de los famosos a las íntimas fotos del casamiento de Tini Stoessel y Rodrigo de Paul: “Sean felices siempre”",
-   "link": "https://www.infobae.com/teleshow/2026/12/22/la-reaccion-de-los-famosos-a-las-intimas-fotos-del-casamiento-de-tini-stoessel-y-rodrigo-de-paul-sean-felices-siempre/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-22T22:03:27.329610+00:00"
-  },
-  {
-   "titulo": "El nuevo gobierno de Israel condicionó la reconstrucción de Gaza al desarme total de Hamas",
-   "link": "https://www.c5n.com/mundo/el-nuevo-gobierno-israel-condiciono-la-reconstruccion-gaza-al-desarme-total-hamas-n257815",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T22:03:50.905565+00:00"
-  },
-  {
-   "titulo": "La confianza del consumidor repuntó en diciembre, sobre todo entre los hogares de mayores ingresos",
-   "link": "https://www.clarin.com/economia/confianza-consumidor-repunto-diciembre-hogares-mayores-ingresos_0_JlHvCcyIPB.html",
-   "categoria": "economia",
-   "cuando": "2026-12-22T22:04:14.166284+00:00"
-  },
-  {
-   "titulo": "La palabra del presidente de Independiente cuando le preguntaron por la chance de sumar a Mauro Icardi",
-   "link": "https://www.infobae.com/deportes/2026/12/22/la-palabra-del-presidente-de-independiente-cuando-le-preguntaron-por-la-chance-de-sumar-a-mauro-icardi/",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T22:04:37.410556+00:00"
-  },
-  {
-   "titulo": "El actor platense Diego Cremonesi fue declarado personalidad destacada de la provincia de Buenos Aires",
-   "link": "https://www.0221.com.ar/la-plata/el-actor-platense-diego-cremonesi-fue-declarado-personalidad-destacada-la-provincia-buenos-aires-n139398",
-   "categoria": "local",
-   "cuando": "2026-12-22T22:05:00.107772+00:00"
-  },
-  {
-   "titulo": "Un senador demócrata advirtió que una invasión de EEUU a Cuba sería una \"invitación al desastre\"",
-   "link": "https://www.ambito.com/mundo/un-senador-democrata-advirtio-que-una-invasion-eeuu-cuba-seria-una-invitacion-al-desastre-n6358669",
-   "categoria": "politica",
-   "cuando": "2026-12-22T22:05:23.527762+00:00"
-  },
-  {
-   "titulo": "Gadi Eisenkot se reunirá con Donald Trump por primera vez con foco en la guerra con Irán",
-   "link": "https://www.ambito.com/mundo/gadi-eisenkot-se-reunira-donald-trump-primera-vez-foco-la-guerra-iran-n6358636",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T22:05:47.183926+00:00"
-  },
-  {
-   "titulo": "El desafiante gesto de Daniela Celis tras la filtración del video con un jugador de Boca: ¿nuevo romance?",
-   "link": "https://www.c5n.com/ratingcero/el-desafiante-gesto-daniela-celis-la-filtracion-del-video-un-jugador-boca-nuevo-romance-n257813",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-22T22:06:10.212064+00:00"
-  },
   {
    "titulo": "GTA V y la misión que abrió un debate sobre los límites del entretenimiento interactivo",
    "link": "https://www.infobae.com/tecno/2026/12/22/gta-v-y-la-mision-que-abrio-un-debate-sobre-los-limites-del-entretenimiento-interactivo/",
@@ -5484,6 +5418,12 @@
    "link": "https://www.c5n.com/ratingcero/el-inesperado-gesto-que-habria-tenido-valentina-cervantes-contra-lali-esposito-genero-revuelo-las-redes-n258143",
    "categoria": "espectaculos",
    "cuando": "2026-12-26T22:03:07.721688+00:00"
+  },
+  {
+   "titulo": "China prevé \"caos\" si Donald Trump firma la ley de restricción de chips",
+   "link": "https://www.ambito.com/mundo/china-preve-caos-si-donald-trump-firma-la-ley-restriccion-chips-n6359911",
+   "categoria": "politica",
+   "cuando": "2026-12-26T22:06:31.551039+00:00"
   }
  ]
 }
