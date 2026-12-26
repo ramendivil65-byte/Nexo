@@ -1,30 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Carlos Sadir anunció su candidatura para la reelección en Jujuy en medio de la interna con Gerardo Morales",
-   "link": "https://www.infobae.com/politica/2026/12/22/carlos-sadir-anuncio-su-candidatura-para-la-reeleccion-en-jujuy-en-medio-de-la-interna-con-gerardo-morales/",
-   "categoria": "politica",
-   "cuando": "2026-12-22T14:56:51.268330+00:00"
-  },
-  {
-   "titulo": "Agricultores chilenos podrían perder hasta USD 350 millones por contaminación del principal río santiaguino",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/22/agricultores-chilenos-podrian-perder-hasta-usd-350-millones-por-contaminacion-del-principal-rio-santiaguino/",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T14:57:15.295374+00:00"
-  },
-  {
-   "titulo": "El mapa salarial de la Argentina: en qué provincias y en qué sectores se pagan mejores sueldos",
-   "link": "https://www.infobae.com/economia/2026/12/22/el-mapa-salarial-de-la-argentina-en-que-provincias-y-en-que-sectores-se-pagan-mejores-sueldos/",
-   "categoria": "economia",
-   "cuando": "2026-12-22T14:57:38.284631+00:00"
-  },
-  {
-   "titulo": "Gimnasia prepara las próximas dos firmas antes de fin de año",
-   "link": "https://www.0221.com.ar/gimnasia/gimnasia-prepara-las-proximas-dos-firmas-antes-fin-ano-n139371",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T14:58:01.561747+00:00"
-  },
   {
    "titulo": "La reacción de Pablito Castillo al enterarse de que será padre por primera vez: “Nuestra familia crece ”",
    "link": "https://www.infobae.com/teleshow/2026/12/22/la-reaccion-de-pablito-castillo-al-enterarse-de-que-sera-padre-por-primera-vez-nuestra-familia-crece/",
@@ -5100,6 +5076,18 @@
    "link": "https://www.c5n.com/ratingcero/jimena-baron-tuvo-que-ser-internada-una-intervencion-delicada-como-se-encuentra-su-salud-n258122",
    "categoria": "espectaculos",
    "cuando": "2026-12-26T14:52:01.302641+00:00"
+  },
+  {
+   "titulo": "Rusia atacó Kiev tras el alto el fuego de Navidad: un muerto, 13 heridos y cortes de electricidad",
+   "link": "https://www.ambito.com/mundo/rusia-ataco-kiev-el-alto-el-fuego-navidad-un-muerto-13-heridos-y-cortes-electricidad-n6359836",
+   "categoria": "politica",
+   "cuando": "2026-12-26T15:02:15.704062+00:00"
+  },
+  {
+   "titulo": "Con River y San Lorenzo, los ocho argentinos que jugarán la Serie Río de la Plata 2027",
+   "link": "https://www.ole.com.ar/futbol-primera/serie-rio-plata-river-san-lorenzo-estudiantes-velez-huracan-gimnasia-fechas-partidos_0_VKiewMWTW6.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-26T15:02:39.055395+00:00"
   }
  ]
 }
