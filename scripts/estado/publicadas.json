@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "El Reino Unido revisó a la baja su crecimiento económico: el PBI aumentó solo 0,6% en el tercer trimestre",
-   "link": "https://www.ambito.com/economia/el-reino-unido-reviso-la-baja-su-crecimiento-economico-el-pbi-aumento-solo-06-el-tercer-trimestre-n6358579",
-   "categoria": "economia",
-   "cuando": "2026-12-22T15:22:15.490233+00:00"
-  },
   {
    "titulo": "Nancy Pazos habló sin filtros sobre su retoque estético: “Parezco de 30 y pico”",
    "link": "https://www.infobae.com/teleshow/2026/12/22/nancy-pazos-hablo-sin-filtros-sobre-su-retoque-estetico-parezco-de-30-y-pico/",
@@ -4992,6 +4986,12 @@
    "link": "https://www.clarin.com/policiales/navidad-tragica-plata-joven-mato-cuchillazos-padre-discusion_0_z8dczhPiaW.html",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-26T15:22:23.387782+00:00"
+  },
+  {
+   "titulo": "Cambio de modelo: en 2026, Estados Unidos superó a China como destino de las exportaciones argentinas",
+   "link": "https://www.infobae.com/economia/2026/12/26/cambio-de-modelo-en-2026-estados-unidos-supero-a-china-como-destino-de-las-exportaciones-argentinas/",
+   "categoria": "economia",
+   "cuando": "2026-12-26T15:22:46.562803+00:00"
   }
  ]
 }
