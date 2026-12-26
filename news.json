@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T23:25:41.625761+00:00",
+  "actualizado": "2026-12-26T23:31:15.851807+00:00",
   "categorias": {
     "politica": [
       {
@@ -210,6 +210,13 @@
         "fecha": "Sat, 26 Dec 2026 22:41:35 +0000"
       },
       {
+        "titulo": "Premier League: En el Boxing Day, Manchester City derrotó a Newcastle y quedó a tres puntos del Arsenal",
+        "link": "https://www.eldia.com/deportes/premier-league-en-el-boxing-day-manchester-city-derroto-a-newcastle-y-quedo-a-tres-puntos-del-arsenal-deportes_1798327381",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sat, 26 Dec 2026 23:23:01 GMT"
+      },
+      {
         "titulo": "Mercado de pases: la negociación por Zapiola que ilusiona a Estudiantes con un nuevo ingreso de dinero",
         "link": "https://www.eldia.com/deportes/mercado-de-pases-la-negociacion-por-zapiola-que-ilusiona-a-estudiantes-con-un-nuevo-ingreso-de-dinero-deportes_1798320826",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sat, 26 Dec 2026 21:32:48 GMT"
-      },
-      {
-        "titulo": "¿Cambian de aire? Gimnasia recibió consultas por Juan de Dios Pintado y Nelson Insfrán",
-        "link": "https://www.eldia.com/deportes/cambian-de-aire-gimnasia-recibio-consultas-por-juan-de-dios-pintado-y-nelson-insfran-deportes_1798317932",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sat, 26 Dec 2026 20:47:08 GMT"
       },
       {
         "titulo": "Video: Ramiro Funes Mori sorprendió a los hinchas de Estudiantes con su baile",
@@ -356,7 +356,7 @@
       {
         "titulo": "Alerta en Estados Unidos por un potencial \"ciclón bomba\" que amenaza a más de 60 millones de personas",
         "link": "https://www.c5n.com/mundo/alerta-estados-unidos-un-potencial-ciclon-bomba-que-amenaza-mas-60-millones-personas-n258152",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/fba4eb7e66de683df4c5a92435a97979/adjuntos/326/imagenes/000/019/0000019835/1200x675/smart/tormenta-nieve-estados-unidos.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 20:21:00 -0300"
       },
@@ -384,7 +384,7 @@
       {
         "titulo": "Alerta por El Niño: Paraguay ordenó evacuar una ciudad fronteriza con Argentina por temor a inundaciones",
         "link": "https://www.c5n.com/mundo/alerta-el-nino-paraguay-ordeno-evacuar-una-ciudad-fronteriza-argentina-temor-inundaciones-n258140",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/19748115f59368f9661c33dd6513c008/adjuntos/326/imagenes/000/418/0000418897/1200x675/smart/evacuacion-alberdi-paraguay-26-12-26.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 17:19:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Conmoción en el fitness por el crimen de una influencer con más de 2 millones de seguidores",
         "link": "https://www.c5n.com/mundo/conmocion-el-fitness-el-crimen-una-influencer-mas-2-millones-seguidores-n258124",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/6424ee20a6bfce24008a9d7ecd6f8255/adjuntos/326/imagenes/000/327/0000327264/1200x675/smart/pesas-ejercicio-fitness.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 12:36:00 -0300"
       },
@@ -442,7 +442,7 @@
       {
         "titulo": "En plena dulce espera, Mauro Icardi expuso la intimidad familiar que comparte con La China Suárez",
         "link": "https://www.c5n.com/ratingcero/en-plena-dulce-espera-mauro-icardi-expuso-la-intimidad-familiar-que-comparte-la-china-suarez-n258151",
-        "imagen": "https://media.c5n.com/p/ff9b42ac703d42cf431d8b8cb5da8f0c/adjuntos/326/imagenes/000/415/0000415279/1200x675/smart/china-suarez-y-mauro-icardi.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 19:50:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Cande Molfese rompió el silencio tras quedar afuera de la boda de Tini Stoessel y sorprendió con su respuesta",
         "link": "https://www.c5n.com/ratingcero/cande-molfese-rompio-el-silencio-quedar-afuera-la-boda-tini-stoessel-y-sorprendio-su-respuesta-n258146",
-        "imagen": "https://media.c5n.com/p/96b0f29116d52bd8a6d3cb5011e6f351/adjuntos/326/imagenes/000/418/0000418914/1200x675/smart/cande-molfese-tini-stoessel.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 18:53:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Murió Julio, el papá de Nancy Dupláa, a los 89 años: el doloroso posteo de la actriz",
         "link": "https://www.c5n.com/ratingcero/murio-julio-el-papa-nancy-duplaa-los-89-anos-el-doloroso-posteo-la-actriz-n258145",
-        "imagen": "https://media.c5n.com/p/b761342bf11876cd4e60d73ab65716a9/adjuntos/326/imagenes/000/418/0000418911/1200x675/smart/nancy-duplaa-su-padre.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 18:23:47 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/2ab51a7713067371da26e42ee94dc57a/adjuntos/326/imagenes/000/403/0000403966/1200x675/smart/iphone-duo-2.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:57:00 -0300"
-      },
-      {
-        "titulo": "Guía para canjear códigos y tarjetas de regalo en Steam: cómo activar saldo y evitar fallos",
-        "link": "https://www.infobae.com/tecno/2026/12/26/guia-para-canjear-codigos-y-tarjetas-de-regalo-en-steam-como-activar-saldo-y-evitar-fallos/",
-        "imagen": "https://www.infobae.com/resizer/v2/HOQZENOIJBDSBKBJ3BAKIN2JAE.jpg?auth=2d207095cbf3d8beba15d8bfa1b3a788d096ef3921211d5eaf94c3e9a6402433&smart=true&width=1920&height=1440",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sat, 26 Dec 2026 22:15:36 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "El punto final de 2026, entre los dilemas del peronismo y un cierto alivio libertario",
-        "link": "https://www.eldia.com/opinion/el-punto-final-de-2026-entre-los-dilemas-del-peronismo-y-un-cierto-alivio-libertario-opinion_1798327087",
+        "titulo": "Premier League: En el Boxing Day, Manchester City derrotó a Newcastle y quedó a tres puntos del Arsenal",
+        "link": "https://www.eldia.com/deportes/premier-league-en-el-boxing-day-manchester-city-derroto-a-newcastle-y-quedo-a-tres-puntos-del-arsenal-deportes_1798327381",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 23:18:35 GMT"
+        "fecha": "Sat, 26 Dec 2026 23:23:01 GMT"
       },
       {
         "titulo": "Un informe revela que en el Gran La Plata hay más trabajadores que superan los 60 años que jóvenes",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "¿Con o sin PASO? La incógnita que debe resolver el PJ en Buenos Aires",
-        "link": "https://www.eldia.com/politica-y-economia/con-o-sin-paso-la-incognita-que-debe-resolver-el-pj-en-buenos-aires-politica-y-economia_1798325721",
+        "titulo": "Milei apoyó la propuesta de un debate entre Laje y Marcela Feudale",
+        "link": "https://www.eldia.com/politica-y-economia/milei-apoyo-la-propuesta-de-un-debate-entre-laje-y-marcela-feudale-politica-y-economia_1798326324",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 23:17:20 GMT"
+        "fecha": "Sat, 26 Dec 2026 23:05:24 GMT"
       },
       {
         "titulo": "Los aumentos que llegan en enero y tendrán impacto en el bolsillo de los platenses",
@@ -898,11 +898,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Mercado de pases: la negociación por Zapiola que ilusiona a Estudiantes con un nuevo ingreso de dinero",
-        "link": "https://www.eldia.com/deportes/mercado-de-pases-la-negociacion-por-zapiola-que-ilusiona-a-estudiantes-con-un-nuevo-ingreso-de-dinero-deportes_1798320826",
+        "titulo": "Jaldo y Sáenz, ante la Corte por sus planes de reelección para 2027",
+        "link": "https://www.eldia.com/politica-y-economia/jaldo-y-saenz-ante-la-corte-por-sus-planes-de-reeleccion-para-2027-politica-y-economia_1798325144",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 21:34:43 GMT"
+        "fecha": "Sat, 26 Dec 2026 22:45:44 GMT"
       }
     ]
   }
