@@ -1,24 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Las leyendas europeas que jugaron en la despedida de Tevez quedaron rendidas ante el irresistible magnetismo de la Bombonera",
-   "link": "https://www.clarin.com/deportes/leyendas-europeas-jugaron-despedida-tevez-quedaron-rendidas-irresistible-magnetismo-bombonera_0_URwyQ9c8AZ.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T01:11:44.744224+00:00"
-  },
-  {
-   "titulo": "En medio del paro parcial de la CGT, el Gobierno destrabó $ 426.000 millones para las obras sociales sindicales",
-   "link": "https://www.clarin.com/politica/medio-paro-parcial-cgt-gobierno-destrabo-426000-millones-obras-sociales-sindicales_0_l73enSzVh3.html",
-   "categoria": "politica",
-   "cuando": "2026-12-22T01:12:08.207925+00:00"
-  },
-  {
-   "titulo": "Más de 34 mil médicos menos en cuatro años: el éxodo y la crisis económica golpean la salud en Cuba",
-   "link": "https://www.infobae.com/cuba/2026/12/22/mas-de-34-mil-medicos-menos-en-cuatro-anos-el-exodo-y-la-crisis-economica-golpean-la-salud-en-cuba/",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T01:12:32.312514+00:00"
-  },
   {
    "titulo": "Impacto en el mercado de pases: Mauro Icardi fue ofrecido a un grande del fútbol argentino",
    "link": "https://www.infobae.com/deportes/2026/12/22/impacto-en-el-mercado-de-pases-mauro-icardi-fue-ofrecido-a-un-grande-del-futbol-argentino/",
@@ -5058,6 +5040,18 @@
    "link": "https://www.c5n.com/sociedad/sorpresa-el-calendario-suman-dias-feriados-buenos-aires-cerrar-el-2026-n258102",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-26T01:07:19.513891+00:00"
+  },
+  {
+   "titulo": "Crisis en la isla: los cubanos cierran uno de los años más difíciles en décadas entre rumores de un ataque militar de Estados Unidos",
+   "link": "https://www.clarin.com/mundo/crisis-isla-cubanos-cierran-anos-dificiles-decadas-rumores-ataque-militar-estados-unidos_0_nbp4c61aH3.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-26T01:16:48.094312+00:00"
+  },
+  {
+   "titulo": "Finlandia denunció otra incursión aérea de Rusia 48 horas después de derribar un misil con explosivos",
+   "link": "https://www.clarin.com/mundo/finlandia-denuncio-incursion-aerea-rusia-48-horas-despues-derribar-misil-explosivos_0_D1AyvPcZbi.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-26T01:17:11.997690+00:00"
   }
  ]
 }
