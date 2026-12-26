@@ -1,84 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "GTA V y la misión que abrió un debate sobre los límites del entretenimiento interactivo",
-   "link": "https://www.infobae.com/tecno/2026/12/22/gta-v-y-la-mision-que-abrio-un-debate-sobre-los-limites-del-entretenimiento-interactivo/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-22T22:06:48.824323+00:00"
-  },
-  {
-   "titulo": "“Qué hermosa sos, vení”: detuvieron a una chica de 17 años y a un hombre de 41 por intentar llevarse a tres nenas en Chaco",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/22/que-hermosa-sos-veni-detuvieron-a-una-chica-de-17-anos-y-a-un-hombre-de-41-por-intentar-llevarse-a-tres-nenas-en-chaco/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-22T22:07:12.477299+00:00"
-  },
-  {
-   "titulo": "Arándanos, frutillas, frambuesas o moras: ¿Cuál es la más saludable?",
-   "link": "https://www.infobae.com/salud/2026/12/22/arandanos-frutillas-frambuesas-o-moras-cual-es-la-mas-saludable/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-22T22:07:36.575145+00:00"
-  },
-  {
-   "titulo": "10 y 62: la esquina de La Plata que empieza a convertirse en un nuevo polo gastronómico",
-   "link": "https://www.0221.com.ar/la-plata/10-y-62-la-esquina-la-plata-que-empieza-convertirse-un-nuevo-polo-gastronomico-n139389",
-   "categoria": "local",
-   "cuando": "2026-12-22T22:08:00.034770+00:00"
-  },
-  {
-   "titulo": "Diputados aprobó el Presupuesto 2027, el Súper RIGI y la Ley de Cabotaje: también debatirá otros temas clave",
-   "link": "https://www.c5n.com/politica/camara-diputados-sesion-presupuesto-super-rigi-22-diciembre-2026",
-   "categoria": "politica",
-   "cuando": "2026-12-22T22:08:23.941810+00:00"
-  },
-  {
-   "titulo": "El régimen chavista excluyó del indulto al abogado argentino Germán Giuliano: pasará Navidad preso y condenado a 30 años",
-   "link": "https://www.clarin.com/mundo/regimen-chavista-excluyo-indulto-abogado-argentino-german-giuliano-pasara-navidad-preso-condenado-30-anos_0_gqwmI3tSMT.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T22:08:47.065230+00:00"
-  },
-  {
-   "titulo": "La confianza de los industriales cayó a mínimos de 2026: volvieron a empeorar expectativas de demanda y producción",
-   "link": "https://www.ambito.com/economia/la-confianza-los-industriales-cayo-minimos-2026-volvieron-empeorar-expectativas-demanda-y-produccion-n6358800",
-   "categoria": "economia",
-   "cuando": "2026-12-22T22:09:10.056485+00:00"
-  },
-  {
-   "titulo": "Confirmado: Leonardo Ponzio continuará como director técnico de River hasta 2028",
-   "link": "https://www.ambito.com/deportes/confirmado-leonardo-ponzio-continuara-como-director-tecnico-river-2028-n6358809",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T22:09:34.845439+00:00"
-  },
-  {
-   "titulo": "Se filtró cómo fue un aspecto clave de la boda de Tini Stoessel y Rodrigo de Paul: \"Era impresionante\"",
-   "link": "https://www.c5n.com/ratingcero/se-filtro-como-fue-un-aspecto-clave-la-boda-tini-stoessel-y-rodrigo-paul-era-impresionante-n257808",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-22T22:09:57.618112+00:00"
-  },
-  {
-   "titulo": "¿Y si contribuimos a cambiar la naturalización de la violencia?",
-   "link": "https://www.0221.com.ar/la-plata/y-si-contribuimos-cambiar-la-naturalizacion-la-violencia-n139373",
-   "categoria": "local",
-   "cuando": "2026-12-22T22:10:20.175711+00:00"
-  },
-  {
-   "titulo": "La Corte dejó firme el sobreseimiento de Horacio Rodríguez Larreta en la causa por el Paseo del Bajo",
-   "link": "https://www.clarin.com/politica/corte-dejo-firme-sobreseimiento-horacio-rodriguez-larreta-causa-paseo_0_77lY9IUAc9.html",
-   "categoria": "politica",
-   "cuando": "2026-12-22T22:10:43.525469+00:00"
-  },
-  {
-   "titulo": "Estados Unidos anunció ejercicios militares cerca de Cuba en pleno aumento de la tensión bilateral",
-   "link": "https://www.clarin.com/mundo/estados-unidos-anuncio-ejercicios-militares-cerca-cuba-pleno-aumento-tension-bilateral_0_vKc5aDz8y1.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T22:11:06.986894+00:00"
-  },
-  {
-   "titulo": "La Corte Suprema avaló la readecuación de cuotas de créditos UVA",
-   "link": "https://www.ambito.com/economia/la-corte-suprema-avalo-la-readecuacion-cuotas-creditos-uva-n6358785",
-   "categoria": "economia",
-   "cuando": "2026-12-22T22:11:30.623525+00:00"
-  },
   {
    "titulo": "Los antecedentes negativos de Gimnasia ante Excursionistas en la Copa Argentina",
    "link": "https://www.0221.com.ar/gimnasia/los-antecedentes-negativos-gimnasia-excursionistas-la-copa-argentina-n139397",
@@ -5424,6 +5346,12 @@
    "link": "https://www.ambito.com/mundo/china-preve-caos-si-donald-trump-firma-la-ley-restriccion-chips-n6359911",
    "categoria": "politica",
    "cuando": "2026-12-26T22:06:31.551039+00:00"
+  },
+  {
+   "titulo": "El dictador Díaz-Canel asegura que Cuba no se rendirá ante una eventual agresión de Estados Unidos",
+   "link": "https://www.infobae.com/cuba/2026/12/26/el-dictador-diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-eventual-agresion-de-estados-unidos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-26T22:11:45.560549+00:00"
   }
  ]
 }
