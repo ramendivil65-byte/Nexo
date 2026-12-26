@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T22:40:55.872460+00:00",
+  "actualizado": "2026-12-26T22:45:59.095477+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "\"Sería un evento hermoso\": Javier Milei quiere que periodista de C5N debata con Agustín Laje",
         "link": "https://www.c5n.com/politica/seria-un-evento-hermoso-javier-milei-quiere-que-periodista-c5n-debata-agustin-laje-n258154",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/4842948a81c065faa27d58fa4aabfc9a/adjuntos/326/imagenes/000/415/0000415516/1200x675/smart/laje-y-milei.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 19:35:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Quién fue el primer invitado que recibió Javier Milei en la Quinta de Olivos durante Navidad",
         "link": "https://www.c5n.com/politica/quien-fue-el-primer-invitado-que-recibio-javier-milei-la-quinta-olivos-navidad-n258119",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/88b1fea649e725da973d250b702f736e/adjuntos/326/imagenes/000/416/0000416960/milei.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 11:14:00 -0300"
       },
@@ -191,7 +191,7 @@
       {
         "titulo": "Luto en el fútbol de Italia: murió un jugador de 19 años",
         "link": "https://www.c5n.com/deportes/luto-el-futbol-italia-murio-un-jugador-19-anos-n258127",
-        "imagen": "https://media.c5n.com/p/14f7addc4d4e9cbecb06a8ed4dedd81d/adjuntos/326/imagenes/000/391/0000391840/1200x675/smart/luto-futbol.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 13:20:00 -0300"
       },
@@ -368,11 +368,11 @@
         "fecha": "Sat, 26 Dec 2026 18:10:23 +0000"
       },
       {
-        "titulo": "Honduras registra segunda masacre este sábado: asesinan a tres integrantes de una familia en el departamento de Yoro",
-        "link": "https://www.infobae.com/honduras/2026/12/26/honduras-registra-segunda-masacre-este-sabado-asesinan-a-tres-integrantes-de-una-familia-en-el-departamento-de-yoro/",
-        "imagen": "https://www.infobae.com/resizer/v2/E33GQUL4DRBLRF7VLX4E7LEL2U.webp?auth=c84828634beed6fa4678b9e63178710c46c38655055fa45d91e0fce7c17231a2&smart=true&width=1200&height=900",
+        "titulo": "Lo que la periodista Yoani Sánchez describió en Sancti Spíritus mientras un buque de guerra estadounidense rondaba la costa cubana",
+        "link": "https://www.infobae.com/cuba/2026/12/26/lo-que-la-periodista-yoani-sanchez-describio-en-sancti-spiritus-mientras-un-buque-de-guerra-estadounidense-rondaba-la-costa-cubana/",
+        "imagen": "https://www.infobae.com/resizer/v2/XI74X7ZUPJGPHC5YLNNKLQWUZA.png?auth=83d7660057d4bf8fff947d5bfbb88e96a1a6a740f98811bcd3291696ac20110c&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sat, 26 Dec 2026 22:34:42 +0000"
+        "fecha": "Sat, 26 Dec 2026 22:40:47 +0000"
       },
       {
         "titulo": "Un buque de guerra, preparativos militares y amenazas de Donald Trump: EEUU aumenta la presión sobre Cuba",
@@ -396,11 +396,11 @@
         "fecha": "Sat, 26 Dec 2026 18:10:17 +0000"
       },
       {
-        "titulo": "Diésel baja más de US$0,19 por galón en Honduras, mientras las gasolinas registran nuevos aumentos",
-        "link": "https://www.infobae.com/honduras/2026/12/26/diesel-baja-mas-de-us019-por-galon-en-honduras-mientras-las-gasolinas-registran-nuevos-aumentos/",
-        "imagen": "https://www.infobae.com/resizer/v2/3CR6D4METBG7BOL4S6GLOJ4TZ4.jpg?auth=bf18b6d9507e23e23e00dc4c010364f11d12137b7f0bae465dbd0e557b78ce46&smart=true&width=4896&height=3264",
+        "titulo": "Salvadoreños se excusan de conformar Juntas Receptoras de Votos para las elecciones nacionales de 2027",
+        "link": "https://www.infobae.com/el-salvador/2026/12/26/salvadorenos-se-excusan-de-conformar-juntas-receptoras-de-votos-para-las-elecciones-nacionales-de-2027/",
+        "imagen": "https://www.infobae.com/resizer/v2/CRKXXZILWJEGFNP4BLCE2YEM3U.jpg?auth=efbd2c6f4b436594d1d906818c36c8347eeb06b61c4953cc865ebc7be14d5745&smart=true&width=2017&height=1134",
         "fuente": "Infobae",
-        "fecha": "Sat, 26 Dec 2026 22:26:22 +0000"
+        "fecha": "Sat, 26 Dec 2026 22:37:18 +0000"
       },
       {
         "titulo": "USS Hershel \"Woody\" Williams: cómo es el buque de guerra de EEUU que fue avistado cerca de Cuba",
@@ -424,11 +424,11 @@
         "fecha": "Sat, 26 Dec 2026 13:12:10 +0000"
       },
       {
-        "titulo": "Gobierno de República Dominicana otorga pensiones solidarias a 50 periodistas con enfermedades crónicas",
-        "link": "https://www.infobae.com/republica-dominicana/2026/12/26/gobierno-de-republica-dominicana-otorga-pensiones-solidarias-a-50-periodistas-con-enfermedades-cronicas/",
-        "imagen": "https://www.infobae.com/resizer/v2/6QB5M3EUBRCWVGE4QLWIXI2Z6U.png?auth=652c87b57ede9b758e594febcb093faba02dc639681931fff76d0dea5e1dd960&smart=true&width=1536&height=1024",
+        "titulo": "Honduras registra segunda masacre este sábado: asesinan a tres integrantes de una familia en el departamento de Yoro",
+        "link": "https://www.infobae.com/honduras/2026/12/26/honduras-registra-segunda-masacre-este-sabado-asesinan-a-tres-integrantes-de-una-familia-en-el-departamento-de-yoro/",
+        "imagen": "https://www.infobae.com/resizer/v2/E33GQUL4DRBLRF7VLX4E7LEL2U.webp?auth=c84828634beed6fa4678b9e63178710c46c38655055fa45d91e0fce7c17231a2&smart=true&width=1200&height=900",
         "fuente": "Infobae",
-        "fecha": "Sat, 26 Dec 2026 22:24:45 +0000"
+        "fecha": "Sat, 26 Dec 2026 22:34:42 +0000"
       }
     ],
     "espectaculos": [
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/2ab51a7713067371da26e42ee94dc57a/adjuntos/326/imagenes/000/403/0000403966/1200x675/smart/iphone-duo-2.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:57:00 -0300"
+      },
+      {
+        "titulo": "Más poder para los administradores de WhatsApp: así funcionará la opción para bloquear estados de otros",
+        "link": "https://www.infobae.com/tecno/2026/12/26/mas-poder-para-los-administradores-de-whatsapp-asi-funcionara-la-opcion-para-bloquear-estados-de-otros/",
+        "imagen": "https://www.infobae.com/resizer/v2/HRDXBKCSUVAJXAYU7HURDP5KMU.JPG?auth=92bc5530fcdc5dfd1c84124da7e17e23acf4b28af2aff1ff92d05d02c0d12a1c&smart=true&width=3000&height=2001",
+        "fuente": "Infobae Tecno",
+        "fecha": "Sat, 26 Dec 2026 21:49:03 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
