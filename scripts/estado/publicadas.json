@@ -1,24 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Asesinan a una joven panameña de 23 años en Costa Rica y detienen a una adolescente de 16 como sospechosa",
-   "link": "https://www.infobae.com/costa-rica/2026/12/22/asesinan-a-una-joven-panamena-de-23-anos-en-costa-rica-y-detienen-a-una-adolescente-de-16-como-sospechosa/",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T01:32:12.560289+00:00"
-  },
-  {
-   "titulo": "La fiesta de cuento de Tini Stoessel y Rodrigo De Paul: las imágenes aéreas de un casamiento con castillo propio",
-   "link": "https://www.infobae.com/teleshow/2026/12/22/la-fiesta-de-cuento-de-tini-stoessel-y-rodrigo-de-paul-las-imagenes-aereas-de-un-casamiento-con-castillo-propio/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-22T01:32:38.083135+00:00"
-  },
-  {
-   "titulo": "El Ministerio de Salud de Guatemala cubre la vacante en hospitales tras el escándalo de nepotismo que forzó una renuncia",
-   "link": "https://www.infobae.com/guatemala/2026/12/22/el-ministerio-de-salud-de-guatemala-cubre-la-vacante-en-hospitales-tras-el-escandalo-de-nepotismo-que-forzo-una-renuncia/",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T01:33:02.315228+00:00"
-  },
   {
    "titulo": "Qué estudiaron en la universidad Sam Altman y Dario Amodei, líderes de OpenAI y Anthropic",
    "link": "https://www.infobae.com/tecno/2026/12/21/que-estudiaron-en-la-universidad-sam-altman-y-dario-amodei-lideres-de-openai-y-anthropic/",
@@ -5040,6 +5022,12 @@
    "link": "https://www.c5n.com/sociedad/conmocion-ensenada-el-brutal-ataque-un-chico-14-anos-no-se-merece-lo-que-le-paso-n258103",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-26T01:26:40.275848+00:00"
+  },
+  {
+   "titulo": "La economía en 2027: las cuentas pendientes que pondrán a prueba al Gobierno en un año clave",
+   "link": "https://www.c5n.com/economia/la-economia-2027-las-cuentas-pendientes-que-pondran-prueba-al-gobierno-un-ano-clave-n258104",
+   "categoria": "economia",
+   "cuando": "2026-12-26T01:36:51.497163+00:00"
   }
  ]
 }
