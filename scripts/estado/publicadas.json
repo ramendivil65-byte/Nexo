@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "El aeropuerto internacional de El Salvador supera los cinco millones de pasajeros atendidos durante 2026",
-   "link": "https://www.infobae.com/el-salvador/2026/12/22/el-aeropuerto-internacional-de-el-salvador-supera-los-cinco-millones-de-pasajeros-atendidos-durante-2026el-aeropuerto-internacional-de-el-salvador-supera-los-cinco-millones-de-pasajeros-atendidos-durante-2026/",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T22:56:59.196256+00:00"
-  },
   {
    "titulo": "Alpine confirmó cuándo presentará el nuevo auto de Franco Colapinto y dio pistas sobre su diseño",
    "link": "https://www.0221.com.ar/deportes/alpine-confirmo-cuando-presentara-el-nuevo-auto-franco-colapinto-y-dio-pistas-su-diseno-n139385",
@@ -5148,6 +5142,12 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/26/violento-robo-a-paula-bernini-y-su-familia-en-ramos-mejia-la-periodista-conto-como-los-golpearon-ladrones-armados/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-26T22:57:15.374734+00:00"
+  },
+  {
+   "titulo": "En plena dulce espera, Mauro Icardi expuso la intimidad familiar que comparte con La China Suárez",
+   "link": "https://www.c5n.com/ratingcero/en-plena-dulce-espera-mauro-icardi-expuso-la-intimidad-familiar-que-comparte-la-china-suarez-n258151",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-26T23:02:10.667808+00:00"
   }
  ]
 }
