@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T18:41:06.296242+00:00",
+  "actualizado": "2026-12-26T18:46:01.338056+00:00",
   "categorias": {
     "politica": [
       {
@@ -210,6 +210,13 @@
         "fecha": "Sat, 26 Dec 2026 17:37:00 +0000"
       },
       {
+        "titulo": "A pedido de Pereyra, Gimnasia está cerca de cerrar a Nicolás Thaller como su primer refuerzo",
+        "link": "https://www.eldia.com/deportes/a-pedido-de-pereyra-gimnasia-esta-cerca-de-cerrar-a-nicolas-thaller-como-su-primer-refuerzo-deportes_1798310361",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sat, 26 Dec 2026 18:39:21 GMT"
+      },
+      {
         "titulo": "Tomás Palacios pasó por el quirófano y en Estudiantes lo esperan para la pretemporada",
         "link": "https://www.eldia.com/deportes/tomas-palacios-paso-por-el-quirofano-y-en-estudiantes-creen-que-llega-a-la-pretemporada-deportes_1798302295",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sat, 26 Dec 2026 05:08:21 GMT"
-      },
-      {
-        "titulo": "Si se van Arzamendia y Benedetti ¿sale a buscar un lateral?",
-        "link": "https://www.eldia.com/deportes/arzamendia-sin-lugar-en-el-pincha-se-marcha-a-libertad-deportes_1798230130",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sat, 26 Dec 2026 05:31:32 GMT"
       },
       {
         "titulo": "Se lució en el ascenso y fue ofrecido a Gimnasia, pero ¿está cerca?",
@@ -270,7 +270,7 @@
       {
         "titulo": "Agustina Cosachov cuestionó el fallo de la causa por la muerte de Diego Maradona: \"Es injusto\"",
         "link": "https://www.c5n.com/sociedad/agustina-cosachov-cuestiono-el-fallo-la-causa-la-muerte-diego-maradona-es-injusto-n258136",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a2198735f76438b67edf02b21aa13643/adjuntos/326/imagenes/000/323/0000323981/1200x675/smart/agustina-cosachov-maradona.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 15:11:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Pilar: atropellaron, mataron a una joven, se fugaron y volcaron en Panamericana",
         "link": "https://www.c5n.com/sociedad/pilar-atropellaron-mataron-una-joven-se-fugaron-y-volcaron-panamericana-n258128",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/5fd1a5fcccf1180c4f120f1407b389f7/adjuntos/326/imagenes/000/418/0000418876/1200x675/smart/pilar.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 13:43:27 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "El Niño golpea en Chaco: el agua no cede y crece el drama entre los vecinos",
         "link": "https://www.c5n.com/sociedad/el-nino-golpea-chaco-el-agua-no-cede-y-crece-el-drama-los-vecinos-n258123",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/dd1966fe9d0d48b6f73f0bad7a284e6b/adjuntos/326/imagenes/000/418/0000418862/1200x675/smart/chaco.jpeg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 12:29:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Robo piraña en Lanús: una abuela entregó a sus dos nietos mellizos",
         "link": "https://www.c5n.com/sociedad/robo-pirana-lanus-una-abuela-entrego-sus-dos-nietos-mellizos-n258116",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/99d131866cd30e12f6f110b8e9000163/adjuntos/326/imagenes/000/418/0000418853/1200x675/smart/lanus-policia-patrullero.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 10:48:00 -0300"
       },
@@ -442,7 +442,7 @@
       {
         "titulo": "La mega fiesta que prepara Mirtha Legrand para sus 100 años: decenas de invitados y una ubicación de lujo",
         "link": "https://www.c5n.com/ratingcero/la-mega-fiesta-que-prepara-mirtha-legrand-sus-100-anos-decenas-invitados-y-una-ubicacion-lujo-n258129",
-        "imagen": "https://media.c5n.com/p/644d8e0dc8be2235893220e300737e10/adjuntos/326/imagenes/000/416/0000416416/1200x675/smart/mirtha-legrand-2.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 14:52:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "La confesión de Mari a Jimena Barón: \"El cariño que te tengo es como el de una hija\"",
         "link": "https://www.c5n.com/ratingcero/la-confesion-mari-jimena-baron-el-carino-que-te-tengo-es-como-el-una-hija-n258135",
-        "imagen": "https://media.c5n.com/p/0ba5539eeeaa1724ec3317ef8bb7ffb5/adjuntos/326/imagenes/000/418/0000418889/1200x675/smart/mari-jimena-baron-26-12-26.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 14:40:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Por qué Jimena Barón recibió un trasplante de riñón: qué le pasó a la artista",
         "link": "https://www.c5n.com/ratingcero/por-que-jimena-baron-recibio-un-trasplante-rinon-que-le-paso-la-artista-n258134",
-        "imagen": "https://media.c5n.com/p/88e415f635f5644eaf6272829744cf56/adjuntos/326/imagenes/000/418/0000418886/1200x675/smart/jimena-baron.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 14:29:00 -0300"
       },
@@ -812,9 +812,9 @@
         "fecha": "Sat, 26 Dec 2026 13:26:54 +0000"
       },
       {
-        "titulo": "Expertos vinculan el consumo habitual de café con una menor incidencia de daño renal",
-        "link": "https://www.infobae.com/salud/2026/12/26/expertos-vinculan-el-consumo-habitual-de-cafe-con-una-menor-incidencia-de-dano-renal/",
-        "imagen": "https://www.infobae.com/resizer/v2/DYFZTTQQA5FD7EYNAJFQBEI7UE.jpeg?auth=8eba2aa400d3ca9951787179e70852778de25df01eef6b583552231a4020911f&smart=true&width=2720&height=1530",
+        "titulo": "Ejercicios con el peso corporal, una alternativa accesible para ganar fuerza y resistencia",
+        "link": "https://www.infobae.com/salud/2026/12/26/ejercicios-con-el-peso-corporal-una-alternativa-accesible-para-ganar-fuerza-y-resistencia/",
+        "imagen": "https://www.infobae.com/resizer/v2/CGHE7D6NV5H7DM5QOLWTAAAQGU.png?auth=7c2aca88721a955a80018dd6c6b11cae55b321b9785a6d4eb4b2143c9f21d6fe&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 26 Dec 2026 07:00:00 +0000"
       }
@@ -870,11 +870,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "Mis dos encuentros con Borges",
-        "link": "https://www.eldia.com/la-ciudad/mis-dos-encuentros-con-borges-la-ciudad_1798309387",
+        "titulo": "Murió Julio Dupláa, referente del tango y padre de Nancy Dupláa",
+        "link": "https://www.eldia.com/espectaculos/murio-julio-duplaa-referente-del-tango-y-padre-de-nancy-duplaa-espectaculos_1798309907",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 18:26:45 GMT"
+        "fecha": "Sat, 26 Dec 2026 18:31:47 GMT"
       },
       {
         "titulo": "Movida de Locos lanzó una convocatoria laboral en La Plata para personas con padecimientos de salud mental",
@@ -898,11 +898,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Ofertas de trabajo en La Plata y alrededores: todos los avisos de EL DIA",
-        "link": "https://www.eldia.com/la-ciudad/ofertas-de-trabajo-en-la-plata-y-alrededores-todos-los-avisos-de-el-dia-la-ciudad_1798308293",
+        "titulo": "Pity Álvarez continúa internado: qué se sabe de su salud y cómo sigue",
+        "link": "https://www.eldia.com/espectaculos/pity-alvarez-continua-internado-que-se-sabe-de-su-salud-y-como-sigue-espectaculos_1798307750",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 18:09:23 GMT"
+        "fecha": "Sat, 26 Dec 2026 17:55:50 GMT"
       }
     ]
   }
