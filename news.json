@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T22:45:59.095477+00:00",
+  "actualizado": "2026-12-26T22:50:56.786728+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Una investigación de la UNLaM analiza cómo la IA podría optimizar el gasto público social",
+        "link": "https://www.ctys.com.ar/una-investigacion-de-la-unlam-analiza-como-la-ia-podria-optimizar-el-gasto-publico-social/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 18 Dec 2026 17:08:46 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
+        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/2ab51a7713067371da26e42ee94dc57a/adjuntos/326/imagenes/000/403/0000403966/1200x675/smart/iphone-duo-2.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:57:00 -0300"
-      },
-      {
-        "titulo": "Más poder para los administradores de WhatsApp: así funcionará la opción para bloquear estados de otros",
-        "link": "https://www.infobae.com/tecno/2026/12/26/mas-poder-para-los-administradores-de-whatsapp-asi-funcionara-la-opcion-para-bloquear-estados-de-otros/",
-        "imagen": "https://www.infobae.com/resizer/v2/HRDXBKCSUVAJXAYU7HURDP5KMU.JPG?auth=92bc5530fcdc5dfd1c84124da7e17e23acf4b28af2aff1ff92d05d02c0d12a1c&smart=true&width=3000&height=2001",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sat, 26 Dec 2026 21:49:03 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "Las búsquedas laborales limitan a los jóvenes que no tienen experiencia",
-        "link": "https://www.eldia.com/politica-y-economia/las-busquedas-laborales-limitan-a-los-jovenes-que-no-tienen-experiencia-politica-y-economia_1798321144",
+        "titulo": "Mercado de pases: la negociación por Zapiola que ilusiona a Estudiantes con un nuevo ingreso de dinero",
+        "link": "https://www.eldia.com/deportes/mercado-de-pases-la-negociacion-por-zapiola-que-ilusiona-a-estudiantes-con-un-nuevo-ingreso-de-dinero-deportes_1798320826",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 21:39:04 GMT"
+        "fecha": "Sat, 26 Dec 2026 21:34:43 GMT"
       },
       {
         "titulo": "Un informe revela que en el Gran La Plata hay más trabajadores que superan los 60 años que jóvenes",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "Gimnasia busca defensor central y dos nombres fueron ofrecidos",
-        "link": "https://www.eldia.com/deportes/gimnasia-busca-defensor-central-y-dos-nombres-fueron-ofrecidos-deportes_1798320768",
+        "titulo": "Milei recupera la iniciativa política, pero llega al año electoral con más certezas sobre sus rivales que sobre la economía",
+        "link": "https://www.eldia.com/politica-y-economia/milei-recupera-la-iniciativa-politica-pero-llega-al-ano-electoral-con-mas-certezas-sobre-sus-rivales-que-sobre-la-economia-politica-y-economia_1798306322",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 21:32:48 GMT"
+        "fecha": "Sat, 26 Dec 2026 21:14:48 GMT"
       },
       {
         "titulo": "Los aumentos que llegan en enero y tendrán impacto en el bolsillo de los platenses",
@@ -898,11 +898,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "EEUU desplazó a China como principal destino de las exportaciones",
-        "link": "https://www.eldia.com/politica-y-economia/eeuu-desplazo-a-china-como-principal-destino-de-las-exportaciones-politica-y-economia_1798319615",
+        "titulo": "Elecciones 2027: ya seis provincias fijaron fecha para votar por su cuenta",
+        "link": "https://www.eldia.com/politica-y-economia/elecciones-2027-ya-seis-provincias-fijaron-fecha-para-votar-por-su-cuenta-politica-y-economia_1798318987",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 21:13:35 GMT"
+        "fecha": "Sat, 26 Dec 2026 21:03:07 GMT"
       }
     ]
   }
