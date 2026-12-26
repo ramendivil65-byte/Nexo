@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T17:20:54.708693+00:00",
+  "actualizado": "2026-12-26T17:25:52.072144+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/2ab51a7713067371da26e42ee94dc57a/adjuntos/326/imagenes/000/403/0000403966/1200x675/smart/iphone-duo-2.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:57:00 -0300"
+      },
+      {
+        "titulo": "Teléfonos Android ya pueden compartir fotos con solo acercarse, como AirDrop",
+        "link": "https://www.infobae.com/tecno/2026/12/26/telefonos-android-ya-pueden-compartir-fotos-con-solo-acercarse-como-airdrop/",
+        "imagen": "https://www.infobae.com/resizer/v2/IWOF4QJFVJCX3K4UIPZL4NXP7E.png?auth=f1515611179e401bf586495c085880b4439474775dd7dd8dd3b0e7d523c8aaa4&smart=true&width=805&height=477",
+        "fuente": "Infobae Tecno",
+        "fecha": "Sat, 26 Dec 2026 17:10:00 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Tres días de gimnasio por semana pueden alcanzar para mantener o ganar masa muscular",
+        "link": "https://www.infobae.com/salud/2026/12/26/tres-dias-de-gimnasio-por-semana-pueden-alcanzar-para-mantener-o-ganar-masa-muscular/",
+        "imagen": "https://www.infobae.com/resizer/v2/QKOCJBRFUJEIBBCDPCDYCSYFCE.png?auth=d3be55222327748ea1dd12219d52c0a95e7e72dd5d3d1d93985f6bde3ea98a9d&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Sat, 26 Dec 2026 17:17:42 +0000"
+      },
+      {
         "titulo": "Cómo preparar la casa para recibir invitados que se quedan a dormir y lograr que se sientan cómodos",
         "link": "https://www.infobae.com/salud/2026/12/26/como-preparar-la-casa-para-recibir-invitados-que-se-quedan-a-dormir-y-lograr-que-se-sientan-comodos/",
         "imagen": "https://www.infobae.com/resizer/v2/ZLWOWGLXRVFB5IYCCVSO344UGI.png?auth=8e369da3462e1e6cccf1755d2c12cba3f84946bb221063a2b9d25ac639b60b27&smart=true&width=2752&height=1536",
@@ -808,13 +815,6 @@
         "titulo": "Expertos vinculan el consumo habitual de café con una menor incidencia de daño renal",
         "link": "https://www.infobae.com/salud/2026/12/26/expertos-vinculan-el-consumo-habitual-de-cafe-con-una-menor-incidencia-de-dano-renal/",
         "imagen": "https://www.infobae.com/resizer/v2/DYFZTTQQA5FD7EYNAJFQBEI7UE.jpeg?auth=8eba2aa400d3ca9951787179e70852778de25df01eef6b583552231a4020911f&smart=true&width=2720&height=1530",
-        "fuente": "Infobae Salud",
-        "fecha": "Sat, 26 Dec 2026 07:00:00 +0000"
-      },
-      {
-        "titulo": "Ejercicios con el peso corporal, una alternativa accesible para ganar fuerza y resistencia",
-        "link": "https://www.infobae.com/salud/2026/12/26/ejercicios-con-el-peso-corporal-una-alternativa-accesible-para-ganar-fuerza-y-resistencia/",
-        "imagen": "https://www.infobae.com/resizer/v2/CGHE7D6NV5H7DM5QOLWTAAAQGU.png?auth=7c2aca88721a955a80018dd6c6b11cae55b321b9785a6d4eb4b2143c9f21d6fe&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 26 Dec 2026 07:00:00 +0000"
       }
