@@ -1,5 +1,5 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
   {
    "titulo": "La confianza del consumidor repuntó en diciembre, pero cierra 2026 con una caída del 5,7%",
@@ -5298,6 +5298,24 @@
    "link": "https://www.infobae.com/deportes/2026/12/26/el-dia-en-el-que-un-perro-intento-morder-al-arbitro-en-pleno-san-lorenzo-independiente-y-al-otro-dia-hablo-le-tire-a-los-tobillos/",
    "categoria": "deportes",
    "cuando": "2026-12-26T13:26:35.168085+00:00"
+  },
+  {
+   "titulo": "Vitamina K2: qué alimentos la aportan y qué función cumple en huesos y corazón",
+   "link": "https://www.infobae.com/salud/2026/12/26/vitamina-k2-que-alimentos-la-aportan-y-que-funcion-cumple-en-huesos-y-corazon/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-26T13:32:14.375557+00:00"
+  },
+  {
+   "titulo": "Los terroristas de Boko Haram lanzaron un nuevo ataque en Chad, cerca de la frontera con Nigeria: al menos 56 militares muertos",
+   "link": "https://www.infobae.com/america/mundo/2026/12/26/los-terroristas-de-boko-haram-lanzaron-un-nuevo-ataque-en-chad-cerca-de-la-frontera-con-nigeria-al-menos-56-militares-muertos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-26T13:32:37.845802+00:00"
+  },
+  {
+   "titulo": "El Ejército israelí interceptó globos procedentes de Egipto para impedir el contrabando de mercancías hacia la Franja de Gaza",
+   "link": "https://www.infobae.com/america/mundo/2026/12/26/el-ejercito-israeli-intercepto-globos-procedentes-de-egipto-para-impedir-el-contrabando-de-mercancias-hacia-la-franja-de-gaza/",
+   "categoria": "internacional",
+   "cuando": "2026-12-26T13:33:02.168125+00:00"
   }
  ]
 }
