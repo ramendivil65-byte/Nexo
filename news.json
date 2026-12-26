@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T16:26:02.617105+00:00",
+  "actualizado": "2026-12-26T16:31:12.718051+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "Luto en el fútbol de Italia: murió un jugador de 19 años",
         "link": "https://www.c5n.com/deportes/luto-el-futbol-italia-murio-un-jugador-19-anos-n258127",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/14f7addc4d4e9cbecb06a8ed4dedd81d/adjuntos/326/imagenes/000/391/0000391840/1200x675/smart/luto-futbol.png",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 13:20:00 -0300"
       },
@@ -203,11 +203,18 @@
         "fecha": "Sat, 26 Dec 2026 15:49:26 +0000"
       },
       {
-        "titulo": "Madelón y un video casero para despedirse de Unión: \"Agradecerles la confianza que me han dado\"",
-        "link": "https://www.ole.com.ar/union/leonardo-madelon-video-despedida-union-casero_0_1ZH4VHGwze.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/26/F6MF3JE1__1200x630__1.jpg",
+        "titulo": "Video: la broma familiar de Espíndola en el cierre de un año inolvidable en River",
+        "link": "https://www.ole.com.ar/river-plate/river-plate-santiago-espindola-video-abuelo-broma-familiar_0_vOIRoQqGC5.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/13/a5IeXx4P5_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Sat, 26 Dec 2026 16:13:26 +0000"
+        "fecha": "Sat, 26 Dec 2026 16:14:00 +0000"
+      },
+      {
+        "titulo": "Tomás Palacios pasó por el quirófano y en Estudiantes lo esperan para la pretemporada",
+        "link": "https://www.eldia.com/deportes/tomas-palacios-paso-por-el-quirofano-y-en-estudiantes-creen-que-llega-a-la-pretemporada-deportes_1798302295",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sat, 26 Dec 2026 16:27:04 GMT"
       },
       {
         "titulo": "Los jugadores de Estudiantes y Gimnasia pasaron la Navidad con sus familias",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sat, 26 Dec 2026 05:31:32 GMT"
-      },
-      {
-        "titulo": "Jugará dos amistosos pero todavía sin confirmar",
-        "link": "https://www.eldia.com/deportes/jugara-dos-amistosos-pero-todavia-sin-confirmar-deportes_1798262774",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sat, 26 Dec 2026 05:26:14 GMT"
       },
       {
         "titulo": "Gimnasia negocia con un gigante del continente por un futbolista que debe volver",
@@ -442,7 +442,7 @@
       {
         "titulo": "El hermano de Jimena Barón abandonó de urgencia el reality Atrapados tras la internación de la cantante",
         "link": "https://www.c5n.com/ratingcero/el-hermano-jimena-baron-abandono-urgencia-el-reality-atrapados-la-internacion-la-cantante-n258126",
-        "imagen": "https://media.c5n.com/p/b6c7c42feea15a051393d504d285c160/adjuntos/326/imagenes/000/418/0000418874/1200x675/smart/jimena-baron-y-su-hermano.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 12:54:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Yanina Latorre se despidió de SQP en América TV y dejó dudas sobre su regreso: \"Todavía no se sabe\"",
         "link": "https://www.c5n.com/ratingcero/yanina-latorre-se-despidio-sqp-america-tv-y-dejo-dudas-su-regreso-todavia-no-se-sabe-n258125",
-        "imagen": "https://media.c5n.com/p/addd057cb9857e997bd671389bcd6a81/adjuntos/326/imagenes/000/418/0000418872/1200x675/smart/yanina-latorre.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 12:43:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Jimena Barón tuvo que ser internada por una intervención \"delicada\": cómo se encuentra su salud",
         "link": "https://www.c5n.com/ratingcero/jimena-baron-tuvo-que-ser-internada-una-intervencion-delicada-como-se-encuentra-su-salud-n258122",
-        "imagen": "https://media.c5n.com/p/24c01db318c1394f1bbce20d294f0130/adjuntos/326/imagenes/000/381/0000381748/1200x675/smart/jimena-baron.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 11:39:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Fri, 25 Dec 2026 20:38:00 -0300"
       },
       {
-        "titulo": "Filtran datos de 26,5 millones de usuarios de Yazio, la app para contar calorías",
-        "link": "https://www.infobae.com/tecno/2026/12/26/filtran-datos-de-265-millones-de-usuarios-de-yazio-la-app-para-contar-calorias/",
-        "imagen": "https://www.infobae.com/resizer/v2/EIVL2KTFGFHHFJL75XEOBPXF5Y.png?auth=4e93b4d4ed4397e1d457d19cb64f4bd86d60d2be8342767a5cbd6dab7b9cbcf8&smart=true&width=1920&height=1080",
+        "titulo": "Estos relojes Samsung y Google Pixel se quedarán sin actualizaciones Wear OS en 2027",
+        "link": "https://www.infobae.com/tecno/2026/12/26/estos-relojes-samsung-y-google-pixel-se-quedaran-sin-actualizaciones-wear-os-en-2027/",
+        "imagen": "https://www.infobae.com/resizer/v2/YE2ARO5XPNH5PACFNMQ7ROIC2M.png?auth=64c5fb6f0d1292b6cb4953d79d5379a2cfe818e35ac3c56cbbfc80082155129e&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Sat, 26 Dec 2026 15:45:41 +0000"
+        "fecha": "Sat, 26 Dec 2026 16:21:32 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -568,11 +568,11 @@
         "fecha": "Fri, 25 Dec 2026 20:26:00 -0300"
       },
       {
-        "titulo": "Amazon tiene 431 satélites de internet en órbita frente a más de 11.180 de Starlink",
-        "link": "https://www.infobae.com/tecno/2026/12/26/amazon-tiene-431-satelites-de-internet-en-orbita-frente-a-mas-de-11180-de-starlink/",
-        "imagen": "https://www.infobae.com/resizer/v2/LLCD6QVDTNE6NF7LU2NXHCCGLU.JPG?auth=821e3462b7d1f549392adc3c19b7254762eb9ec590652de4ca98c04f96e67e95&smart=true&width=3091&height=2061",
+        "titulo": "Filtran datos de 26,5 millones de usuarios de Yazio, la app para contar calorías",
+        "link": "https://www.infobae.com/tecno/2026/12/26/filtran-datos-de-265-millones-de-usuarios-de-yazio-la-app-para-contar-calorias/",
+        "imagen": "https://www.infobae.com/resizer/v2/EIVL2KTFGFHHFJL75XEOBPXF5Y.png?auth=4e93b4d4ed4397e1d457d19cb64f4bd86d60d2be8342767a5cbd6dab7b9cbcf8&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Sat, 26 Dec 2026 15:42:05 +0000"
+        "fecha": "Sat, 26 Dec 2026 15:45:41 +0000"
       },
       {
         "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
@@ -612,11 +612,11 @@
         "fecha": "Fri, 25 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "La nueva generación de la Fiat Strada ya es probada en Brasil",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/26/la-nueva-fiat-strada-ya-realiza-pruebas-y-anticipa-su-renovacion-cuando-llegaria/",
-        "imagen": "https://tn.com.ar/resizer/v2/7BAQ4OT6PZA25AAGXB4RCRALZY.PNG?auth=cdf41e687f263e7c48b31456dcd34f935674237a5ee418d5cf7a09dff93ac5f1",
+        "titulo": "BYD Atto 2 DM-i: puntaje ideal de seguridad en Euro NCAP",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/26/la-seguridad-del-byd-atto-2-dm-i-el-suv-hibrido-enchufable-obtuvo-cinco-estrellas-en-euro-ncap/",
+        "imagen": "https://tn.com.ar/resizer/v2/U22NALFCABFMDJ4S3HHYK5SRN4.webp?auth=800e945ed0489e33e9a44cf415002c3132455a983670c9eaebe1b0e2a312ccaa",
         "fuente": "TN Autos",
-        "fecha": "2026-12-26T12:52:20-03:00"
+        "fecha": "2026-12-26T13:21:55-03:00"
       },
       {
         "titulo": "Triumph presentó la nueva Tiger Sport 660 en Argentina",
@@ -626,6 +626,20 @@
         "fecha": "Thu, 24 Dec 2026 13:11:12 GMT"
       },
       {
+        "titulo": "La nueva generación de la Fiat Strada ya es probada en Brasil",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/26/la-nueva-fiat-strada-ya-realiza-pruebas-y-anticipa-su-renovacion-cuando-llegaria/",
+        "imagen": "https://tn.com.ar/resizer/v2/7BAQ4OT6PZA25AAGXB4RCRALZY.PNG?auth=cdf41e687f263e7c48b31456dcd34f935674237a5ee418d5cf7a09dff93ac5f1",
+        "fuente": "TN Autos",
+        "fecha": "2026-12-26T12:52:20-03:00"
+      },
+      {
+        "titulo": "Hyundai Bayon: el nuevo SUV compacto que se fabricará en Brasil y llegaría a la Argentina",
+        "link": "https://parabrisas.perfil.com/noticias/autos/hyundai-bayon-nuevo-suv-compacto-fabricara-brasil-llegaria-argentina-creta-2027-febrero.phtml",
+        "imagen": "https://fotos.perfil.com/2026/10/13/trim/540/304/hyundai-bayon-2346927.jpg",
+        "fuente": "Parabrisas",
+        "fecha": "Thu, 24 Dec 2026 03:01:00 GMT"
+      },
+      {
         "titulo": "TN Autos: este domingo probamos la nueva Toyota Hilux",
         "link": "https://tn.com.ar/autos/novedades/2026/12/26/este-domingo-en-tn-autos-probamos-la-nueva-toyota-hilux-argentina/",
         "imagen": "https://tn.com.ar/resizer/v2/CT3I5IJIORBOROBILLJYUJLELE.jpg?auth=f5be794fc6b3b1975b6232269da678fd05813ed47980a3b3b037832e32ef5405",
@@ -633,9 +647,9 @@
         "fecha": "2026-12-26T11:37:17-03:00"
       },
       {
-        "titulo": "Hyundai Bayon: el nuevo SUV compacto que se fabricará en Brasil y llegaría a la Argentina",
-        "link": "https://parabrisas.perfil.com/noticias/autos/hyundai-bayon-nuevo-suv-compacto-fabricara-brasil-llegaria-argentina-creta-2027-febrero.phtml",
-        "imagen": "https://fotos.perfil.com/2026/10/13/trim/540/304/hyundai-bayon-2346927.jpg",
+        "titulo": "Así es la nueva Toyota Hilux DX cabina simple: precios y detalles",
+        "link": "https://parabrisas.perfil.com/noticias/autos/asi-es-nueva-generacion-toyota-hilux-dx-cabina-simple-precios-detalles-4x2-4x4-204-cv-trabajo-2027.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/14/trim/540/304/toyota-hilux-dx-2375661.jpg",
         "fuente": "Parabrisas",
         "fecha": "Thu, 24 Dec 2026 03:01:00 GMT"
       },
@@ -647,11 +661,11 @@
         "fecha": "2026-12-25T12:06:55-03:00"
       },
       {
-        "titulo": "Así es la nueva Toyota Hilux DX cabina simple: precios y detalles",
-        "link": "https://parabrisas.perfil.com/noticias/autos/asi-es-nueva-generacion-toyota-hilux-dx-cabina-simple-precios-detalles-4x2-4x4-204-cv-trabajo-2027.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/14/trim/540/304/toyota-hilux-dx-2375661.jpg",
+        "titulo": "Así es la nueva VOGE SR450X que debuta en el verano argentino: motor bicilíndrico de 398 cc y 42 CV",
+        "link": "https://parabrisas.perfil.com/noticias/novedades/asi-es-la-nueva-voge-sr450x-que-debuta-en-el-verano-argentino-motor-bicilindrico-de-398-cc-y-42-cv.phtml",
+        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/asi-es-la-nueva-voge-sr450x-que-debuta-en-el-verano-argentino-motor-bicilindrico-de-398-cc-y-42-cv-2380083.jpg",
         "fuente": "Parabrisas",
-        "fecha": "Thu, 24 Dec 2026 03:01:00 GMT"
+        "fecha": "Wed, 23 Dec 2026 17:24:36 GMT"
       },
       {
         "titulo": "Alcoholemia en PBA: la diferencia entre dar 1,5 g/l y superar ese valor puede costarte seis meses más sin manejar",
@@ -661,20 +675,6 @@
         "fecha": "2026-12-25T10:22:15-03:00"
       },
       {
-        "titulo": "Así es la nueva VOGE SR450X que debuta en el verano argentino: motor bicilíndrico de 398 cc y 42 CV",
-        "link": "https://parabrisas.perfil.com/noticias/novedades/asi-es-la-nueva-voge-sr450x-que-debuta-en-el-verano-argentino-motor-bicilindrico-de-398-cc-y-42-cv.phtml",
-        "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/asi-es-la-nueva-voge-sr450x-que-debuta-en-el-verano-argentino-motor-bicilindrico-de-398-cc-y-42-cv-2380083.jpg",
-        "fuente": "Parabrisas",
-        "fecha": "Wed, 23 Dec 2026 17:24:36 GMT"
-      },
-      {
-        "titulo": "Cómo revisar correctamente el aceite y el refrigerante del auto: los tres errores más frecuentes y cómo evitarlos",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/25/como-revisar-correctamente-el-aceite-y-el-refrigerante-del-auto-los-tres-errores-mas-frecuentes-y-como-evitarlos/",
-        "imagen": "https://tn.com.ar/resizer/v2/P5IZWGCPJVDA7APTEZCMBIAICE.jpg?auth=f145f467950cffb7d774485268cddeb75187474dd522f874ad60c2088e27cea7",
-        "fuente": "TN Autos",
-        "fecha": "2026-12-25T09:44:31-03:00"
-      },
-      {
         "titulo": "Estos son los candidatos al “Auto del Año” en la Argentina",
         "link": "https://parabrisas.perfil.com/noticias/autos/estos-son-los-candidatos-al-auto-del-ano-en-la-argentina.phtml",
         "imagen": "https://fotos.perfil.com/2026/12/23/trim/540/304/premios-pia-2026-2379913.jpeg",
@@ -682,11 +682,11 @@
         "fecha": "Wed, 23 Dec 2026 14:46:20 GMT"
       },
       {
-        "titulo": "David Vázquez, mecánico: “Hay 5 cosas que de verdad funcionan para reducir el gasto en nafta y gasoil de tu auto”",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/24/david-vazquez-mecanico-hay-5-cosas-que-de-verdad-funcionan-para-reducir-el-gasto-en-nafta-y-gasoil-de-tu-auto/",
-        "imagen": "https://tn.com.ar/resizer/v2/22GNP65MK5EURFXJXGKIAAHW5E.png?auth=3aae4c10a957ad6983c60a4de3e233b59e216f15d4f3c561b6fffde40049d65e",
+        "titulo": "Cómo revisar correctamente el aceite y el refrigerante del auto: los tres errores más frecuentes y cómo evitarlos",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/25/como-revisar-correctamente-el-aceite-y-el-refrigerante-del-auto-los-tres-errores-mas-frecuentes-y-como-evitarlos/",
+        "imagen": "https://tn.com.ar/resizer/v2/P5IZWGCPJVDA7APTEZCMBIAICE.jpg?auth=f145f467950cffb7d774485268cddeb75187474dd522f874ad60c2088e27cea7",
         "fuente": "TN Autos",
-        "fecha": "2026-12-24T18:43:00-03:00"
+        "fecha": "2026-12-25T09:44:31-03:00"
       }
     ],
     "turismo": [
@@ -805,16 +805,16 @@
         "fecha": "Sat, 26 Dec 2026 13:26:54 +0000"
       },
       {
-        "titulo": "Ejercicios con el peso corporal, una alternativa accesible para ganar fuerza y resistencia",
-        "link": "https://www.infobae.com/salud/2026/12/26/ejercicios-con-el-peso-corporal-una-alternativa-accesible-para-ganar-fuerza-y-resistencia/",
-        "imagen": "https://www.infobae.com/resizer/v2/CGHE7D6NV5H7DM5QOLWTAAAQGU.png?auth=7c2aca88721a955a80018dd6c6b11cae55b321b9785a6d4eb4b2143c9f21d6fe&smart=true&width=2752&height=1536",
+        "titulo": "Expertos vinculan el consumo habitual de café con una menor incidencia de daño renal",
+        "link": "https://www.infobae.com/salud/2026/12/26/expertos-vinculan-el-consumo-habitual-de-cafe-con-una-menor-incidencia-de-dano-renal/",
+        "imagen": "https://www.infobae.com/resizer/v2/DYFZTTQQA5FD7EYNAJFQBEI7UE.jpeg?auth=8eba2aa400d3ca9951787179e70852778de25df01eef6b583552231a4020911f&smart=true&width=2720&height=1530",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 26 Dec 2026 07:00:00 +0000"
       },
       {
-        "titulo": "Expertos vinculan el consumo habitual de café con una menor incidencia de daño renal",
-        "link": "https://www.infobae.com/salud/2026/12/26/expertos-vinculan-el-consumo-habitual-de-cafe-con-una-menor-incidencia-de-dano-renal/",
-        "imagen": "https://www.infobae.com/resizer/v2/DYFZTTQQA5FD7EYNAJFQBEI7UE.jpeg?auth=8eba2aa400d3ca9951787179e70852778de25df01eef6b583552231a4020911f&smart=true&width=2720&height=1530",
+        "titulo": "Ejercicios con el peso corporal, una alternativa accesible para ganar fuerza y resistencia",
+        "link": "https://www.infobae.com/salud/2026/12/26/ejercicios-con-el-peso-corporal-una-alternativa-accesible-para-ganar-fuerza-y-resistencia/",
+        "imagen": "https://www.infobae.com/resizer/v2/CGHE7D6NV5H7DM5QOLWTAAAQGU.png?auth=7c2aca88721a955a80018dd6c6b11cae55b321b9785a6d4eb4b2143c9f21d6fe&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 26 Dec 2026 07:00:00 +0000"
       }
@@ -842,11 +842,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "¿Qué le pasa a Jimena Barón? Internada en la clínica Favaloro",
-        "link": "https://www.eldia.com/espectaculos/que-le-pasa-a-jimena-varon-internada-en-una-clinica-portena-espectaculos_1798299218",
+        "titulo": "Enero arranca con subas en tarifas de luz, gas, prepagas, impuestos y expensas",
+        "link": "https://www.eldia.com/politica-y-economia/enero-arranca-con-subas-en-prepagas-tarifas-de-luz-y-gas-impuestos-y-expensas-politica-y-economia_1798300140",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 15:43:20 GMT"
+        "fecha": "Sat, 26 Dec 2026 15:57:07 GMT"
       },
       {
         "titulo": "Movida de Locos lanzó una convocatoria laboral en La Plata para personas con padecimientos de salud mental",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "Sin las PASO podría ampliarse la oferta de candidatos a presidente: ¿a quién le conviene más?",
-        "link": "https://www.eldia.com/politica-y-economia/sin-las-paso-podria-ampliarse-la-oferta-de-candidatos-a-presidente-a-quien-le-conviene-mas-politica-y-economia_1798297855",
+        "titulo": "Encontraron muerto a un hombre en un zanjón al costado de la Ruta 36 en La Plata",
+        "link": "https://www.eldia.com/policiales/encontraron-muerto-a-un-hombre-en-un-zanjon-al-costado-de-la-ruta-36-en-la-plata-policiales_1798298880",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 15:10:55 GMT"
+        "fecha": "Sat, 26 Dec 2026 15:30:54 GMT"
       },
       {
         "titulo": "Sol y temperaturas agradables en La Plata durante el último fin de semana del año",
@@ -898,11 +898,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "La CGT puso en duda los paros de 24 horas: \"Quizá no sea lo más eficaz\"",
-        "link": "https://www.eldia.com/politica-y-economia/la-cgt-puso-en-duda-los-paros-de-24-horas-quiza-no-sea-lo-mas-eficaz-politica-y-economia_1798295277",
+        "titulo": "Los depósito privados en dólares subieron en el último mes y elevaron el stock a US$45.000",
+        "link": "https://www.eldia.com/politica-y-economia/los-deposito-privados-en-dolares-subieron-en-el-ultimo-mes-y-elevaron-el-stock-a-us-45-000-politica-y-economia_1798296592",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 14:27:57 GMT"
+        "fecha": "Sat, 26 Dec 2026 14:49:52 GMT"
       }
     ]
   }
