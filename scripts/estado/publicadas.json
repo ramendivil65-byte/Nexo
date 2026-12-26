@@ -1,24 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Así fue la última ceremonia inaugural del Mundial 2026 en los Estados Unidos",
-   "link": "https://www.infobae.com/deportes/2026/06/12/la-tercera-ceremonia-del-mundial-2026-en-vivo-estados-unidos-cerrara-la-fiesta-de-inauguraciones/",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T15:36:59.686056+00:00"
-  },
-  {
-   "titulo": "Costa Rica acumula 828 homicidios: 15 cantones no registran asesinatos en 2026",
-   "link": "https://www.infobae.com/costa-rica/2026/12/22/costa-rica-acumula-828-homicidios-15-cantones-no-registran-asesinatos-en-2026/",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T15:37:23.641539+00:00"
-  },
-  {
-   "titulo": "República Dominicana separó a más de 500 policías por \"corrupción\" en cuatro meses",
-   "link": "https://www.infobae.com/republica-dominicana/2026/12/22/republica-dominicana-separo-a-mas-de-500-policias-por-corrupcion-en-cuatro-meses/",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T15:37:47.381421+00:00"
-  },
   {
    "titulo": "Se confirmó la fecha del clásico platense entre Gimnasia y Estudiantes por el Torneo Apertura 2027",
    "link": "https://www.0221.com.ar/gimnasia/se-confirmo-la-fecha-del-clasico-platense-gimnasia-y-estudiantes-el-torneo-apertura-2027-n139358",
@@ -4950,6 +4932,18 @@
    "link": "https://www.infobae.com/salud/2026/12/26/como-el-consumo-habitual-de-alcohol-puede-alterar-el-metabolismo-y-la-masa-muscular/",
    "categoria": "vida_sana",
    "cuando": "2026-12-26T15:37:01.424158+00:00"
+  },
+  {
+   "titulo": "Amazon tiene 431 satélites de internet en órbita frente a más de 11.180 de Starlink",
+   "link": "https://www.infobae.com/tecno/2026/12/26/amazon-tiene-431-satelites-de-internet-en-orbita-frente-a-mas-de-11180-de-starlink/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-26T15:41:51.373745+00:00"
+  },
+  {
+   "titulo": "El Niño golpea en Chaco: el agua no cede y crece el drama entre los vecinos",
+   "link": "https://www.c5n.com/sociedad/el-nino-golpea-chaco-el-agua-no-cede-y-crece-el-drama-los-vecinos-n258123",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-26T15:42:14.842804+00:00"
   }
  ]
 }
