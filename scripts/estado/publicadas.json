@@ -1,24 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Los libertarios no consiguieron quórum y el acuerdo comercial entre Argentina y EEUU deberá esperar al año que viene",
-   "link": "https://www.infobae.com/politica/2026/12/22/los-libertarios-no-consiguieron-quorum-y-el-acuerdo-comercial-entre-argentina-y-eeuu-debera-esperar-al-ano-que-viene/",
-   "categoria": "politica",
-   "cuando": "2026-12-22T15:51:51.281501+00:00"
-  },
-  {
-   "titulo": "Empezó el verano: todo lo que hay que saber sobre velocidades, radares y drones en la Ruta 2",
-   "link": "https://www.infobae.com/economia/2026/12/22/empezo-el-verano-todo-lo-que-hay-que-saber-sobre-velocidades-radares-y-drones-en-la-ruta-2/",
-   "categoria": "economia",
-   "cuando": "2026-12-22T15:52:14.446116+00:00"
-  },
-  {
-   "titulo": "El equipo de Juanfer Quintero y su interés por un referente de River",
-   "link": "https://www.ole.com.ar/river-plate/river-plate-independiente-medellin-interes-lucas-martinez-quarta_0_FkH9V4Tneu.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T15:52:38.499277+00:00"
-  },
   {
    "titulo": "Cómo funciona la IA de Google que identifica y ayuda a evitar estafas en Android",
    "link": "https://www.infobae.com/tecno/2026/12/22/como-funciona-la-ia-de-google-que-identifica-y-ayuda-a-evitar-estafas-en-android/",
@@ -4902,6 +4884,24 @@
    "link": "https://www.ole.com.ar/futbol-primera/luciano-nakis-gustavo-alvarez-presentacion-plantel-independiente-pretemporada_0_3u9Z6wH58b.html",
    "categoria": "deportes",
    "cuando": "2026-12-26T15:52:19.121030+00:00"
+  },
+  {
+   "titulo": "La nueva generación de la Fiat Strada ya es probada en Brasil",
+   "link": "https://tn.com.ar/autos/novedades/2026/12/26/la-nueva-fiat-strada-ya-realiza-pruebas-y-anticipa-su-renovacion-cuando-llegaria/",
+   "categoria": "autos",
+   "cuando": "2026-12-26T15:56:31.817588+00:00"
+  },
+  {
+   "titulo": "Cómo preparar la casa para recibir invitados que se quedan a dormir y lograr que se sientan cómodos",
+   "link": "https://www.infobae.com/salud/2026/12/26/como-preparar-la-casa-para-recibir-invitados-que-se-quedan-a-dormir-y-lograr-que-se-sientan-comodos/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-26T15:56:55.747756+00:00"
+  },
+  {
+   "titulo": "Excarcelaciones en Cuba dejan fuera a opositores de alto perfil, ancianos y enfermos, según Cubalex",
+   "link": "https://www.infobae.com/cuba/2026/12/26/excarcelaciones-en-cuba-dejan-fuera-a-opositores-de-alto-perfil-ancianos-y-enfermos-segun-cubalex/",
+   "categoria": "internacional",
+   "cuando": "2026-12-26T15:57:20.941797+00:00"
   }
  ]
 }
