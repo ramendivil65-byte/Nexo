@@ -1,30 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "La escena postcréditos de \"Avengers: Doomsday\" ahora se podrá ver en todas las pantallas de cine",
-   "link": "https://www.ambito.com/espectaculos/la-escena-postcreditos-avengers-doomsday-ahora-se-podra-ver-todas-las-pantallas-cine-n6358581",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-22T15:07:25.720666+00:00"
-  },
-  {
-   "titulo": "Debía preparar la casa para Airbnb, pero terminó rompiéndolo todo: el fallo del robot Proppy",
-   "link": "https://www.infobae.com/tecno/2026/12/22/debia-preparar-la-casa-para-airbnb-pero-termino-rompiendolo-todo-el-fallo-del-robot-proppy/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-22T15:07:52.508275+00:00"
-  },
-  {
-   "titulo": "“Para la izquierda y sus amigos”: le pidieron el DNI en una estación de subte y terminó detenido por violación",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/22/para-la-izquierda-y-sus-amigos-le-pidieron-el-dni-en-una-estacion-de-subte-y-termino-detenido-por-violacion/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-22T15:08:18.894136+00:00"
-  },
-  {
-   "titulo": "PAMI Santa Cruz: piden citar a una testigo bajo reserva de identidad",
-   "link": "https://www.infobae.com/politica/2026/12/22/pami-santa-cruz-piden-citar-a-una-testigo-bajo-reserva-de-identidad/",
-   "categoria": "politica",
-   "cuando": "2026-12-22T15:08:41.973983+00:00"
-  },
   {
    "titulo": "El Niño continuará con intensidad elevada entre enero y marzo, según la ONU",
    "link": "https://www.ambito.com/mundo/el-nino-continuara-intensidad-elevada-enero-y-marzo-segun-la-onu-n6358600",
@@ -5064,6 +5040,12 @@
    "link": "https://www.ole.com.ar/river-plate/river-plate-fuerte-apache-andrada-almada-rivero-navidad_0_5pX0Ol0MX4.html",
    "categoria": "deportes",
    "cuando": "2026-12-26T15:06:34.392470+00:00"
+  },
+  {
+   "titulo": "Un medio especializado de Wall Street eligió 12 acciones que podrían dar buenos resultados en 2027",
+   "link": "https://www.infobae.com/economia/2026/12/26/un-medio-especializado-de-wall-street-eligio-12-acciones-que-podrian-dar-buenos-resultados-en-2027/",
+   "categoria": "economia",
+   "cuando": "2026-12-26T15:11:49.997967+00:00"
   }
  ]
 }
