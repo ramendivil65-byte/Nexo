@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T14:45:58.343750+00:00",
+  "actualizado": "2026-12-26T14:50:58.589783+00:00",
   "categorias": {
     "politica": [
       {
@@ -442,7 +442,7 @@
       {
         "titulo": "Jimena Barón tuvo que ser internada por una intervención \"delicada\": cómo se encuentra su salud",
         "link": "https://www.c5n.com/ratingcero/jimena-baron-tuvo-que-ser-internada-una-intervencion-delicada-como-se-encuentra-su-salud-n258122",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/24c01db318c1394f1bbce20d294f0130/adjuntos/326/imagenes/000/381/0000381748/1200x675/smart/jimena-baron.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 11:39:00 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Conmoción: murió un querido actor que participó en Indiana Jones y Tiburón",
         "link": "https://www.c5n.com/ratingcero/conmocion-murio-un-querido-actor-que-participo-indiana-jones-y-tiburon-n258117",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/03f4936ab61a5583315214492e357016/adjuntos/326/imagenes/000/418/0000418841/1200x675/smart/indiana-jones-26-12-26.png",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 10:30:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Pity Álvarez pasó la Navidad \"solo y en terapia intensiva\": cómo continúa su salud",
         "link": "https://www.c5n.com/ratingcero/pity-alvarez-paso-la-navidad-solo-y-terapia-intensiva-como-continua-su-salud-n258111",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/23022f806f261481275e053c9c2632b0/adjuntos/326/imagenes/000/408/0000408617/1200x675/smart/pity-alvarez.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 08:58:00 -0300"
       },
@@ -770,6 +770,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Lo que hay que saber antes de contar tus macronutrientes",
+        "link": "https://www.infobae.com/salud/2026/12/26/lo-que-hay-que-saber-antes-de-contar-tus-macronutrientes/",
+        "imagen": "https://www.infobae.com/resizer/v2/BPPBI3QENFDWNNWFOHVQORF27E.png?auth=81bce66f02db24125d691cd17479459bcee5bc85036978d4246a5746f61fb3d4&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Sat, 26 Dec 2026 14:45:44 +0000"
+      },
+      {
         "titulo": "Vitamina K2: qué alimentos la aportan y qué función cumple en huesos y corazón",
         "link": "https://www.infobae.com/salud/2026/12/26/vitamina-k2-que-alimentos-la-aportan-y-que-funcion-cumple-en-huesos-y-corazon/",
         "imagen": "https://www.infobae.com/resizer/v2/ERSRVDSYCZHHZA4YGRFAC4KE3I.png?auth=059e916c4ebfa93d160e1472797c2173cca2c02349ef91c3aee81b39d82aaa78&smart=true&width=2752&height=1536",
@@ -791,13 +798,6 @@
         "fecha": "Sat, 26 Dec 2026 07:00:00 +0000"
       },
       {
-        "titulo": "El cerebro después del embarazo: la ciencia detrás de los olvidos cotidianos y el cambio de prioridades",
-        "link": "https://www.infobae.com/salud/2026/12/26/el-cerebro-despues-del-embarazo-la-ciencia-detras-de-los-olvidos-cotidianos-y-el-cambio-de-prioridades/",
-        "imagen": "https://www.infobae.com/resizer/v2/5A7Z762J6FD2BCCAEOGU5MPCJA.png?auth=88f8be2f415264a284bf0250fdf772d9f1138bc71985e402f250d4d6f64cbb52&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Salud",
-        "fecha": "Sat, 26 Dec 2026 05:00:00 +0000"
-      },
-      {
         "titulo": "Sentirse solo en las fiestas: cómo las pérdidas, las separaciones y las redes sociales agravan el malestar y qué ayuda a superarlo",
         "link": "https://www.infobae.com/salud/2026/12/26/sentirse-solo-en-las-fiestas-como-las-perdidas-las-separaciones-y-las-redes-sociales-agravan-el-malestar-y-que-ayuda-a-superarlo/",
         "imagen": "https://www.infobae.com/resizer/v2/IVYFLBZOX5ED3P7YDZKHWVUW34.png?auth=82ebb56e6f030b00254e19c252911c707ef86163e206059040e82f9ea6b16b48&smart=true&width=2752&height=1536",
@@ -805,11 +805,11 @@
         "fecha": "Sat, 26 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "Cómo retomar el entrenamiento después de las fiestas: 6 claves para volver sin exigencias ni culpa",
-        "link": "https://www.infobae.com/salud/2026/12/25/como-retomar-el-entrenamiento-despues-de-las-fiestas-6-claves-para-volver-sin-exigencias-ni-culpa/",
-        "imagen": "https://www.infobae.com/resizer/v2/FKQRRWSI2RBKHDSEDWSHJCXL2Q.png?auth=11f9e67160d4c9a4ffbd2bb525147a95f585aece848e6bc3f408b7b0c819c490&smart=true&width=2752&height=1536",
+        "titulo": "El cerebro después del embarazo: la ciencia detrás de los olvidos cotidianos y el cambio de prioridades",
+        "link": "https://www.infobae.com/salud/2026/12/26/el-cerebro-despues-del-embarazo-la-ciencia-detras-de-los-olvidos-cotidianos-y-el-cambio-de-prioridades/",
+        "imagen": "https://www.infobae.com/resizer/v2/5A7Z762J6FD2BCCAEOGU5MPCJA.png?auth=88f8be2f415264a284bf0250fdf772d9f1138bc71985e402f250d4d6f64cbb52&smart=true&width=1920&height=1080",
         "fuente": "Infobae Salud",
-        "fecha": "Fri, 25 Dec 2026 21:39:23 +0000"
+        "fecha": "Sat, 26 Dec 2026 05:00:00 +0000"
       }
     ],
     "local": [
@@ -835,11 +835,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "Impactante accidente en La Plata: un auto volcó y terminó contra un supermercado, con cuatro heridos",
-        "link": "https://www.eldia.com/policiales/perdio-el-control-volco-y-se-estrello-contra-un-supermercado-en-la-plata-cuatro-hombres-heridos-policiales_1798293300",
+        "titulo": "La CGT puso en duda los paros de 24 horas: \"Quizá no sea lo más eficaz\"",
+        "link": "https://www.eldia.com/politica-y-economia/la-cgt-puso-en-duda-los-paros-de-24-horas-quiza-no-sea-lo-mas-eficaz-politica-y-economia_1798295277",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 14:01:50 GMT"
+        "fecha": "Sat, 26 Dec 2026 14:27:57 GMT"
       },
       {
         "titulo": "Movida de Locos lanzó una convocatoria laboral en La Plata para personas con padecimientos de salud mental",
@@ -863,11 +863,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "Milei, ante el desafío de la reelección: la economía y el escenario político marcarán el rumbo de 2027",
-        "link": "https://www.eldia.com/politica-y-economia/milei-ante-el-desafio-de-la-reeleccion-la-economia-y-el-escenario-politico-marcaran-el-rumbo-de-2027-politica-y-economia_1798293000",
+        "titulo": "Tránsito intenso en la ruta 2 hacia la Costa en la primera tanda turística del verano",
+        "link": "https://www.eldia.com/la-ciudad/transito-intenso-en-la-ruta-2-hacia-la-costa-en-la-primera-tanda-turistica-del-verano-la-ciudad_1798293347",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 14:06:14 GMT"
+        "fecha": "Sat, 26 Dec 2026 13:55:47 GMT"
       },
       {
         "titulo": "Sol y temperaturas agradables en La Plata durante el último fin de semana del año",
@@ -891,11 +891,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Drama en Formosa: crecida récord del río Paraguay y más de 10.000 evacuados",
-        "link": "https://www.eldia.com/informacion-general/drama-en-formosa-crecida-record-del-rio-paraguay-y-mas-de-10-000-evacuados-informacion-general_1798290556",
+        "titulo": "Intensa búsqueda de una adolescente de 15 años que desapareció de su casa en La Plata",
+        "link": "https://www.eldia.com/policiales/intensa-busqueda-de-una-adolescente-de-15-anos-que-desaparecio-de-su-casa-en-villa-elvira-policiales_1798289760",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 26 Dec 2026 13:10:20 GMT"
+        "fecha": "Sat, 26 Dec 2026 12:58:46 GMT"
       }
     ]
   }
