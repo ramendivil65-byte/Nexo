@@ -1,12 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Futbolista nicaragüense muere tras chocar su motocicleta contra un camión en Estelí",
-   "link": "https://www.infobae.com/nicaragua/2026/12/22/futbolista-nicaraguense-muere-tras-chocar-su-motocicleta-contra-un-camion-en-esteli/",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T00:32:27.592039+00:00"
-  },
   {
    "titulo": "La fuerte canción que le dedicaron los fanáticos del Aston Villa a Dibu Martínez y el duro puntaje que recibió en la caída del Chelsea",
    "link": "https://www.infobae.com/deportes/2026/12/22/la-fuerte-cancion-que-le-dedicaron-los-fanaticos-del-aston-villa-a-dibu-martinez-y-el-duro-puntaje-que-recibio-en-la-caida-del-chelsea/",
@@ -5082,6 +5076,18 @@
    "link": "https://www.ambito.com/mundo/el-rey-carlos-lanzo-una-advertencia-la-inteligencia-artificial-navidad-no-debe-eclipsar-la-humanidad-n6359774",
    "categoria": "politica",
    "cuando": "2026-12-26T00:26:34.088548+00:00"
+  },
+  {
+   "titulo": "El ex campeón de UFC que se retiró hace 17 meses y realizó una impactante confesión: “Tengo un daño cerebral irreversible”",
+   "link": "https://www.infobae.com/deportes/2026/12/26/el-ex-campeon-de-ufc-que-se-retiro-hace-17-meses-y-dejo-una-impactante-confesion-tengo-un-dano-cerebral-irreversible/",
+   "categoria": "deportes",
+   "cuando": "2026-12-26T00:36:37.644153+00:00"
+  },
+  {
+   "titulo": "Hallan chips de Nvidia en drones iraníes que atacaron a Estados Unidos",
+   "link": "https://www.infobae.com/tecno/2026/12/26/hallan-chips-de-nvidia-en-drones-iranies-que-atacaron-a-estados-unidos/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-26T00:37:01.238609+00:00"
   }
  ]
 }
