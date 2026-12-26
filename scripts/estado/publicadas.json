@@ -1,12 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Qué estudiaron en la universidad Sam Altman y Dario Amodei, líderes de OpenAI y Anthropic",
-   "link": "https://www.infobae.com/tecno/2026/12/21/que-estudiaron-en-la-universidad-sam-altman-y-dario-amodei-lideres-de-openai-y-anthropic/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-22T01:41:50.914434+00:00"
-  },
   {
    "titulo": "Panamá reactiva comisión para priorizar hoja de ruta en su adhesión al Mercosur",
    "link": "https://www.infobae.com/panama/2026/12/22/panama-reactiva-comision-para-priorizar-hoja-de-ruta-en-su-adhesion-al-mercosur/",
@@ -5028,6 +5022,12 @@
    "link": "https://www.c5n.com/economia/la-economia-2027-las-cuentas-pendientes-que-pondran-prueba-al-gobierno-un-ano-clave-n258104",
    "categoria": "economia",
    "cuando": "2026-12-26T01:36:51.497163+00:00"
+  },
+  {
+   "titulo": "Cande Molfese se refirió al rol de Cami Homs en su distancia con Tini Stoessel: “Las vidas cambian”",
+   "link": "https://www.infobae.com/teleshow/2026/12/26/cande-molfese-se-refirio-al-rol-de-cami-homs-en-su-distancia-con-tini-stoessel-las-vidas-cambian/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-26T01:46:55.350111+00:00"
   }
  ]
 }
