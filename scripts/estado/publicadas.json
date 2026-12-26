@@ -1,5 +1,5 @@
 {
- "siguiente": 1,
+ "siguiente": 5,
  "publicadas": [
   {
    "titulo": "La confianza del consumidor repuntó en diciembre, pero cierra 2026 con una caída del 5,7%",
@@ -5124,6 +5124,24 @@
    "link": "https://www.0221.com.ar/la-plata/sol-y-temperaturas-agradables-la-plata-el-ultimo-fin-semana-del-ano-n139536",
    "categoria": "local",
    "cuando": "2026-12-26T10:56:33.124752+00:00"
+  },
+  {
+   "titulo": "Nueva encuesta: cómo está la pelea para gobernador en una de los provincias más anti K del país",
+   "link": "https://www.clarin.com/politica/nueva-encuesta-pelea-gobernador-provincias-anti-k-pais_0_BnoJJYgUWf.html",
+   "categoria": "politica",
+   "cuando": "2026-12-26T11:16:48.798220+00:00"
+  },
+  {
+   "titulo": "La fábrica de Fiat termina 2026 sin suspensiones, por la mayor demanda de sus pick ups desde Brasil",
+   "link": "https://www.clarin.com/economia/fabrica-fiat-termina-2026-suspensiones-mayor-demanda-pick-ups-brasil_0_ReQ5L1vKcH.html",
+   "categoria": "economia",
+   "cuando": "2026-12-26T11:17:11.864184+00:00"
+  },
+  {
+   "titulo": "El dilema Lo Celso: el crack al que buscan varios clubes del fútbol argentino, pero casi nunca juega",
+   "link": "https://www.clarin.com/deportes/dilema-celso-crack-buscan-varios-clubes-futbol-argentino-juega_0_GZabFALzfB.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-26T11:17:35.455212+00:00"
   }
  ]
 }
