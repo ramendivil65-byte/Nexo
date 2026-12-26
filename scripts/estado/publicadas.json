@@ -1,30 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "La fuerte canción que le dedicaron los fanáticos del Aston Villa a Dibu Martínez y el duro puntaje que recibió en la caída del Chelsea",
-   "link": "https://www.infobae.com/deportes/2026/12/22/la-fuerte-cancion-que-le-dedicaron-los-fanaticos-del-aston-villa-a-dibu-martinez-y-el-duro-puntaje-que-recibio-en-la-caida-del-chelsea/",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T00:36:57.933371+00:00"
-  },
-  {
-   "titulo": "Julio Alak habilitó un nuevo tramo de la avenida 60 y la obra ya llegó hasta 155",
-   "link": "https://www.0221.com.ar/la-plata/julio-alak-habilito-un-nuevo-tramo-la-avenida-60-y-la-obra-ya-llego-155-n139346",
-   "categoria": "local",
-   "cuando": "2026-12-22T00:37:21.083155+00:00"
-  },
-  {
-   "titulo": "Central confirmó la renovación de Jorge Almirón",
-   "link": "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-angel-di-maria_0_tGUzzrrLtU.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T00:37:44.235296+00:00"
-  },
-  {
-   "titulo": "“Trabajaré incansablemente para recuperar su confianza”: el mea culpa de Jensen Huang ante los empleados de Nvidia",
-   "link": "https://www.infobae.com/tecno/2026/12/22/trabajare-incansablemente-para-recuperar-su-confianza-el-mea-culpa-de-jensen-huang-ante-los-empleados-de-nvidia/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-22T00:41:46.680873+00:00"
-  },
   {
    "titulo": "Más de 300 militares y policías de Bangladés llegan a Haití para reforzar la misión internacional contra las pandillas",
    "link": "https://www.infobae.com/el-salvador/2026/12/22/mas-de-300-militares-y-policias-de-banglades-llegan-a-haiti-para-reforzar-la-mision-internacional-contra-las-pandillas/",
@@ -5088,6 +5064,18 @@
    "link": "https://www.infobae.com/tecno/2026/12/26/hallan-chips-de-nvidia-en-drones-iranies-que-atacaron-a-estados-unidos/",
    "categoria": "tecnologia",
    "cuando": "2026-12-26T00:37:01.238609+00:00"
+  },
+  {
+   "titulo": "Desplante de presidentes a la convocatoria de Donald Trump para reunión del Escudo de las Américas en Mar-a-Lago",
+   "link": "https://www.ambito.com/mundo/desplante-presidentes-la-convocatoria-donald-trump-reunion-del-escudo-las-americas-mar-a-lago-n6359772",
+   "categoria": "politica",
+   "cuando": "2026-12-26T00:42:01.939072+00:00"
+  },
+  {
+   "titulo": "Dijo que iba a hacer un masaje, la rastreó por GPS y la encontró con su amante",
+   "link": "https://www.c5n.com/mundo/dijo-que-iba-hacer-un-masaje-la-rastreo-gps-y-la-encontro-su-amante-n258101",
+   "categoria": "internacional",
+   "cuando": "2026-12-26T00:42:26.086538+00:00"
   }
  ]
 }
