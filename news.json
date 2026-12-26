@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T07:01:26.278734+00:00",
+  "actualizado": "2026-12-26T07:05:47.167134+00:00",
   "categorias": {
     "politica": [
       {
@@ -777,16 +777,30 @@
     ],
     "vida_sana": [
       {
-        "titulo": "Sentirse solo en las fiestas: cómo las pérdidas, las separaciones y las redes sociales agravan el malestar y qué ayuda a superarlo",
-        "link": "https://www.infobae.com/salud/2026/12/26/sentirse-solo-en-las-fiestas-como-las-perdidas-las-separaciones-y-las-redes-sociales-agravan-el-malestar-y-que-ayuda-a-superarlo/",
-        "imagen": "https://www.infobae.com/resizer/v2/IVYFLBZOX5ED3P7YDZKHWVUW34.png?auth=82ebb56e6f030b00254e19c252911c707ef86163e206059040e82f9ea6b16b48&smart=true&width=2752&height=1536",
+        "titulo": "Ejercicios con el peso corporal, una alternativa accesible para ganar fuerza y resistencia",
+        "link": "https://www.infobae.com/salud/2026/12/26/ejercicios-con-el-peso-corporal-una-alternativa-accesible-para-ganar-fuerza-y-resistencia/",
+        "imagen": "https://www.infobae.com/resizer/v2/CGHE7D6NV5H7DM5QOLWTAAAQGU.png?auth=7c2aca88721a955a80018dd6c6b11cae55b321b9785a6d4eb4b2143c9f21d6fe&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Sat, 26 Dec 2026 05:00:00 +0000"
+        "fecha": "Sat, 26 Dec 2026 07:00:00 +0000"
+      },
+      {
+        "titulo": "Expertos vinculan el consumo habitual de café con una menor incidencia de daño renal",
+        "link": "https://www.infobae.com/salud/2026/12/26/expertos-vinculan-el-consumo-habitual-de-cafe-con-una-menor-incidencia-de-dano-renal/",
+        "imagen": "https://www.infobae.com/resizer/v2/DYFZTTQQA5FD7EYNAJFQBEI7UE.jpeg?auth=8eba2aa400d3ca9951787179e70852778de25df01eef6b583552231a4020911f&smart=true&width=2720&height=1530",
+        "fuente": "Infobae Salud",
+        "fecha": "Sat, 26 Dec 2026 07:00:00 +0000"
       },
       {
         "titulo": "El cerebro después del embarazo: la ciencia detrás de los olvidos cotidianos y el cambio de prioridades",
         "link": "https://www.infobae.com/salud/2026/12/26/el-cerebro-despues-del-embarazo-la-ciencia-detras-de-los-olvidos-cotidianos-y-el-cambio-de-prioridades/",
         "imagen": "https://www.infobae.com/resizer/v2/5A7Z762J6FD2BCCAEOGU5MPCJA.png?auth=88f8be2f415264a284bf0250fdf772d9f1138bc71985e402f250d4d6f64cbb52&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Salud",
+        "fecha": "Sat, 26 Dec 2026 05:00:00 +0000"
+      },
+      {
+        "titulo": "Sentirse solo en las fiestas: cómo las pérdidas, las separaciones y las redes sociales agravan el malestar y qué ayuda a superarlo",
+        "link": "https://www.infobae.com/salud/2026/12/26/sentirse-solo-en-las-fiestas-como-las-perdidas-las-separaciones-y-las-redes-sociales-agravan-el-malestar-y-que-ayuda-a-superarlo/",
+        "imagen": "https://www.infobae.com/resizer/v2/IVYFLBZOX5ED3P7YDZKHWVUW34.png?auth=82ebb56e6f030b00254e19c252911c707ef86163e206059040e82f9ea6b16b48&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 26 Dec 2026 05:00:00 +0000"
       },
@@ -803,20 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/JLMIFYI6DRGR7OWGUZXYNEFJJ4.jpg?auth=7f564c92b3d9c93dd3c037feee498b6e80889ea0c1a6a8f3c2e4191d6d8600d7&smart=true&width=1920&height=1080",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 25 Dec 2026 20:46:59 +0000"
-      },
-      {
-        "titulo": "Alacranes en el AMBA: por dónde entran a las casas, cómo prevenir que ingresen y qué hacer ante una picadura",
-        "link": "https://www.infobae.com/salud/2026/12/25/alacranes-en-el-amba-por-donde-entran-a-las-casas-como-prevenir-que-ingresen-y-que-hacer-ante-una-picadura/",
-        "imagen": "https://www.infobae.com/resizer/v2/DU6PJUVWWBDDDDL2KLEXAO2CUA.png?auth=7002af62d3e064e201dea1ee1048fca2cd02152f148dfe9105a071f86a542cb7&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 25 Dec 2026 16:41:13 +0000"
-      },
-      {
-        "titulo": "Cómo consumir manzanilla para aliviar los malestares digestivos después de Navidad",
-        "link": "https://www.infobae.com/salud/2026/12/25/como-consumir-manzanilla-para-aliviar-los-malestares-digestivos-despues-de-navidad/",
-        "imagen": "https://www.infobae.com/resizer/v2/RIZEVREBIRBSLF3ZWBDW67IMGI.jpg?auth=c23803b98216f7901f18fbc7d3ee3cc270f49191e0c4c5c728288fb31e41e9be&smart=true&width=5171&height=3447",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 25 Dec 2026 15:18:00 +0000"
       }
     ],
     "local": [
