@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Un periodista deportivo de La Plata sufrió un grave accidente y necesita ayuda para su recuperación",
-   "link": "https://www.0221.com.ar/la-plata/un-periodista-deportivo-la-plata-sufrio-un-grave-accidente-y-necesita-ayuda-su-recuperacion-n139409",
-   "categoria": "local",
-   "cuando": "2026-12-22T23:36:56.727808+00:00"
-  },
   {
    "titulo": "Javier Milei cierra el año por cadena nacional: “El camino es difícil y queda mucho por hacer”",
    "link": "https://www.infobae.com/politica/2026/12/22/javier-milei-cierra-el-ano-por-cadena-nacional-el-camino-es-dificil-y-queda-mucho-por-hacer/",
@@ -5028,6 +5022,12 @@
    "link": "https://www.c5n.com/mundo/alerta-estados-unidos-un-potencial-ciclon-bomba-que-amenaza-mas-60-millones-personas-n258152",
    "categoria": "internacional",
    "cuando": "2026-12-26T23:32:03.391825+00:00"
+  },
+  {
+   "titulo": "El precio del bitcoin y el miedo cuántico: qué va a pasar con la principal cripto luego de la remontada de los últimos días",
+   "link": "https://www.infobae.com/economia/2026/12/26/el-precio-del-bitcoin-y-el-miedo-cuantico-que-va-a-pasar-con-la-principal-cripto-luego-de-la-remontada-de-los-ultimos-dias/",
+   "categoria": "economia",
+   "cuando": "2026-12-26T23:41:34.990268+00:00"
   }
  ]
 }
