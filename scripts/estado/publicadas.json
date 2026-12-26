@@ -1,48 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "OCDE reconoce avances de Costa Rica en la lucha contra el soborno internacional, pero advierte sobre la falta de acusaciones",
-   "link": "https://www.infobae.com/costa-rica/2026/12/22/ocde-reconoce-avances-de-costa-rica-en-la-lucha-contra-el-soborno-internacional-pero-advierte-sobre-la-falta-de-acusaciones/",
-   "categoria": "internacional",
-   "cuando": "2026-12-22T22:36:43.314557+00:00"
-  },
-  {
-   "titulo": "Después de la reforma de la Carta Orgánica, el Banco Central busca cubrir más de 100 puestos clave",
-   "link": "https://www.clarin.com/economia/despues-reforma-carta-organica-banco-central-busca-cubrir-100-puestos-clave_0_Q1eBoTijyL.html",
-   "categoria": "economia",
-   "cuando": "2026-12-22T22:37:06.597165+00:00"
-  },
-  {
-   "titulo": "Francescoli habló sobre el rol de Longoria: \"Es alguien que necesitábamos\" y la autocrítica que hizo sobre su gestión",
-   "link": "https://www.ole.com.ar/river-plate/river-plate-enzo-francescoli-dijo-pablo-longoria-rol-autocritica-ponzio-di-carlo_0_Jb32NPDWdo.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-22T22:37:30.766634+00:00"
-  },
-  {
-   "titulo": "Timothée Chalamet sorprendió con un contundente discurso contra el avance de la inteligencia artificial: “No queremos morir”",
-   "link": "https://www.clarin.com/espectaculos/timothee-chalamet-sorprendio-contundente-discurso-avance-inteligencia-artificial-queremos-morir_0_NhN1U0yjWf.html",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-22T22:37:53.433079+00:00"
-  },
-  {
-   "titulo": "Google calcula que 13 computadoras cuánticas podrían descifrar una clave de bitcoin en 21 segundos",
-   "link": "https://www.infobae.com/tecno/2026/12/22/google-calcula-que-13-computadoras-cuanticas-podrian-descifrar-una-clave-de-bitcoin-en-21-segundos/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-22T22:38:17.522787+00:00"
-  },
-  {
-   "titulo": "Milei grabó la última cadena nacional del año y despidió el 2026 con un brindis junto a su Gabinete",
-   "link": "https://www.infobae.com/politica/2026/12/22/super-martes-del-gobierno-milei-siguio-desde-olivos-el-traspie-en-el-senado-y-prepara-la-cadena-nacional/",
-   "categoria": "politica",
-   "cuando": "2026-12-22T22:38:40.608309+00:00"
-  },
-  {
-   "titulo": "El consumo masivo repuntó en noviembre por segundo mes consecutivo",
-   "link": "https://www.clarin.com/economia/consumo-masivo-repunto-noviembre-segundo-mes-consecutivo_0_BfwtbXKOsa.html",
-   "categoria": "economia",
-   "cuando": "2026-12-22T22:39:03.647418+00:00"
-  },
   {
    "titulo": "La reacción de Franco Colapinto en el sorteo del tradicional juego de Navidad de la Fórmula 1: a quién deberá hacerle un regalo",
    "link": "https://www.infobae.com/deportes/2026/12/22/la-reaccion-de-franco-colapinto-en-el-sorteo-del-tradicional-juego-de-navidad-de-la-formula-1-a-quien-debera-hacerle-un-regalo/",
@@ -5238,6 +5196,24 @@
    "link": "https://www.infobae.com/tecno/2026/12/26/como-conseguir-almacenamiento-gratis-y-temporal-en-icloud-al-pasar-a-un-iphone-nuevo/",
    "categoria": "tecnologia",
    "cuando": "2026-12-26T22:36:51.146966+00:00"
+  },
+  {
+   "titulo": "Femicidio en Entre Ríos: asesinaron a puñaladas a una mujer de 34 años y detuvieron a su ex pareja",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/26/femicidio-en-entre-rios-asesinaron-a-punaladas-a-una-mujer-de-34-anos-y-detuvieron-a-su-ex-pareja/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-26T22:41:38.362631+00:00"
+  },
+  {
+   "titulo": "Honduras registra segunda masacre este sábado: asesinan a tres integrantes de una familia en el departamento de Yoro",
+   "link": "https://www.infobae.com/honduras/2026/12/26/honduras-registra-segunda-masacre-este-sabado-asesinan-a-tres-integrantes-de-una-familia-en-el-departamento-de-yoro/",
+   "categoria": "internacional",
+   "cuando": "2026-12-26T22:42:01.981876+00:00"
+  },
+  {
+   "titulo": "A lomo de Vaca Muerta: Neuquén mejoró su rating crediticio para deuda a corto y largo plazo",
+   "link": "https://www.infobae.com/economia/2026/12/26/a-lomo-de-vaca-muerta-neuquen-mejoro-su-rating-crediticio-para-deuda-a-corto-y-largo-plazo/",
+   "categoria": "economia",
+   "cuando": "2026-12-26T22:42:26.068500+00:00"
   }
  ]
 }
