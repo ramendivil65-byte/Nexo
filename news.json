@@ -1,7 +1,14 @@
 {
-  "actualizado": "2026-12-27T15:21:00.246414+00:00",
+  "actualizado": "2026-12-27T15:26:00.830851+00:00",
   "categorias": {
     "politica": [
+      {
+        "titulo": "Javier Milei ante los desafíos de 2027: consolidar el capital político, contener la interna y despejar los nubarrones económicos",
+        "link": "https://www.ambito.com/politica/javier-milei-los-desafios-2027-consolidar-el-capital-politico-contener-la-interna-y-despejar-los-nubarrones-economicos-n6359937",
+        "imagen": "https://media.ambito.com/p/77a96aa9dd08c1b6abc57899a551bfd1/adjuntos/239/imagenes/043/810/0043810334/1200x675/2046x857:2066x877/javier-milei-foto-alta.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Sun, 27 Dec 2026 00:00:00 -0300"
+      },
       {
         "titulo": "Javier Milei y sus medidas, EN VIVO: Karina Milei y una comitiva oficial evalúan el impacto de El Niño en Corrientes",
         "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-karina-milei-comitiva-oficial-evaluan-impacto-nino-corrientes_0_e7vpk1iVOZ.html",
@@ -28,7 +35,7 @@
         "link": "https://www.infobae.com/politica/2026/12/27/karina-milei-y-varios-ministros-recorrieron-las-zonas-inundadas-aseguraron-que-la-asistencia-nacional-continuara/",
         "imagen": "https://www.infobae.com/resizer/v2/VATRI2Z3UFDNPOOHCZKC6GO2RM.jpeg?auth=a182b0e1e60bfa35540e32152e2b0917c26fdab819a47ca73bd66b12f29c304b&smart=true&width=4160&height=2771",
         "fuente": "Infobae",
-        "fecha": "Sun, 27 Dec 2026 15:12:45 +0000"
+        "fecha": "Sun, 27 Dec 2026 15:24:32 +0000"
       },
       {
         "titulo": "El tratado bilateral con EE UU crea tensión con los gobiernos provinciales",
@@ -36,6 +43,13 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Sun, 27 Dec 2026 00:22:01 +0000"
+      },
+      {
+        "titulo": "Inundaciones: el Gobierno coordina medidas con Paraguay y modifica la circulación en los pasos fronterizos",
+        "link": "https://www.ambito.com/politica/inundaciones-el-gobierno-coordina-medidas-paraguay-y-modifica-la-circulacion-los-pasos-fronterizos-n6359914",
+        "imagen": "https://media.ambito.com/p/b7f7f7e05fc4ddd450fcfffdafda45dc/adjuntos/239/imagenes/043/849/0043849446/paraguay-inundacion.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 26 Dec 2026 23:41:00 -0300"
       },
       {
         "titulo": "La fe libertaria, las dudas por un año duro y un misterio: ¿quién le puede ganar a Milei?",
@@ -49,7 +63,7 @@
         "link": "https://www.ambito.com/mundo/cuba-desafia-eeuu-y-advierte-no-habra-rendicion-ni-sorpresas-n6359972",
         "imagen": "https://media.ambito.com/p/35e91c4aaed407f67ec8d9e6a29151d1/adjuntos/239/imagenes/043/857/0043857468/cuba-eeuu.jpg",
         "fuente": "Ámbito Mundo",
-        "fecha": "Sun, 27 Dec 2026 11:06:51 -0300"
+        "fecha": "Sun, 27 Dec 2026 11:06:00 -0300"
       },
       {
         "titulo": "\"Sería un evento hermoso\": Javier Milei quiere que periodista de C5N debata con Agustín Laje",
@@ -71,20 +85,6 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Sat, 26 Dec 2026 23:39:29 +0000"
-      },
-      {
-        "titulo": "Una nueva encuesta midió tres balotajes: Milei vs. Kicillof, Milei vs. Massa y Bullrich vs. Kicillof",
-        "link": "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-milei-vs-kicillof-milei-vs-massa-bullrich-vs-kicillof_0_zHJ1gAIK3M.html",
-        "imagen": "https://www.clarin.com/img/2026/10/31/quwt4lgKV_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Sun, 27 Dec 2026 09:00:51 +0000"
-      },
-      {
-        "titulo": "Cuba, en la mira de EEUU: el antecedente de la crisis de los misiles con la Unión Soviética y el miedo a la guerra nuclear",
-        "link": "https://www.ambito.com/mundo/cuba-la-mira-eeuu-el-antecedente-la-crisis-los-misiles-la-union-sovietica-y-el-miedo-la-guerra-nuclear-n6359970",
-        "imagen": "https://media.ambito.com/p/54fc4c374ba50a44e4e2b835a2e83d5c/adjuntos/239/imagenes/043/857/0043857459/1200x675/606x422:626x442/john-f-kennedy-fidel-castro-nikita-kruschev-cuba-misiles-union-sovietica.png",
-        "fuente": "Ámbito Mundo",
-        "fecha": "Sun, 27 Dec 2026 10:37:40 -0300"
       }
     ],
     "economia": [
@@ -379,7 +379,7 @@
         "link": "https://www.ambito.com/mundo/cuba-desafia-eeuu-y-advierte-no-habra-rendicion-ni-sorpresas-n6359972",
         "imagen": "https://media.ambito.com/p/35e91c4aaed407f67ec8d9e6a29151d1/adjuntos/239/imagenes/043/857/0043857468/cuba-eeuu.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sun, 27 Dec 2026 11:06:51 -0300"
+        "fecha": "Sun, 27 Dec 2026 11:06:00 -0300"
       },
       {
         "titulo": "Silvio Rodríguez rechazó una eventual intervención de Estados Unidos en Cuba: \"Quieren exterminarnos\"",
@@ -809,7 +809,7 @@
       {
         "titulo": "Video: salió de una fiesta en La Plata y denuncian que manejó borracho",
         "link": "https://www.0221.com.ar/la-plata/video-salio-una-fiesta-la-plata-y-denuncian-que-manejo-borracho-n139572",
-        "imagen": "https://media.0221.com.ar/p/c3049498c3810b6a17ffdd6a74594b86/adjuntos/357/imagenes/100/309/0100309786/1200x630/smart/copia-portada-1.png",
+        "imagen": "https://media.0221.com.ar/p/90b9eb61e14970d830e92a4e37330383/adjuntos/357/imagenes/100/309/0100309786/1200x630/1051x555:1071x575/copia-portada-1.png",
         "fuente": "0221",
         "fecha": "Sun, 27 Dec 2026 11:53:00 -0300"
       },
@@ -828,11 +828,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "Muñecos de fin de año en La Plata: inscriptos, dónde estarán y qué medidas de seguridad deben cumplir",
-        "link": "https://www.eldia.com/la-ciudad/munecos-de-fin-de-ano-en-la-plata-inscriptos-donde-estaran-y-que-medidas-de-seguridad-deben-cumplir-la-ciudad_1798230479",
+        "titulo": "Quién es Mari, la mujer que le donó un riñón a Jimena Barón, y qué exige la ley",
+        "link": "https://www.eldia.com/espectaculos/quien-es-mari-la-mujer-que-le-dono-un-rinon-a-jimena-baron-y-que-exige-la-ley-espectaculos_1798382580",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 27 Dec 2026 14:42:13 GMT"
+        "fecha": "Sun, 27 Dec 2026 14:45:36 GMT"
       },
       {
         "titulo": "Con un domingo a pleno sol en La Plata, comienza a subir la temperatura de los últimos días del año",
@@ -856,11 +856,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "Encontraron muerto a un oficial de la Bonaerense dentro de un auto en La Plata",
-        "link": "https://www.eldia.com/policiales/encontraron-muerto-a-un-oficial-de-la-bonaerense-dentro-de-un-auto-en-la-plata-policiales_1798378320",
+        "titulo": "Etcheverry y Tirante encabezaron una donación de más de $10 millones al Hospital de Niños de La Plata",
+        "link": "https://www.eldia.com/deportes/etcheverry-y-tirante-encabezaron-una-donacion-de-mas-de-10-millones-al-hospital-de-ninos-de-la-plata-deportes-la-ciudad_1798380240",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 27 Dec 2026 14:09:30 GMT"
+        "fecha": "Sun, 27 Dec 2026 14:06:29 GMT"
       },
       {
         "titulo": "Felicitas Alvite y el trayecto irreversible que la convirtió en \"La Toretto de La Plata\"",
@@ -884,11 +884,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Apareció sana y salva Jazmín, la adolescente que era intensamente buscada en La Plata",
-        "link": "https://www.eldia.com/policiales/aparecio-sana-y-salva-jazmin-la-adolescente-que-era-intensamente-buscada-en-la-plata-policiales_1798371420",
+        "titulo": "La crecida del río Paraguay superó un récord histórico y hay más de 10.000 evacuados",
+        "link": "https://www.eldia.com/informacion-general/la-crecida-del-rio-paraguay-supero-un-record-historico-y-hay-mas-de-10-000-evacuados-informacion-general_1798374411",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 27 Dec 2026 11:42:14 GMT"
+        "fecha": "Sun, 27 Dec 2026 12:26:51 GMT"
       }
     ]
   }
