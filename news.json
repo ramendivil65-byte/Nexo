@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T19:16:00.471431+00:00",
+  "actualizado": "2026-12-27T19:21:00.151686+00:00",
   "categorias": {
     "politica": [
       {
@@ -231,6 +231,13 @@
         "fecha": "Sun, 27 Dec 2026 18:09:26 GMT"
       },
       {
+        "titulo": "La prohibición de nueve días que frena a Franco Colapinto y Alpine rumbo a una nueva temporada de la Fórmula 1",
+        "link": "https://www.0221.com.ar/deportes/la-prohibicion-nueve-dias-que-frena-franco-colapinto-y-alpine-rumbo-una-nueva-temporada-la-formula-1-n139587",
+        "imagen": "https://media.0221.com.ar/p/f00b7f6b0cc7ebba28dce4680389c3b1/adjuntos/357/imagenes/100/288/0100288025/1200x630/923x481:943x501/colapinto-alpine.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Sun, 27 Dec 2026 16:19:00 -0300"
+      },
+      {
         "titulo": "Monterrey no pudo avanzar por Ignacio Miramón y Gimnasia espera una definición",
         "link": "https://www.0221.com.ar/gimnasia/monterrey-no-pudo-avanzar-ignacio-miramon-y-gimnasia-espera-una-definicion-n139586",
         "imagen": "https://media.0221.com.ar/p/1a505d33af2d89684f0ba888cedc0497/adjuntos/357/imagenes/100/122/0100122832/1200x630/smart/ignacio-miramon-gimnasiajpg.jpg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/3a092d7e1dd7d4b36b40c43de955c841/adjuntos/357/imagenes/100/259/0100259558/1200x630/1632x1605:1652x1625/llegada-estudiantes-santiago-del-estero-final-5-funes-mori.jpg",
         "fuente": "0221 Deportes",
         "fecha": "Sat, 26 Dec 2026 16:12:00 -0300"
-      },
-      {
-        "titulo": "Se lució en el ascenso y fue ofrecido a Gimnasia, pero ¿está cerca?",
-        "link": "https://www.0221.com.ar/gimnasia/se-lucio-el-ascenso-y-fue-ofrecido-gimnasia-pero-esta-cerca-n139556",
-        "imagen": "https://media.0221.com.ar/p/e8fedfb9b7cdc19c7a175858a95a8ebe/adjuntos/357/imagenes/100/309/0100309736/1200x630/1125x533:1145x553/nicolas-thaller-colon-gimnasia-mercado.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Sat, 26 Dec 2026 15:12:00 -0300"
       },
       {
         "titulo": "Fórmula 1: la prohibición de nueve días de la FIA que frena a Alpine y el auto de Franco Colapinto",
@@ -270,7 +270,7 @@
       {
         "titulo": "PAMI cambia el retiro de medicamentos desde el 1° de enero de 2027: cómo funciona la validación digital con DNI",
         "link": "https://www.c5n.com/sociedad/pami-cambia-el-retiro-medicamentos-el-1-enero-2027-como-funciona-la-validacion-digital-dni-n258199",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c62f3e4024a4f76506367801e1de4c1f/adjuntos/326/imagenes/000/369/0000369544/1200x675/smart/pami.png",
         "fuente": "C5N",
         "fecha": "Sun, 27 Dec 2026 16:14:32 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Cambió el pronóstico en el AMBA y llegan lluvias antes de Fin de Año: qué día cae la temperatura a 12 grados",
         "link": "https://www.c5n.com/sociedad/cambio-el-pronostico-el-amba-y-llegan-lluvias-antes-fin-ano-que-dia-cae-la-temperatura-12-grados-n258197",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a35272f09a36710ee936b87f9d38a666/adjuntos/326/imagenes/000/419/0000419026/tormentas-lluvias-buenos-aires-1.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 27 Dec 2026 15:43:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Una nena de 3 años fue herida con una bala perdida en Navidad y sigue internada",
         "link": "https://www.c5n.com/sociedad/una-nena-3-anos-fue-herida-una-bala-perdida-navidad-y-sigue-internada-n258194",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/1d06e6c690cc56a2a39af507bec0618d/adjuntos/326/imagenes/000/418/0000418989/1200x675/smart/hospital-del-nino.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 27 Dec 2026 15:12:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Karina Milei recorrió las zonas por las inundaciones en Corrientes y Chaco: hay más de 2.000 evacuados",
         "link": "https://www.c5n.com/sociedad/karina-milei-recorrio-las-zonas-las-inundaciones-corrientes-y-chaco-hay-mas-2000-evacuados-n258193",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b02fda46936cdd2702f2f056b07d072f/adjuntos/326/imagenes/000/418/0000418987/1200x675/smart/karina-inundaciones.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 27 Dec 2026 15:04:00 -0300"
       },
@@ -433,6 +433,13 @@
     ],
     "espectaculos": [
       {
+        "titulo": "Mauro Icardi reveló el sexo del bebé que espera con la China Suárez con una tierna dedicatoria",
+        "link": "https://www.ambito.com/espectaculos/mauro-icardi-revelo-el-sexo-del-bebe-que-espera-la-china-suarez-una-tierna-dedicatoria-n6360027",
+        "imagen": "https://media.ambito.com/p/3c9ec1e0c77cee3bb8560c8e7c26d8e1/adjuntos/239/imagenes/043/857/0043857787/1200x675/smart/diseno-titulo.png",
+        "fuente": "Ámbito",
+        "fecha": "Sun, 27 Dec 2026 16:16:49 -0300"
+      },
+      {
         "titulo": "Desembarco VIP en Punta: Wanda Nara, Pampita y los famosos que ya coparon Punta del Este",
         "link": "https://www.c5n.com/ratingcero/desembarco-vip-punta-wanda-nara-pampita-y-los-famosos-que-ya-coparon-punta-del-este-n258195",
         "imagen": "https://media.c5n.com/p/5c679711f861d13d0972f047b3fefb81/adjuntos/326/imagenes/000/418/0000418991/1200x675/smart/wanda-nara-pampita.jpg",
@@ -452,6 +459,13 @@
         "imagen": "https://www.infobae.com/resizer/v2/SLSPLQXCWNASJMD5MUWTG27NXE.png?auth=a47d1d510edb1e9d91b83c264a6d56eb6af72fd5c133348b788c4f9b66463df6&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
         "fecha": "Sun, 27 Dec 2026 18:37:45 +0000"
+      },
+      {
+        "titulo": "Silvio Rodríguez cuestionó el avance de EEUU sobre Cuba con un fuerte mensaje: \"Quieren exterminarnos\"",
+        "link": "https://www.ambito.com/espectaculos/silvio-rodriguez-cuestiono-el-avance-eeuu-cuba-un-fuerte-mensaje-quieren-exterminarnos-n6360012",
+        "imagen": "https://media.ambito.com/p/9f9ad8a2a581cb8c5e01b5b58218c3d9/adjuntos/239/imagenes/043/857/0043857704/silvio-rodriguez-1.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Sun, 27 Dec 2026 14:49:55 -0300"
       },
       {
         "titulo": "Mauro Icardi y su sugestivo posteo junto a la China Suárez por Navidad: ¿reveló el sexo del bebé?",
@@ -475,6 +489,13 @@
         "fecha": "Sun, 27 Dec 2026 18:05:25 +0000"
       },
       {
+        "titulo": "Anne Hathaway, Dakota Johnson y Josh Hartnett protagonizan el thriller erótico que desembarca en Prime Video",
+        "link": "https://www.ambito.com/espectaculos/anne-hathaway-dakota-johnson-y-josh-hartnett-protagonizan-el-thriller-erotico-que-desembarca-prime-video-n6359202",
+        "imagen": "https://media.ambito.com/p/8d5e9630fa3d920fd8d8ac8eb82566dd/adjuntos/239/imagenes/043/852/0043852772/1200x675/897x277:917x297/verity-amazon-mgm-studios-1.png",
+        "fuente": "Ámbito",
+        "fecha": "Sun, 27 Dec 2026 13:00:00 -0300"
+      },
+      {
         "titulo": "Tuli Acosta mostró un día de relax junto a Luck Ra que despertaron nuevos rumores de romance",
         "link": "https://www.c5n.com/ratingcero/tuli-acosta-mostro-un-dia-relax-junto-luck-ra-que-despertaron-nuevos-rumores-romance-n258180",
         "imagen": "https://media.c5n.com/p/e9ad2ae24d3952bac6615b7b811acd13/adjuntos/326/imagenes/000/418/0000418347/1200x675/smart/tuli-acosta-luck-ra.jpg",
@@ -494,27 +515,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/53AQOBGAUVGPHPF4HCSIOYL47A.jpg?auth=3ce7d23bf35443a32c66c0af02d323abfcc7c89b0d87307e258d74b988a9ca87&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
         "fecha": "Sun, 27 Dec 2026 16:41:04 +0000"
-      },
-      {
-        "titulo": "El divertido primer reclamo público que le hizo Rodrigo de Paul a Tini Stoessel por la foto navideña",
-        "link": "https://www.c5n.com/ratingcero/el-divertido-primer-reclamo-publico-que-le-hizo-rodrigo-paul-tini-stoessel-la-foto-navidena-n258174",
-        "imagen": "https://media.c5n.com/p/33a1647908e2dd605bbefa9537f7fb8c/adjuntos/326/imagenes/000/416/0000416353/1200x675/smart/tini-paul.png",
-        "fuente": "C5N",
-        "fecha": "Sun, 27 Dec 2026 09:35:00 -0300"
-      },
-      {
-        "titulo": "MasterChef Celebrity prepara el repechaje: quiénes buscan una segunda oportunidad y qué famosos se suman",
-        "link": "https://www.clarin.com/espectaculos/masterchef-celebrity-prepara-repechaje-buscan-segunda-oportunidad-famosos-suman_0_DIHhTNFowh.html",
-        "imagen": "https://www.clarin.com/img/2026/01/24/jQSPcQhvf_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Sat, 26 Dec 2026 15:45:34 +0000"
-      },
-      {
-        "titulo": "Flavio Mendoza, Lizy Tagliani y Nicolás Cabré estrenaron sus grandes apuestas para el verano en Mar del Plata",
-        "link": "https://www.infobae.com/teleshow/2026/12/27/flavio-mendoza-lizy-tagliani-y-nicolas-cabre-levantaron-el-telon-en-mar-del-plata/",
-        "imagen": "https://www.infobae.com/resizer/v2/LUCOZKKZXZCRNDYMBPWBPSMQCI.jpeg?auth=85244fa669d357436083601f95352e4bc893f08f979bfec991c3c05bc36d8528&smart=true&width=4000&height=2252",
-        "fuente": "Infobae",
-        "fecha": "Sun, 27 Dec 2026 15:42:14 +0000"
       }
     ],
     "tecnologia": [
