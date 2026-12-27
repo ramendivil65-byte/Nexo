@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T01:31:29.904876+00:00",
+  "actualizado": "2026-12-27T01:35:45.503820+00:00",
   "categorias": {
     "politica": [
       {
@@ -356,7 +356,7 @@
       {
         "titulo": "Ola de calor en Bolivia: confirman 13 muertos por las altas temperaturas vinculadas a El Niño",
         "link": "https://www.c5n.com/mundo/ola-calor-bolivia-confirman-13-muertos-las-altas-temperaturas-vinculadas-el-nino-n258161",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ca15d0adf46f501e28181c00ecad184c/adjuntos/326/imagenes/000/418/0000418942/1200x675/smart/ola-calor-bolivia.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 22:28:00 -0300"
       },
@@ -384,7 +384,7 @@
       {
         "titulo": "Alerta en Estados Unidos por un potencial \"ciclón bomba\" que amenaza a más de 60 millones de personas",
         "link": "https://www.c5n.com/mundo/alerta-estados-unidos-un-potencial-ciclon-bomba-que-amenaza-mas-60-millones-personas-n258152",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/fba4eb7e66de683df4c5a92435a97979/adjuntos/326/imagenes/000/019/0000019835/1200x675/smart/tormenta-nieve-estados-unidos.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 20:21:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Alerta por El Niño: Paraguay ordenó evacuar una ciudad fronteriza con Argentina por temor a inundaciones",
         "link": "https://www.c5n.com/mundo/alerta-el-nino-paraguay-ordeno-evacuar-una-ciudad-fronteriza-argentina-temor-inundaciones-n258140",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/19748115f59368f9661c33dd6513c008/adjuntos/326/imagenes/000/418/0000418897/1200x675/smart/evacuacion-alberdi-paraguay-26-12-26.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 17:19:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/2ab51a7713067371da26e42ee94dc57a/adjuntos/326/imagenes/000/403/0000403966/1200x675/smart/iphone-duo-2.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:57:00 -0300"
-      },
-      {
-        "titulo": "Netflix: códigos secretos para encontrar qué ver el último fin de semana del año",
-        "link": "https://www.infobae.com/tecno/2026/12/27/netflix-codigos-secretos-para-encontrar-que-ver-el-ultimo-fin-de-semana-del-ano/",
-        "imagen": "https://www.infobae.com/resizer/v2/63KHBQYNQVGPTHLRUAE6GEI7LA.JPG?auth=54a60e8a9951c9cef9ded1cc878400105174d794cf348589bb2c6ce837cd1bed&smart=true&width=4000&height=2667",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 27 Dec 2026 00:17:14 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
