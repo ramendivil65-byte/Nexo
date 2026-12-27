@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T11:51:06.750477+00:00",
+  "actualizado": "2026-12-27T11:56:01.169920+00:00",
   "categorias": {
     "politica": [
       {
@@ -356,7 +356,7 @@
       {
         "titulo": "Un buque de guerra frente a Cuba elevó la tensión por la presión militar de Estados Unidos",
         "link": "https://www.c5n.com/mundo/un-buque-guerra-frente-cuba-elevo-la-tension-la-presion-militar-estados-unidos-n258167",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/61b2bab4701a633b736c2c5ff1700963/adjuntos/326/imagenes/000/418/0000418950/1200x675/smart/buque-guerra-estados-unidos.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 27 Dec 2026 08:44:00 -0300"
       },
@@ -384,7 +384,7 @@
       {
         "titulo": "Silvio Rodríguez rechazó una eventual intervención de Estados Unidos en Cuba: \"Quieren exterminarnos\"",
         "link": "https://www.c5n.com/mundo/silvio-rodriguez-rechazo-una-eventual-intervencion-estados-unidos-cuba-quieren-exterminarnos-n258164",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/27f0cc5c3b7619436289037a4e9b1f10/adjuntos/326/imagenes/000/418/0000418945/1200x675/smart/silvio-rodriguez.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 23:05:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Ola de calor en Bolivia: confirman 13 muertos por las altas temperaturas vinculadas a El Niño",
         "link": "https://www.c5n.com/mundo/ola-calor-bolivia-confirman-13-muertos-las-altas-temperaturas-vinculadas-el-nino-n258161",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ca15d0adf46f501e28181c00ecad184c/adjuntos/326/imagenes/000/418/0000418942/1200x675/smart/ola-calor-bolivia.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 26 Dec 2026 22:28:00 -0300"
       },
@@ -482,9 +482,9 @@
         "fecha": "Sat, 26 Dec 2026 17:50:26 +0000"
       },
       {
-        "titulo": "El año en que las familias volvieron a empezar: los nacimientos de las celebridades que emocionaron en el 2026",
-        "link": "https://www.infobae.com/teleshow/2026/12/27/el-ano-en-que-las-familias-volvieron-a-empezar-los-nacimientos-de-las-celebridades-que-emocionaron-en-el-2026/",
-        "imagen": "https://www.infobae.com/resizer/v2/LTFPOOXPAZHPBEH7B2SXMC53F4.jpg?auth=46b10aad972c8e1548961fca64f25e9cd0fa564fa989c63cd88b6ef9e4905e03&smart=true&width=1920&height=1071",
+        "titulo": "Las 17 bodas de famosos que marcaron el 2026: glamour, sorpresas y muchas emociones",
+        "link": "https://www.infobae.com/teleshow/2026/12/27/las-17-bodas-de-famosos-que-marcaron-el-2026-glamour-sorpresas-y-muchas-emociones/",
+        "imagen": "https://www.infobae.com/resizer/v2/IWTUXXPIBJGUTAOKNCEVNU5XEE.jpeg?auth=2e4f932cf3931feb99a5119f3915bc89ce32ff1c0642fd2bfa6f3f7b10486e18&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
         "fecha": "Sun, 27 Dec 2026 05:00:00 +0000"
       },
@@ -510,9 +510,9 @@
         "fecha": "Sat, 26 Dec 2026 15:45:34 +0000"
       },
       {
-        "titulo": "Las 17 bodas de famosos que marcaron el 2026: glamour, sorpresas y muchas emociones",
-        "link": "https://www.infobae.com/teleshow/2026/12/27/las-17-bodas-de-famosos-que-marcaron-el-2026-glamour-sorpresas-y-muchas-emociones/",
-        "imagen": "https://www.infobae.com/resizer/v2/IWTUXXPIBJGUTAOKNCEVNU5XEE.jpeg?auth=2e4f932cf3931feb99a5119f3915bc89ce32ff1c0642fd2bfa6f3f7b10486e18&smart=true&width=1920&height=1080",
+        "titulo": "El año en que las familias volvieron a empezar: los nacimientos de las celebridades que emocionaron en el 2026",
+        "link": "https://www.infobae.com/teleshow/2026/12/27/el-ano-en-que-las-familias-volvieron-a-empezar-los-nacimientos-de-las-celebridades-que-emocionaron-en-el-2026/",
+        "imagen": "https://www.infobae.com/resizer/v2/LTFPOOXPAZHPBEH7B2SXMC53F4.jpg?auth=46b10aad972c8e1548961fca64f25e9cd0fa564fa989c63cd88b6ef9e4905e03&smart=true&width=1920&height=1071",
         "fuente": "Infobae",
         "fecha": "Sun, 27 Dec 2026 05:00:00 +0000"
       }
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/2ab51a7713067371da26e42ee94dc57a/adjuntos/326/imagenes/000/403/0000403966/1200x675/smart/iphone-duo-2.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:57:00 -0300"
-      },
-      {
-        "titulo": "“¿Estamos destruyendo más cosas de las que construimos?”: CEO de Microsoft lanza advertencia por ciberataques con IA",
-        "link": "https://www.infobae.com/tecno/2026/12/27/estamos-destruyendo-mas-cosas-de-las-que-construimos-ceo-de-microsoft-lanza-advertencia-por-ciberataques-con-ia/",
-        "imagen": "https://www.infobae.com/resizer/v2/YOQYC7WCVZEVBKUS3DXTJMJ3TY.JPG?auth=d97f701db813defadc9fd4641e0be60c8ce9e37aedcc0bf5b596cce9073e7856&smart=true&width=3835&height=2513",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 27 Dec 2026 02:38:14 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -791,16 +791,16 @@
         "fecha": "Sun, 27 Dec 2026 07:00:00 +0000"
       },
       {
-        "titulo": "Síndrome del niño hiperregalado: qué rol cumplen los padres ante la baja tolerancia a la frustración de los chicos",
-        "link": "https://www.infobae.com/salud/2026/12/27/sindrome-del-nino-hiperregalado-que-rol-cumplen-los-padres-ante-la-baja-tolerancia-a-la-frustracion-de-los-chicos/",
-        "imagen": "https://www.infobae.com/resizer/v2/36NUKOV7QJHRTB3WBT2MAPNGGQ.png?auth=18bd9bbcc9938c8a4ccc6ffee6b4ef19fe059ff09e69fc4ffe0bf67517f70533&smart=true&width=2752&height=1536",
+        "titulo": "Fiestas de fin de año: por qué no todos se sienten felices y cómo afrontar la presión de “estar alegres”",
+        "link": "https://www.infobae.com/salud/2026/12/27/fiestas-de-fin-de-ano-por-que-no-todos-se-sienten-felices-y-como-afrontar-la-presion-de-estar-alegres/",
+        "imagen": "https://www.infobae.com/resizer/v2/5VIARRN3VRGIXLXX66KYSZEIDE.png?auth=edf24cbd82ebecb3ac9e8b44bee48335718892a7066b65ea79982fd7c3717f15&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 27 Dec 2026 05:00:00 +0000"
       },
       {
-        "titulo": "Fiestas de fin de año: por qué no todos se sienten felices y cómo afrontar la presión de “estar alegres”",
-        "link": "https://www.infobae.com/salud/2026/12/27/fiestas-de-fin-de-ano-por-que-no-todos-se-sienten-felices-y-como-afrontar-la-presion-de-estar-alegres/",
-        "imagen": "https://www.infobae.com/resizer/v2/5VIARRN3VRGIXLXX66KYSZEIDE.png?auth=edf24cbd82ebecb3ac9e8b44bee48335718892a7066b65ea79982fd7c3717f15&smart=true&width=2752&height=1536",
+        "titulo": "Síndrome del niño hiperregalado: qué rol cumplen los padres ante la baja tolerancia a la frustración de los chicos",
+        "link": "https://www.infobae.com/salud/2026/12/27/sindrome-del-nino-hiperregalado-que-rol-cumplen-los-padres-ante-la-baja-tolerancia-a-la-frustracion-de-los-chicos/",
+        "imagen": "https://www.infobae.com/resizer/v2/36NUKOV7QJHRTB3WBT2MAPNGGQ.png?auth=18bd9bbcc9938c8a4ccc6ffee6b4ef19fe059ff09e69fc4ffe0bf67517f70533&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sun, 27 Dec 2026 05:00:00 +0000"
       },
