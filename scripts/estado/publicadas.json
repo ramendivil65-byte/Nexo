@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Diputados hizo modificaciones a la Ley de Ludopatía II y deberá volver al Senado",
-   "link": "https://www.infobae.com/politica/2026/12/23/diputados-hizo-modificaciones-a-la-ley-de-ludopatia-ii-y-debera-volver-al-senado/",
-   "categoria": "politica",
-   "cuando": "2026-12-23T00:21:41.331561+00:00"
-  },
-  {
-   "titulo": "\"Año de crecimiento\" y un \"muro\" para atravesar las elecciones: las promesas de Javier Milei para el 2027",
-   "link": "https://www.c5n.com/politica/ano-crecimiento-y-un-muro-atravesar-las-elecciones-las-promesas-javier-milei-el-2027-n257854",
-   "categoria": "politica",
-   "cuando": "2026-12-23T00:22:05.252448+00:00"
-  },
   {
    "titulo": "Rusia ataca Kiev con misiles balísticos y bombardea Zaporiyia",
    "link": "https://www.clarin.com/mundo/rusia-ataca-kiev-misiles-balisticos-bombardea-zaporiyia_0_3HcHi2nTHo.html",
@@ -4956,6 +4944,12 @@
    "link": "https://www.clarin.com/mundo/presidente-cuba-asegura-rendicion-sorpresas-amenazas-donald-trump_0_jq7s2jDvmS.html",
    "categoria": "internacional",
    "cuando": "2026-12-27T00:18:47.814059+00:00"
+  },
+  {
+   "titulo": "Netflix: códigos secretos para encontrar qué ver el último fin de semana del año",
+   "link": "https://www.infobae.com/tecno/2026/12/27/netflix-codigos-secretos-para-encontrar-que-ver-el-ultimo-fin-de-semana-del-ano/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-27T00:26:38.576667+00:00"
   }
  ]
 }
