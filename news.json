@@ -1,14 +1,7 @@
 {
-  "actualizado": "2026-12-27T11:41:01.484481+00:00",
+  "actualizado": "2026-12-27T11:45:58.434492+00:00",
   "categorias": {
     "politica": [
-      {
-        "titulo": "Javier Milei ante los desafíos de 2027: consolidar el capital político, contener la interna y despejar los nubarrones económicos",
-        "link": "https://www.ambito.com/politica/javier-milei-los-desafios-2027-consolidar-el-capital-politico-contener-la-interna-y-despejar-los-nubarrones-economicos-n6359937",
-        "imagen": "https://media.ambito.com/p/77a96aa9dd08c1b6abc57899a551bfd1/adjuntos/239/imagenes/043/810/0043810334/1200x675/2046x857:2066x877/javier-milei-foto-alta.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Sun, 27 Dec 2026 00:00:00 -0300"
-      },
       {
         "titulo": "Una nueva encuesta midió tres balotajes: Milei vs. Kicillof, Milei vs. Massa y Bullrich vs. Kicillof",
         "link": "https://www.clarin.com/politica/nueva-encuesta-midio-balotajes-milei-vs-kicillof-milei-vs-massa-bullrich-vs-kicillof_0_zHJ1gAIK3M.html",
@@ -45,13 +38,6 @@
         "fecha": "Sun, 27 Dec 2026 00:22:01 +0000"
       },
       {
-        "titulo": "Inundaciones: el Gobierno coordina medidas con Paraguay y modifica la circulación en los pasos fronterizos",
-        "link": "https://www.ambito.com/politica/inundaciones-el-gobierno-coordina-medidas-paraguay-y-modifica-la-circulacion-los-pasos-fronterizos-n6359914",
-        "imagen": "https://media.ambito.com/p/b7f7f7e05fc4ddd450fcfffdafda45dc/adjuntos/239/imagenes/043/849/0043849446/paraguay-inundacion.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Sat, 26 Dec 2026 23:41:00 -0300"
-      },
-      {
         "titulo": "Milei avanza sobre el corazón de la Justicia: qué lugares le interesan pensando en un segundo mandato",
         "link": "https://www.clarin.com/politica/milei-avanza-corazon-justicia-lugares-interesan-pensando-segundo-mandato_0_kjcjlfmNkb.html",
         "imagen": "https://www.clarin.com/img/2026/07/09/BxMytLw_y_1200x630__1.jpg",
@@ -85,6 +71,20 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Sat, 26 Dec 2026 23:39:29 +0000"
+      },
+      {
+        "titulo": "El Gobierno cubrió 200 vacantes judiciales en 2026 y va por 100 cargos más en el año electoral",
+        "link": "https://www.clarin.com/politica/gobierno-cubrio-200-vacantes-judiciales-2026-va-100-cargos-ano-electoral_0_XDNirHiqfF.html",
+        "imagen": "https://www.clarin.com/img/2026/09/17/VOa1J3zKd_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Sat, 26 Dec 2026 22:09:46 +0000"
+      },
+      {
+        "titulo": "EEUU reposiciona aviones militares en Florida, cerca de Cuba",
+        "link": "https://www.ambito.com/mundo/eeuu-reposiciona-aviones-militares-florida-cerca-cuba-n6359933",
+        "imagen": "https://media.ambito.com/p/4d916450caa19adaeab2da6a1789b458/adjuntos/239/imagenes/043/857/0043857339/1200x675/smart/aviones-florida-posible-invasion-cuba.png",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Sat, 26 Dec 2026 22:09:00 -0300"
       }
     ],
     "economia": [
@@ -454,9 +454,9 @@
         "fecha": "Sun, 27 Dec 2026 09:00:50 +0000"
       },
       {
-        "titulo": "Cuando Frank conoció a Carlitos en números: las cifras del musical que se prepara para hacer historia en Miami",
-        "link": "https://www.infobae.com/teleshow/2026/12/27/cuando-frank-conocio-a-carlitos-en-numeros-las-cifras-del-musical-que-se-prepara-para-hacer-historia-en-miami/",
-        "imagen": "https://www.infobae.com/resizer/v2/GNSBYDIJ7NGGPE7273TBROC4NI.jpg?auth=c0c6533236c8c1301231afa6e8aed1066ec8dbc9081204b09285f0e710340061&smart=true&width=1920&height=1080",
+        "titulo": "Carlos Baute vuelve a sus 19 años con una versión moderna de uno de sus clásicos: “Es un tema muy especial”",
+        "link": "https://www.infobae.com/teleshow/2026/12/27/carlos-baute-vuelve-a-sus-19-anos-con-una-version-moderna-de-uno-de-sus-clasicos-es-un-tema-muy-especial/",
+        "imagen": "https://www.infobae.com/resizer/v2/S2TYTAN2PNG5ZOZQE5ASBWCROI.jpg?auth=c6d3783906a0bb6d85e7d4c5417a0476bf28f7b96f4bcaf4a787c26deed33dc8&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
         "fecha": "Sun, 27 Dec 2026 05:00:00 +0000"
       },
@@ -482,9 +482,9 @@
         "fecha": "Sat, 26 Dec 2026 17:50:26 +0000"
       },
       {
-        "titulo": "Las 17 bodas de famosos que marcaron el 2026: glamour, sorpresas y muchas emociones",
-        "link": "https://www.infobae.com/teleshow/2026/12/27/las-17-bodas-de-famosos-que-marcaron-el-2026-glamour-sorpresas-y-muchas-emociones/",
-        "imagen": "https://www.infobae.com/resizer/v2/IWTUXXPIBJGUTAOKNCEVNU5XEE.jpeg?auth=2e4f932cf3931feb99a5119f3915bc89ce32ff1c0642fd2bfa6f3f7b10486e18&smart=true&width=1920&height=1080",
+        "titulo": "Carlos Paz levanta el telón: cuáles son los estrenos teatrales que ponen en marcha la temporada",
+        "link": "https://www.infobae.com/teleshow/2026/12/27/carlos-paz-levanta-el-telon-cuales-son-los-estrenos-teatrales-que-ponen-en-marcha-la-temporada/",
+        "imagen": "https://www.infobae.com/resizer/v2/VCG67IDEDRAVNL6I5LU545HMD4.png?auth=07bc7b6264946e1bf8012d8c3312eae4c619364fa7e4503a41e0beff1111cce4&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
         "fecha": "Sun, 27 Dec 2026 05:00:00 +0000"
       },
@@ -510,9 +510,9 @@
         "fecha": "Sat, 26 Dec 2026 15:45:34 +0000"
       },
       {
-        "titulo": "El año en que las familias volvieron a empezar: los nacimientos de las celebridades que emocionaron en el 2026",
-        "link": "https://www.infobae.com/teleshow/2026/12/27/el-ano-en-que-las-familias-volvieron-a-empezar-los-nacimientos-de-las-celebridades-que-emocionaron-en-el-2026/",
-        "imagen": "https://www.infobae.com/resizer/v2/LTFPOOXPAZHPBEH7B2SXMC53F4.jpg?auth=46b10aad972c8e1548961fca64f25e9cd0fa564fa989c63cd88b6ef9e4905e03&smart=true&width=1920&height=1071",
+        "titulo": "Cuando Frank conoció a Carlitos en números: las cifras del musical que se prepara para hacer historia en Miami",
+        "link": "https://www.infobae.com/teleshow/2026/12/27/cuando-frank-conocio-a-carlitos-en-numeros-las-cifras-del-musical-que-se-prepara-para-hacer-historia-en-miami/",
+        "imagen": "https://www.infobae.com/resizer/v2/GNSBYDIJ7NGGPE7273TBROC4NI.jpg?auth=c0c6533236c8c1301231afa6e8aed1066ec8dbc9081204b09285f0e710340061&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
         "fecha": "Sun, 27 Dec 2026 05:00:00 +0000"
       }
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/2ab51a7713067371da26e42ee94dc57a/adjuntos/326/imagenes/000/403/0000403966/1200x675/smart/iphone-duo-2.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 18:57:00 -0300"
+      },
+      {
+        "titulo": "“¿Estamos destruyendo más cosas de las que construimos?”: CEO de Microsoft lanza advertencia por ciberataques con IA",
+        "link": "https://www.infobae.com/tecno/2026/12/27/estamos-destruyendo-mas-cosas-de-las-que-construimos-ceo-de-microsoft-lanza-advertencia-por-ciberataques-con-ia/",
+        "imagen": "https://www.infobae.com/resizer/v2/YOQYC7WCVZEVBKUS3DXTJMJ3TY.JPG?auth=d97f701db813defadc9fd4641e0be60c8ce9e37aedcc0bf5b596cce9073e7856&smart=true&width=3835&height=2513",
+        "fuente": "Infobae Tecno",
+        "fecha": "Sun, 27 Dec 2026 02:38:14 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
