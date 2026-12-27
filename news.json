@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T21:55:59.172061+00:00",
+  "actualizado": "2026-12-27T22:01:27.386075+00:00",
   "categorias": {
     "politica": [
       {
@@ -221,7 +221,7 @@
         "link": "https://www.eldia.com/deportes/el-futuro-de-ignacio-miramon-entra-en-etapa-de-definiciones-y-en-gimnasia-se-mantienen-expectantes-deportes_1798408086",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Sun, 27 Dec 2026 21:50:26 GMT"
+        "fecha": "Sun, 27 Dec 2026 21:51:21 GMT"
       },
       {
         "titulo": "El Pincha no tiene definido rivales para Uruguay",
@@ -270,7 +270,7 @@
       {
         "titulo": "Javier Milei mantiene el Decreto 614/2025, pero un feriado que no se traslada forma un finde XL de cinco días",
         "link": "https://www.c5n.com/sociedad/javier-milei-mantiene-el-decreto-6142025-pero-un-feriado-que-no-se-traslada-forma-un-finde-xl-cinco-dias-n258210",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/da0b94f4cdc872281bbb838476a54841/adjuntos/326/imagenes/000/417/0000417156/javier-milei-firma-decreto.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 27 Dec 2026 18:48:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Volcó un camión con salmón en Neuquén, vecinos robaron la mercadería y la vendieron en redes sociales",
         "link": "https://www.c5n.com/sociedad/volco-un-camion-salmon-neuquen-vecinos-robaron-la-mercaderia-y-la-vendieron-redes-sociales-n258209",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/39d220fb2050fd072f25efae9db0d182/adjuntos/326/imagenes/000/419/0000419050/1200x675/smart/neuquen-salmon.png",
         "fuente": "C5N",
         "fecha": "Sun, 27 Dec 2026 18:28:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Qué día llega el tormentón previo a Año Nuevo, que hará bajar la temperatura de 32 a 12 grados",
         "link": "https://www.c5n.com/sociedad/que-dia-llega-el-tormenton-previo-ano-nuevo-que-hara-bajar-la-temperatura-32-12-grados-n258205",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/f07903ca3c37ac23d8d4580ddc8a7808/adjuntos/326/imagenes/000/418/0000418443/tormenta-buenas-aires-lluvias.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 27 Dec 2026 18:04:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Muerte de Diego Maradona: el fiscal Patricio Ferrari respondió a Agustina Cosachov y ratificó la condena a prisión",
         "link": "https://www.c5n.com/sociedad/muerte-diego-maradona-el-fiscal-patricio-ferrari-respondio-agustina-cosachov-y-ratifico-la-condena-prision-n258202",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/d172898529d6b21c9f537f6106a568da/adjuntos/326/imagenes/000/419/0000419041/1200x675/smart/ferrari-cosachov.jpg",
         "fuente": "C5N",
         "fecha": "Sun, 27 Dec 2026 17:17:00 -0300"
       },
@@ -437,7 +437,7 @@
         "link": "https://www.ambito.com/espectaculos/nancy-duplaa-despidio-su-papa-un-emotivo-mensaje-redes-n6360039",
         "imagen": "https://media.ambito.com/p/22b432a68e3a763404938e425bf57de1/adjuntos/239/imagenes/043/857/0043857814/1200x675/smart/nancy-duplaa-papa.jpg",
         "fuente": "Ámbito",
-        "fecha": "Sun, 27 Dec 2026 18:49:21 -0300"
+        "fecha": "Sun, 27 Dec 2026 17:54:16 -0300"
       },
       {
         "titulo": "Ana Rosenfeld sufrió un grave accidente en Uruguay y tuvo que ser operada de urgencia: qué le pasó",
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/c54b2ffd86fcd78556c1477ea2d1587f/adjuntos/326/imagenes/000/418/0000418800/1200x675/smart/cybercab-elon-musk.png",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 20:26:00 -0300"
-      },
-      {
-        "titulo": "Cómo cuidar a perros y gatos frente al calor intenso durante el verano",
-        "link": "https://www.infobae.com/tecno/2026/12/27/como-cuidar-a-perros-y-gatos-frente-al-calor-intenso-durante-el-verano/",
-        "imagen": "https://www.infobae.com/resizer/v2/MZGODQIHGJE2BGMCKF5TISLA2M.png?auth=34ff8b44cf88852d311c7a781880cca55f7440750a9c53edf9fcc4bb12ac0f0a&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sun, 27 Dec 2026 19:19:10 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "El futuro de Ignacio Miramón entra en etapa de definiciones y en Gimnasia se mantienen expectantes",
-        "link": "https://www.eldia.com/deportes/el-futuro-de-ignacio-miramon-entra-en-etapa-de-definiciones-y-en-gimnasia-se-mantienen-expectantes-deportes_1798408086",
+        "titulo": "El Pincha y un dilema en el lateral izquierdo",
+        "link": "https://www.eldia.com/deportes/el-pincha-y-un-dilema-en-el-lateral-izquierdo-deportes_1798408096",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 27 Dec 2026 21:51:21 GMT"
+        "fecha": "Sun, 27 Dec 2026 21:48:16 GMT"
       },
       {
         "titulo": "Los meteorólogos adelantan cómo estará el clima en La Plata y la región para recibir el Año Nuevo",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "El jefe de la SIDE habría pagado los impuestos de dos departamentos en Miami valuados en más de US$1,5 millón",
-        "link": "https://www.eldia.com/politica-y-economia/el-jefe-de-la-side-habria-pagado-los-impuestos-de-dos-departamentos-en-miami-valuados-en-mas-de-us-1-5-millon-politica-y-economia_1798408000",
+        "titulo": "Calles teñidas de amarillo en La Plata: los plátanos y su impacto en las alergias",
+        "link": "https://www.eldia.com/la-ciudad/calles-tenidas-de-amarillo-en-la-plata-los-platanos-y-su-impacto-en-las-alergias-la-ciudad_1798408074",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 27 Dec 2026 21:46:40 GMT"
+        "fecha": "Sun, 27 Dec 2026 21:47:58 GMT"
       },
       {
         "titulo": "Video: iban en moto por La Plata y se les cayó un poste encima",
@@ -898,11 +898,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "¿Por qué estamos tan cansados? Las vitaminas y minerales que nuestro cuerpo necesita para tener energía",
-        "link": "https://www.eldia.com/informacion-general/por-que-estamos-tan-cansados-las-vitaminas-y-minerales-que-nuestro-cuerpo-necesita-para-tener-energia-informacion-general_1798407568",
+        "titulo": "El verano multiplica la presencia de las lagartijas en los barrios de La Plata",
+        "link": "https://www.eldia.com/la-ciudad/el-verano-multiplica-la-presencia-de-las-lagartijas-en-los-barrios-de-la-plata-la-ciudad_1798407632",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sun, 27 Dec 2026 21:39:28 GMT"
+        "fecha": "Sun, 27 Dec 2026 21:40:32 GMT"
       }
     ]
   }
