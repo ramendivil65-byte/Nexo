@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T20:35:47.903613+00:00",
+  "actualizado": "2026-12-28T20:40:58.684255+00:00",
   "categorias": {
     "politica": [
       {
@@ -210,6 +210,13 @@
         "fecha": "Mon, 28 Dec 2026 20:12:58 +0000"
       },
       {
+        "titulo": "Uno por uno: el repaso de Alayes por cada negociación del mercado de pases de Estudiantes",
+        "link": "https://www.eldia.com/deportes/uno-por-uno-el-repaso-de-alayes-por-cada-negociacion-del-mercado-de-pases-de-estudiantes-deportes_1798490077",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Mon, 28 Dec 2026 20:35:43 GMT"
+      },
+      {
         "titulo": "La dirigencia albiazul convocó a una conferencia de prensa por las obras en el Bosque",
         "link": "https://www.eldia.com/deportes/la-dirigencia-albiazul-convoco-a-una-conferencia-de-prensa-por-las-obras-en-el-bosque-deportes_1798488573",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Mon, 28 Dec 2026 15:52:53 GMT"
-      },
-      {
-        "titulo": "Messi le respondió a la nena que le escribió una carta pidiendo ayuda para los inundados",
-        "link": "https://www.eldia.com/deportes/messi-le-respondio-a-la-nena-que-le-escribio-una-carta-pidiendo-ayuda-para-los-inundados-deportes_1798463713",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Mon, 28 Dec 2026 13:15:13 GMT"
       },
       {
         "titulo": "Un viejo conocido de Alexander Medina se sumó al cuerpo técnico y tiene un antecedente frente a Estudiantes",
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/3ca5f9c64ba043ba4093c267c4d0f7eb/adjuntos/326/imagenes/000/418/0000418801/1200x675/smart/la-funcion-aun-desarrollo-y-cifrada-extremo-extremo.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 20:38:00 -0300"
+      },
+      {
+        "titulo": "OnlyFans a los 72 años: el fenómeno de los adultos mayores que ganan hasta 12.000 dólares al mes",
+        "link": "https://www.infobae.com/tecno/2026/12/28/onlyfans-a-los-72-anos-el-fenomeno-de-los-adultos-mayores-que-ganan-hasta-12000-dolares-al-mes/",
+        "imagen": "https://www.infobae.com/resizer/v2/I5IPARORG3H245AWFRSLUS7W24.jpg?auth=a1af62abef4128b21e8473e493522bbee9bb67c567a400ce0d973d79c18f5b2a&smart=true&width=5000&height=3335",
+        "fuente": "Infobae Tecno",
+        "fecha": "Mon, 28 Dec 2026 18:34:08 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "El encuentro secreto de Jimena Barón con la ex de Jorge Lanata antes de su trasplante de riñón",
-        "link": "https://www.eldia.com/espectaculos/el-encuentro-secreto-de-jimena-baron-con-la-ex-de-jorge-lanata-antes-de-su-trasplante-de-rinon-espectaculos_1798489341",
+        "titulo": "Nacho Fernández arregló su contrato por dos temporadas",
+        "link": "https://www.eldia.com/deportes/nacho-fernandez-arreglo-su-contrato-por-dos-temporadas-deportes_1798490255",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 28 Dec 2026 20:22:21 GMT"
+        "fecha": "Mon, 28 Dec 2026 20:37:35 GMT"
       },
       {
         "titulo": "Cerrarán el acceso a la Autopista La Plata-Buenos Aires por diagonal 74 para realizar obras",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "La confianza en el Gobierno de Milei, en su nivel más bajo: cayó 21,3% con respecto a 2025",
-        "link": "https://www.eldia.com/politica-y-economia/la-confianza-en-el-gobierno-de-milei-en-su-nivel-mas-bajo-cayo-21-3-con-respecto-a-2025-politica-y-economia_1798488392",
+        "titulo": "El encuentro secreto de Jimena Barón con la ex de Jorge Lanata antes de su trasplante de riñón",
+        "link": "https://www.eldia.com/espectaculos/el-encuentro-secreto-de-jimena-baron-con-la-ex-de-jorge-lanata-antes-de-su-trasplante-de-rinon-espectaculos_1798489341",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 28 Dec 2026 20:06:32 GMT"
+        "fecha": "Mon, 28 Dec 2026 20:38:53 GMT"
       },
       {
         "titulo": "El estacionamiento medido funcionará con un horario reducido durante todo enero",
@@ -898,11 +898,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "El estacionamiento medido funcionará con horario de verano en enero",
-        "link": "https://www.eldia.com/la-ciudad/el-estacionamiento-medido-funcionara-con-horario-de-verano-en-enero-la-ciudad_1798487362",
+        "titulo": "La confianza en el Gobierno de Milei, en su nivel más bajo: cayó 21,3% con respecto a 2025",
+        "link": "https://www.eldia.com/politica-y-economia/la-confianza-en-el-gobierno-de-milei-en-su-nivel-mas-bajo-cayo-21-3-con-respecto-a-2025-politica-y-economia_1798488392",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 28 Dec 2026 19:49:22 GMT"
+        "fecha": "Mon, 28 Dec 2026 20:06:32 GMT"
       }
     ]
   }
