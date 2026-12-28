@@ -1,66 +1,66 @@
 {
-  "actualizado": "2026-12-28T10:39:52.022050+00:00",
+  "actualizado": "2026-12-28T21:50:50.141169+00:00",
   "merval": {
-    "subas": [
+    "subas": [],
+    "bajas": [
       {
-        "simbolo": "YPF",
-        "porcentaje": 0.47885157
+        "simbolo": "CRESY",
+        "porcentaje": -3.2445
       },
       {
         "simbolo": "PAM",
-        "porcentaje": 0.30416316
+        "porcentaje": -2.12268
       },
       {
         "simbolo": "TX",
-        "porcentaje": 0.16898264
-      }
-    ],
-    "bajas": [
-      {
-        "simbolo": "SUPV",
-        "porcentaje": -1.42602
+        "porcentaje": -0.73101872
       },
       {
         "simbolo": "BBAR",
-        "porcentaje": -1.27953
+        "porcentaje": -0.69790326
       },
       {
         "simbolo": "BMA",
-        "porcentaje": -0.38410077
-      },
-      {
-        "simbolo": "CRESY",
-        "porcentaje": -0.34641725
-      },
-      {
-        "simbolo": "GGAL",
-        "porcentaje": -0.34300159
+        "porcentaje": -0.5532297
       }
     ]
   },
   "dowjones": {
     "subas": [
       {
-        "simbolo": "MSFT",
-        "porcentaje": 1.39502
-      },
-      {
-        "simbolo": "AAPL",
-        "porcentaje": 0.94618486
-      },
-      {
-        "simbolo": "JPM",
-        "porcentaje": 0.81232721
+        "simbolo": "KO",
+        "porcentaje": 0.81853582
       },
       {
         "simbolo": "MCD",
-        "porcentaje": 0.76885356
+        "porcentaje": 0.28568698
       },
       {
         "simbolo": "NVDA",
-        "porcentaje": 0.72438342
+        "porcentaje": 0.028198044
       }
     ],
-    "bajas": []
+    "bajas": [
+      {
+        "simbolo": "MSFT",
+        "porcentaje": -0.63433372
+      },
+      {
+        "simbolo": "AAPL",
+        "porcentaje": -0.54966423
+      },
+      {
+        "simbolo": "CAT",
+        "porcentaje": -0.40253678
+      },
+      {
+        "simbolo": "HD",
+        "porcentaje": -0.24368158
+      },
+      {
+        "simbolo": "JPM",
+        "porcentaje": -0.0080237228
+      }
+    ]
   }
 }
