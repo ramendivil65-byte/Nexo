@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T06:20:59.589751+00:00",
+  "actualizado": "2026-12-28T06:25:47.859514+00:00",
   "categorias": {
     "politica": [
       {
@@ -110,11 +110,11 @@
         "fecha": "Sun, 27 Dec 2026 22:32:00 -0300"
       },
       {
-        "titulo": "La inflación de diciembre viene con subas moderadas en alimentos, pero el dato anual sería casi igual al de 2025",
-        "link": "https://www.infobae.com/economia/2026/12/28/la-inflacion-de-diciembre-viene-con-subas-moderadas-en-alimentos-pero-el-dato-anual-seria-casi-igual-al-de-2025/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZXX6R2MSNFDPBMZPEJHMFODBFI.JPG?auth=da3a0ab61f24c0f0ff6b3596a9eb183b16ca2ab0357d817e9087363e0231be9e&smart=true&width=4478&height=3089",
+        "titulo": "Para el pago de enero, el Gobierno descarta utilizar el swap con China y también otros USD 300 millones que llegan este lunes",
+        "link": "https://www.infobae.com/economia/2026/12/28/para-el-pago-de-enero-el-gobierno-descarta-utilizar-el-swap-con-china-y-tambien-otros-usd-300-millones-que-llegan-este-lunes/",
+        "imagen": "https://www.infobae.com/resizer/v2/IDEKSQWZ65FPHAQDTERCILNOFA.jpg?auth=ee68f2e0490c05305205d5a2c404a3368c63b3352ccd6fc0ee6cb286c01f0a75&smart=true&width=1920&height=1269",
         "fuente": "Infobae",
-        "fecha": "Mon, 28 Dec 2026 06:17:02 +0000"
+        "fecha": "Mon, 28 Dec 2026 06:17:41 +0000"
       },
       {
         "titulo": "Crisis en los comedores populares por el ajuste de Macri y Milei",
@@ -145,11 +145,11 @@
         "fecha": "Sun, 27 Dec 2026 19:39:00 -0300"
       },
       {
-        "titulo": "Las consultoras, más optimistas sobre la economía en 2027: consideran que bajó el riesgo electoral",
-        "link": "https://www.infobae.com/economia/2026/12/28/las-consultoras-mas-optimistas-sobre-la-economia-en-2027-consideran-que-bajo-el-riesgo-electoral/",
-        "imagen": "https://www.infobae.com/resizer/v2/7GIOL4LVJBGPDMY23VTWPVAZME.jpg?auth=3985cc2fe4af1347943fc28ef93c57725a27ac3b0812ec15b7e02058f3f7a97a&smart=true&width=2000&height=1333",
+        "titulo": "El consumo masivo siguió en caída en noviembre: retrocedió 6,7% anual y los kioscos fueron los más golpeados",
+        "link": "https://www.infobae.com/economia/2026/12/28/el-consumo-masivo-siguio-en-caida-en-noviembre-retrocedio-67-anual-y-los-kioscos-fueron-los-mas-golpeados/",
+        "imagen": "https://www.infobae.com/resizer/v2/FEJX7MDMARB7VMBVLZZPGEXVDA.jpg?auth=68d4ef7ac15ace5ca989de221aee0e544f3f83c0357e3274e8224b9a859d5aa1&smart=true&width=1920&height=1446",
         "fuente": "Infobae",
-        "fecha": "Mon, 28 Dec 2026 06:16:26 +0000"
+        "fecha": "Mon, 28 Dec 2026 06:17:20 +0000"
       },
       {
         "titulo": "Un Excel alejado de la realidad: los gruesos errores de cálculo que el gobierno de Milei cometió en 2026",
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/c54b2ffd86fcd78556c1477ea2d1587f/adjuntos/326/imagenes/000/418/0000418800/1200x675/smart/cybercab-elon-musk.png",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 20:26:00 -0300"
-      },
-      {
-        "titulo": "El éxito musical de Las guerreras K-Pop: lista de canciones más reproducidas de HUNTR/X en 2026",
-        "link": "https://www.infobae.com/tecno/2026/12/28/el-exito-musical-de-las-guerreras-k-pop-lista-de-canciones-mas-reproducidas-de-huntrx-en-2026/",
-        "imagen": "https://www.infobae.com/resizer/v2/3TGIH5LFKZCBZDNJ2A5EHU63LM.png?auth=8b56bfd24b6773ed6834355c861579279527080636c47518d87e644713552cba&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Mon, 28 Dec 2026 02:04:14 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
