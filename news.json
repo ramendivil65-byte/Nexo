@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T11:36:02.547625+00:00",
+  "actualizado": "2026-12-28T11:40:59.607744+00:00",
   "categorias": {
     "politica": [
       {
@@ -24,11 +24,11 @@
         "fecha": "Mon, 28 Dec 2026 08:24:00 -0300"
       },
       {
-        "titulo": "Donald Trump invitó a Javier Milei a una nueva cumbre regional en Mar-a-Lago",
-        "link": "https://www.c5n.com/politica/donald-trump-invito-javier-milei-una-nueva-cumbre-regional-mar-a-lago-n257774",
-        "imagen": "https://media.c5n.com/p/4a6dedb1cc8c592d64a2d3e6b406f3b2/adjuntos/326/imagenes/000/417/0000417326/1200x675/2243x1585:2263x1605/javier-milei-donald-trump.jpg",
+        "titulo": "El mensaje de Javier Milei tras el ataque de EEUU a Cuba: \"Excelente\"",
+        "link": "https://www.c5n.com/politica/el-mensaje-javier-milei-el-ataque-eeuu-cuba-excelente-n258237",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 27 Dec 2026 23:46:00 -0300"
+        "fecha": "Mon, 28 Dec 2026 08:40:17 -0300"
       },
       {
         "titulo": "El factor Villarruel en el 2027 y la incógnita sobre una candidatura que puede impactar en el mapa electoral",
@@ -66,11 +66,11 @@
         "fecha": "Mon, 28 Dec 2026 07:37:00 -0300"
       },
       {
-        "titulo": "\"¡Viva Cuba Libre!\": el fuerte mensaje de Javier Milei en medio de las amenazas de EEUU a Cuba",
-        "link": "https://www.c5n.com/politica/viva-cuba-libre-el-fuerte-mensaje-javier-milei-medio-las-amenazas-eeuu-cuba-n258212",
-        "imagen": "https://media.c5n.com/p/4571721601176616563ec29d49a25d4e/adjuntos/326/imagenes/000/411/0000411578/1200x675/smart/javier-milei.jpg",
+        "titulo": "Donald Trump invitó a Javier Milei a una nueva cumbre regional en Mar-a-Lago",
+        "link": "https://www.c5n.com/politica/donald-trump-invito-javier-milei-una-nueva-cumbre-regional-mar-a-lago-n257774",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 27 Dec 2026 19:14:38 -0300"
+        "fecha": "Sun, 27 Dec 2026 23:46:00 -0300"
       },
       {
         "titulo": "En medio de las tensiones con Cuba, Milei volverá a viajar a EEUU para participar de una cena con Trump y otros líderes latinoamericanos",
@@ -89,7 +89,7 @@
     ],
     "economia": [
       {
-        "titulo": "Salarios vs. inflación: qué gremios ganaron y cuáles perdieron poder adquisitivo en 2026",
+        "titulo": "Salarios vs inflación: qué gremios ganaron y cuáles perdieron poder adquisitivo en 2026",
         "link": "https://www.ambito.com/economia/salarios-vs-inflacion-que-gremios-ganaron-y-cuales-perdieron-poder-adquisitivo-2026-n6360011",
         "imagen": "https://media.ambito.com/p/fa3246383164cd5dc1efa24bd26fb940/adjuntos/239/imagenes/043/719/0043719173/1200x675/smart/itc1toobc_1256x620__1.jpg",
         "fuente": "Ámbito",
@@ -372,7 +372,7 @@
         "link": "https://www.infobae.com/estados-unidos/2026/12/28/little-havana-el-barrio-cubano-de-miami-festejo-a-la-madrugada-los-bombardeos-de-trump-sobre-la-habana/",
         "imagen": "https://www.infobae.com/resizer/v2/V2XEMLWVOVEZPMFQLQXDNDHVRY.png?auth=e0f65069377b0c894ff3ee33fbe935289480e7b9925c81cd899bbbe4f537290b&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Mon, 28 Dec 2026 11:34:02 +0000"
+        "fecha": "Mon, 28 Dec 2026 11:34:45 +0000"
       },
       {
         "titulo": "EEUU atacó Cuba EN VIVO: Donald Trump confirmó la ofensiva militar con bombardeos y explosiones en La Habana",
@@ -784,6 +784,13 @@
         "fecha": "Mon, 28 Dec 2026 10:27:10 +0000"
       },
       {
+        "titulo": "Periostitis tibial: la lesión que puede afectar a uno de cada cinco corredores y los ejercicios que ayudan a aliviar el dolor",
+        "link": "https://www.infobae.com/salud/2026/12/28/periostitis-tibial-la-lesion-que-puede-afectar-a-uno-de-cada-cinco-corredores-y-los-ejercicios-que-ayudan-a-aliviar-el-dolor/",
+        "imagen": "https://www.infobae.com/resizer/v2/SWQ5FYTJV5DXPMKNJKKJBWNKNQ.png?auth=c7821651935d2f6191e0a8395bf30d71095df0419e37f58ef5c3b37638f45223&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 28 Dec 2026 09:00:01 +0000"
+      },
+      {
         "titulo": "Por qué acostarse demasiado temprano puede dificultar el sueño incluso cuando estamos agotados",
         "link": "https://www.infobae.com/salud/2026/12/28/por-que-acostarse-demasiado-temprano-puede-dificultar-el-sueno-incluso-cuando-estamos-agotados/",
         "imagen": "https://www.infobae.com/resizer/v2/Q7J4A7ZXLFAUDJFXOPM6QQ6CXQ.png?auth=1c6adbefad13b11b85eed26414b99f1983cf17c303495ab360a41e3aaf0b3185&smart=true&width=2752&height=1536",
@@ -794,13 +801,6 @@
         "titulo": "La escarola, la hoja amarga que suma fibra y potasio con pocas calorías",
         "link": "https://www.infobae.com/salud/2026/12/28/la-escarola-la-hoja-amarga-que-suma-fibra-y-potasio-con-pocas-calorias/",
         "imagen": "https://www.infobae.com/resizer/v2/S34TXRQALZHJJKT7RCNY2GCHU4.png?auth=1ec8a895b3b5eca1f34a5f6583b507a2361d03b62b9d486aeab0c1d5abff02ce&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Mon, 28 Dec 2026 09:00:01 +0000"
-      },
-      {
-        "titulo": "Periostitis tibial: la lesión que puede afectar a uno de cada cinco corredores y los ejercicios que ayudan a aliviar el dolor",
-        "link": "https://www.infobae.com/salud/2026/12/28/periostitis-tibial-la-lesion-que-puede-afectar-a-uno-de-cada-cinco-corredores-y-los-ejercicios-que-ayudan-a-aliviar-el-dolor/",
-        "imagen": "https://www.infobae.com/resizer/v2/SWQ5FYTJV5DXPMKNJKKJBWNKNQ.png?auth=c7821651935d2f6191e0a8395bf30d71095df0419e37f58ef5c3b37638f45223&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 28 Dec 2026 09:00:01 +0000"
       },
@@ -842,11 +842,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "Alivio para pacientes de centros de diálisis: PAMI reajustó el arancel de las sesiones",
-        "link": "https://www.eldia.com/la-ciudad/alivio-para-pacientes-de-centros-de-dialisis-pami-reajusto-el-arancel-de-las-sesiones-la-ciudad_1798456925",
+        "titulo": "Cómo sigue la salud de Jimena Barón tras someterse a un trasplante de riñón",
+        "link": "https://www.eldia.com/espectaculos/como-sigue-la-salud-de-jimena-baron-tras-someterse-a-un-trasplante-de-rinon-espectaculos_1798457721",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 28 Dec 2026 11:22:05 GMT"
+        "fecha": "Mon, 28 Dec 2026 11:35:21 GMT"
       },
       {
         "titulo": "La quinta edición de la Media Maratón de La Plata ya tiene fecha confirmada",
@@ -870,11 +870,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "Calendario de ANSES, fechas de enero 2027 con bono y cronograma del IPS",
-        "link": "https://www.eldia.com/la-ciudad/calendario-de-anses-fechas-de-enero-2027-con-bono-y-cronograma-del-ips-la-ciudad_1798456168",
+        "titulo": "Alivio para pacientes de centros de diálisis: PAMI reajustó el arancel de las sesiones",
+        "link": "https://www.eldia.com/la-ciudad/alivio-para-pacientes-de-centros-de-dialisis-pami-reajusto-el-arancel-de-las-sesiones-la-ciudad_1798456925",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 28 Dec 2026 11:09:28 GMT"
+        "fecha": "Mon, 28 Dec 2026 11:22:05 GMT"
       },
       {
         "titulo": "Tras la reprogramación, La Toretto de La Plata conoce el veredicto por la muerte de Walter Armand",
@@ -898,11 +898,11 @@
         "fecha": "Mon, 21 Dec 2026 11:30:00 -0300"
       },
       {
-        "titulo": "Cómo reflejaron los medios el ataque militar de EEUU contra Cuba",
-        "link": "https://www.eldia.com/el-mundo/como-reflejaron-los-medios-el-ataque-militar-de-eeuu-contra-cuba-el-mundo_1798455710",
+        "titulo": "Calendario de ANSES, fechas de enero 2027 con bono y cronograma del IPS",
+        "link": "https://www.eldia.com/la-ciudad/calendario-de-anses-fechas-de-enero-2027-con-bono-y-cronograma-del-ips-la-ciudad_1798456168",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 28 Dec 2026 11:01:50 GMT"
+        "fecha": "Mon, 28 Dec 2026 11:09:28 GMT"
       }
     ]
   }
