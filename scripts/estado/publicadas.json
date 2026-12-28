@@ -1,84 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Malvinas: Andy Burnham grabó un mensaje de Navidad y aseguró que \"seguirán siendo británicas\"",
-   "link": "https://www.ambito.com/mundo/malvinas-andy-burnham-grabo-un-mensaje-navidad-y-aseguro-que-seguiran-siendo-britanicas-n6359588",
-   "categoria": "politica",
-   "cuando": "2026-12-24T23:46:44.272321+00:00"
-  },
-  {
-   "titulo": "La crisis por el costo de vida se agrava en Irán, un año después de las protestas y en medio de la guerra",
-   "link": "https://www.clarin.com/mundo/crisis-costo-vida-agrava-iran-ano-despues-protestas-medio-guerra_0_qcnXqMn05o.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-24T23:47:07.347831+00:00"
-  },
-  {
-   "titulo": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
-   "link": "https://www.ambito.com/economia/industria-solo-una-rama-logro-crecer-los-tres-anos-la-gestion-milei-cual-es-el-desafio-cara-2027-n6359592",
-   "categoria": "economia",
-   "cuando": "2026-12-24T23:47:31.055254+00:00"
-  },
-  {
-   "titulo": "El primer mensaje de Leandro Bolmaro tras el golpe en la Euroliga: \"Fue un momento aterrador\"",
-   "link": "https://www.c5n.com/deportes/el-primer-mensaje-leandro-bolmaro-el-golpe-la-euroliga-fue-un-momento-aterrador-n258037",
-   "categoria": "deportes",
-   "cuando": "2026-12-24T23:47:53.503731+00:00"
-  },
-  {
-   "titulo": "Maru Botana comentó una foto de Franco Colapinto y reavivó los rumores de romance con su hija Sofía Solá",
-   "link": "https://www.infobae.com/teleshow/2026/12/24/maru-botana-comento-una-foto-de-franco-colapinto-y-reavivo-los-rumores-de-romance-con-su-hija-sofia-sola/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-24T23:48:16.631296+00:00"
-  },
-  {
-   "titulo": "Papá Noel en vivo 2026: sigue su recorrido por el mundo con el mapa de Google",
-   "link": "https://www.infobae.com/tecno/2026/12/24/papa-noel-en-vivo-2026-sigue-su-recorrido-por-el-mundo-con-el-mapa-de-google/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-24T23:48:39.133699+00:00"
-  },
-  {
-   "titulo": "David Vázquez, mecánico: “Hay 5 cosas que de verdad funcionan para reducir el gasto en nafta y gasoil de tu auto”",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/24/david-vazquez-mecanico-hay-5-cosas-que-de-verdad-funcionan-para-reducir-el-gasto-en-nafta-y-gasoil-de-tu-auto/",
-   "categoria": "autos",
-   "cuando": "2026-12-24T23:49:01.349571+00:00"
-  },
-  {
-   "titulo": "La crisis de un centro de discapacidad de La Plata por las deudas de IOMA llegó a la Legislatura",
-   "link": "https://www.0221.com.ar/la-plata/la-crisis-un-centro-discapacidad-la-plata-las-deudas-ioma-llego-la-legislatura-n139468",
-   "categoria": "local",
-   "cuando": "2026-12-24T23:49:24.181202+00:00"
-  },
-  {
-   "titulo": "Javier Milei pasará la Navidad en Olivos y sin agenda oficial",
-   "link": "https://www.ambito.com/politica/javier-milei-pasara-la-navidad-olivos-y-agenda-oficial-n6359582",
-   "categoria": "politica",
-   "cuando": "2026-12-24T23:49:47.332144+00:00"
-  },
-  {
-   "titulo": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela",
-   "link": "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-24T23:50:09.795523+00:00"
-  },
-  {
-   "titulo": "Por pagos al FMI y a bonistas, el Gobierno usará el equivalente al 10% de las reservas brutas",
-   "link": "https://www.clarin.com/economia/pagos-fmi-bonistas-gobierno-usara-equivalente-10-reservas-brutas_0_ZDPy09SudU.html",
-   "categoria": "economia",
-   "cuando": "2026-12-24T23:50:33.414948+00:00"
-  },
-  {
-   "titulo": "Video: así fue la primera experiencia de Franco Colapinto al volante de un Turismo Carretera",
-   "link": "https://www.0221.com.ar/deportes/video-asi-fue-la-primera-experiencia-franco-colapinto-al-volante-un-turismo-carretera-n139491",
-   "categoria": "deportes",
-   "cuando": "2026-12-24T23:50:59.111349+00:00"
-  },
-  {
-   "titulo": "\"Somos cuatro\": Valentín Barco confirmó que espera otro hijo junto a Yaz Jáureguy",
-   "link": "https://www.c5n.com/ratingcero/somos-cuatro-valentin-barco-confirmo-que-espera-otro-hijo-junto-yaz-jaureguy-n258038",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-24T23:51:21.407334+00:00"
-  },
   {
    "titulo": "Spotify Wrapped 2026: los artistas más escuchados en Colombia, ciudad por ciudad",
    "link": "https://www.infobae.com/tecno/2026/12/24/spotify-wrapped-2026-los-artistas-mas-escuchados-en-colombia-ciudad-por-ciudad/",
@@ -9060,6 +8982,18 @@
    "link": "https://www.ole.com.ar/futbol-primera/deportivo-madryn-luis-garcia-primera-division-ricardosastre-nazarenosolis-colon-claudiocorvalan-ligaprofesional_0_rncdCctKla.html",
    "categoria": "deportes",
    "cuando": "2026-12-28T23:46:46.135205+00:00"
+  },
+  {
+   "titulo": "Ciberataque a un proveedor de Samsung expuso 1.625 datos personales de directivos, empleados y terceros",
+   "link": "https://www.infobae.com/tecno/2026/12/28/un-ciberataque-a-un-proveedor-de-samsung-expuso-1625-datos-personales-de-directivos-empleados-y-terceros/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-28T23:51:43.519470+00:00"
+  },
+  {
+   "titulo": "Las carreras universitarias que más títulos perdieron en Costa Rica durante la última década, según un análisis de 469,761 diplomas",
+   "link": "https://www.infobae.com/costa-rica/2026/12/28/las-carreras-universitarias-que-mas-titulos-perdieron-en-costa-rica-durante-la-ultima-decada-segun-un-analisis-de-469761-diplomas/",
+   "categoria": "internacional",
+   "cuando": "2026-12-28T23:52:07.740104+00:00"
   }
  ]
 }
