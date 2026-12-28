@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T08:01:31.400574+00:00",
+  "actualizado": "2026-12-28T08:05:46.932903+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,11 +547,11 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Una investigación de la UNLaM analiza cómo la IA podría optimizar el gasto público social",
-        "link": "https://www.ctys.com.ar/una-investigacion-de-la-unlam-analiza-como-la-ia-podria-optimizar-el-gasto-publico-social/",
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
         "imagen": "",
         "fuente": "Agencia CTyS",
-        "fecha": "Fri, 18 Dec 2026 17:08:46 +0000"
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
@@ -582,11 +582,11 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
-        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
         "imagen": "",
         "fuente": "Agencia CTyS",
-        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
@@ -777,6 +777,34 @@
     ],
     "vida_sana": [
       {
+        "titulo": "¿El café puede mejorar el estado de ánimo o el bienestar psicológico?",
+        "link": "https://www.infobae.com/salud/2026/12/28/el-cafe-puede-mejorar-el-estado-de-animo-o-el-bienestar-psicologico/",
+        "imagen": "https://www.infobae.com/resizer/v2/NS45AHF7GRBRRGCKW7O2AAKNFQ.png?auth=7eeb363cab55540fb319c7af66874a609f55787ac837002365288d6cecb8101c&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 28 Dec 2026 08:00:00 +0000"
+      },
+      {
+        "titulo": "Cómo entrenar con osteoporosis sin dejar de fortalecer los huesos",
+        "link": "https://www.infobae.com/salud/2026/12/28/como-entrenar-con-osteoporosis-sin-dejar-de-fortalecer-los-huesos/",
+        "imagen": "https://www.infobae.com/resizer/v2/NZYPIZI2QNBHPG7YBZA7U3LONE.png?auth=1a4774983aabc2053045e4b8bde4b61694ec1498b666a038ba6af055c47f0c46&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 28 Dec 2026 08:00:00 +0000"
+      },
+      {
+        "titulo": "Sin equipamiento y en casa: un ejercicio que un cardiólogo recomienda para bajar la presión arterial",
+        "link": "https://www.infobae.com/salud/2026/12/28/sin-equipamiento-y-en-casa-un-ejercicio-que-un-cardiologo-recomienda-para-bajar-la-presion-arterial/",
+        "imagen": "https://www.infobae.com/resizer/v2/FIKLLJLZPFHENGABY7ZSV7TZW4.png?auth=82cbc2a20484ab758d92289b1aa89abb808802fd9d97d13175229ed1b74f5a1d&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 28 Dec 2026 08:00:00 +0000"
+      },
+      {
+        "titulo": "6 hábitos para reducir el cansancio después de comer",
+        "link": "https://www.infobae.com/salud/2026/12/28/6-habitos-para-reducir-el-cansancio-despues-de-comer/",
+        "imagen": "https://www.infobae.com/resizer/v2/XS6KX3IJAVAW7BN5Y4U63L5WDU.png?auth=70c601253726ac36306dd417ec2d24d2a31fb0579d5f964ff2d14dbcc1913631&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 28 Dec 2026 08:00:00 +0000"
+      },
+      {
         "titulo": "Cómo vivir con una enfermedad pulmonar y cuidar la respiración cada día",
         "link": "https://www.infobae.com/salud/2026/12/28/como-vivir-con-una-enfermedad-pulmonar-y-cuidar-la-respiracion-cada-dia/",
         "imagen": "https://www.infobae.com/resizer/v2/MRER6YA54NA5TFIGZ2455O3KYE.png?auth=ce28efbdaaadf5cf2d84345141ef6498db3414ffd10949a53dbb4c91645d1834&smart=true&width=2752&height=1536",
@@ -789,34 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/OPU2FRMITRGUDJTQUDR2V4ZZF4.png?auth=ab6697a4997e80c715ddb45ef48919dca02f0dfdb8a17d5f7a6b79367ae3358e&smart=true&width=1408&height=768",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 28 Dec 2026 03:37:49 +0000"
-      },
-      {
-        "titulo": "Investigan un nuevo caso de hantavirus en Neuquén: no tiene nexo con el de San Martín de los Andes",
-        "link": "https://www.infobae.com/salud/2026/12/27/investigan-un-nuevo-caso-de-hantavirus-en-neuquen-no-tiene-nexo-con-el-de-san-martin-de-los-andes/",
-        "imagen": "https://www.infobae.com/resizer/v2/PDRGTXMQF5EZXEXTNHPGQRRDWY.png?auth=c0d685018cd7ce1ff7558719a7e9435356e68229a3669b0604d6f605da38f42e&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Sun, 27 Dec 2026 19:54:59 +0000"
-      },
-      {
-        "titulo": "Palpitaciones e insomnio: cuándo el estrés puede afectar al corazón",
-        "link": "https://www.infobae.com/salud/2026/12/27/palpitaciones-e-insomnio-cuando-el-estres-puede-afectar-al-corazon/",
-        "imagen": "https://www.infobae.com/resizer/v2/BJJWEQYYV5EWBBUDSDFLDDL44U.png?auth=ffcdbb73722fa81769e764411713ec8128676d91d6fa9472c400b0c0c6374708&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Sun, 27 Dec 2026 17:58:50 +0000"
-      },
-      {
-        "titulo": "La ansiedad no depende solo del cerebro: qué descubrieron sobre la comunicación con el corazón",
-        "link": "https://www.infobae.com/salud/ciencia/2026/12/27/la-ansiedad-no-depende-solo-del-cerebro-que-descubrieron-sobre-la-comunicacion-con-el-corazon/",
-        "imagen": "https://www.infobae.com/resizer/v2/5E32YZZ3JVANZBBWSH57FFILSE.png?auth=32b9437e8b4e268c99747d071a09557d34b06d3f2189829300d139988bc57108&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Sun, 27 Dec 2026 17:10:27 +0000"
-      },
-      {
-        "titulo": "Qué hacer después de una comida abundante para aliviar hinchazón y pesadez digestiva",
-        "link": "https://www.infobae.com/salud/2026/12/27/que-hacer-despues-de-una-comida-abundante-para-aliviar-hinchazon-y-pesadez-digestiva/",
-        "imagen": "https://www.infobae.com/resizer/v2/VOOF5URGBJC6XJAUWSM76BNMSY.png?auth=84d0d0ab3958420a501559a808784827589c9e8d238a40f6642944307ef54414&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Sun, 27 Dec 2026 16:47:33 +0000"
       }
     ],
     "local": [
