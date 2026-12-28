@@ -2,78 +2,6 @@
  "siguiente": 3,
  "publicadas": [
   {
-   "titulo": "Spotify Wrapped 2026: los artistas más escuchados en Colombia, ciudad por ciudad",
-   "link": "https://www.infobae.com/tecno/2026/12/24/spotify-wrapped-2026-los-artistas-mas-escuchados-en-colombia-ciudad-por-ciudad/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-24T23:52:08.770337+00:00"
-  },
-  {
-   "titulo": "Así es la nueva Toyota Hilux DX cabina simple: precios y detalles",
-   "link": "https://parabrisas.perfil.com/noticias/autos/asi-es-nueva-generacion-toyota-hilux-dx-cabina-simple-precios-detalles-4x2-4x4-204-cv-trabajo-2027.phtml",
-   "categoria": "autos",
-   "cuando": "2026-12-24T23:52:32.079614+00:00"
-  },
-  {
-   "titulo": "La banda del peaje: un ex policía santafesino y un ex jefe comunal detrás de 842 kilos de cocaína y un tiroteo de película",
-   "link": "https://www.clarin.com/policiales/banda-peaje-ex-policia-santafesino-ex-jefe-comunal-detras-842-kilos-cocaina-tiroteo-pelicula_0_sFCcGd4NSV.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-24T23:52:55.656783+00:00"
-  },
-  {
-   "titulo": "Una vacuna contra la bacteria Helicobacter pylori mostró resultados prometedores para prevenir el cáncer de estómago",
-   "link": "https://www.infobae.com/salud/ciencia/2026/12/24/una-vacuna-contra-la-bacteria-helicobacter-pylori-mostro-resultados-prometedores-para-prevenir-el-cancer-de-estomago/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-24T23:53:19.793419+00:00"
-  },
-  {
-   "titulo": "Habrá un nuevo rejunte de candombe por las calles de Tolosa durante la Navidad",
-   "link": "https://www.0221.com.ar/que-hago/habra-un-nuevo-rejunte-candombe-las-calles-tolosa-la-navidad-n139476",
-   "categoria": "local",
-   "cuando": "2026-12-24T23:53:42.712708+00:00"
-  },
-  {
-   "titulo": "En Argenzuela revelaron \"la carta de Javier Milei a Papá Noel\": ¿qué pidió para Navidad?",
-   "link": "https://www.c5n.com/politica/en-argenzuela-revelaron-la-carta-javier-milei-papa-noel-que-pidio-navidad-n258030",
-   "categoria": "politica",
-   "cuando": "2026-12-24T23:54:06.973518+00:00"
-  },
-  {
-   "titulo": "Un vuelo de United Airlines quedó demorado 21 horas en Tel Aviv por una pelea por el celular",
-   "link": "https://www.ambito.com/mundo/un-vuelo-united-airlines-quedo-demorado-21-horas-tel-aviv-una-pelea-el-celular-n6359560",
-   "categoria": "internacional",
-   "cuando": "2026-12-24T23:54:31.805401+00:00"
-  },
-  {
-   "titulo": "Plazo fijo en diciembre: qué banco paga hasta 24,15% TNA y cómo quedan los grandes",
-   "link": "https://www.ambito.com/economia/plazo-fijo-diciembre-que-banco-paga-2415-tna-y-como-quedan-los-grandes-n6359171",
-   "categoria": "economia",
-   "cuando": "2026-12-24T23:54:55.864731+00:00"
-  },
-  {
-   "titulo": "Gustavo Álvarez fue presentado en Independiente: firmó hasta diciembre de 2027 y anticipó cómo quiere armar el plantel",
-   "link": "https://www.clarin.com/deportes/gustavo-alvarez-presentado-independiente-firmo-diciembre-2027-anticipo-quiere-armar-plantel_0_briMkxCgAe.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-24T23:55:19.132719+00:00"
-  },
-  {
-   "titulo": "Confirmaron las causas de la muerte de Clint Eastwood: de qué murió la leyenda de Hollywood",
-   "link": "https://www.c5n.com/ratingcero/confirmaron-las-causas-la-muerte-clint-eastwood-que-murio-la-leyenda-hollywood-n258034",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-24T23:55:42.603116+00:00"
-  },
-  {
-   "titulo": "Tesla entregó el primer Cybercab a un particular: no tiene volante ni pedales y llegó solo a la casa de su dueño",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/24/tesla-entrego-el-primer-cybercab-a-un-particular-no-tiene-volante-ni-pedales-y-llego-solo-a-la-casa-de-su-dueno/",
-   "categoria": "autos",
-   "cuando": "2026-12-24T23:56:06.702214+00:00"
-  },
-  {
-   "titulo": "Allanaron un pabellón de una cárcel de Córdoba y secuestraron más de 3.000 dosis de cocaína",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/24/allanaron-un-pabellon-de-una-carcel-de-cordoba-y-secuestraron-mas-de-3000-dosis-de-cocaina/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-24T23:56:30.856734+00:00"
-  },
-  {
    "titulo": "Dos provincias denunciaron a Nación por los reiterados cortes de luz: \"Pedimos una auditoría\"",
    "link": "https://www.clarin.com/politica/provincias-denunciaron-nacion-reiterados-cortes-luz-pedimos-auditoria_0_iuBWORkEa0.html",
    "categoria": "politica",
@@ -8994,6 +8922,24 @@
    "link": "https://www.infobae.com/costa-rica/2026/12/28/las-carreras-universitarias-que-mas-titulos-perdieron-en-costa-rica-durante-la-ultima-decada-segun-un-analisis-de-469761-diplomas/",
    "categoria": "internacional",
    "cuando": "2026-12-28T23:52:07.740104+00:00"
+  },
+  {
+   "titulo": "Cómo la Fórmula 1 de los años 90 fue la base de escenas clave en la nueva serie de Harry Potter",
+   "link": "https://www.infobae.com/deportes/2026/12/28/como-la-formula-1-de-los-anos-90-fue-la-base-de-escenas-clave-en-la-nueva-serie-de-harry-potter/",
+   "categoria": "deportes",
+   "cuando": "2026-12-28T23:56:50.291051+00:00"
+  },
+  {
+   "titulo": "El uso irresponsable de pólvora durante un asado habría desatado un incendio forestal en La Koquimba, Nicaragua",
+   "link": "https://www.infobae.com/nicaragua/2026/12/28/el-uso-irresponsable-de-polvora-durante-un-asado-habria-desatado-un-incendio-forestal-en-la-koquimba-nicaragua/",
+   "categoria": "internacional",
+   "cuando": "2026-12-28T23:57:13.391028+00:00"
+  },
+  {
+   "titulo": "A casi un mes de la convocatoria a Elecciones 2027 en Guatemala, tres partidos políticos ya hacen fila para inscribir a sus candidatos",
+   "link": "https://www.infobae.com/guatemala/2026/12/28/a-casi-un-mes-de-la-convocatoria-a-elecciones-2027-en-guatemala-tres-partidos-politicos-ya-hacen-fila-para-inscribir-a-sus-candidatos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-28T23:57:36.385963+00:00"
   }
  ]
 }
