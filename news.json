@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T09:51:01.986257+00:00",
+  "actualizado": "2026-12-28T09:56:00.454330+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,11 +547,11 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Una investigación de la UNLaM analiza cómo la IA podría optimizar el gasto público social",
-        "link": "https://www.ctys.com.ar/una-investigacion-de-la-unlam-analiza-como-la-ia-podria-optimizar-el-gasto-publico-social/",
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
         "imagen": "",
         "fuente": "Agencia CTyS",
-        "fecha": "Fri, 18 Dec 2026 17:08:46 +0000"
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
@@ -582,11 +582,11 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
-        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
         "imagen": "",
         "fuente": "Agencia CTyS",
-        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Periostitis tibial: la lesión que puede afectar a uno de cada cinco corredores y los ejercicios que ayudan a aliviar el dolor",
+        "link": "https://www.infobae.com/salud/2026/12/28/periostitis-tibial-la-lesion-que-puede-afectar-a-uno-de-cada-cinco-corredores-y-los-ejercicios-que-ayudan-a-aliviar-el-dolor/",
+        "imagen": "https://www.infobae.com/resizer/v2/SWQ5FYTJV5DXPMKNJKKJBWNKNQ.png?auth=c7821651935d2f6191e0a8395bf30d71095df0419e37f58ef5c3b37638f45223&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 28 Dec 2026 09:00:01 +0000"
+      },
+      {
         "titulo": "Por qué acostarse demasiado temprano puede dificultar el sueño incluso cuando estamos agotados",
         "link": "https://www.infobae.com/salud/2026/12/28/por-que-acostarse-demasiado-temprano-puede-dificultar-el-sueno-incluso-cuando-estamos-agotados/",
         "imagen": "https://www.infobae.com/resizer/v2/Q7J4A7ZXLFAUDJFXOPM6QQ6CXQ.png?auth=1c6adbefad13b11b85eed26414b99f1983cf17c303495ab360a41e3aaf0b3185&smart=true&width=2752&height=1536",
@@ -791,30 +798,23 @@
         "fecha": "Mon, 28 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Periostitis tibial: la lesión que puede afectar a uno de cada cinco corredores y los ejercicios que ayudan a aliviar el dolor",
-        "link": "https://www.infobae.com/salud/2026/12/28/periostitis-tibial-la-lesion-que-puede-afectar-a-uno-de-cada-cinco-corredores-y-los-ejercicios-que-ayudan-a-aliviar-el-dolor/",
-        "imagen": "https://www.infobae.com/resizer/v2/SWQ5FYTJV5DXPMKNJKKJBWNKNQ.png?auth=c7821651935d2f6191e0a8395bf30d71095df0419e37f58ef5c3b37638f45223&smart=true&width=2752&height=1536",
+        "titulo": "Ejercicios de piernas para ganar masa muscular en las pantorrillas: cuáles son los dos más efectivos",
+        "link": "https://www.infobae.com/salud/2026/12/28/ejercicios-de-piernas-para-ganar-masa-muscular-en-las-pantorrillas-cuales-son-los-dos-mas-efectivos/",
+        "imagen": "https://www.infobae.com/resizer/v2/XX7R3JOLKFD6LM5OYWH56F2V5I.png?auth=2be6cb87e3f0afcfb884ae048c5fd2f58f51e8329f93dbaa10529e1f7033d9a4&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Mon, 28 Dec 2026 09:00:01 +0000"
+        "fecha": "Mon, 28 Dec 2026 09:00:00 +0000"
+      },
+      {
+        "titulo": "Caminar antes o después de comer: qué horario puede ayudar más a bajar de peso",
+        "link": "https://www.infobae.com/salud/2026/12/28/caminar-antes-o-despues-de-comer-que-horario-puede-ayudar-mas-a-bajar-de-peso/",
+        "imagen": "https://www.infobae.com/resizer/v2/UEEJ3A4A2ZA4NGO7LP4QQPIMHI.png?auth=f0d9041759e9f9f82724bfc05363e27672b5c067a2dbc7c02dc1f47d5df0457e&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 28 Dec 2026 09:00:00 +0000"
       },
       {
         "titulo": "Cómo mantener el hábito de hacer ejercicio más allá de enero: las claves para no abandonar",
         "link": "https://www.infobae.com/salud/2026/12/28/como-mantener-el-habito-de-hacer-ejercicio-mas-alla-de-enero-las-claves-para-no-abandonar/",
         "imagen": "https://www.infobae.com/resizer/v2/VLDRWGUTZBDI7DYKW4FULODJKY.png?auth=c05f4849dcf7097311041f8e504cfa4d55b8389280dca1b644b49190c9d63804&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Mon, 28 Dec 2026 09:00:00 +0000"
-      },
-      {
-        "titulo": "El desayuno que combina yogur, nueces y fruta para cuidar el cerebro, el corazón y el intestino",
-        "link": "https://www.infobae.com/salud/2026/12/28/el-desayuno-que-combina-yogur-nueces-y-fruta-para-cuidar-el-cerebro-el-corazon-y-el-intestino/",
-        "imagen": "https://www.infobae.com/resizer/v2/LTZDMQBEIVB2XO4HYY6EINFZ2Q.png?auth=76a6f8b045f014dbbd553fdfdff57c5db5e4e47a8acb757eb272a3e35d636047&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Mon, 28 Dec 2026 09:00:00 +0000"
-      },
-      {
-        "titulo": "Ejercicios de piernas para ganar masa muscular en las pantorrillas: cuáles son los dos más efectivos",
-        "link": "https://www.infobae.com/salud/2026/12/28/ejercicios-de-piernas-para-ganar-masa-muscular-en-las-pantorrillas-cuales-son-los-dos-mas-efectivos/",
-        "imagen": "https://www.infobae.com/resizer/v2/XX7R3JOLKFD6LM5OYWH56F2V5I.png?auth=2be6cb87e3f0afcfb884ae048c5fd2f58f51e8329f93dbaa10529e1f7033d9a4&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 28 Dec 2026 09:00:00 +0000"
       }
