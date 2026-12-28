@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T15:55:51.270729+00:00",
+  "actualizado": "2026-12-28T16:01:49.213953+00:00",
   "categorias": {
     "politica": [
       {
@@ -214,7 +214,7 @@
         "link": "https://www.eldia.com/deportes/conmocion-carlos-chapa-retegui-confirmo-que-tiene-cancer-deportes_1798468011",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Mon, 28 Dec 2026 14:26:51 GMT"
+        "fecha": "Mon, 28 Dec 2026 15:52:53 GMT"
       },
       {
         "titulo": "Messi le respondió a la nena que le escribió una carta pidiendo ayuda para los inundados",
@@ -231,11 +231,18 @@
         "fecha": "Mon, 28 Dec 2026 14:58:44 GMT"
       },
       {
+        "titulo": "Uno por uno, los jugadores de Estudiantes que no se entrenaron en el inicio de la pretemporada",
+        "link": "https://www.0221.com.ar/estudiantes/uno-uno-los-jugadores-estudiantes-que-no-se-entrenaron-el-inicio-la-pretemporada-n139628",
+        "imagen": "https://media.0221.com.ar/p/97206ce04ad8e76803d0dde79e682acd/adjuntos/357/imagenes/100/306/0100306044/1200x630/smart/estudiantes-final-copa-libertadores-2026-ultimo-entrenamiento-1.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Mon, 28 Dec 2026 12:42:00 -0300"
+      },
+      {
         "titulo": "Se confirmó la vuelta de Fernando Zuqui al fútbol argentino y será rival de Estudiantes",
         "link": "https://www.0221.com.ar/estudiantes/se-confirmo-la-vuelta-fernando-zuqui-al-futbol-argentino-y-sera-rival-estudiantes-n139626",
         "imagen": "https://media.0221.com.ar/p/f519a637f972a3e0e024c259970a7af1/adjuntos/357/imagenes/100/155/0100155282/1200x630/smart/estudiantes-gremio-zuquijpg.jpg",
         "fuente": "0221 Deportes",
-        "fecha": "Mon, 28 Dec 2026 12:29:00 -0300"
+        "fecha": "Mon, 28 Dec 2026 12:17:00 -0300"
       },
       {
         "titulo": "Estudiantes comenzó la pretemporada con varias ausencias y novedades en el Country Club de City Bell",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/80090d78c63113061c31d12a5ade37f4/adjuntos/357/imagenes/100/303/0100303526/1200x630/1468x364:1488x384/entrenamiento-estudiantes-medina.png",
         "fuente": "0221 Deportes",
         "fecha": "Mon, 28 Dec 2026 11:25:00 -0300"
-      },
-      {
-        "titulo": "El Bosque internacional: el torneo del que será sede con Gimnasia como protagonista",
-        "link": "https://www.0221.com.ar/gimnasia/el-bosque-internacional-el-torneo-del-que-sera-sede-gimnasia-como-protagonista-n139620",
-        "imagen": "https://media.0221.com.ar/p/c5a153872605f4a6033aef69b689d4ab/adjuntos/357/imagenes/100/259/0100259042/1200x630/smart/bosque-clasico-platense-gimnasia-estudiantes.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Mon, 28 Dec 2026 10:39:00 -0300"
       },
       {
         "titulo": "Ajedrez, dinero y poder: la estrategia empresarial detrás del boom de un juego milenario",
@@ -547,13 +547,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/3ca5f9c64ba043ba4093c267c4d0f7eb/adjuntos/326/imagenes/000/418/0000418801/1200x675/smart/la-funcion-aun-desarrollo-y-cifrada-extremo-extremo.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 20:38:00 -0300"
+      },
+      {
+        "titulo": "Adiós a buscar chat por chat: nueva pantalla de WhatsApp para ver fotos, videos y enlaces",
+        "link": "https://www.infobae.com/tecno/2026/12/28/adios-a-buscar-chat-por-chat-nueva-pantalla-de-whatsapp-para-ver-fotos-videos-y-enlaces/",
+        "imagen": "https://www.infobae.com/resizer/v2/L5XMHJT3NJD4THJZXDQ5LJWFBM.jpg?auth=3185a0dbc7cb74063cf570512d78603fa8fb1ebf5f942084b98409bac72b2c7a&smart=true&width=1920&height=1008",
+        "fuente": "Infobae Tecno",
+        "fecha": "Mon, 28 Dec 2026 15:13:18 +0000"
+      },
+      {
+        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
+        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
