@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T12:25:45.436582+00:00",
+  "actualizado": "2026-12-28T12:31:23.214764+00:00",
   "categorias": {
     "politica": [
       {
@@ -91,7 +91,7 @@
       {
         "titulo": "Donald Trump carga contra la Fed y la acusa de ser \"el mayor y más peligroso enemigo\" de EEUU",
         "link": "https://www.ambito.com/economia/donald-trump-carga-contra-la-fed-y-la-acusa-ser-el-mayor-y-mas-peligroso-enemigo-eeuu-n6360135",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/339f1adc46fe94c6f455e326002bff78/adjuntos/239/imagenes/043/858/0043858286/1200x675/smart/image.png",
         "fuente": "Ámbito",
         "fecha": "Mon, 28 Dec 2026 09:13:00 -0300"
       },
@@ -126,7 +126,7 @@
       {
         "titulo": "El consumo masivo cayó 6,7% en el bimestre octubre-noviembre y acumula una baja del 2,3% en 2026",
         "link": "https://www.ambito.com/economia/el-consumo-masivo-cayo-67-octubre-y-noviembre-y-acumula-una-baja-del-23-2026-n6360132",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/d84ea7cba3306278a86453efeae3017e/adjuntos/239/imagenes/041/508/0041508337/inflacion-supermercados-precios-mayoristas-consumo.jpg",
         "fuente": "Ámbito",
         "fecha": "Mon, 28 Dec 2026 08:53:00 -0300"
       },
@@ -161,7 +161,7 @@
       {
         "titulo": "Salarios vs inflación: qué gremios ganaron y cuáles perdieron poder adquisitivo en 2026",
         "link": "https://www.ambito.com/economia/salarios-vs-inflacion-que-gremios-ganaron-y-cuales-perdieron-poder-adquisitivo-2026-n6360011",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/fa3246383164cd5dc1efa24bd26fb940/adjuntos/239/imagenes/043/719/0043719173/1200x675/smart/itc1toobc_1256x620__1.jpg",
         "fuente": "Ámbito",
         "fecha": "Mon, 28 Dec 2026 07:00:00 -0300"
       },
@@ -175,11 +175,11 @@
     ],
     "deportes": [
       {
-        "titulo": "Edwin van der Sar quedó maravillado con la Patagonia: trekking, escalada y una visita al glaciar Perito Moreno",
-        "link": "https://www.ambito.com/deportes/edwin-van-der-sar-quedo-maravillado-la-patagonia-trekking-escalada-y-una-visita-al-glaciar-perito-moreno-n6360105",
-        "imagen": "",
+        "titulo": "Boca todavía no cerró refuerzos: cómo están las negociaciones y quiénes pueden irse",
+        "link": "https://www.ambito.com/deportes/boca-todavia-no-cerro-refuerzos-como-estan-las-negociaciones-y-quienes-pueden-irse-n6360130",
+        "imagen": "https://media.ambito.com/p/ab56c935b5df18345f1be5dfe47a58a6/adjuntos/239/imagenes/043/858/0043858351/1200x675/smart/riquelme.jpg",
         "fuente": "Ámbito",
-        "fecha": "Mon, 28 Dec 2026 09:00:00 -0300"
+        "fecha": "Mon, 28 Dec 2026 09:29:00 -0300"
       },
       {
         "titulo": "Alejandro Garnacho, el pibe que no tenía techo y hoy busca desesperadamente una puerta de salida",
@@ -231,6 +231,13 @@
         "fecha": "Mon, 28 Dec 2026 08:18:28 GMT"
       },
       {
+        "titulo": "Independiente llamó a Agustín Marchesín y busca meterse en la negociación con Estudiantes",
+        "link": "https://www.0221.com.ar/estudiantes/independiente-llamo-agustin-marchesin-y-busca-meterse-la-negociacion-estudiantes-n139609",
+        "imagen": "https://media.0221.com.ar/p/75e4632b037cc369518478ec28b6651b/adjuntos/357/imagenes/100/309/0100309852/1200x630/1064x383:1084x403/marchesin-boca.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Mon, 28 Dec 2026 09:23:00 -0300"
+      },
+      {
         "titulo": "La salida de Matías Mansilla que podría cambiar los planes de Estudiantes con Edwuin Cetré",
         "link": "https://www.0221.com.ar/estudiantes/la-salida-matias-mansilla-que-podria-cambiar-los-planes-estudiantes-edwuin-cetre-n139605",
         "imagen": "https://media.0221.com.ar/p/1c9c473e9fc50c63648292de288455ea/adjuntos/357/imagenes/100/309/0100309848/1200x630/1155x561:1175x581/mansilla-estudiantes.png",
@@ -245,18 +252,11 @@
         "fecha": "Mon, 28 Dec 2026 08:12:00 -0300"
       },
       {
-        "titulo": "La quinta edición de la Media Maratón de La Plata ya tiene fecha confirmada",
-        "link": "https://www.0221.com.ar/la-plata/la-quinta-edicion-la-media-maraton-la-plata-ya-tiene-fecha-confirmada-n139443",
-        "imagen": "https://media.0221.com.ar/p/3b17ef979cc58778d1bbaf2340cf2565/adjuntos/357/imagenes/100/282/0100282744/1200x630/smart/media-maraton-40.jpeg",
-        "fuente": "0221 Deportes",
-        "fecha": "Mon, 28 Dec 2026 07:45:00 -0300"
-      },
-      {
-        "titulo": "Lanús recibirá público visitante en todos sus partidos durante 2027",
-        "link": "https://www.ambito.com/deportes/lanus-recibira-publico-visitante-todos-sus-partidos-2027-n6360104",
+        "titulo": "Edwin van der Sar quedó maravillado con la Patagonia: trekking, escalada y una visita al glaciar Perito Moreno",
+        "link": "https://www.ambito.com/deportes/edwin-van-der-sar-quedo-maravillado-la-patagonia-trekking-escalada-y-una-visita-al-glaciar-perito-moreno-n6360105",
         "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Mon, 28 Dec 2026 08:29:00 -0300"
+        "fecha": "Mon, 28 Dec 2026 09:00:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -268,11 +268,11 @@
         "fecha": "Mon, 28 Dec 2026 09:01:05 +0000"
       },
       {
-        "titulo": "Doce provincias en alerta amarilla y drama en el NEA: qué espera el AMBA antes de Año Nuevo",
-        "link": "https://www.c5n.com/sociedad/clima-alertas-pronostico-smn-28-diciembre-2026",
+        "titulo": "Se conoce el veredicto contra \"La Toretto\" por atropellar y matar a Walter Armand en La Plata",
+        "link": "https://www.c5n.com/sociedad/juicio-felicitas-alvite-la-toretto-veredicto-crimen-walter-armand-28-diciembre-2026",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Mon, 28 Dec 2026 08:19:00 -0300"
+        "fecha": "Mon, 28 Dec 2026 09:28:00 -0300"
       },
       {
         "titulo": "Discusión y botellazo en el rostro: así fue el salvaje ataque de una mujer a otra en un bar de Villa Gesell",
@@ -289,11 +289,11 @@
         "fecha": "Mon, 28 Dec 2026 05:20:44 +0000"
       },
       {
-        "titulo": "Quini 6: los resultados del sorteo 3.438 del domingo 27 de diciembre de 2026",
-        "link": "https://www.c5n.com/sociedad/quini-6-los-resultados-del-sorteo-3438-del-domingo-27-diciembre-2026-n258221",
+        "titulo": "Doce provincias en alerta amarilla y drama en el NEA: qué espera el AMBA antes de Año Nuevo",
+        "link": "https://www.c5n.com/sociedad/clima-alertas-pronostico-smn-28-diciembre-2026",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 27 Dec 2026 23:32:09 -0300"
+        "fecha": "Mon, 28 Dec 2026 08:19:00 -0300"
       },
       {
         "titulo": "Detuvieron a una madre y a su hija en el marco de una causa por narcotráfico en Córdoba",
@@ -310,11 +310,11 @@
         "fecha": "Sun, 27 Dec 2026 22:22:52 +0000"
       },
       {
-        "titulo": "Lionel Messi le respondió a una nena de 11 años que pidió ayuda para los inundados de Corrientes",
-        "link": "https://www.c5n.com/sociedad/lionel-messi-le-respondio-una-nena-11-anos-que-pidio-ayuda-los-inundados-corrientes-n258218",
+        "titulo": "Quini 6: los resultados del sorteo 3.438 del domingo 27 de diciembre de 2026",
+        "link": "https://www.c5n.com/sociedad/quini-6-los-resultados-del-sorteo-3438-del-domingo-27-diciembre-2026-n258221",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 27 Dec 2026 21:00:35 -0300"
+        "fecha": "Sun, 27 Dec 2026 23:32:09 -0300"
       },
       {
         "titulo": "Murió el femicida de Constanza Navarro, la joven que fue asesinada en Tucumán cuando salía de trabajar",
@@ -331,11 +331,11 @@
         "fecha": "Sun, 27 Dec 2026 21:29:10 +0000"
       },
       {
-        "titulo": "Misiones: viajó desde Buenos Aires en Navidad y quedó detenido por el femicidio de su expareja",
-        "link": "https://www.c5n.com/sociedad/misiones-viajo-buenos-aires-navidad-y-quedo-detenido-el-femicidio-su-expareja-n258207",
+        "titulo": "Lionel Messi le respondió a una nena de 11 años que pidió ayuda para los inundados de Corrientes",
+        "link": "https://www.c5n.com/sociedad/lionel-messi-le-respondio-una-nena-11-anos-que-pidio-ayuda-los-inundados-corrientes-n258218",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sun, 27 Dec 2026 19:50:00 -0300"
+        "fecha": "Sun, 27 Dec 2026 21:00:35 -0300"
       },
       {
         "titulo": "Un hombre lucha por su vida en Rosario tras una pelea con sus vecinos: hay cuatro personas detenidas",
@@ -403,7 +403,7 @@
         "fecha": "Mon, 28 Dec 2026 12:08:51 +0000"
       },
       {
-        "titulo": "EEUU atacó Cuba EN VIVO: Donald Trump confirmó la ofensiva militar con bombardeos y explosiones en La Habana",
+        "titulo": "EEUU atacó Cuba EN VIVO: Donald Trump confirmó que el régimen cubano se contactó tras el ataque a La Habana: \"Quieren hablar\"",
         "link": "https://www.ambito.com/mundo/eeuu-ataque-cuba-la-habana-bombardeo-ofensiva-militar-donald-trump-en-vivo-minuto-a-minuto-28-diciembre",
         "imagen": "https://media.ambito.com/p/b1ed1e8d73bd44d66c8cdcd2ab19f2eb/adjuntos/239/imagenes/043/858/0043858080/1200x675/609x508:629x528/captura-bombardeo-la-habana.jpg",
         "fuente": "Ámbito",
@@ -805,16 +805,16 @@
         "fecha": "Mon, 28 Dec 2026 09:00:01 +0000"
       },
       {
-        "titulo": "Caminar antes o después de comer: qué horario puede ayudar más a bajar de peso",
-        "link": "https://www.infobae.com/salud/2026/12/28/caminar-antes-o-despues-de-comer-que-horario-puede-ayudar-mas-a-bajar-de-peso/",
-        "imagen": "https://www.infobae.com/resizer/v2/UEEJ3A4A2ZA4NGO7LP4QQPIMHI.png?auth=f0d9041759e9f9f82724bfc05363e27672b5c067a2dbc7c02dc1f47d5df0457e&smart=true&width=2752&height=1536",
+        "titulo": "Ejercicios de piernas para ganar masa muscular en las pantorrillas: cuáles son los dos más efectivos",
+        "link": "https://www.infobae.com/salud/2026/12/28/ejercicios-de-piernas-para-ganar-masa-muscular-en-las-pantorrillas-cuales-son-los-dos-mas-efectivos/",
+        "imagen": "https://www.infobae.com/resizer/v2/XX7R3JOLKFD6LM5OYWH56F2V5I.png?auth=2be6cb87e3f0afcfb884ae048c5fd2f58f51e8329f93dbaa10529e1f7033d9a4&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 28 Dec 2026 09:00:00 +0000"
       },
       {
-        "titulo": "Ejercicios de piernas para ganar masa muscular en las pantorrillas: cuáles son los dos más efectivos",
-        "link": "https://www.infobae.com/salud/2026/12/28/ejercicios-de-piernas-para-ganar-masa-muscular-en-las-pantorrillas-cuales-son-los-dos-mas-efectivos/",
-        "imagen": "https://www.infobae.com/resizer/v2/XX7R3JOLKFD6LM5OYWH56F2V5I.png?auth=2be6cb87e3f0afcfb884ae048c5fd2f58f51e8329f93dbaa10529e1f7033d9a4&smart=true&width=2752&height=1536",
+        "titulo": "Caminar antes o después de comer: qué horario puede ayudar más a bajar de peso",
+        "link": "https://www.infobae.com/salud/2026/12/28/caminar-antes-o-despues-de-comer-que-horario-puede-ayudar-mas-a-bajar-de-peso/",
+        "imagen": "https://www.infobae.com/resizer/v2/UEEJ3A4A2ZA4NGO7LP4QQPIMHI.png?auth=f0d9041759e9f9f82724bfc05363e27672b5c067a2dbc7c02dc1f47d5df0457e&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 28 Dec 2026 09:00:00 +0000"
       }
@@ -846,7 +846,7 @@
         "link": "https://www.eldia.com/politica-y-economia/milei-respaldo-el-ataque-de-eeuu-contra-cuba-imperativo-categorico-politica-y-economia_1798460567",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Mon, 28 Dec 2026 12:22:47 GMT"
+        "fecha": "Mon, 28 Dec 2026 12:28:06 GMT"
       },
       {
         "titulo": "La quinta edición de la Media Maratón de La Plata ya tiene fecha confirmada",
