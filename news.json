@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T14:35:50.751250+00:00",
+  "actualizado": "2026-12-28T14:40:59.006289+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "\"Bloqueo criminal\": Cristina Kirchner condenó el ataque de Estados Unidos a Cuba y apuntó contra Donald Trump",
         "link": "https://www.c5n.com/politica/bloqueo-criminal-cristina-kirchner-condeno-el-ataque-estados-unidos-cuba-y-apunto-contra-donald-trump-n258247",
-        "imagen": "https://media.c5n.com/p/0a78618f2114fe9bc9de2f6fc8febf41/adjuntos/326/imagenes/000/419/0000419145/cristina-trump.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 28 Dec 2026 10:26:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Javier Milei viaja a Estados Unidos para reunirse con Donald Trump en plena escalada bélica con Cuba",
         "link": "https://www.c5n.com/politica/javier-milei-viaja-estados-unidos-reunirse-donald-trump-plena-escalada-belica-cuba-n258244",
-        "imagen": "https://media.c5n.com/p/b9f2365a9dab90412fd5d8c1e15a687a/adjuntos/326/imagenes/000/358/0000358524/1200x675/smart/javier-milei-viaje-vuelo-aeropuerto-avion.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Mon, 28 Dec 2026 10:14:00 -0300"
       },
@@ -114,7 +114,7 @@
         "link": "https://www.infobae.com/economia/2026/12/28/caputo-consiguio-otros-usd-250-millones-de-un-organismo-multilateral-justo-antes-del-vencimiento-de-enero/",
         "imagen": "https://www.infobae.com/resizer/v2/Y4DQ53D3HJETPMTMO4VYFUZRCA.jpeg?auth=bf6fa9ac1fbcf10e6a1efe75c36ba618dd59bb2ff01fab6c1e325185adfa36e7&smart=true&width=1600&height=1066",
         "fuente": "Infobae",
-        "fecha": "Mon, 28 Dec 2026 14:30:40 +0000"
+        "fecha": "Mon, 28 Dec 2026 14:35:36 +0000"
       },
       {
         "titulo": "Crisis en los comedores populares por el ajuste de Macri y Milei",
@@ -196,11 +196,11 @@
         "fecha": "Mon, 28 Dec 2026 10:15:00 -0300"
       },
       {
-        "titulo": "La respuesta del padre de Rodrigo De Paul a los que difunden teorías conspirativas por la caída de Argentina en la final del Mundial",
-        "link": "https://www.infobae.com/deportes/2026/07/21/la-respuesta-del-padre-de-rodrigo-de-paul-a-los-que-difunden-teorias-conspirativas-por-la-caida-de-argentina-en-la-final-del-mundial/",
-        "imagen": "https://www.infobae.com/resizer/v2/WDPZ4PAPPZHR3AO44XHAM442ZM.png?auth=a06e9ca65b8a0019034825f09265ba99809ec1dc224f93e93fe92cfbdc40e4c6&smart=true&width=2752&height=1536",
+        "titulo": "El día que Messi le hizo 4 goles en 15 minutos a un equipo del entrenador de la selección española con 16 años",
+        "link": "https://www.infobae.com/deportes/2026/07/18/el-dia-que-messi-le-hizo-4-goles-en-15-minutos-a-un-equipo-del-entrenador-de-la-seleccion-espanola-con-16-anos/",
+        "imagen": "https://www.infobae.com/resizer/v2/MFJWMW6C2BCXBF3HWX55X3UA4A.jpg?auth=7847fbc69c5979c785a26e711cd6f5141b405dbf38927feaf07c5df8cdca9f47&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Mon, 28 Dec 2026 14:28:20 +0000"
+        "fecha": "Mon, 28 Dec 2026 14:38:46 +0000"
       },
       {
         "titulo": "Encuesta Olé: ¿quién completa el podio del deporte argentino 2026 con Faustino Oro y Paredes?",
@@ -798,13 +798,6 @@
         "fecha": "Mon, 28 Dec 2026 10:27:10 +0000"
       },
       {
-        "titulo": "Periostitis tibial: la lesión que puede afectar a uno de cada cinco corredores y los ejercicios que ayudan a aliviar el dolor",
-        "link": "https://www.infobae.com/salud/2026/12/28/periostitis-tibial-la-lesion-que-puede-afectar-a-uno-de-cada-cinco-corredores-y-los-ejercicios-que-ayudan-a-aliviar-el-dolor/",
-        "imagen": "https://www.infobae.com/resizer/v2/SWQ5FYTJV5DXPMKNJKKJBWNKNQ.png?auth=c7821651935d2f6191e0a8395bf30d71095df0419e37f58ef5c3b37638f45223&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Mon, 28 Dec 2026 09:00:01 +0000"
-      },
-      {
         "titulo": "Por qué acostarse demasiado temprano puede dificultar el sueño incluso cuando estamos agotados",
         "link": "https://www.infobae.com/salud/2026/12/28/por-que-acostarse-demasiado-temprano-puede-dificultar-el-sueno-incluso-cuando-estamos-agotados/",
         "imagen": "https://www.infobae.com/resizer/v2/Q7J4A7ZXLFAUDJFXOPM6QQ6CXQ.png?auth=1c6adbefad13b11b85eed26414b99f1983cf17c303495ab360a41e3aaf0b3185&smart=true&width=2752&height=1536",
@@ -815,6 +808,13 @@
         "titulo": "La escarola, la hoja amarga que suma fibra y potasio con pocas calorías",
         "link": "https://www.infobae.com/salud/2026/12/28/la-escarola-la-hoja-amarga-que-suma-fibra-y-potasio-con-pocas-calorias/",
         "imagen": "https://www.infobae.com/resizer/v2/S34TXRQALZHJJKT7RCNY2GCHU4.png?auth=1ec8a895b3b5eca1f34a5f6583b507a2361d03b62b9d486aeab0c1d5abff02ce&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Mon, 28 Dec 2026 09:00:01 +0000"
+      },
+      {
+        "titulo": "Periostitis tibial: la lesión que puede afectar a uno de cada cinco corredores y los ejercicios que ayudan a aliviar el dolor",
+        "link": "https://www.infobae.com/salud/2026/12/28/periostitis-tibial-la-lesion-que-puede-afectar-a-uno-de-cada-cinco-corredores-y-los-ejercicios-que-ayudan-a-aliviar-el-dolor/",
+        "imagen": "https://www.infobae.com/resizer/v2/SWQ5FYTJV5DXPMKNJKKJBWNKNQ.png?auth=c7821651935d2f6191e0a8395bf30d71095df0419e37f58ef5c3b37638f45223&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Mon, 28 Dec 2026 09:00:01 +0000"
       }
