@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "El arzobispo de La Plata llamó a cuidar a los más vulnerables durante la misa de Nochebuena",
-   "link": "https://www.0221.com.ar/la-plata/el-arzobispo-la-plata-llamo-cuidar-los-mas-vulnerables-la-misa-nochebuena-n139518",
-   "categoria": "local",
-   "cuando": "2026-12-25T18:36:53.599941+00:00"
-  },
-  {
-   "titulo": "Santiago Arzamendia se va de Estudiantes: ¿dónde seguirá su carrera?",
-   "link": "https://www.0221.com.ar/estudiantes/santiago-arzamendia-se-va-estudiantes-donde-seguira-su-carrera-n139520",
-   "categoria": "deportes",
-   "cuando": "2026-12-25T18:41:39.757957+00:00"
-  },
   {
    "titulo": "Comenzó el sueño de la Ciudad Deportiva de Independiente: cómo será el proyecto",
    "link": "https://www.ole.com.ar/independiente/independiente-sergioaguero-lucianonakis-villadominico-ciudaddeportiva_0_ubmO9KcCQa.html",
@@ -9744,6 +9732,24 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/29/motochorros-asesinaron-a-un-joven-que-iba-a-trabajar-en-la-matanza-estan-profugos/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-29T18:37:33.909459+00:00"
+  },
+  {
+   "titulo": "Conductor perdió la vida tras estrellarse contra un muro, en un año marcado por los siniestros viales en El Salvador",
+   "link": "https://www.infobae.com/el-salvador/2026/12/29/conductor-perdio-la-vida-tras-estrellarse-contra-un-muro-en-un-ano-marcado-por-los-siniestros-viales-en-el-salvador/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T18:41:55.226933+00:00"
+  },
+  {
+   "titulo": "Incendio en La Koquimba se reactivó y ya consumió 15 manzanas en Dipilto, Nicaragua",
+   "link": "https://www.infobae.com/nicaragua/2026/12/29/incendio-en-la-koquimba-se-reactivo-y-ya-consumio-15-manzanas-en-dipilto-nicaragua/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T18:42:18.111926+00:00"
+  },
+  {
+   "titulo": "El presidente dominicano viaja a Florida por reunión del Escudo de las Américas en medio de la tensión entre Estados Unidos y Cuba",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/29/el-presidente-dominicano-viaja-a-florida-por-reunion-del-escudo-de-las-americas-en-medio-de-la-tension-entre-estados-unidos-y-cuba/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T18:42:41.451643+00:00"
   }
  ]
 }
