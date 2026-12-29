@@ -1,30 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "Nutricionistas y entrenadores detallaron 12 comidas ricas en proteínas para favorecer el crecimiento muscular",
-   "link": "https://www.infobae.com/salud/2026/12/25/nutricionistas-y-entrenadores-detallaron-12-comidas-ricas-en-proteinas-para-favorecer-el-crecimiento-muscular/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-25T09:02:25.426541+00:00"
-  },
-  {
-   "titulo": "Hipertensión arterial: cómo iniciar una rutina de ejercicio sin exigir de más al corazón",
-   "link": "https://www.infobae.com/salud/2026/12/25/hipertension-arterial-como-iniciar-una-rutina-de-ejercicio-sin-exigir-de-mas-al-corazon/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-25T09:02:49.511282+00:00"
-  },
-  {
-   "titulo": "Cuál es el hábito avalado por oncólogos para reducir el riesgo de cáncer colorrectal y que pocos asocian con la prevención",
-   "link": "https://www.infobae.com/salud/2026/12/25/cual-es-el-habito-avalado-por-oncologos-para-reducir-el-riesgo-de-cancer-colorrectal-y-que-pocos-asocian-con-la-prevencion/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-25T09:03:15.178216+00:00"
-  },
-  {
-   "titulo": "Un paleontólogo australiano usó mapas turísticos de Texas para reconstruir el andar de un dinosaurio de 110 millones de años",
-   "link": "https://www.infobae.com/america/ciencia-america/2026/12/25/un-paleontologo-australiano-uso-mapas-turisticos-de-texas-para-reconstruir-el-andar-de-un-dinosaurio-de-110-millones-de-anos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T09:06:37.290768+00:00"
-  },
   {
    "titulo": "Un estudio identificó las tres zonas del área que concentran más peligro en los córners",
    "link": "https://www.infobae.com/deportes/2026/12/25/un-estudio-identifico-las-tres-zonas-del-area-que-concentran-mas-peligro-en-los-corners/",
@@ -9048,6 +9024,24 @@
    "link": "https://www.infobae.com/politica/2026/12/29/el-gobierno-autorizo-la-recontratacion-de-empleados-publicos-que-hayan-sido-desvinculados-pero-impuso-estrictas-condiciones/",
    "categoria": "politica",
    "cuando": "2026-12-29T08:26:30.686848+00:00"
+  },
+  {
+   "titulo": "Así los científicos del MIT transforman residuos plásticos en vitaminas y proteínas comestibles",
+   "link": "https://www.infobae.com/tecno/2026/12/29/asi-los-cientificos-del-mit-transforman-residuos-plasticos-en-vitaminas-y-proteinas-comestibles/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T09:07:07.103134+00:00"
+  },
+  {
+   "titulo": "Cómo funciona la IA que podría anticipar la fecha de parto tras una simple ecografía",
+   "link": "https://www.infobae.com/tecno/2026/12/29/como-funciona-la-ia-que-podria-anticipar-la-fecha-de-parto-tras-una-simple-ecografia/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-29T09:07:31.473224+00:00"
+  },
+  {
+   "titulo": "Cómo el azúcar daña el colágeno y qué consecuencias tiene para la piel y las arterias",
+   "link": "https://www.infobae.com/salud/2026/12/29/como-el-azucar-dana-el-colageno-y-que-consecuencias-tiene-para-la-piel-y-las-arterias/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-29T09:07:54.666903+00:00"
   }
  ]
 }
