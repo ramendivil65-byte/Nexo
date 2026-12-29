@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Cómo consumir manzanilla para aliviar los malestares digestivos después de Navidad",
-   "link": "https://www.infobae.com/salud/2026/12/25/como-consumir-manzanilla-para-aliviar-los-malestares-digestivos-despues-de-navidad/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-25T15:22:11.779185+00:00"
-  },
-  {
-   "titulo": "El partido de Daniel Noboa se acerca a conquistar Guayaquil tras el rechazo de una impugnación del correísmo",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/25/el-partido-de-daniel-noboa-se-acerca-a-conquistar-guayaquil-tras-el-rechazo-de-una-impugnacion-del-correismo/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T15:22:35.088217+00:00"
-  },
   {
    "titulo": "Parricidio en La Plata: discutió con su padre en Nochebuena, lo mató a puñaladas y quedó detenido",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/parricidio-en-la-plata-discutio-con-su-padre-en-nochebuena-lo-mato-a-punaladas-y-quedo-detenido/",
@@ -9522,6 +9510,18 @@
    "link": "https://www.clarin.com/new-york-times-international-weekly/imagenes-satelitales-muestran-edificios-instalacion-naval-resultaron-danados-destruidos_0_rYEWYMJk4v.html",
    "categoria": "internacional",
    "cuando": "2026-12-29T15:24:21.593669+00:00"
+  },
+  {
+   "titulo": "Posible hackeo: una de las principales billeteras cripto de la Argentina lleva 38 horas sin permitir retiros de sus usuarios",
+   "link": "https://www.infobae.com/economia/2026/12/29/posible-hackeo-una-de-las-principales-billeteras-cripto-de-la-argentina-lleva-38-horas-sin-permitir-retiros-de-sus-usuarios/",
+   "categoria": "economia",
+   "cuando": "2026-12-29T15:26:38.276309+00:00"
+  },
+  {
+   "titulo": "Financiamiento universitario: el Presupuesto 2027 modificó el escenario en Tribunales y la Justicia declaró abstracto el reclamo de las universidades",
+   "link": "https://www.ambito.com/politica/financiamiento-universitario-el-presupuesto-2027-modifico-el-escenario-tribunales-y-la-justicia-declaro-abstracto-el-reclamo-las-universidades-n6360564",
+   "categoria": "politica",
+   "cuando": "2026-12-29T15:27:03.229017+00:00"
   }
  ]
 }
