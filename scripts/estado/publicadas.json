@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Autoridades desarticulan red de vigilancia criminal en Escuintla y zona 6 de la ciudad capital de Guatemala",
-   "link": "https://www.infobae.com/guatemala/2026/12/25/autoridades-desarticulan-red-de-vigilancia-criminal-en-escuintla-y-zona-6-de-la-ciudad-capital-de-guatemala/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T20:26:32.220382+00:00"
-  },
-  {
-   "titulo": "Los impresionantes números de Nacho Fernández que lo pusieron en la cima del fútbol argentino",
-   "link": "https://www.0221.com.ar/gimnasia/los-impresionantes-numeros-nacho-fernandez-que-lo-pusieron-la-cima-del-futbol-argentino-n139525",
-   "categoria": "deportes",
-   "cuando": "2026-12-25T20:26:56.719737+00:00"
-  },
   {
    "titulo": "Preocupación por la salud de Pity Álvarez: lo trasladaron a un instituto de alta complejidad",
    "link": "https://www.c5n.com/ratingcero/preocupacion-la-salud-pity-alvarez-lo-trasladaron-un-instituto-alta-complejidad-n258077",
@@ -9942,6 +9930,24 @@
    "link": "https://www.c5n.com/sociedad/quien-era-y-que-se-dedicaba-la-esposa-del-futbolista-mexicano-fallecida-inesperadamente-n258357",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-29T20:26:56.555047+00:00"
+  },
+  {
+   "titulo": "La muerte de Johana Ramallo: cuestionan al juez por limitar el peritaje al celular de un testigo clave",
+   "link": "https://www.0221.com.ar/la-plata/la-muerte-johana-ramallo-cuestionan-al-juez-limitar-el-peritaje-al-celular-un-testigo-clave-n139696",
+   "categoria": "local",
+   "cuando": "2026-12-29T20:32:17.005148+00:00"
+  },
+  {
+   "titulo": "Votación falsa, “te mandé un código por error” y tarjeta navideña con regalo trucho: 7 estafas que circularon por WhatsApp este año",
+   "link": "https://www.infobae.com/economia/2026/12/29/votacion-falsa-te-mande-un-codigo-por-error-y-tarjeta-navidena-con-regalo-trucho-7-estafas-que-circularon-por-whatsapp-este-ano/",
+   "categoria": "economia",
+   "cuando": "2026-12-29T20:32:40.943403+00:00"
+  },
+  {
+   "titulo": "Última reunión del año en el predio de la AFA: qué temas se trataron y quiénes estuvieron presentes",
+   "link": "https://www.ole.com.ar/futbol-primera/ultima-reunion-ano-predio-afa-lionel-andres-messi-tapia-toviggino-clubes-derechos-televisivos_0_ItBiMs6LA1.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-29T20:33:04.312577+00:00"
   }
  ]
 }
