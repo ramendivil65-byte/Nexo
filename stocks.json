@@ -1,65 +1,70 @@
 {
-  "actualizado": "2026-12-28T21:50:50.141169+00:00",
+  "actualizado": "2026-12-29T21:40:54.635549+00:00",
   "merval": {
-    "subas": [],
-    "bajas": [
+    "subas": [
       {
-        "simbolo": "CRESY",
-        "porcentaje": -3.2445
+        "simbolo": "YPF",
+        "porcentaje": 0.9273939
       },
       {
         "simbolo": "PAM",
-        "porcentaje": -2.12268
+        "porcentaje": 0.90806875
       },
       {
         "simbolo": "TX",
-        "porcentaje": -0.73101872
+        "porcentaje": 0.45334659
+      },
+      {
+        "simbolo": "CRESY",
+        "porcentaje": 0.11962134
+      }
+    ],
+    "bajas": [
+      {
+        "simbolo": "BMA",
+        "porcentaje": -1.08604
+      },
+      {
+        "simbolo": "GGAL",
+        "porcentaje": -0.94073188
+      },
+      {
+        "simbolo": "SUPV",
+        "porcentaje": -0.90909091
       },
       {
         "simbolo": "BBAR",
-        "porcentaje": -0.69790326
-      },
-      {
-        "simbolo": "BMA",
-        "porcentaje": -0.5532297
+        "porcentaje": -0.80321208
       }
     ]
   },
   "dowjones": {
     "subas": [
       {
-        "simbolo": "KO",
-        "porcentaje": 0.81853582
-      },
-      {
         "simbolo": "MCD",
-        "porcentaje": 0.28568698
-      },
-      {
-        "simbolo": "NVDA",
-        "porcentaje": 0.028198044
+        "porcentaje": 0.77828785
       }
     ],
     "bajas": [
       {
-        "simbolo": "MSFT",
-        "porcentaje": -0.63433372
+        "simbolo": "NVDA",
+        "porcentaje": -1.2337
       },
       {
-        "simbolo": "AAPL",
-        "porcentaje": -0.54966423
+        "simbolo": "MSFT",
+        "porcentaje": -0.4075679
       },
       {
         "simbolo": "CAT",
-        "porcentaje": -0.40253678
+        "porcentaje": -0.39569636
       },
       {
         "simbolo": "HD",
-        "porcentaje": -0.24368158
+        "porcentaje": -0.36193085
       },
       {
-        "simbolo": "JPM",
-        "porcentaje": -0.0080237228
+        "simbolo": "KO",
+        "porcentaje": -0.1633974
       }
     ]
   }
