@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T11:31:18.429304+00:00",
+  "actualizado": "2026-12-29T11:35:40.681118+00:00",
   "categorias": {
     "politica": [
       {
@@ -291,7 +291,7 @@
       {
         "titulo": "Continúa la búsqueda de Facundo Herrera, el joven que cayó de un yate en el río Luján",
         "link": "https://www.c5n.com/sociedad/facundo-herrera-busqueda-rio-tigre-29-diciembre-2026",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/bcac06933022f201bfbf37433d9a1c24/adjuntos/326/imagenes/000/419/0000419304/1200x675/smart/facundo-herrera-desaparecido-rio-lujan-28-diciembre-2026.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 07:54:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Buenos Aires bajo alerta por tormentas: cuándo llega el último tormentón del año y bajará la temperatura",
         "link": "https://www.c5n.com/sociedad/buenos-aires-alerta-tormentas-cuando-llega-el-ultimo-tormenton-del-ano-y-bajara-la-temperatura-n258286",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/74ee3083464ad34915c5ba3bbe4c4cce/adjuntos/326/imagenes/000/416/0000416776/tormentas-buenos-aires.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 07:08:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/3ca5f9c64ba043ba4093c267c4d0f7eb/adjuntos/326/imagenes/000/418/0000418801/1200x675/smart/la-funcion-aun-desarrollo-y-cifrada-extremo-extremo.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 20:38:00 -0300"
-      },
-      {
-        "titulo": "Google Chrome incorpora una función para solicitar que las páginas web no vendan tus datos",
-        "link": "https://www.infobae.com/tecno/2026/12/29/google-chrome-incorpora-una-funcion-para-solicitar-que-las-paginas-web-no-vendan-tus-datos/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZMQPRPQVGNBT7PVTX47FAVUIKA.png?auth=c355950798df40e248d2192fabcd14f204498fb87b378ac2b547728ce26c8b11&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Tue, 29 Dec 2026 05:19:58 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
