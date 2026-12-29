@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Decirle “te quiero” a un agente de IA tiene consecuencias que no conoces en tareas complejas",
-   "link": "https://www.infobae.com/tecno/2026/12/25/decirle-te-quiero-a-un-agente-de-ia-tiene-consecuencias-que-no-conoces-en-tareas-complejas/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-25T03:11:47.840474+00:00"
-  },
   {
    "titulo": "Cómo escribir símbolos y caracteres especiales en Windows usando la tecla Alt: guía de códigos",
    "link": "https://www.infobae.com/tecno/2026/12/25/como-escribir-simbolos-y-caracteres-especiales-en-windows-usando-la-tecla-alt-guia-de-codigos/",
@@ -8928,6 +8922,12 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/29/interrumpieron-una-ceremonia-con-ayahuasca-en-el-predio-cordobes-donde-estuvo-facundo-conte-y-desarticularon-dos-bandas-narco/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-29T03:12:35.891462+00:00"
+  },
+  {
+   "titulo": "Lejos de la elite mundial: en el fútbol argentino, el techo del gol en 2026 apenas llegó a 20",
+   "link": "https://www.clarin.com/deportes/lejos-elite-mundial-futbol-argentino-techo-gol-2026-apenas-llego-20_0_qAy5qHtOHh.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-29T03:17:09.298221+00:00"
   }
  ]
 }
