@@ -1,24 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Vicepresidente de Nvidia tuvo que prometer no sacar de EE. UU. una GPU que le compró a su hijo",
-   "link": "https://www.infobae.com/tecno/2026/12/25/vicepresidente-de-nvidia-tuvo-que-prometer-no-sacar-de-ee-uu-una-gpu-que-le-compro-a-su-hijo/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-25T18:46:54.189520+00:00"
-  },
-  {
-   "titulo": "El turismo ruso en Cuba se desplomó más del 99% en un año y la industria descarta una recuperación a corto plazo",
-   "link": "https://www.infobae.com/cuba/2026/12/25/el-turismo-ruso-en-cuba-se-desplomo-mas-del-99-en-un-ano-y-la-industria-descarta-una-recuperacion-a-corto-plazo/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T18:47:18.419433+00:00"
-  },
-  {
-   "titulo": "Cuatro campeones del mundo con la Selección argentina compartieron la Nochebuena: quiénes fueron",
-   "link": "https://www.ambito.com/deportes/cuatro-campeones-del-mundo-la-seleccion-argentina-compartieron-la-nochebuena-quienes-fueron-n6359721",
-   "categoria": "deportes",
-   "cuando": "2026-12-25T18:47:42.059228+00:00"
-  },
   {
    "titulo": "Navidad de luto en Panamá: hallan sin vida a una adolescente desaparecida de 14 años y a un hombre dentro de un vehículo",
    "link": "https://www.infobae.com/panama/2026/12/25/navidad-de-luto-en-panama-hallan-sin-vida-a-una-adolescente-desaparecida-de-14-anos-y-a-un-hombre-dentro-de-un-vehiculo/",
@@ -9762,6 +9744,36 @@
    "link": "https://www.infobae.com/politica/2026/12/29/una-apelacion-busca-frenar-al-danstar-pero-el-buque-podria-zarpar-a-malvinas-antes-de-que-la-corte-se-pronuncie/",
    "categoria": "politica",
    "cuando": "2026-12-29T18:47:42.064286+00:00"
+  },
+  {
+   "titulo": "CONADEH denuncia incumplimiento de recomendaciones a Honduras por conflicto minero",
+   "link": "https://www.infobae.com/honduras/2026/12/29/conadeh-denuncia-incumplimiento-de-recomendaciones-a-honduras-por-conflicto-minero/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T18:52:00.521634+00:00"
+  },
+  {
+   "titulo": "Cómo tomar las mejores fotos de Año Nuevo con el celular usando tres configuraciones sencillas",
+   "link": "https://www.infobae.com/tecno/2026/12/29/como-tomar-las-mejores-fotos-de-ano-nuevo-con-el-celular-usando-tres-configuraciones-sencillas/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-29T18:52:23.761757+00:00"
+  },
+  {
+   "titulo": "Crimen en Mar del Plata: mataron a un empleado municipal durante una violenta salidera bancaria",
+   "link": "https://www.c5n.com/sociedad/crimen-mar-del-plata-mataron-un-empleado-municipal-una-violenta-salidera-bancaria-n258347",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-29T18:52:46.134194+00:00"
+  },
+  {
+   "titulo": "Quienes usan sus vehículos para trabajar en EEUU tendrán una nueva deducción desde enero de 2027",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/29/quienes-usan-sus-vehiculos-para-trabajar-en-eeuu-tendran-una-nueva-deduccion-desde-enero-de-2027/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T18:53:09.213513+00:00"
+  },
+  {
+   "titulo": "A qué hora llega el diluvio al AMBA, con lluvias y tormentas, que bajará casi 10 grados la temperatura",
+   "link": "https://www.c5n.com/sociedad/a-que-hora-llega-el-diluvio-al-amba-lluvias-y-tormentas-que-bajara-casi-10-grados-la-temperatura-n258346",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-29T18:53:32.417100+00:00"
   }
  ]
 }
