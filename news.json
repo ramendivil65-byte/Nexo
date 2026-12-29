@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T10:25:45.420526+00:00",
+  "actualizado": "2026-12-29T10:31:19.014340+00:00",
   "categorias": {
     "politica": [
       {
@@ -217,11 +217,11 @@
         "fecha": "Tue, 29 Dec 2026 08:05:30 GMT"
       },
       {
-        "titulo": "¿Qué falta para que firmen los refuerzos?",
+        "titulo": "¿Qué falta para que firmen los refuerzos de Estudiantes?",
         "link": "https://www.eldia.com/deportes/en-estudiantes-aguardan-por-agustin-marchesin-y-jorge-rodriguez-deportes_1798502168",
         "imagen": "",
         "fuente": "El Día Deportes",
-        "fecha": "Tue, 29 Dec 2026 08:02:08 GMT"
+        "fecha": "Tue, 29 Dec 2026 10:11:33 GMT"
       },
       {
         "titulo": "Por ahora, lo de Tiago Palacios a Boca está frío",
@@ -270,7 +270,7 @@
       {
         "titulo": "Buenos Aires bajo alerta por tormentas: cuándo llega el último tormentón del año y bajará la temperatura",
         "link": "https://www.c5n.com/sociedad/buenos-aires-alerta-tormentas-cuando-llega-el-ultimo-tormenton-del-ano-y-bajara-la-temperatura-n258286",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/74ee3083464ad34915c5ba3bbe4c4cce/adjuntos/326/imagenes/000/416/0000416776/tormentas-buenos-aires.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 07:08:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "A qué hora llega el tormentón previo a Fin de Año que bajará bruscamente la temperatura en el AMBA",
         "link": "https://www.c5n.com/sociedad/a-que-hora-llega-el-tormenton-previo-fin-ano-que-bajara-bruscamente-la-temperatura-el-amba-n258275",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/dc28c7827c6e955179c3b456ff973bc2/adjuntos/326/imagenes/000/418/0000418188/tormentas-lluvias-buenos-aires.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 28 Dec 2026 23:25:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Seis semáforos en rojo a 90 kilómetros por hora: los excesos que sentenciaron a La Toretto",
         "link": "https://www.c5n.com/sociedad/seis-semaforos-rojo-90-kilometros-hora-los-excesos-que-sentenciaron-la-toretto-n258271",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/185e62ea655426fa42bea1ce8d6f6482/adjuntos/326/imagenes/000/419/0000419232/1200x675/smart/choque-la-toretto.png",
         "fuente": "C5N",
         "fecha": "Mon, 28 Dec 2026 15:56:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "\"Conducción salvaje\" y \"claro desprecio por la vida\": el fallo del Tribunal para condenar a \"La Toretto\"",
         "link": "https://www.c5n.com/sociedad/conduccion-salvaje-y-claro-desprecio-la-vida-el-fallo-del-tribunal-condenar-la-toretto-n258269",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ffd5af6bfe68f9c3306adea4adc0c40f/adjuntos/326/imagenes/000/419/0000419230/1200x675/smart/felicitas-alvite-toretto-tribunal-oral-criminal-la-plata-n2-28-diciembre-2026.jpg",
         "fuente": "C5N",
         "fecha": "Mon, 28 Dec 2026 14:52:12 -0300"
       },
@@ -533,9 +533,9 @@
         "fecha": "Mon, 28 Dec 2026 12:18:51 -0300"
       },
       {
-        "titulo": "Así los científicos del MIT transforman residuos plásticos en vitaminas y proteínas comestibles",
-        "link": "https://www.infobae.com/tecno/2026/12/29/asi-los-cientificos-del-mit-transforman-residuos-plasticos-en-vitaminas-y-proteinas-comestibles/",
-        "imagen": "https://www.infobae.com/resizer/v2/7L35S44V7NH2LMJEHETAYQ4RTA.png?auth=24eb77f5c6402e2e21efbcb2186b7d66221aea48a39d90566fd73a856faa8f0a&smart=true&width=2752&height=1536",
+        "titulo": "Cómo funciona la IA que podría anticipar la fecha de parto tras una simple ecografía",
+        "link": "https://www.infobae.com/tecno/2026/12/29/como-funciona-la-ia-que-podria-anticipar-la-fecha-de-parto-tras-una-simple-ecografia/",
+        "imagen": "https://www.infobae.com/resizer/v2/GTFPQJYYZFCZBG5OXGVYHCFW3Q.png?auth=d3117b2f25b59f1d87372157b4a4258bf871327c831a0e5f48e62b505b05a135&smart=true&width=2752&height=1536",
         "fuente": "Infobae Tecno",
         "fecha": "Tue, 29 Dec 2026 09:00:01 +0000"
       },
@@ -568,9 +568,9 @@
         "fecha": "Sun, 27 Dec 2026 14:39:00 -0300"
       },
       {
-        "titulo": "Cómo funciona la IA que podría anticipar la fecha de parto tras una simple ecografía",
-        "link": "https://www.infobae.com/tecno/2026/12/29/como-funciona-la-ia-que-podria-anticipar-la-fecha-de-parto-tras-una-simple-ecografia/",
-        "imagen": "https://www.infobae.com/resizer/v2/GTFPQJYYZFCZBG5OXGVYHCFW3Q.png?auth=d3117b2f25b59f1d87372157b4a4258bf871327c831a0e5f48e62b505b05a135&smart=true&width=2752&height=1536",
+        "titulo": "Así los científicos del MIT transforman residuos plásticos en vitaminas y proteínas comestibles",
+        "link": "https://www.infobae.com/tecno/2026/12/29/asi-los-cientificos-del-mit-transforman-residuos-plasticos-en-vitaminas-y-proteinas-comestibles/",
+        "imagen": "https://www.infobae.com/resizer/v2/7L35S44V7NH2LMJEHETAYQ4RTA.png?auth=24eb77f5c6402e2e21efbcb2186b7d66221aea48a39d90566fd73a856faa8f0a&smart=true&width=2752&height=1536",
         "fuente": "Infobae Tecno",
         "fecha": "Tue, 29 Dec 2026 09:00:01 +0000"
       },
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "El Año Nuevo Chino 2027 ya tiene fecha en La Plata y será la edición más grande de su historia",
-        "link": "https://www.0221.com.ar/la-plata/el-ano-nuevo-chino-2027-ya-tiene-fecha-la-plata-y-sera-la-edicion-mas-grande-su-historia-n139658",
-        "imagen": "https://media.0221.com.ar/p/e0fdc5cd3a5a2608a23cc70f07507405/adjuntos/357/imagenes/100/139/0100139370/1200x630/1588x735:1608x755/ano-nuevo-chino-el-bosque-12jpg.jpg",
+        "titulo": "El mapa de los muñecos de fin de año que se preparan en La Plata para recibir el 2027",
+        "link": "https://www.0221.com.ar/la-plata/el-mapa-los-munecos-fin-ano-que-se-preparan-la-plata-recibir-el-2027-n139638",
+        "imagen": "https://media.0221.com.ar/p/5b71e551ee7506aa6b9f4d82211c05fe/adjuntos/357/imagenes/100/309/0100309967/1200x630/smart/momos-2026-web-2049x1200-1jpg.jpeg",
         "fuente": "0221",
-        "fecha": "Mon, 28 Dec 2026 20:17:06 -0300"
+        "fecha": "Tue, 29 Dec 2026 07:15:00 -0300"
       },
       {
         "titulo": "Dolor en la UNLP por la muerte de Elba Boggiano, docente y directora de la biblioteca museo de Exactas",
@@ -842,18 +842,18 @@
         "fecha": "Tue, 29 Dec 2026 07:15:00 -0300"
       },
       {
-        "titulo": "Calendario de ANSES, fechas de enero 2027 con bono y cronograma del IPS",
-        "link": "https://www.eldia.com/la-ciudad/calendario-de-anses-fechas-de-enero-2027-con-bono-y-cronograma-del-ips-la-ciudad_1798538758",
+        "titulo": "Qué cambia del régimen de ciudadanía argentina por inversión",
+        "link": "https://www.eldia.com/politica-y-economia/que-cambia-del-regimen-de-ciudadania-argentina-por-inversion-politica-y-economia_1798539543",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 10:05:58 GMT"
+        "fecha": "Tue, 29 Dec 2026 10:19:03 GMT"
       },
       {
-        "titulo": "Organizaciones de izquierda se movilizaron en La Plata contra el ataque de Estados Unidos a Cuba",
-        "link": "https://www.0221.com.ar/la-plata/organizaciones-izquierda-se-movilizaron-la-plata-contra-el-ataque-estados-unidos-cuba-n139656",
-        "imagen": "https://media.0221.com.ar/p/a12302f0c99c1d3dc3833b30757db38d/adjuntos/357/imagenes/100/309/0100309953/1200x630/smart/movilizacion-cuba-7-y-50-5.jpeg",
+        "titulo": "La actividad económica en La Plata cayó un 1,6% y acumula cuatro trimestres consecutivos en baja",
+        "link": "https://www.0221.com.ar/la-plata/la-actividad-economica-la-plata-cayo-un-16-y-acumula-cuatro-trimestres-consecutivos-baja-n139655",
+        "imagen": "https://media.0221.com.ar/p/cf333e16081e4c5c0ac7217ebb024eb8/adjuntos/357/imagenes/100/276/0100276881/1200x630/1694x1134:1714x1154/locales-comercios-cerrados-1.jpeg",
         "fuente": "0221",
-        "fecha": "Mon, 28 Dec 2026 19:36:00 -0300"
+        "fecha": "Tue, 29 Dec 2026 07:03:00 -0300"
       },
       {
         "titulo": "Dos científicas egresadas de la UNLP quedaron entre las 100 más influyentes del mundo",
@@ -870,18 +870,18 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "¿Qué falta para que firmen los refuerzos de Estudiantes?",
-        "link": "https://www.eldia.com/deportes/en-estudiantes-aguardan-por-agustin-marchesin-y-jorge-rodriguez-deportes_1798502168",
+        "titulo": "Las caras nuevas en el regreso de Estudiantes",
+        "link": "https://www.eldia.com/deportes/las-caras-nuevas-en-el-regreso-de-estudiantes-deportes_1798524248",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 10:11:33 GMT"
+        "fecha": "Tue, 29 Dec 2026 08:05:30 GMT"
       },
       {
-        "titulo": "Una familia de La Plata pide donantes de plaquetas para una beba internada en el Hospital de Niños",
-        "link": "https://www.0221.com.ar/la-plata/una-familia-la-plata-pide-donantes-plaquetas-una-beba-internada-el-hospital-ninos-n139651",
-        "imagen": "https://media.0221.com.ar/p/8d25e9150b56c9af23caf334162b420e/adjuntos/357/imagenes/100/159/0100159243/1200x630/smart/hospital-de-ninos-sol-maria-ludovica-1-scaledjpgwebp.png",
+        "titulo": "El Año Nuevo Chino 2027 ya tiene fecha en La Plata y será la edición más grande de su historia",
+        "link": "https://www.0221.com.ar/la-plata/el-ano-nuevo-chino-2027-ya-tiene-fecha-la-plata-y-sera-la-edicion-mas-grande-su-historia-n139658",
+        "imagen": "https://media.0221.com.ar/p/e0fdc5cd3a5a2608a23cc70f07507405/adjuntos/357/imagenes/100/139/0100139370/1200x630/1588x735:1608x755/ano-nuevo-chino-el-bosque-12jpg.jpg",
         "fuente": "0221",
-        "fecha": "Mon, 28 Dec 2026 19:16:00 -0300"
+        "fecha": "Mon, 28 Dec 2026 20:17:06 -0300"
       },
       {
         "titulo": "La UNLP tendrá más de $633 millones de presupuesto para 2027 tras la aprobación del Congreso",
@@ -898,11 +898,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "El Pincha cambia entrenadores de juveniles",
-        "link": "https://www.eldia.com/deportes/cambia-la-estructura-del-futbol-juvenil-pincha-deportes_1798491380",
+        "titulo": "Por ahora, lo de Tiago Palacios a Boca está frío",
+        "link": "https://www.eldia.com/deportes/por-ahora-lo-de-tiago-palacios-a-boca-esta-frio-deportes_1798495644",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 07:56:36 GMT"
+        "fecha": "Tue, 29 Dec 2026 07:56:11 GMT"
       }
     ]
   }
