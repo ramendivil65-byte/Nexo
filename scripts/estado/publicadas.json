@@ -1,18 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "El envejecimiento y la conducción: las señales que pueden alertar sobre un riesgo al volante",
-   "link": "https://www.infobae.com/generacion-silver/2026/12/25/el-envejecimiento-y-la-conduccion-las-senales-que-pueden-alertar-sobre-un-riesgo-al-volante/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-25T05:56:46.873979+00:00"
-  },
-  {
-   "titulo": "Los mensajes de Javier Milei y el resto del arco político por Navidad: “En paz, unión y alegría”",
-   "link": "https://www.infobae.com/politica/2026/12/25/los-mensajes-de-javier-milei-y-el-resto-del-arco-politico-por-navidad-en-paz-union-y-alegria/",
-   "categoria": "politica",
-   "cuando": "2026-12-25T06:02:24.493216+00:00"
-  },
   {
    "titulo": "Sam Altman propuso crear una agencia federal para regular la IA en EEUU",
    "link": "https://www.ambito.com/mundo/sam-altman-propuso-crear-una-agencia-federal-regular-la-ia-eeuu-n6359526",
@@ -9000,6 +8988,18 @@
    "link": "https://www.infobae.com/politica/2026/12/29/el-oficialismo-refuerza-su-discurso-frente-al-impacto-del-ataque-a-cuba-y-hasta-suma-un-visible-trazo-de-campana/",
    "categoria": "politica",
    "cuando": "2026-12-29T05:41:43.809306+00:00"
+  },
+  {
+   "titulo": "El riesgo país aflojó, pero el mercado aún teme un default en 2028 y exige tasas del 16% ante las dudas electorales",
+   "link": "https://www.infobae.com/economia/2026/12/29/el-riesgo-pais-aflojo-pero-el-mercado-aun-teme-un-default-en-2028-y-exige-tasas-del-16-ante-las-dudas-electorales/",
+   "categoria": "economia",
+   "cuando": "2026-12-29T06:02:44.520450+00:00"
+  },
+  {
+   "titulo": "Un índice privado que mide precios semana a semana marcó en diciembre la inflación más baja en 13 años",
+   "link": "https://www.infobae.com/economia/2026/12/29/un-indice-privado-que-mide-precios-semana-a-semana-marco-en-diciembre-la-inflacion-mas-baja-en-13-anos/",
+   "categoria": "economia",
+   "cuando": "2026-12-29T06:03:09.111450+00:00"
   }
  ]
 }
