@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Los posibles destinos de Gastón Benedetti y el club que toma la delantera para sacarlo de Estudiantes",
-   "link": "https://www.0221.com.ar/estudiantes/los-posibles-destinos-gaston-benedetti-y-el-club-que-toma-la-delantera-sacarlo-estudiantes-n139521",
-   "categoria": "deportes",
-   "cuando": "2026-12-25T19:46:44.256929+00:00"
-  },
   {
    "titulo": "Microsoft bajo investigación por limitar las horas de juego en la nube de Xbox Game Pass",
    "link": "https://www.infobae.com/tecno/2026/12/25/microsoft-bajo-investigacion-por-limitar-las-horas-de-juego-en-la-nube-de-xbox-game-pass/",
@@ -9888,6 +9882,24 @@
    "link": "https://www.ole.com.ar/river-plate/river-franciscoalvarez-argentinosjuniors-boca-nicolastagliafico-cristianmalaspina_0_WDHNXBzGC6.html",
    "categoria": "deportes",
    "cuando": "2026-12-29T19:48:38.651969+00:00"
+  },
+  {
+   "titulo": "Identifican una característica ocular frecuente que predispone al «infarto ocular» objeto de la advertencia sobre los GLP-1",
+   "link": "https://www.infobae.com/salud/2026/12/29/identifican-una-caracteristica-ocular-frecuente-que-predispone-al-infarto-ocular-objeto-de-la-advertencia-sobre-los-glp-1/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-29T19:51:48.331530+00:00"
+  },
+  {
+   "titulo": "Cena del Escudo de las Americas: Milei aparece como el principal aliado de Trump en la ofensiva contra Cuba",
+   "link": "https://www.infobae.com/politica/2026/12/29/cena-del-escudo-de-las-americas-milei-aparece-como-el-principal-aliado-de-trump-en-la-ofensiva-contra-cuba/",
+   "categoria": "politica",
+   "cuando": "2026-12-29T19:52:11.569530+00:00"
+  },
+  {
+   "titulo": "Emergencias de Navidad y fin de año han cobrado la vida de 125 personas en El Salvador",
+   "link": "https://www.infobae.com/el-salvador/2026/12/29/emergencias-de-navidad-y-fin-de-ano-han-cobrado-la-vida-de-125-personas-en-el-salvador/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T19:52:36.820965+00:00"
   }
  ]
 }
