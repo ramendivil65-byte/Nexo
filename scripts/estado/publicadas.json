@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Lula da Silva reconoció que el costo de vida y la inseguridad serán los próximos retos de su nuevo mandato",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/25/lula-da-silva-reconocio-que-el-costo-de-vida-y-la-inseguridad-seran-los-proximos-retos-de-su-nuevo-mandato/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T04:02:20.486623+00:00"
-  },
   {
    "titulo": "Estados Unidos con problemas por las tormentas: Nochebuena con retrasos, cancelaciones y carreteras inundadas",
    "link": "https://www.clarin.com/mundo/estados-unidos-problemas-tormentas-nochebuena-retrasos-cancelaciones-carreteras-inundadas_0_m7mQxggvy6.html",
@@ -8928,6 +8922,12 @@
    "link": "https://www.infobae.com/deportes/2026/12/29/el-dificil-momento-de-agustin-almendra-volvio-a-ser-desafectado-por-gustavo-costas-en-cerro-porteno/",
    "categoria": "deportes",
    "cuando": "2026-12-29T03:57:10.218379+00:00"
+  },
+  {
+   "titulo": "“Me sacó dos partecitas de mí”: el crudo relato de la madre de los mellizos que fueron asesinados por su padre en Misiones",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/29/me-saco-dos-partecitas-de-mi-el-crudo-relato-de-la-madre-de-los-mellizos-que-fueron-asesinados-por-su-padre-en-misiones/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-29T04:03:34.577836+00:00"
   }
  ]
 }
