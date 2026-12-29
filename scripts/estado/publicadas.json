@@ -1,18 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Un estudio identificó las tres zonas del área que concentran más peligro en los córners",
-   "link": "https://www.infobae.com/deportes/2026/12/25/un-estudio-identifico-las-tres-zonas-del-area-que-concentran-mas-peligro-en-los-corners/",
-   "categoria": "deportes",
-   "cuando": "2026-12-25T09:07:00.480943+00:00"
-  },
-  {
-   "titulo": "Insulina y glucosa: qué revela cada una sobre la salud metabólica, según un experto",
-   "link": "https://www.infobae.com/salud/2026/12/25/insulina-y-glucosa-que-revela-cada-una-sobre-la-salud-metabolica-segun-un-experto/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-25T09:07:26.079954+00:00"
-  },
   {
    "titulo": "Convierten madera en un material transparente y flexible, con una resistencia similar al aluminio",
    "link": "https://www.infobae.com/america/ciencia-america/2026/12/25/convierten-madera-en-un-material-transparente-y-flexible-con-una-resistencia-similar-al-aluminio/",
@@ -9042,6 +9030,18 @@
    "link": "https://www.infobae.com/salud/2026/12/29/como-el-azucar-dana-el-colageno-y-que-consecuencias-tiene-para-la-piel-y-las-arterias/",
    "categoria": "vida_sana",
    "cuando": "2026-12-29T09:07:54.666903+00:00"
+  },
+  {
+   "titulo": "De herramientas de vuelo a reguladores térmicos: el secreto que esconden las alas de los murciélagos",
+   "link": "https://www.infobae.com/america/ciencia-america/2026/12/29/de-herramientas-de-vuelo-a-reguladores-termicos-el-secreto-que-esconden-las-alas-de-los-murcielagos/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T09:11:37.499134+00:00"
+  },
+  {
+   "titulo": "El vinilo encadena 19 años de crecimiento en el Reino Unido y se acerca a destronar al CD",
+   "link": "https://www.infobae.com/cultura/2026/12/29/el-vinilo-encadena-19-anos-de-crecimiento-en-el-reino-unido-y-se-acerca-a-destronar-al-cd/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T09:12:01.439788+00:00"
   }
  ]
 }
