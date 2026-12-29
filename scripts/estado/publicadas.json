@@ -1,60 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Consumo masivo: la \"sintonía fina\" que preparan las empresas para recuperar rentabilidad en 2027, sin boom de ventas",
-   "link": "https://www.clarin.com/economia/consumo-masivo-sintonia-fina-preparan-empresas-recuperar-rentabilidad-2027-boom-ventas_0_DRzPvyY3go.html",
-   "categoria": "economia",
-   "cuando": "2026-12-25T13:36:29.620484+00:00"
-  },
-  {
-   "titulo": "Cómo revisar correctamente el aceite y el refrigerante del auto: los tres errores más frecuentes y cómo evitarlos",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/25/como-revisar-correctamente-el-aceite-y-el-refrigerante-del-auto-los-tres-errores-mas-frecuentes-y-como-evitarlos/",
-   "categoria": "autos",
-   "cuando": "2026-12-25T13:36:52.815582+00:00"
-  },
-  {
-   "titulo": "La historia de Aramis, el nene de 10 años de La Plata que deslumbra con su viola y bandoneón en pleno centro",
-   "link": "https://www.0221.com.ar/la-plata/la-historia-aramis-el-nene-10-anos-la-plata-que-deslumbra-su-viola-y-bandoneon-pleno-centro-n139493",
-   "categoria": "local",
-   "cuando": "2026-12-25T13:37:16.777381+00:00"
-  },
-  {
-   "titulo": "Putin firmó el decreto de servicio militar obligatorio para 280.000 ciudadanos rusos en 2027",
-   "link": "https://www.infobae.com/america/mundo/2026/12/25/putin-firmo-el-decreto-de-servicio-militar-obligatorio-para-280000-ciudadanos-rusos-en-2027/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T13:37:46.383194+00:00"
-  },
-  {
-   "titulo": "Antes de fin de año, el BCRA reforzó la intervención en el dólar futuro y la cobertura cambiaria alcanzó un récord en casi tres años",
-   "link": "https://www.clarin.com/economia/fin-ano-bcra-reforzo-intervencion-dolar-futuro-cobertura-cambiaria-alcanzo-record-anos_0_H0XSIV6pdC.html",
-   "categoria": "economia",
-   "cuando": "2026-12-25T13:38:09.971202+00:00"
-  },
-  {
-   "titulo": "Wanda Nara celebró la Navidad junto a Martín Migueles con una foto en la intimidad: “Mi papito Noel”",
-   "link": "https://www.infobae.com/teleshow/2026/12/25/wanda-nara-celebro-la-navidad-junto-a-martin-migueles-con-una-foto-en-la-intimidad-mi-papito-noel/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-25T13:38:33.422119+00:00"
-  },
-  {
-   "titulo": "¿Te regalaron gafas inteligentes de Meta en Navidad? 5 funciones que debes activar hoy mismo",
-   "link": "https://www.infobae.com/tecno/2026/12/25/te-regalaron-gafas-inteligentes-de-meta-en-navidad-5-funciones-que-debes-activar-hoy-mismo/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-25T13:38:56.770383+00:00"
-  },
-  {
-   "titulo": "Panorama Internacional: Lula da Silva, el gran equilibrista",
-   "link": "https://www.clarin.com/mundo/panorama-internacional-lula-da-silva-gran-equilibrista_0_8N9YzxPvfs.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T13:39:19.910139+00:00"
-  },
-  {
-   "titulo": "El tráiler de \"Bridgerton\" ya da que hablar: cuándo se estrena la nueva temporada",
-   "link": "https://www.clarin.com/espectaculos/trailer-bridgerton-da-hablar-estrena-nueva-temporada_0_n681Cq4tpm.html",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-25T13:39:43.166419+00:00"
-  },
   {
    "titulo": "Persecución y muerte en Avellaneda: asesinaron a balazos a un hombre de 60 años que se resistió al robo de su moto",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/25/avellaneda-asesinaron-a-balazos-a-un-hombre-de-60-anos-que-se-resistio-al-robo-de-su-moto/",
@@ -9510,6 +9456,24 @@
    "link": "https://www.infobae.com/salud/2026/12/29/que-es-el-metodo-6-6-6-para-caminar-como-una-hora-a-paso-ligero-con-calentamiento-y-pausa-final-ayuda-al-cuerpo-y-la-mente/",
    "categoria": "vida_sana",
    "cuando": "2026-12-29T13:36:39.483795+00:00"
+  },
+  {
+   "titulo": "Valente Pierani arma las valijas: se despide de Estudiantes y viaja a Ecuador",
+   "link": "https://www.0221.com.ar/estudiantes/valente-pierani-arma-las-valijas-se-despide-estudiantes-y-viaja-ecuador-n139676",
+   "categoria": "deportes",
+   "cuando": "2026-12-29T13:41:48.984248+00:00"
+  },
+  {
+   "titulo": "El Renault Boreal es el primer cinco estrellas bajo el nuevo protocolo y el Hyundai i20 logró cuatro",
+   "link": "https://parabrisas.perfil.com/noticias/novedades/el-renault-boreal-es-el-primer-cinco-estrellas-bajo-el-nuevo-protocolo-y-el-hyundai-i20-logro-cuatro.phtml",
+   "categoria": "autos",
+   "cuando": "2026-12-29T13:42:12.725194+00:00"
+  },
+  {
+   "titulo": "En 2026 hubo 305 víctimas fatales por violencia de género en Argentina",
+   "link": "https://www.c5n.com/sociedad/en-2026-hubo-305-victimas-fatales-violencia-genero-argentina-n258306",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-29T13:42:36.730395+00:00"
   }
  ]
 }
