@@ -1,48 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Un motociclista sufrió un derrame cerebral tras chocar en La Plata y quedó en estado crítico",
-   "link": "https://www.0221.com.ar/la-plata/un-motociclista-sufrio-un-derrame-cerebral-chocar-la-plata-y-quedo-estado-critico-n139514",
-   "categoria": "local",
-   "cuando": "2026-12-25T16:16:50.352977+00:00"
-  },
-  {
-   "titulo": "La Justicia confirmó el procesamiento de Juan Grabois por la toma del Instituto Perón y puede ir a juicio oral",
-   "link": "https://www.clarin.com/politica/justicia-confirmo-procesamiento-juan-grabois-toma-instituto-peron-puede-ir-juicio-oral_0_jui5AJMi8b.html",
-   "categoria": "politica",
-   "cuando": "2026-12-25T16:17:13.457919+00:00"
-  },
-  {
-   "titulo": "Madre e hijo hallados muertos en una finca de Siuna durante la Navidad y la pareja de ella está detenida en Nicaragua",
-   "link": "https://www.infobae.com/nicaragua/2026/12/25/madre-e-hijo-hallados-muertos-en-una-finca-de-siuna-durante-la-navidad-y-la-pareja-de-ella-esta-detenida-en-nicaragua/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T16:17:37.172095+00:00"
-  },
-  {
-   "titulo": "Tribunal de El Salvador condena a 33 miembros de la pandilla Fulton Locos Salvatruchos",
-   "link": "https://www.infobae.com/el-salvador/2026/12/25/tribunal-de-el-salvador-condena-a-33-miembros-de-la-pandilla-fulton-locos-salvatruchos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T16:18:00.353617+00:00"
-  },
-  {
-   "titulo": "Navidad en Honduras termina marcada por accidentes de tránsito que dejan varios muertos y heridos",
-   "link": "https://www.infobae.com/honduras/2026/12/25/navidad-en-honduras-termina-marcada-por-accidentes-de-transito-que-dejan-varios-muertos-y-heridos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T16:18:23.633896+00:00"
-  },
-  {
-   "titulo": "Jugará en Primera en 2027, pero el club se convirtió en un polvorín porque abandonará una disciplina que lo hizo múltiples veces campeón",
-   "link": "https://www.ole.com.ar/godoy-cruz/godoy-cruz-hockey-patines-baja-disciplina-historica-multiples-veces-campeon_0_XlyqD8ZaAN.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-25T16:21:43.481083+00:00"
-  },
-  {
-   "titulo": "Al menos 19 muertos y 12 heridos en Nigeria por una estampida en un reparto de alimentos",
-   "link": "https://www.infobae.com/america/mundo/2026/12/25/al-menos-19-muertos-y-12-heridos-en-nigeria-por-una-estampida-en-un-reparto-de-alimentos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T16:22:07.004627+00:00"
-  },
   {
    "titulo": "El 45% de las familias cubanoestadounidenses envía remesas a Cuba, según una encuesta",
    "link": "https://www.infobae.com/cuba/2026/12/25/el-45-de-las-familias-cubanoestadounidenses-envia-remesas-a-cuba-segun-una-encuesta/",
@@ -9588,6 +9546,42 @@
    "link": "https://www.clarin.com/estados-unidos/murio-ana-gabriela-amato-esposa-julian-quinones-reportan-hospitalizacion-desvanecimiento-causa-oficial_0_k69M0NYSPw.html",
    "categoria": "deportes",
    "cuando": "2026-12-29T16:17:56.691076+00:00"
+  },
+  {
+   "titulo": "Rating del lunes: con la eliminación de Karina Mazzocco, ¿MasterChef Celebrity pudo recuperar la punta?",
+   "link": "https://www.clarin.com/espectaculos/rating-lunes-eliminacion-karina-mazzocco-masterchef-celebrity-pudo-recuperar-punta_0_5fGcV0cXrl.html",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-29T16:22:31.548283+00:00"
+  },
+  {
+   "titulo": "Chile descarta más derrames en el río Mapocho y asegura que se trata de “filtraciones” de residuos en Los Bronces",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/29/chile-descarta-mas-derrames-en-el-rio-mapocho-y-asegura-que-se-trata-de-filtraciones-de-residuos-en-los-bronces/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T16:22:54.907678+00:00"
+  },
+  {
+   "titulo": "El dólar volvió a perder contra la inflación: cuál fue la mejor inversión de 2026 y cuánto ganó el que apostó a los pesos",
+   "link": "https://www.clarin.com/economia/dolar-volvio-perder-inflacion-mejor-inversion-2026-gano-aposto-pesos_0_2YVPxtfqM6.html",
+   "categoria": "economia",
+   "cuando": "2026-12-29T16:23:18.355593+00:00"
+  },
+  {
+   "titulo": "El Niño en Ecuador: casi 57.000 niños y adolescentes están entre los damnificados por las inundaciones",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/29/el-nino-en-ecuador-casi-57000-ninos-y-adolescentes-estan-entre-los-damnificados-por-las-inundaciones/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T16:23:42.412619+00:00"
+  },
+  {
+   "titulo": "Pauny vendió los dos tractores que fabricó para pagar deudas salariales a los trabajadores: ya abonaron $263.500 a cada empleado",
+   "link": "https://www.clarin.com/rural/pauny-vendio-tractores-fabrico-pagar-deudas-salariales-trabajadores-abonaron-263500-empleado_0_cWQHrusiGp.html",
+   "categoria": "economia",
+   "cuando": "2026-12-29T16:24:05.696882+00:00"
+  },
+  {
+   "titulo": "Ecuador pidió priorizar la libertad de los cubanos tras la ofensiva militar de Estados Unidos en La Habana",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/29/ecuador-pidio-priorizar-la-libertad-de-los-cubanos-tras-la-ofensiva-militar-de-estados-unidos-en-la-habana/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T16:24:28.876175+00:00"
   }
  ]
 }
