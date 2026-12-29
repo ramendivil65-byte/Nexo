@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Golpe a la barra de Independiente: detuvieron a su jefe por robo y privación ilegítima de la libertad",
-   "link": "https://www.infobae.com/deportes/2026/12/25/golpe-a-la-barra-de-independiente-detuvieron-a-su-jefe-por-robo-y-privacion-ilegitima-de-la-libertad/",
-   "categoria": "deportes",
-   "cuando": "2026-12-25T00:17:26.846667+00:00"
-  },
-  {
-   "titulo": "El goleador argentino de 38 años que quedó a tres tantos de Messi y tendrá un premio con su apodo en Chile",
-   "link": "https://www.clarin.com/deportes/goleador-argentino-38-anos-quedo-messi-premio-apodo-chile_0_5RpwMnKRjE.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-25T00:17:49.623060+00:00"
-  },
   {
    "titulo": "Siete muertos y 15 heridos en más de 70 accidentes de tránsito durante las últimas 24 horas en Honduras",
    "link": "https://www.infobae.com/honduras/2026/12/25/siete-muertos-y-15-heridos-en-mas-de-70-accidentes-de-transito-durante-las-ultimas-24-horas-en-honduras/",
@@ -8784,6 +8772,12 @@
    "link": "https://www.clarin.com/deportes/mami-va-leer-historia-detras-carta-nena-correntina-llego-corazon-lionel-messi_0_d0hDdGvd0l.html",
    "categoria": "deportes",
    "cuando": "2026-12-29T00:18:22.999938+00:00"
+  },
+  {
+   "titulo": "Ataque de EE.UU. a Cuba: si los líderes cubanos no aceptan negociar, habrá más bombardeos",
+   "link": "https://www.clarin.com/mundo/ataque-eeuu-cuba-lideres-cubanos-aceptan-negociar-bombardeos_0_8jjRgSirdB.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T00:21:37.384071+00:00"
   }
  ]
 }
