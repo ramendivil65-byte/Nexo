@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T14:35:49.155402+00:00",
+  "actualizado": "2026-12-29T14:41:00.643934+00:00",
   "categorias": {
     "politica": [
       {
@@ -175,11 +175,11 @@
     ],
     "deportes": [
       {
-        "titulo": "Cristiano Ronaldo fue elegido el mejor futbolista de la historia y dejó un duro mensaje contra las guerras",
-        "link": "https://www.ambito.com/deportes/cristiano-ronaldo-fue-elegido-el-mejor-futbolista-la-historia-y-dejo-un-duro-mensaje-contra-las-guerras-n6360476",
+        "titulo": "Alpine hará grandes modificaciones en el monoplaza de Franco Colapinto para la Fórmula 1 2027",
+        "link": "https://www.ambito.com/deportes/alpine-hara-grandes-modificaciones-el-monoplaza-franco-colapinto-la-formula-1-2027-n6360558",
         "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Tue, 29 Dec 2026 07:46:14 -0300"
+        "fecha": "Tue, 29 Dec 2026 11:31:55 -0300"
       },
       {
         "titulo": "El año de Harry Kane: al fin, en 2026 el inglés pudo completar el calendario como máximo goleador",
@@ -191,7 +191,7 @@
       {
         "titulo": "De qué murió la esposa del delantero mexicano Julián Quiñones",
         "link": "https://www.c5n.com/deportes/de-que-murio-la-esposa-del-delantero-mexicano-julian-quinones-n258309",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/5da059b6819d497ba11ed28042b5f03e/adjuntos/326/imagenes/000/419/0000419364/1200x675/smart/ana-gabriela-amato-julian-quinones.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 10:46:00 -0300"
       },
@@ -231,6 +231,13 @@
         "fecha": "Tue, 29 Dec 2026 11:15:43 GMT"
       },
       {
+        "titulo": "Tres bajas de golpe en Estudiantes: los futbolistas que ya tienen nuevo destino",
+        "link": "https://www.0221.com.ar/estudiantes/tres-bajas-golpe-estudiantes-los-futbolistas-que-ya-tienen-nuevo-destino-n139681",
+        "imagen": "https://media.0221.com.ar/p/26abc404d5c94c36818d828096cdaab4/adjuntos/357/imagenes/100/306/0100306038/1200x630/smart/estudiantes-final-copa-libertadores-2026-ultimo-entrenamiento-30.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Tue, 29 Dec 2026 11:37:00 -0300"
+      },
+      {
         "titulo": "Ignacio Miramón regresó al Lille y en Gimnasia confían en un detalle clave para retenerlo",
         "link": "https://www.0221.com.ar/gimnasia/ignacio-miramon-regreso-al-lille-y-gimnasia-confian-un-detalle-clave-retenerlo-n139678",
         "imagen": "https://media.0221.com.ar/p/c0733307f94d10c7da0870b1eac73627/adjuntos/357/imagenes/100/309/0100309992/1200x630/1108x459:1128x479/gimnasia-miramon-festejo.png",
@@ -245,18 +252,11 @@
         "fecha": "Tue, 29 Dec 2026 10:53:00 -0300"
       },
       {
-        "titulo": "Valente Pierani arma las valijas: se despide de Estudiantes y viaja a Ecuador",
-        "link": "https://www.0221.com.ar/estudiantes/valente-pierani-arma-las-valijas-se-despide-estudiantes-y-viaja-ecuador-n139676",
-        "imagen": "https://media.0221.com.ar/p/a300cf8814c56490dfedc5fa0dac9cd1/adjuntos/357/imagenes/100/262/0100262653/1200x630/2521x1067:2541x1087/estudiantes-entrenamiento-pretemporada-pierani.jpg",
-        "fuente": "0221 Deportes",
-        "fecha": "Tue, 29 Dec 2026 10:36:00 -0300"
-      },
-      {
-        "titulo": "Racing cerró a su primer refuerzo para 2027: así está el mercado de pases de los cinco grandes",
-        "link": "https://www.ambito.com/deportes/racing-cerro-su-primer-refuerzo-2027-asi-esta-el-mercado-pases-los-cinco-grandes-n6360454",
-        "imagen": "https://media.ambito.com/p/d4805a5078ed7264acf79e05f0544bd1/adjuntos/239/imagenes/043/860/0043860246/1200x675/smart/enzo-diaz.png",
+        "titulo": "La Liga Profesional, una picadora de técnicos: 13 clubes cambiarán de entrenador para 2027",
+        "link": "https://www.ambito.com/deportes/la-liga-profesional-una-picadora-tecnicos-13-clubes-cambiaran-entrenador-2027-n6360553",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Tue, 29 Dec 2026 01:36:06 -0300"
+        "fecha": "Tue, 29 Dec 2026 11:30:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -270,7 +270,7 @@
       {
         "titulo": "Allanaron el predio de Córdoba donde estuvo Facundo Conte: ritual con ayahuasca y nueve detenidos",
         "link": "https://www.c5n.com/sociedad/allanaron-el-predio-cordoba-donde-estuvo-facundo-conte-ritual-ayahuasca-y-nueve-detenidos-n258314",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ffae354cc847b35d2fa90757305b50b5/adjuntos/326/imagenes/000/419/0000419377/facundo-conte.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 11:32:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "En 2026 hubo 305 víctimas fatales por violencia de género en Argentina",
         "link": "https://www.c5n.com/sociedad/en-2026-hubo-305-victimas-fatales-violencia-genero-argentina-n258306",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b1a23d9915e6cf7eac9a4bafd105f43c/adjuntos/326/imagenes/000/384/0000384445/1200x675/smart/marcha-ni-una-menos-3-junio-2026.jpeg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 10:35:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Así es el yate del que Facundo Herrera se cayó al río en Tigre",
         "link": "https://www.c5n.com/sociedad/asi-es-el-yate-del-que-facundo-herrera-se-cayo-al-rio-tigre-n258305",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ff2b27c35def194d1f1818355ebcbc71/adjuntos/326/imagenes/000/419/0000419361/1200x675/smart/yate-tigre.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 10:34:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "\"Fue un abandono\", la hipótesis de la mamá de Facundo Herrera, el joven que cayó al río en Tigre",
         "link": "https://www.c5n.com/sociedad/fue-un-abandono-la-hipotesis-la-mama-facundo-herrera-el-joven-que-cayo-al-rio-tigre-n258299",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/bd57f6d8e793e17bc7c4ab2d50f5ddb4/adjuntos/326/imagenes/000/419/0000419343/1200x675/smart/facundo-herrera-29-12-26-1.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 09:38:00 -0300"
       },
@@ -533,11 +533,11 @@
         "fecha": "Mon, 28 Dec 2026 12:18:51 -0300"
       },
       {
-        "titulo": "El precio de la criptomoneda Bitcoin este 29 de diciembre",
-        "link": "https://www.infobae.com/tecno/2026/12/29/el-precio-de-la-criptomoneda-bitcoin-este-29-de-diciembre/",
-        "imagen": "https://www.infobae.com/resizer/v2/632SZ3DAYBDG7EXG7ZVDZK44X4.jpg?auth=c8ac4d6e01854f77d7945ecac582699cbf523e06a0afff91ce01e733e2c3b06d&smart=true&width=1920&height=1080",
+        "titulo": "Las limitaciones que enfrentan los cubanos para acceder a ChatGPT, Gemini, Claude y otras IA",
+        "link": "https://www.infobae.com/tecno/2026/12/29/las-limitaciones-que-enfrentan-los-cubanos-para-acceder-a-chatgpt-gemini-claude-y-otras-ia/",
+        "imagen": "https://www.infobae.com/resizer/v2/MQ5NDS72WVD3HCLPXSABF4X55A.png?auth=76713e5663ae3c70aacb7ff06ab9b8b250cca58ea5444a01759a0beec512cedd&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Tue, 29 Dec 2026 14:17:01 +0000"
+        "fecha": "Tue, 29 Dec 2026 14:35:54 +0000"
       },
       {
         "titulo": "“Nunca me imaginé que trabajando en biología molecular iba a hacer algo que puede tener impacto directo en pacientes con una enfermedad hereditaria”",
@@ -568,11 +568,11 @@
         "fecha": "Sun, 27 Dec 2026 14:39:00 -0300"
       },
       {
-        "titulo": "El costo de ethereum para este martes",
-        "link": "https://www.infobae.com/tecno/2026/12/29/el-costo-de-ethereum-para-este-martes/",
-        "imagen": "https://www.infobae.com/resizer/v2/6MQ7MBR2V5FWJJE2EY2XFDF5AQ.jpg?auth=795e836d41aadf34549bc814bab05c1b0626a6b6e4945dab8ff1eff18f9036e9&smart=true&width=1920&height=1080",
+        "titulo": "Harry Potter vuelve a conquistar al público: 46,8 millones de espectadores en tres días",
+        "link": "https://www.infobae.com/tecno/2026/12/29/harry-potter-y-la-piedra-filosofal-suma-468-millones-de-espectadores-en-sus-primeros-tres-dias/",
+        "imagen": "https://www.infobae.com/resizer/v2/KRKTUVPJBFHMDELXCSBB7XXBXY.jpg?auth=9365240e4e0451eb8dfcd2503e95fb61839773ec48cd00045b215be2e89cda38&smart=true&width=1600&height=900",
         "fuente": "Infobae Tecno",
-        "fecha": "Tue, 29 Dec 2026 14:16:39 +0000"
+        "fecha": "Tue, 29 Dec 2026 14:34:37 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -842,11 +842,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "El Vaticano presentó a Max, el perro chow chow que le regalaron a León XIV",
-        "link": "https://www.eldia.com/el-mundo/el-vaticano-presento-a-max-el-perro-chow-chow-que-le-regalaron-a-leon-xiv-el-mundo_1798553128",
+        "titulo": "¿Raúl Castro pidió a su familia que lo mate antes de que EE UU lo capture?",
+        "link": "https://www.eldia.com/el-mundo/raul-castro-pidio-a-su-familia-que-lo-mate-antes-de-que-ee-uu-lo-capture-el-mundo_1798554097",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 14:05:28 GMT"
+        "fecha": "Tue, 29 Dec 2026 14:21:37 GMT"
       },
       {
         "titulo": "El Bon Odori 2027 en La Plata ya tiene fecha, horarios y precios confirmados",
@@ -870,11 +870,11 @@
         "fecha": "Tue, 29 Dec 2026 07:15:00 -0300"
       },
       {
-        "titulo": "AySA cortará el agua en zonas clave este miércoles",
-        "link": "https://www.eldia.com/quilmes/aysa-cortara-el-agua-en-zonas-clave-este-miercoles-quilmes_1798545960",
+        "titulo": "La Iglesia pidió al Gobierno más diálogo y menos confrontación política",
+        "link": "https://www.eldia.com/politica-y-economia/la-iglesia-pidio-al-gobierno-mas-dialogo-y-menos-confrontacion-politica-politica-y-economia_1798553085",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 13:59:54 GMT"
+        "fecha": "Tue, 29 Dec 2026 14:04:45 GMT"
       },
       {
         "titulo": "La familia de Walter Armand difundió una foto de Felicitas Alvite con visitas y cuestionó la domiciliaria",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "VIDEO | Así comenzó el ataque de Estados Unidos a Cuba",
-        "link": "https://www.eldia.com/el-mundo/video-asi-comenzo-el-ataque-de-estados-unidos-a-cuba-el-mundo_1798551533",
+        "titulo": "¿Ñoquis sí o no?: qué ocurre con el ritual de los 29 en medio de los atracones de las Fiestas",
+        "link": "https://www.eldia.com/informacion-general/noquis-si-o-no-que-ocurre-con-el-ritual-de-los-29-en-medio-de-los-atracones-de-las-fiestas-informacion-general_1798551805",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 13:46:19 GMT"
+        "fecha": "Tue, 29 Dec 2026 13:43:25 GMT"
       }
     ]
   }
