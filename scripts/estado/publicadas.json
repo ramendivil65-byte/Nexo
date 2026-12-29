@@ -1,42 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "La emoción de Catherine Fulop en su primera Navidad como abuela: “Que nunca nos falte amor”",
-   "link": "https://www.infobae.com/teleshow/2026/12/25/la-emocion-de-catherine-fulop-en-su-primera-nochebuena-como-abuela-que-nunca-nos-falte-amor/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-25T13:56:39.336854+00:00"
-  },
-  {
-   "titulo": "Cómo crear widgets personalizados para iPhone y Android sin saber programar usando Claude",
-   "link": "https://www.infobae.com/tecno/2026/12/25/como-crear-widgets-personalizados-para-iphone-y-android-sin-saber-programar-usando-claude/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-25T13:57:03.705367+00:00"
-  },
-  {
-   "titulo": "Enfermedades pulmonares crónicas: 6 hábitos que pueden ayudar a controlar los síntomas y mejorar la calidad de vida",
-   "link": "https://www.infobae.com/salud/2026/12/25/enfermedades-pulmonares-cronicas-6-habitos-que-pueden-ayudar-a-controlar-los-sintomas-y-mejorar-la-calidad-de-vida/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-25T13:57:27.839598+00:00"
-  },
-  {
-   "titulo": "Primer embarazo de Navidad: el futbolista argentino que confirmó la llegada de su segunda hija",
-   "link": "https://www.c5n.com/ratingcero/primer-embarazo-navidad-el-futbolista-argentino-que-confirmo-la-llegada-su-segunda-hija-n258046",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-25T13:57:51.780743+00:00"
-  },
-  {
-   "titulo": "Cuántos capítulos tiene la primera temporada de la nueva serie de Harry Potter",
-   "link": "https://www.c5n.com/ratingcero/cuantos-capitulos-tiene-la-primera-temporada-la-nueva-serie-harry-potter-n257740",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-25T13:58:16.698196+00:00"
-  },
-  {
-   "titulo": "No importa la cantidad: el impacto del cigarrillo en la salud cardiovascular",
-   "link": "https://www.infobae.com/salud/2026/12/25/no-importa-la-cantidad-el-impacto-del-cigarrillo-en-la-salud-cardiovascular/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-25T14:02:20.844044+00:00"
-  },
   {
    "titulo": "La UE y la OTAN condenaron la incursión del misil ruso en Finlandia y lo calificaron como una nueva “temeridad” de Moscú",
    "link": "https://www.infobae.com/america/mundo/2026/12/25/la-ue-y-la-otan-condenaron-la-incursion-del-misil-ruso-en-finlandia-y-lo-calificaron-como-una-nueva-temeridad-de-moscu/",
@@ -9408,6 +9372,36 @@
    "link": "https://www.ambito.com/espectaculos/pampita-confirmo-su-separacion-martin-pepa-luego-dos-anos-relacion-n6360513",
    "categoria": "espectaculos",
    "cuando": "2026-12-29T13:56:38.126558+00:00"
+  },
+  {
+   "titulo": "El futuro de Cuba tras el ataque de EEUU: ¿quiénes podrían suceder a Miguel Díaz-Canel?",
+   "link": "https://www.ambito.com/mundo/el-futuro-cuba-el-ataque-eeuu-quienes-podrian-suceder-miguel-diaz-canel-n6360528",
+   "categoria": "politica",
+   "cuando": "2026-12-29T14:02:57.860518+00:00"
+  },
+  {
+   "titulo": "10 libros que sacudirán 2027: la primera heroína de Murakami, el Nobel que se escapa y el thriller del año",
+   "link": "https://www.infobae.com/cultura/2026/12/29/10-libros-que-sacudiran-2027-la-primera-heroina-de-murakami-el-nobel-que-se-escapa-y-el-thriller-del-ano/",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T14:03:21.874461+00:00"
+  },
+  {
+   "titulo": "Lucas Janson encontró su lugar en Gimnasia y fue contundente sobre su futuro",
+   "link": "https://www.0221.com.ar/gimnasia/lucas-janson-encontro-su-lugar-gimnasia-y-fue-contundente-su-futuro-n139677",
+   "categoria": "deportes",
+   "cuando": "2026-12-29T14:03:46.343745+00:00"
+  },
+  {
+   "titulo": "Dave Keuning, guitarrista de The Killers, será operado del corazón tras sufrir un derrame cerebral",
+   "link": "https://www.ambito.com/espectaculos/dave-keuning-guitarrista-the-killers-sera-operado-del-corazon-sufrir-un-derrame-cerebral-n6360541",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-29T14:04:10.051394+00:00"
+  },
+  {
+   "titulo": "Lautaro Martínez comparó su gol a Inglaterra con el de Maradona y confesó que sueña con heredar la 10 de Lionel Messi en la selección argentina",
+   "link": "https://www.infobae.com/deportes/2026/12/29/lautaro-martinez-comparo-su-gol-a-inglaterra-con-el-de-maradona-y-confeso-que-suena-con-heredar-la-10-de-lionel-messi-en-la-seleccion-argentina/",
+   "categoria": "deportes",
+   "cuando": "2026-12-29T14:04:33.788903+00:00"
   }
  ]
 }
