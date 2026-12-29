@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T20:41:02.011153+00:00",
+  "actualizado": "2026-12-29T20:45:59.543043+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/a0d810551a5bb287e73e7f6028f15a5e/adjuntos/326/imagenes/000/418/0000418984/1200x675/smart/robots-bots-inteligencia-artificial-filas-virtuales-preventa-eventos-recitales.png",
         "fuente": "C5N",
         "fecha": "Sun, 27 Dec 2026 14:39:00 -0300"
-      },
-      {
-        "titulo": "Cómo tomar las mejores fotos de Año Nuevo con el celular usando tres configuraciones sencillas",
-        "link": "https://www.infobae.com/tecno/2026/12/29/como-tomar-las-mejores-fotos-de-ano-nuevo-con-el-celular-usando-tres-configuraciones-sencillas/",
-        "imagen": "https://www.infobae.com/resizer/v2/JHLZZWFEXRHVLNKUV3B6TB2Z6A.png?auth=8200be6f4e105ca97b248b303cca5353ac27063c098bc98ddb2e5e0ad9a6c3b6&smart=true&width=1536&height=1024",
-        "fuente": "Infobae Tecno",
-        "fecha": "Tue, 29 Dec 2026 18:45:00 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "De Gimnasia a Berisso, Gelsomino y Corbalán serán refuerzos de Villa San Carlos",
-        "link": "https://www.eldia.com/deportes/dos-ex-gimnasia-a-san-carlos-deportes_1798576180",
+        "titulo": "\"Diagonal City\": un platense recreó en un juego las calles de La Plata",
+        "link": "https://www.eldia.com/la-ciudad/diagonal-city-un-platense-recreo-en-un-juego-las-calles-de-la-plata-la-ciudad_1798576219",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 20:38:26 GMT"
+        "fecha": "Tue, 29 Dec 2026 20:41:19 GMT"
       },
       {
         "titulo": "La muerte de Johana Ramallo: cuestionan al juez por limitar el peritaje al celular de un testigo clave",
@@ -870,11 +870,11 @@
         "fecha": "Tue, 29 Dec 2026 07:15:00 -0300"
       },
       {
-        "titulo": "Se confirmaron las fechas de los amistosos de Gimnasia en enero: cuándo y dónde juega",
-        "link": "https://www.eldia.com/deportes/se-confirmaron-las-fechas-de-los-amistosos-de-gimnasia-en-enero-cuando-y-donde-juega-deportes_1798575969",
+        "titulo": "Aerolíneas Argentinas cambia la ruta a Miami para evitar Cuba",
+        "link": "https://www.eldia.com/informacion-general/aerolineas-argentinas-cambia-la-ruta-a-miami-para-evitar-cuba-informacion-general_1798575986",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 20:26:09 GMT"
+        "fecha": "Tue, 29 Dec 2026 20:26:26 GMT"
       },
       {
         "titulo": "Así es el cronograma completo del Bon Odori en La Plata: feria, danza, comidas típicas y baile",
@@ -898,11 +898,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "\"Una violación al derecho internacional\": Julio Alak repudió el ataque de EEUU a Cuba",
-        "link": "https://www.eldia.com/politica-y-economia/una-violacion-al-derecho-internacional-julio-alak-repudio-el-ataque-de-eeuu-a-cuba-politica-y-economia_1798572479",
+        "titulo": "Franco Torres jugará en O'Higgins de Chile tras quedar libre de Gimnasia",
+        "link": "https://www.eldia.com/deportes/franco-torres-jugara-en-o-higgins-deportes_1798573007",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 19:30:23 GMT"
+        "fecha": "Tue, 29 Dec 2026 19:53:30 GMT"
       }
     ]
   }
