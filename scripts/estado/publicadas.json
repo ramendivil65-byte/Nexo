@@ -1,24 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Ambientalistas advierten que la ley de mercado de carbono que aprobó el Congreso carece de garantías suficientes",
-   "link": "https://www.infobae.com/politica/2026/12/25/ambientalistas-advierten-que-la-ley-de-mercado-de-carbono-que-aprobo-el-congreso-carece-de-garantias-suficientes/",
-   "categoria": "politica",
-   "cuando": "2026-12-25T19:17:11.146875+00:00"
-  },
-  {
-   "titulo": "El campeón con River en Madrid que se lanza como DT en el club de su pueblo",
-   "link": "https://www.ole.com.ar/river-plate/ignacio-scocco-river-hughes-fc-madrid-campeon_0_9YjNivucAk.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-25T19:17:35.550102+00:00"
-  },
-  {
-   "titulo": "Los 100 mejores futbolistas del mundo según The Guardian: Messi volvió al top 10 y hay otros nueve argentinos, de Nico Paz a Leandro Paredes",
-   "link": "https://www.clarin.com/deportes/100-mejores-futbolistas-mundo-the-guardian-messi-volvio-top-10-argentinos-nico-paz-leandro-paredes_0_ynQWJzw11M.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-25T19:17:59.885654+00:00"
-  },
   {
    "titulo": "Cuenta regresiva, copas en alto y clima familiar: el brindis navideño de Susana Giménez en Punta del Este",
    "link": "https://www.infobae.com/teleshow/2026/12/25/cuenta-regresiva-copas-en-alto-y-clima-familiar-el-brindis-navideno-de-susana-gimenez-en-punta-del-este/",
@@ -9828,6 +9810,24 @@
    "link": "https://www.clarin.com/economia/escenarios-2027-despejar-incertidumbre-dependera-fortaleza-politica-giro-priorice-actividad-desinflacion_0_cjrjGTUE5t.html",
    "categoria": "economia",
    "cuando": "2026-12-29T19:18:42.228501+00:00"
+  },
+  {
+   "titulo": "Según un estudio, el ejercicio intenso no parece aumentar el riesgo de sufrir una arritmia cardíaca peligrosa",
+   "link": "https://www.infobae.com/salud/2026/12/29/segun-un-estudio-el-ejercicio-intenso-no-parece-aumentar-el-riesgo-de-sufrir-una-arritmia-cardiaca-peligrosa/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-29T19:22:03.531259+00:00"
+  },
+  {
+   "titulo": "“No está en el radar”: el Gobierno le baja el precio a una posible candidatura de Villarruel y la acusa de desleal",
+   "link": "https://www.infobae.com/politica/2026/12/29/no-esta-en-el-radar-el-gobierno-le-baja-el-precio-a-una-posible-candidatura-de-villarruel-y-la-acusa-de-desleal/",
+   "categoria": "politica",
+   "cuando": "2026-12-29T19:22:28.288730+00:00"
+  },
+  {
+   "titulo": "Explotó y se incendió un barco en el puerto de Punta del Este: los dos tripulantes se tiraron al agua",
+   "link": "https://www.clarin.com/mundo/exploto-incendio-barco-puerto-punta-tripulantes-tiraron-agua_0_a0b2DQiA0l.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-29T19:22:52.525880+00:00"
   }
  ]
 }
