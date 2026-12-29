@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T14:25:46.866510+00:00",
+  "actualizado": "2026-12-29T14:31:31.598500+00:00",
   "categorias": {
     "politica": [
       {
@@ -105,7 +105,7 @@
       {
         "titulo": "Oficial: pagan hoy el bono de fin de año de $180.000",
         "link": "https://www.c5n.com/economia/oficial-pagan-hoy-el-bono-fin-ano-180000-n258313",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/1aeda0a71e3dca3bf7b49811eb7f82b0/adjuntos/326/imagenes/000/408/0000408530/1200x675/smart/bono-fin-ano.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 11:20:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 29 de diciembre",
         "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-29-diciembre-n258291",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/dd9bb482bb18b33be1fc93f88d0abd07/adjuntos/326/imagenes/000/222/0000222887/1200x675/smart/dolar-blue-dolares-billetes-divisas.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 08:09:00 -0300"
       },
@@ -547,13 +547,6 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/3ca5f9c64ba043ba4093c267c4d0f7eb/adjuntos/326/imagenes/000/418/0000418801/1200x675/smart/la-funcion-aun-desarrollo-y-cifrada-extremo-extremo.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 20:38:00 -0300"
+      },
+      {
+        "titulo": "Harry Potter y la piedra filosofal suma 46,8 millones de espectadores en sus primeros tres días",
+        "link": "https://www.infobae.com/tecno/2026/12/29/harry-potter-y-la-piedra-filosofal-suma-468-millones-de-espectadores-en-sus-primeros-tres-dias/",
+        "imagen": "https://www.infobae.com/resizer/v2/KRKTUVPJBFHMDELXCSBB7XXBXY.jpg?auth=9365240e4e0451eb8dfcd2503e95fb61839773ec48cd00045b215be2e89cda38&smart=true&width=1600&height=900",
+        "fuente": "Infobae Tecno",
+        "fecha": "Tue, 29 Dec 2026 14:07:05 +0000"
+      },
+      {
+        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
+        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "El Bon Odori 2027 en La Plata ya tiene fecha, horarios y precios confirmados",
-        "link": "https://www.0221.com.ar/la-plata/el-bon-odori-2027-la-plata-ya-tiene-fecha-horarios-y-precios-confirmados-n139667",
-        "imagen": "https://media.0221.com.ar/p/7b16918fcc93abcf751b868f8ebd6225/adjuntos/357/imagenes/100/207/0100207464/1200x630/smart/bon-odori-2025-5jpg.jpg",
+        "titulo": "Vuelven a aumentar los boletos de los micros en La Plata y así quedarán los nuevos valores en enero",
+        "link": "https://www.0221.com.ar/la-plata/vuelven-aumentar-los-boletos-los-micros-la-plata-y-asi-quedaran-los-nuevos-valores-enero-n139669",
+        "imagen": "https://media.0221.com.ar/p/0b2da4909bd0bf5623f3387a7822f1ff/adjuntos/357/imagenes/100/254/0100254261/1200x630/1508x1578:1528x1598/micros-linea-oeste.jpeg",
         "fuente": "0221",
-        "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
+        "fecha": "Tue, 29 Dec 2026 11:26:00 -0300"
       },
       {
         "titulo": "Dolor en la UNLP por la muerte de Elba Boggiano, docente y directora de la biblioteca museo de Exactas",
@@ -849,11 +849,11 @@
         "fecha": "Tue, 29 Dec 2026 14:05:28 GMT"
       },
       {
-        "titulo": "La familia de Walter Armand difundió una foto de Felicitas Alvite con visitas y cuestionó la domiciliaria",
-        "link": "https://www.0221.com.ar/la-plata/la-familia-walter-armand-difundio-una-foto-felicitas-alvite-visitas-y-cuestiono-la-domiciliaria-n139660",
-        "imagen": "https://media.0221.com.ar/p/ffbd787aaa961c861c454671d574dd2e/adjuntos/357/imagenes/100/309/0100309909/1200x630/1912x1980:1932x2000/felicitas-alvite-la-toretto-7.jpg",
+        "titulo": "El Bon Odori 2027 en La Plata ya tiene fecha, horarios y precios confirmados",
+        "link": "https://www.0221.com.ar/la-plata/el-bon-odori-2027-la-plata-ya-tiene-fecha-horarios-y-precios-confirmados-n139667",
+        "imagen": "https://media.0221.com.ar/p/7b16918fcc93abcf751b868f8ebd6225/adjuntos/357/imagenes/100/207/0100207464/1200x630/smart/bon-odori-2025-5jpg.jpg",
         "fuente": "0221",
-        "fecha": "Tue, 29 Dec 2026 08:31:00 -0300"
+        "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
         "titulo": "Dos científicas egresadas de la UNLP quedaron entre las 100 más influyentes del mundo",
@@ -877,11 +877,11 @@
         "fecha": "Tue, 29 Dec 2026 13:59:54 GMT"
       },
       {
-        "titulo": "Clima en La Plata: martes de sol y mucho calor, con chances de tormentas a la noche",
-        "link": "https://www.0221.com.ar/la-plata/clima-la-plata-martes-sol-y-mucho-calor-chances-tormentas-la-noche-n139661",
-        "imagen": "https://media.0221.com.ar/p/795a1b602168638e28cd8bea2713910d/adjuntos/357/imagenes/100/264/0100264765/1200x630/smart/clima-calor-4.jpeg",
+        "titulo": "La familia de Walter Armand difundió una foto de Felicitas Alvite con visitas y cuestionó la domiciliaria",
+        "link": "https://www.0221.com.ar/la-plata/la-familia-walter-armand-difundio-una-foto-felicitas-alvite-visitas-y-cuestiono-la-domiciliaria-n139660",
+        "imagen": "https://media.0221.com.ar/p/ffbd787aaa961c861c454671d574dd2e/adjuntos/357/imagenes/100/309/0100309909/1200x630/1912x1980:1932x2000/felicitas-alvite-la-toretto-7.jpg",
         "fuente": "0221",
-        "fecha": "Tue, 29 Dec 2026 08:20:00 -0300"
+        "fecha": "Tue, 29 Dec 2026 08:31:00 -0300"
       },
       {
         "titulo": "La UNLP tendrá más de $633 millones de presupuesto para 2027 tras la aprobación del Congreso",
