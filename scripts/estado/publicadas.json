@@ -1,18 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Robots humanoides con ruedas trabajarán 16 horas diarias en fábricas alemanas",
-   "link": "https://www.infobae.com/tecno/2026/12/25/robots-humanoides-con-ruedas-trabajaran-16-horas-diarias-en-fabricas-alemanas/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-25T23:51:57.249382+00:00"
-  },
-  {
-   "titulo": "Lo que reveló The Wall Street Journal sobre la vida cotidiana en Guantánamo mientras Trump anuncia una decisión en semanas",
-   "link": "https://www.infobae.com/cuba/2026/12/25/lo-que-revelo-the-wall-street-journal-sobre-la-vida-cotidiana-en-guantanamo-mientras-trump-anuncia-una-decision-en-semanas/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T23:52:20.104773+00:00"
-  },
   {
    "titulo": "Costa Rica agiliza el registro de plaguicidas agrícolas con una vía de homologación internacional",
    "link": "https://www.infobae.com/costa-rica/2026/12/26/costa-rica-agiliza-el-registro-de-plaguicidas-agricolas-con-una-via-de-homologacion-internacional/",
@@ -10146,6 +10134,18 @@
    "link": "https://www.c5n.com/politica/diego-giuliano-los-fondos-hidricos-la-provincia-fueron-timbeados-el-ministro-finanzas-n258384",
    "categoria": "politica",
    "cuando": "2026-12-29T23:52:01.769497+00:00"
+  },
+  {
+   "titulo": "Así está el Autódromo de Buenos Aires a 100 días del MotoGP y crece el sueño de la F1: “Será uno de los circuitos más seguros del mundo”",
+   "link": "https://www.infobae.com/deportes/2026/12/29/asi-esta-el-autodromo-de-buenos-aires-a-100-dias-del-motogp-y-crece-el-sueno-de-la-f1-sera-uno-de-los-circuitos-mas-seguros-del-mundo/",
+   "categoria": "deportes",
+   "cuando": "2026-12-29T23:56:30.051578+00:00"
+  },
+  {
+   "titulo": "El cine argentino cierra un año difícil y enfrenta un futuro todavía más incierto",
+   "link": "https://www.ambito.com/espectaculos/el-cine-argentino-cierra-un-ano-dificil-y-enfrenta-un-futuro-todavia-mas-incierto-n6360794",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-29T23:56:53.764124+00:00"
   }
  ]
 }
