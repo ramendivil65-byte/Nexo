@@ -1,12 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Alcoholemia positiva en Tigre: superó el tope del aparato y se atrincheró media hora en su Mercedes-Benz",
-   "link": "https://www.c5n.com/sociedad/alcoholemia-positiva-tigre-supero-el-tope-del-aparato-y-se-atrinchero-media-hora-su-mercedes-benz-n258065",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-25T17:46:54.471764+00:00"
-  },
   {
    "titulo": "El estudio que revela dos estrategias reproductivas entre aves: por qué machos y hembras exploran nidos ajenos",
    "link": "https://www.infobae.com/america/ciencia-america/2026/12/25/el-estudio-que-revela-dos-estrategias-reproductivas-entre-aves-por-que-machos-y-hembras-exploran-nidos-ajenos/",
@@ -9744,6 +9738,12 @@
    "link": "https://www.c5n.com/politica/caso-libra-la-justicia-volvio-bloquear-la-fiscalia-anticorrupcion-y-no-podra-apelar-los-sobreseimientos-n258343",
    "categoria": "politica",
    "cuando": "2026-12-29T17:43:10.447187+00:00"
+  },
+  {
+   "titulo": "La inflación de la zona euro se desaceleró, pero la energía se disparó 18% y los alimentos subieron 5,1%",
+   "link": "https://www.ambito.com/economia/la-inflacion-la-zona-euro-se-desacelero-pero-la-energia-se-disparo-18-y-los-alimentos-subieron-51-n6360642",
+   "categoria": "economia",
+   "cuando": "2026-12-29T17:51:42.262259+00:00"
   }
  ]
 }
