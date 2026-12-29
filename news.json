@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T11:11:01.147582+00:00",
+  "actualizado": "2026-12-29T11:16:02.892341+00:00",
   "categorias": {
     "politica": [
       {
@@ -182,11 +182,11 @@
         "fecha": "Tue, 29 Dec 2026 07:46:14 -0300"
       },
       {
-        "titulo": "El año de Harry Kane: al fin, en 2026 el inglés pudo completar el calendario como máximo goleador",
-        "link": "https://www.clarin.com/deportes/ano-harry-kane-fin-2026-ingles-pudo-completar-calendario-maximo-goleador_0_uuerzhMufR.html",
-        "imagen": "https://www.clarin.com/img/2026/12/28/Fs_ABO0PI_1200x630__1.jpg",
+        "titulo": "Messi vs. Paredes, la pelea por un premio que ninguno de los dos ganó jamás",
+        "link": "https://www.clarin.com/deportes/messi-vs-paredes-pelea-premio-gano-jamas_0_sNz3mKYJ2p.html",
+        "imagen": "https://www.clarin.com/img/2026/07/17/vxcLEOqS0_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Tue, 29 Dec 2026 08:55:15 +0000"
+        "fecha": "Tue, 29 Dec 2026 08:07:14 +0000"
       },
       {
         "titulo": "Cristiano Ronaldo fue elegido como el mejor de la historia y pidió el fin de las guerras en el mundo",
@@ -210,6 +210,13 @@
         "fecha": "Tue, 29 Dec 2026 10:32:12 +0000"
       },
       {
+        "titulo": "Cristiano Ronaldo recibió en Dubai un premio como el mejor jugador de todos los tiempos",
+        "link": "https://www.eldia.com/deportes/cristiano-ronaldo-recibio-en-dubai-un-premio-como-el-mejor-jugador-de-todos-los-tiempos-deportes_1798542866",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Tue, 29 Dec 2026 11:14:26 GMT"
+      },
+      {
         "titulo": "Las caras nuevas en el regreso de Estudiantes",
         "link": "https://www.eldia.com/deportes/las-caras-nuevas-en-el-regreso-de-estudiantes-deportes_1798524248",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Tue, 29 Dec 2026 10:11:33 GMT"
-      },
-      {
-        "titulo": "Por ahora, lo de Tiago Palacios a Boca está frío",
-        "link": "https://www.eldia.com/deportes/por-ahora-lo-de-tiago-palacios-a-boca-esta-frio-deportes_1798495644",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Tue, 29 Dec 2026 07:56:11 GMT"
       },
       {
         "titulo": "Un viejo conocido de Alexander Medina se sumó al cuerpo técnico y tiene un antecedente frente a Estudiantes",
@@ -356,7 +356,7 @@
       {
         "titulo": "Max, el cachorro de seis meses de chow chow blanco que le regalaron al papa León XIV",
         "link": "https://www.c5n.com/mundo/max-el-cachorro-seis-meses-chow-chow-blanco-que-le-regalaron-al-papa-leon-xiv-n258290",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/b17acd459bc11a7e0008f0e00bdedaa8/adjuntos/326/imagenes/000/419/0000419305/1200x675/smart/max-perro-papa-29-12-26.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 08:06:00 -0300"
       },
@@ -384,7 +384,7 @@
       {
         "titulo": "El ataque de Estados Unidos a Cuba hoy, en vivo: primeras reacciones y todas las actualizaciones, minuto a minuto",
         "link": "https://www.c5n.com/mundo/el-ataque-estados-unidos-cuba-hoy-vivo-primeras-reacciones-y-todas-las-actualizaciones-minuto-minuto-n258234",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/1fdab6a9a3759197a5bc7c3fae8503e6/adjuntos/326/imagenes/000/419/0000419119/1200x675/smart/ataque-cuba-estados-unidos-28-diciembre-2026.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 01:34:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "El Consejo de Seguridad de la ONU se reúne de urgencia por el ataque de Estados Unidos a Cuba",
         "link": "https://www.c5n.com/mundo/el-consejo-seguridad-la-onu-se-reune-urgencia-el-ataque-estados-unidos-cuba-n258284",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/e3812a6db1700edc21b9874675c82a47/adjuntos/326/imagenes/000/354/0000354746/1200x675/smart/onu.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 01:31:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/3ca5f9c64ba043ba4093c267c4d0f7eb/adjuntos/326/imagenes/000/418/0000418801/1200x675/smart/la-funcion-aun-desarrollo-y-cifrada-extremo-extremo.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 25 Dec 2026 20:38:00 -0300"
-      },
-      {
-        "titulo": "Google Chrome incorpora una función para solicitar que las páginas web no vendan tus datos",
-        "link": "https://www.infobae.com/tecno/2026/12/29/google-chrome-incorpora-una-funcion-para-solicitar-que-las-paginas-web-no-vendan-tus-datos/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZMQPRPQVGNBT7PVTX47FAVUIKA.png?auth=c355950798df40e248d2192fabcd14f204498fb87b378ac2b547728ce26c8b11&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Tue, 29 Dec 2026 05:19:58 +0000"
-      },
-      {
-        "titulo": "Una médica neuróloga del Hospital Italiano de Buenos Aires ganó la primera edición del “Premio Leloir al Talento Joven en Neurociencias”",
-        "link": "https://www.agenciacyta.org.ar/2026/12/una-medica-neurologa-del-hospital-italiano-de-buenos-aires-gano-la-primera-edicion-del-premio-leloir-al-talento-joven-en-neurociencias/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Tue, 01 Dec 2026 18:30:43 +0000"
       }
     ],
     "autos": [
@@ -612,11 +612,11 @@
         "fecha": "Tue, 29 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Termostato del auto: cuáles son las señales de una falla y cuándo hay que detener el motor",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/28/termostato-del-auto-cuales-son-las-senales-de-una-falla-y-cuando-hay-que-detener-el-motor/",
-        "imagen": "https://tn.com.ar/resizer/v2/W374PVS3OVDKPMMTXNSNLGSQ4Q.jpg?auth=e912fc3bce79624cd32a784c933b9eb24c558a5a1bf8b42934f7b25e7692e8d5",
+        "titulo": "Más de $350.000 por estacionar frente a una rampa: cuándo pueden llevarse el auto con la grúa",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/29/mas-de-350000-por-estacionar-frente-a-una-rampa-cuando-pueden-llevarse-el-auto-con-la-grua/",
+        "imagen": "https://tn.com.ar/resizer/v2/LHVOARFFYFAIVM4I6CMRGXTK6I.jpeg?auth=fdfcd83335b63a8af7030101e97b215de5c7087f8b14ec6b17278f84b511acd8",
         "fuente": "TN Autos",
-        "fecha": "2026-12-28T15:10:49-03:00"
+        "fecha": "2026-12-29T08:10:43-03:00"
       },
       {
         "titulo": "Torino: siete curiosidades del interior del clásico argentino que todavía sorprende a los fanáticos",
@@ -626,11 +626,11 @@
         "fecha": "Tue, 29 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Aunque esté bien estacionado, lavar el auto en la calle está prohibido en CABA: por qué",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/28/aunque-este-bien-estacionado-lavar-el-auto-en-la-calle-esta-prohibido-en-caba-por-que/",
-        "imagen": "https://tn.com.ar/resizer/v2/KT3DY4RX4ZBNLFMSXFF5BNHX7E.jpeg?auth=514ca2ba6f1032f44f9a8ff2bb5a7323fb7a12280d1b8cb5136983b37d9849e6",
+        "titulo": "Termostato del auto: cuáles son las señales de una falla y cuándo hay que detener el motor",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/28/termostato-del-auto-cuales-son-las-senales-de-una-falla-y-cuando-hay-que-detener-el-motor/",
+        "imagen": "https://tn.com.ar/resizer/v2/W374PVS3OVDKPMMTXNSNLGSQ4Q.jpg?auth=e912fc3bce79624cd32a784c933b9eb24c558a5a1bf8b42934f7b25e7692e8d5",
         "fuente": "TN Autos",
-        "fecha": "2026-12-28T13:04:47-03:00"
+        "fecha": "2026-12-28T15:10:49-03:00"
       },
       {
         "titulo": "Así es el nuevo Nissan Leaf",
@@ -640,11 +640,11 @@
         "fecha": "Mon, 28 Dec 2026 11:55:41 GMT"
       },
       {
-        "titulo": "Desde $117.000: la multa por circular con el paragolpes roto o suelto en PBA",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/28/desde-117000-la-multa-por-circular-con-el-paragolpes-roto-o-suelto-en-pba/",
-        "imagen": "https://tn.com.ar/resizer/v2/OJSRYW3PONF2NGIYDQ6PPRSXEE.jpeg?auth=b3843e93f75c22b280aaed8c87af7eb31021caf0d964ab871d79bcb9abfc571c",
+        "titulo": "Aunque esté bien estacionado, lavar el auto en la calle está prohibido en CABA: por qué",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/28/aunque-este-bien-estacionado-lavar-el-auto-en-la-calle-esta-prohibido-en-caba-por-que/",
+        "imagen": "https://tn.com.ar/resizer/v2/KT3DY4RX4ZBNLFMSXFF5BNHX7E.jpeg?auth=514ca2ba6f1032f44f9a8ff2bb5a7323fb7a12280d1b8cb5136983b37d9849e6",
         "fuente": "TN Autos",
-        "fecha": "2026-12-28T10:05:24-03:00"
+        "fecha": "2026-12-28T13:04:47-03:00"
       },
       {
         "titulo": "Chevrolet inauguró su espacio en Cariló con las nuevas Traverse y Suburban como adelanto",
@@ -654,11 +654,11 @@
         "fecha": "Mon, 28 Dec 2026 11:43:24 GMT"
       },
       {
-        "titulo": "Un híbrido, un mild-hybrid y un eléctrico: tres SUV chinos que cuestan alrededor de US$ 30.000",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/28/un-hibrido-un-mild-hybrid-y-un-electrico-tres-suv-chinos-que-cuestan-alrededor-de-us-30000/",
-        "imagen": "https://tn.com.ar/resizer/v2/4EAEVDN3AVGX7BB5SGABC3RLCU.jpeg?auth=7e7c0698204f134c331289e45c89fa62836b3e05adcdd99d8a1e11b0f0c0e359",
+        "titulo": "Desde $117.000: la multa por circular con el paragolpes roto o suelto en PBA",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/28/desde-117000-la-multa-por-circular-con-el-paragolpes-roto-o-suelto-en-pba/",
+        "imagen": "https://tn.com.ar/resizer/v2/OJSRYW3PONF2NGIYDQ6PPRSXEE.jpeg?auth=b3843e93f75c22b280aaed8c87af7eb31021caf0d964ab871d79bcb9abfc571c",
         "fuente": "TN Autos",
-        "fecha": "2026-12-28T09:00:25-03:00"
+        "fecha": "2026-12-28T10:05:24-03:00"
       },
       {
         "titulo": "Verano 2027: la multa que gana protagonismo en las rutas y puede llegar hasta 2.3 millones de pesos",
@@ -668,11 +668,11 @@
         "fecha": "Mon, 28 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Qué aceite lleva la caja de cambios del auto: las diferencias entre manual, automática y CVT",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/28/que-aceite-lleva-la-caja-de-cambios-del-auto-las-diferencias-entre-manual-automatica-y-cvt/",
-        "imagen": "https://tn.com.ar/resizer/v2/W6MQXG6W3JBN5BQ4W3SQFNYJGI.jpg?auth=c9ead418c041733de99fe058c2aa55c7c8bd6a02c600273abce18f183980b475",
+        "titulo": "Un híbrido, un mild-hybrid y un eléctrico: tres SUV chinos que cuestan alrededor de US$ 30.000",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/28/un-hibrido-un-mild-hybrid-y-un-electrico-tres-suv-chinos-que-cuestan-alrededor-de-us-30000/",
+        "imagen": "https://tn.com.ar/resizer/v2/4EAEVDN3AVGX7BB5SGABC3RLCU.jpeg?auth=7e7c0698204f134c331289e45c89fa62836b3e05adcdd99d8a1e11b0f0c0e359",
         "fuente": "TN Autos",
-        "fecha": "2026-12-28T08:06:38-03:00"
+        "fecha": "2026-12-28T09:00:25-03:00"
       },
       {
         "titulo": "De Atalaya al nuevo Havanna: las paradas imperdibles para viajar a la Costa Atlántica por las rutas 2, 63, 11, 56 y 74",
@@ -682,11 +682,11 @@
         "fecha": "Mon, 28 Dec 2026 03:01:00 GMT"
       },
       {
-        "titulo": "Traverse y Suburban: los SUV que Chevrolet traerá en 2027",
-        "link": "https://tn.com.ar/autos/novedades/2026/12/27/chevrolet-anticipa-en-carilo-sus-proximos-suv-grandes-para-la-argentina-asi-son-los-traverse-y-suburban-que-llegaran-en-2027/",
-        "imagen": "https://tn.com.ar/resizer/v2/Z4ROOVVJXNBTZF5VO3CNPFJSWQ.JPG?auth=57bb1b3b7de250a3d14c74d0d42124c7b94dfb74b7bb4c43ab16bb9f2d834295",
+        "titulo": "Qué aceite lleva la caja de cambios del auto: las diferencias entre manual, automática y CVT",
+        "link": "https://tn.com.ar/autos/novedades/2026/12/28/que-aceite-lleva-la-caja-de-cambios-del-auto-las-diferencias-entre-manual-automatica-y-cvt/",
+        "imagen": "https://tn.com.ar/resizer/v2/W6MQXG6W3JBN5BQ4W3SQFNYJGI.jpg?auth=c9ead418c041733de99fe058c2aa55c7c8bd6a02c600273abce18f183980b475",
         "fuente": "TN Autos",
-        "fecha": "2026-12-27T12:32:04-03:00"
+        "fecha": "2026-12-28T08:06:38-03:00"
       }
     ],
     "turismo": [
@@ -842,11 +842,11 @@
         "fecha": "Tue, 29 Dec 2026 07:15:00 -0300"
       },
       {
-        "titulo": "Empleo doméstico y salario mínimo: cuánto cobrarán a partir de enero de 2027",
-        "link": "https://www.eldia.com/politica-y-economia/empleo-domestico-y-salario-minimo-cuanto-cobraran-a-partir-de-enero-de-2027-politica-y-economia_1798541701",
+        "titulo": "Año Nuevo 2027: el ritual de la valija para atraer viajes, vacaciones y nuevas aventuras",
+        "link": "https://www.eldia.com/informacion-general/ano-nuevo-2027-el-ritual-de-la-valija-para-atraer-viajes-vacaciones-y-nuevas-aventuras-informacion-general_1798542840",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 10:55:49 GMT"
+        "fecha": "Tue, 29 Dec 2026 11:14:00 GMT"
       },
       {
         "titulo": "La actividad económica en La Plata cayó un 1,6% y acumula cuatro trimestres consecutivos en baja",
@@ -870,11 +870,11 @@
         "fecha": "Sat, 26 Dec 2026 07:20:00 -0300"
       },
       {
-        "titulo": "Confirman 3 casos de hantavirus Andes: preocupa el contagio de persona a persona",
-        "link": "https://www.eldia.com/informacion-general/confirman-3-casos-de-hantavirus-andes-preocupa-el-contagio-de-persona-a-persona-informacion-general_1798540879",
+        "titulo": "Empleo doméstico y salario mínimo: cuánto cobrarán a partir de enero de 2027",
+        "link": "https://www.eldia.com/politica-y-economia/empleo-domestico-y-salario-minimo-cuanto-cobraran-a-partir-de-enero-de-2027-politica-y-economia_1798541701",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 10:41:19 GMT"
+        "fecha": "Tue, 29 Dec 2026 10:55:49 GMT"
       },
       {
         "titulo": "El Año Nuevo Chino 2027 ya tiene fecha en La Plata y será la edición más grande de su historia",
@@ -898,11 +898,11 @@
         "fecha": "Thu, 24 Dec 2026 11:51:00 -0300"
       },
       {
-        "titulo": "Conmoción en Córdoba: hallaron a un abogado ejecutado en el baúl de un Audi",
-        "link": "https://www.eldia.com/policiales/conmocion-en-cordoba-hallaron-a-un-abogado-ejecutado-en-el-baul-de-un-audi-policiales_1798539988",
+        "titulo": "Confirman 3 casos de hantavirus Andes: preocupa el contagio de persona a persona",
+        "link": "https://www.eldia.com/informacion-general/confirman-3-casos-de-hantavirus-andes-preocupa-el-contagio-de-persona-a-persona-informacion-general_1798540879",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Tue, 29 Dec 2026 10:26:28 GMT"
+        "fecha": "Tue, 29 Dec 2026 10:41:19 GMT"
       }
     ]
   }
