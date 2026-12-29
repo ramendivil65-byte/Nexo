@@ -1,24 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón",
-   "link": "https://www.infobae.com/salud/2026/12/25/hipertension-arritmias-e-insuficiencia-cardiaca-como-afecta-el-calor-extremo-al-corazon/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-25T13:46:45.611143+00:00"
-  },
-  {
-   "titulo": "Subsidios a la luz y el gas para clubes de barrio: cómo es el trámite para pedirlos y qué plazo fijó el Gobierno",
-   "link": "https://www.infobae.com/economia/2026/12/24/subsidios-a-la-luz-y-el-gas-para-clubes-de-barrio-como-es-el-tramite-para-pedirlo-y-que-plazo-fijo-el-gobierno/",
-   "categoria": "economia",
-   "cuando": "2026-12-25T13:47:08.963587+00:00"
-  },
-  {
-   "titulo": "La Navidad a pura sonrisa de Lali Espósito y Pedro Rosemblat: el mensaje para sus seguidores",
-   "link": "https://www.infobae.com/teleshow/2026/12/25/la-navidad-a-pura-sonrisa-de-lali-esposito-y-pedro-rosemblat-el-mensaje-para-sus-seguidores/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-25T13:47:32.578888+00:00"
-  },
   {
    "titulo": "Si te regalaron un celular en Navidad: qué revisar antes de abrirlo o cambiarlo",
    "link": "https://www.infobae.com/tecno/2026/12/25/si-te-regalaron-un-celular-en-navidad-que-revisar-antes-de-abrirlo-o-cambiarlo/",
@@ -9426,6 +9408,18 @@
    "link": "https://www.c5n.com/sociedad/en-2026-hubo-305-victimas-fatales-violencia-genero-argentina-n258306",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-29T13:42:36.730395+00:00"
+  },
+  {
+   "titulo": "Cuba: familias de presos denuncian incomunicación tras los ataques de EEUU y temen represalias del régimen",
+   "link": "https://www.ambito.com/mundo/cuba-familias-presos-denuncian-incomunicacion-los-ataques-eeuu-y-temen-represalias-del-regimen-n6360536",
+   "categoria": "politica",
+   "cuando": "2026-12-29T13:51:51.170505+00:00"
+  },
+  {
+   "titulo": "El joven campeón con River que sorprendió con una visita especial: \"Vine a pedir...\"",
+   "link": "https://www.ole.com.ar/river-plate/river-juan-cruz-meza-vacaciones-iglesia-corrientes_0_jgsbv9nhBo.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-29T13:52:14.087462+00:00"
   }
  ]
 }
