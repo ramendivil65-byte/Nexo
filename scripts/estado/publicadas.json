@@ -1,12 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Amazon negocia con Meta y OpenAI para que sus asistentes de IA compren por los usuarios",
-   "link": "https://www.infobae.com/tecno/2026/12/25/amazon-negocia-con-meta-y-openai-para-que-sus-asistentes-de-ia-compren-por-los-usuarios/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-25T19:16:47.094101+00:00"
-  },
   {
    "titulo": "Ambientalistas advierten que la ley de mercado de carbono que aprobó el Congreso carece de garantías suficientes",
    "link": "https://www.infobae.com/politica/2026/12/25/ambientalistas-advierten-que-la-ley-de-mercado-de-carbono-que-aprobo-el-congreso-carece-de-garantias-suficientes/",
@@ -9804,6 +9798,36 @@
    "link": "https://www.infobae.com/politica/2026/12/29/la-junta-electoral-bonaerense-insistio-en-que-el-gobierno-de-kicillof-acelere-la-reforma-de-los-plazos-electorales/",
    "categoria": "politica",
    "cuando": "2026-12-29T19:13:50.215418+00:00"
+  },
+  {
+   "titulo": "El Gobierno se reunió con bonistas que reclaman US$ 1.600 millones y negocia un acuerdo para terminar el juicio",
+   "link": "https://www.clarin.com/economia/gobierno-reunio-bonistas-reclaman-us-1600-millones-negocia-acuerdo-terminar-juicio_0_lFjE4iVQAc.html",
+   "categoria": "economia",
+   "cuando": "2026-12-29T19:17:08.084277+00:00"
+  },
+  {
+   "titulo": "Jimena Barón habló a corazón abierto sobre su trasplante de riñón: \"Mi vida cambió para siempre\"",
+   "link": "https://www.infobae.com/teleshow/2026/12/29/jimena-baron-hablo-a-corazon-abierto-sobre-su-trasplante-de-rinon-mi-vida-cambio-para-siempre/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-29T19:17:31.191496+00:00"
+  },
+  {
+   "titulo": "De terror: es proteccionista y vive una pesadilla por un préstamo que pidió para mantener a sus perros",
+   "link": "https://www.c5n.com/sociedad/de-terror-es-proteccionista-y-vive-una-pesadilla-un-prestamo-que-pidio-mantener-sus-perros-n258344",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-29T19:17:54.668985+00:00"
+  },
+  {
+   "titulo": "Hackearon Ripio, una de las principales billeteras cripto de la Argentina, y sus usuarios llevan más de 36 horas sin poder retirar su dinero",
+   "link": "https://www.clarin.com/economia/hackearon-ripio-principales-billeteras-cripto-argentina-usuarios-llevan-36-horas-poder-retirar-dinero_0_S5fjihSUcL.html",
+   "categoria": "economia",
+   "cuando": "2026-12-29T19:18:18.220568+00:00"
+  },
+  {
+   "titulo": "Dos escenarios para 2027: despejar la incertidumbre dependerá de la fortaleza política y de un giro que priorice la actividad por sobre la desinflación",
+   "link": "https://www.clarin.com/economia/escenarios-2027-despejar-incertidumbre-dependera-fortaleza-politica-giro-priorice-actividad-desinflacion_0_cjrjGTUE5t.html",
+   "categoria": "economia",
+   "cuando": "2026-12-29T19:18:42.228501+00:00"
   }
  ]
 }
