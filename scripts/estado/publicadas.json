@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Acusan al fundador de un centro de recuperación de adicciones de usar USD 25.000 de la organización para viajes y compras",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/25/acusan-al-fundador-de-un-centro-de-recuperacion-de-adicciones-de-usar-usd-25000-de-la-organizacion-para-viajes-y-compras/",
-   "categoria": "internacional",
-   "cuando": "2026-12-25T14:16:38.274752+00:00"
-  },
   {
    "titulo": "Alerta en Europa: Finlandia confirmó que el proyectil derribado en su territorio era un misil ruso con explosivos",
    "link": "https://www.clarin.com/mundo/alerta-europa-finlandia-confirmo-proyectil-derribado-territorio-misil-ruso-explosivos_0_LpWJhIqdp0.html",
@@ -9426,6 +9420,12 @@
    "link": "https://www.infobae.com/guatemala/2026/12/29/capturan-a-dos-integrantes-del-comite-olimpico-guatemalteco-interino-por-presuntas-irregularidades/",
    "categoria": "internacional",
    "cuando": "2026-12-29T14:13:55.156007+00:00"
+  },
+  {
+   "titulo": "La Municipalidad de Posadas llevó a la Corte Suprema su reforma para eliminar la Ley de Lemas",
+   "link": "https://www.infobae.com/politica/2026/12/29/la-municipalidad-de-posadas-llevo-a-la-corte-suprema-su-reforma-para-eliminar-la-ley-de-lemas/",
+   "categoria": "politica",
+   "cuando": "2026-12-29T14:17:09.104409+00:00"
   }
  ]
 }
