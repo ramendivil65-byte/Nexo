@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Un hombre de La Plata bailaba en la terraza durante los festejos de Navidad, se cayó y terminó en el hospital",
-   "link": "https://www.0221.com.ar/la-plata/un-hombre-la-plata-bailaba-la-terraza-los-festejos-navidad-se-cayo-y-termino-el-hospital-n139508",
-   "categoria": "local",
-   "cuando": "2026-12-25T14:47:18.247828+00:00"
-  },
-  {
-   "titulo": "Los argentinos que vayan de vacaciones a Río de Janeiro deberán pagar un nuevo impuesto al turismo: cuánto costará por día",
-   "link": "https://www.infobae.com/economia/2026/12/25/los-argentinos-que-vayan-de-vacaciones-a-rio-de-janeiro-deberan-pagar-un-nuevo-impuesto-al-turismo-cuanto-costara-por-dia/",
-   "categoria": "economia",
-   "cuando": "2026-12-25T14:51:42.427351+00:00"
-  },
   {
    "titulo": "Coca Calabró, la mamá de Iliana y Marina, recibió el alta médica antes de Navidad: las emotivas fotos del festejo",
    "link": "https://www.infobae.com/teleshow/2026/12/25/coca-calabro-la-mama-de-iliana-y-marina-recibio-el-alta-medica-antes-de-navidad-las-emotivas-fotos-del-festejo/",
@@ -9462,6 +9450,12 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/29/me-tiro-al-piso-me-ahorco-y-me-dio-patadas-el-relato-de-la-streamer-de-la-ram-rosa-tras-la-condena-a-su-exnovio-por-violencia-de-genero/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-29T14:48:18.765162+00:00"
+  },
+  {
+   "titulo": "YPF Luz compró un parque eólico en Chubut y quiere convertirse en la proveedora de energía de los data centers",
+   "link": "https://www.infobae.com/economia/2026/12/29/ypf-luz-compro-un-parque-eolico-en-chubut-y-quiere-convertirse-en-la-proveedora-de-energia-de-los-data-centers/",
+   "categoria": "economia",
+   "cuando": "2026-12-29T14:52:02.058387+00:00"
   }
  ]
 }
