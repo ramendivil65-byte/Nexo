@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Las impactantes imágenes de miles de peces nadando en la costanera de Corrientes: qué significa para el ecosistema del río Paraná",
-   "link": "https://www.infobae.com/sociedad/2026/12/26/las-impactantes-imagenes-de-miles-de-peces-nadando-en-la-costanera-de-corrientes-que-significa-para-el-ecosistema-del-rio-parana/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T19:11:55.705951+00:00"
-  },
-  {
-   "titulo": "Aston Villa aprovechó un blooper insólito y le ganó al Leeds para meterse en la pelea por la Champions League",
-   "link": "https://www.clarin.com/deportes/aston-villa-aprovecho-blooper-insolito-gano-leeds-meterse-pelea-champions-league_0_mCCQbjv5Tz.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T19:16:53.322323+00:00"
-  },
   {
    "titulo": "Las dietas detox no compensan los excesos de las fiestas: 10 estrategias de nutricionistas para retomar hábitos saludables",
    "link": "https://www.infobae.com/salud/2026/12/26/las-dietas-detox-no-compensan-los-excesos-de-las-fiestas-10-estrategias-de-nutricionistas-para-retomar-habitos-saludables/",
@@ -11328,6 +11316,18 @@
    "link": "https://www.0221.com.ar/estudiantes/estudiantes-anuncio-la-renovacion-alexis-castro-dos-anos-mas-n139778",
    "categoria": "deportes",
    "cuando": "2026-12-30T19:11:47.973052+00:00"
+  },
+  {
+   "titulo": "Estacionamiento, recolección y más: así funcionarán los servicios municipales el 31 de diciembre y el 1° de enero",
+   "link": "https://www.0221.com.ar/la-plata/estacionamiento-recoleccion-y-mas-asi-funcionaran-los-servicios-municipales-el-31-diciembre-y-el-1-enero-n139771",
+   "categoria": "local",
+   "cuando": "2026-12-30T19:17:14.796261+00:00"
+  },
+  {
+   "titulo": "El dólar subió 12% en 2026: perdió contra la inflación y quedó a 400 pesos del techo de las bandas",
+   "link": "https://www.infobae.com/economia/2026/12/30/el-dolar-subio-12-en-2026-perdio-contra-la-inflacion-y-quedo-a-400-pesos-del-techo-de-las-bandas/",
+   "categoria": "economia",
+   "cuando": "2026-12-30T19:17:38.502671+00:00"
   }
  ]
 }
