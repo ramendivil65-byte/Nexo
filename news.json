@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T15:20:56.750418+00:00",
+  "actualizado": "2026-12-30T15:25:46.625242+00:00",
   "categorias": {
     "politica": [
       {
@@ -10,11 +10,11 @@
         "fecha": "Wed, 30 Dec 2026 12:20:00 -0300"
       },
       {
-        "titulo": "Javier Milei, EN VIVO: el Gobierno convocó a paritarias a los gremios estatales y crece la tensión por un posible paro",
-        "link": "https://www.clarin.com/politica/javier-milei-vivo-gobierno-convoco-paritarias-gremios-estatales-crece-tension-posible-paro_0_JBHaadvyu3.html",
-        "imagen": "https://www.clarin.com/img/2026/12/30/3WsZyvbFB_1200x630__1.jpg",
+        "titulo": "La pelea por la caja sindical: un juez ordenó mantener los aportes de los trabajadores no afiliados a la UOM",
+        "link": "https://www.clarin.com/politica/pelea-caja-sindical-juez-ordeno-mantener-aportes-trabajadores-afiliados-uom_0_ez66pd2XkZ.html",
+        "imagen": "https://www.clarin.com/img/2022/03/22/2mGhJSfe4_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 30 Dec 2026 11:26:16 +0000"
+        "fecha": "Wed, 30 Dec 2026 13:03:11 +0000"
       },
       {
         "titulo": "El arte callejero de Bansky sigue invicto pese a perder el anonimato: \"El mensaje va más allá de la obra\"",
@@ -52,11 +52,11 @@
         "fecha": "Wed, 30 Dec 2026 10:16:00 -0300"
       },
       {
-        "titulo": "Escándalo en la Fuerza Aérea: denuncian una red de contratos truchos y sueldos a familiares y amigos de los nuevos jefes",
-        "link": "https://www.clarin.com/politica/escandalo-fuerza-aerea-denuncian-red-contratos-truchos-sueldos-familiares-amigos-nuevos-jefes_0_azGTsSOy31.html",
-        "imagen": "https://www.clarin.com/img/2026/12/27/BOuYN2HWK_1200x630__1.jpg",
+        "titulo": "Javier Milei, EN VIVO: el Gobierno convocó a paritarias a los gremios estatales y crece la tensión por un posible paro",
+        "link": "https://www.clarin.com/politica/javier-milei-vivo-gobierno-convoco-paritarias-gremios-estatales-crece-tension-posible-paro_0_JBHaadvyu3.html",
+        "imagen": "https://www.clarin.com/img/2026/12/30/3WsZyvbFB_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 30 Dec 2026 09:01:35 +0000"
+        "fecha": "Wed, 30 Dec 2026 11:26:16 +0000"
       },
       {
         "titulo": "De qué murió Diógenes Vinícius da Silva, el arquero de Santos desaparecido tras un accidente de lancha",
@@ -175,39 +175,46 @@
     ],
     "deportes": [
       {
-        "titulo": "La Selección argentina abrirá 2027 en Japón: jugará un cuadrangular y busca cerrar otra gira por Asia",
-        "link": "https://www.ambito.com/deportes/la-seleccion-argentina-abrira-2027-japon-jugara-un-cuadrangular-y-busca-cerrar-otra-gira-asia-n6360971",
-        "imagen": "",
+        "titulo": "Conmoción en Brasil: hallaron muerto a Diógenes Vinícius da Silva, el arquero de Santos desaparecido tras un accidente de lancha",
+        "link": "https://www.ambito.com/deportes/conmocion-brasil-desaparecio-el-arquero-santos-diogenes-vinicius-da-silva-luego-un-accidente-lancha-que-dejo-tres-muertos-n6360870",
+        "imagen": "https://media.ambito.com/p/e8cd12522ac772c009ef680b4d1add1b/adjuntos/239/imagenes/043/862/0043862667/diogenes-vinicius-da-silva.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 30 Dec 2026 12:13:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 12:21:00 -0300"
       },
       {
-        "titulo": "Luto en el fútbol: hallaron el cuerpo de Diógenes da Silva, el arquero de Santos que había desaparecido tras un accidente de lancha en Búzios",
-        "link": "https://www.clarin.com/deportes/hallaron-cuerpo-diogenes-vinicius-da-silva-arquero-santos-desaparecido-accidente-lancha-buzios_0_mtm9CTliUQ.html",
-        "imagen": "https://www.clarin.com/img/2026/12/29/IJzKkZb5e_1200x630__1.jpg",
+        "titulo": "Diógenes Vinicius da Silva, de su mejor temporada en el Santos al trágico accidente en el que murió junto a su hijo de once meses y su madre",
+        "link": "https://www.clarin.com/deportes/diogenes-vinicius-da-silva-mejor-temporada-santos-tragico-accidente-murio-junto-toda-familia_0_hn5KgPHi7c.html",
+        "imagen": "https://www.clarin.com/img/2026/12/30/VmLCDd8Eg_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Wed, 30 Dec 2026 12:46:59 +0000"
+        "fecha": "Wed, 30 Dec 2026 13:07:00 +0000"
       },
       {
         "titulo": "Deportivo Madryn se refuerza con un mundialista y campeón de la Copa Libertadores",
         "link": "https://www.c5n.com/deportes/deportivo-madryn-se-refuerza-un-mundialista-y-campeon-la-copa-libertadores-n258433",
-        "imagen": "https://media.c5n.com/p/d424245785abc102eb470622a3549043/adjuntos/326/imagenes/000/419/0000419873/gabriel-mercado-messi.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 12:03:00 -0300"
       },
       {
-        "titulo": "La impactante oferta que podría sacar a Simeone del Atlético de Madrid: se convertiría en el entrenador mejor pagado de la historia",
-        "link": "https://www.infobae.com/deportes/2026/12/29/la-impactante-oferta-que-podria-sacar-a-simeone-del-atletico-de-madrid-se-convertiria-en-el-entrenador-mejor-pagado-de-la-historia/",
-        "imagen": "https://www.infobae.com/resizer/v2/P3ENVQXCVJAYDPREWNWOMTOWKI.jpg?auth=f6ae334089b582b57781ed2db5cdf00c8acc1427ef2eb47022cc096b5c413ff9&smart=true&width=1905&height=1072",
+        "titulo": "Los pilotos de la Fórmula 1 eligieron a los 10 mejores de la temporada: el destacado puesto para Pierre Gasly y las dos sorpresas",
+        "link": "https://www.infobae.com/deportes/2026/12/30/los-pilotos-de-la-formula-1-eligieron-a-los-10-mejores-de-la-temporada-el-destacado-puesto-para-pierre-gasly-y-las-dos-sorpresas/",
+        "imagen": "https://www.infobae.com/resizer/v2/ES7K3OEGWNBK5P6BPYZ4W5USK4.JPG?auth=1e8f8d985c60423390456ed4580f43dd7f4419928f9a79a1e1ed64e511c848ae&smart=true&width=3413&height=1920",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 14:40:45 +0000"
+        "fecha": "Wed, 30 Dec 2026 15:20:47 +0000"
       },
       {
-        "titulo": "La advertencia del técnico de Sol de América antes del cruce histórico con River",
-        "link": "https://www.ole.com.ar/river-plate/river-plate-copa-argentina-entrenador-sol-america-formosa_0_eewkaVUhqQ.html",
-        "imagen": "https://www.ole.com.ar/images/2026/12/22/7mNGnvcYN_1200x630__1.jpg",
+        "titulo": "El jugador que no seguirá en River e interesa en Independiente: \"Es un muy buen jugador\"",
+        "link": "https://www.ole.com.ar/independiente/faustovera-independiente-interesa-river-damianalbil-buen-jugador-mercadodepases_0_8bg0lPnnoI.html",
+        "imagen": "https://www.ole.com.ar/images/2026/12/30/inroJ4PRD_1200x630__1.jpg",
         "fuente": "Olé",
-        "fecha": "Wed, 30 Dec 2026 14:12:07 +0000"
+        "fecha": "Wed, 30 Dec 2026 15:09:20 +0000"
+      },
+      {
+        "titulo": "Rivales, fechas y TV: Estudiantes y Gimnasia, con todo confirmado para jugar en Uruguay",
+        "link": "https://www.eldia.com/deportes/rivales-fechas-y-tv-estudiantes-y-gimnasia-con-todo-confirmado-para-jugar-en-uruguay-deportes_1798644096",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Wed, 30 Dec 2026 15:23:11 GMT"
       },
       {
         "titulo": "Quién es Dramané Diarra, el africano que llega a Gimnasia desde Paraguay",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Wed, 30 Dec 2026 13:11:41 GMT"
-      },
-      {
-        "titulo": "Gimnasia: el plan para remodelar el estadio del Bosque y la reformulación del Proyecto 65",
-        "link": "https://www.eldia.com/deportes/la-dirigencia-albiazul-convoco-a-una-conferencia-de-prensa-por-las-obras-en-el-bosque-deportes_1798488573",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Wed, 30 Dec 2026 10:01:59 GMT"
       },
       {
         "titulo": "Gimnasia pone primera con las revisiones médicas de sus cinco refuerzos antes de la pretemporada",
@@ -252,11 +252,11 @@
         "fecha": "Wed, 30 Dec 2026 11:13:00 -0300"
       },
       {
-        "titulo": "\"No te tengo ningún respeto\": la provocación que desató una brutal pelea entre dos luchadores en plena conferencia de prensa",
-        "link": "https://www.ambito.com/deportes/no-te-tengo-ningun-respeto-la-provocacion-que-desato-una-brutal-pelea-dos-luchadores-plena-conferencia-prensa-n6360909",
-        "imagen": "https://media.ambito.com/p/9de0ea901c15a52752296be2e4d0683e/adjuntos/239/imagenes/043/862/0043862956/mma-pelea.png",
+        "titulo": "La Selección argentina abrirá 2027 en Japón: jugará un cuadrangular y busca cerrar otra gira por Asia",
+        "link": "https://www.ambito.com/deportes/la-seleccion-argentina-abrira-2027-japon-jugara-un-cuadrangular-y-busca-cerrar-otra-gira-asia-n6360971",
+        "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Wed, 30 Dec 2026 10:56:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 12:13:00 -0300"
       }
     ],
     "policiales_actualidad": [
@@ -454,11 +454,11 @@
         "fecha": "Wed, 30 Dec 2026 09:03:32 +0000"
       },
       {
-        "titulo": "Nicole Neumann y Manu Urcera: un amor que se construyó sobre los prejuicios y que enfrenta rumores de crisis",
-        "link": "https://www.infobae.com/teleshow/2026/12/30/nicole-neumann-y-manu-urcera-un-amor-que-se-construyo-sobre-los-prejuicios-y-que-enfrenta-rumores-de-crisis/",
-        "imagen": "https://www.infobae.com/resizer/v2/NWEGFM3KORDEVL4I5FJ6RBCASY.JPG?auth=d0489948093b1170ec8a81d14deed820da4eec4424f6b1ad2c67d0f91b79abdf&smart=true&width=1920&height=1080",
+        "titulo": "India Ortega habló de los rumores de reconciliación entre su papá Emanuel y Julieta Prandi",
+        "link": "https://www.infobae.com/teleshow/2026/12/30/india-ortega-hablo-de-los-rumores-de-reconciliacion-entre-su-papa-emanuel-y-julieta-prandi/",
+        "imagen": "https://www.infobae.com/resizer/v2/H3RNUCQ3EFGCTF6UJHB4SI2XBU.jpg?auth=d47bbce78120ba642410c519f8bf6cd75a3788f9794722900e79210a90b93983&smart=true&width=3264&height=1836",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 14:59:15 +0000"
+        "fecha": "Wed, 30 Dec 2026 15:19:14 +0000"
       },
       {
         "titulo": "Agenda cultural Córdoba 2027: más de 400 festivales, ópera y Hernán Piquín al frente del Ballet Oficial",
@@ -482,11 +482,11 @@
         "fecha": "Tue, 29 Dec 2026 16:27:15 +0000"
       },
       {
-        "titulo": "María Susini debutó en MasterChef Celebrity con un plato inspirado en Facundo Arana: “Me lo hacía a la parrilla”",
-        "link": "https://www.infobae.com/teleshow/2026/12/30/maria-susini-debuto-en-masterchef-celebrity-con-un-plato-inspirado-en-facundo-arana-me-lo-hacia-a-la-parrilla/",
-        "imagen": "https://www.infobae.com/resizer/v2/KEUWHK6SFZFX3ICSMBLVGELV4Y.jpg?auth=88ac56de2a55243785819fb034185b6703546530278c718a597c079e32956d49&smart=true&width=1920&height=1080",
+        "titulo": "Nicole Neumann y Manu Urcera: un amor que se construyó sobre los prejuicios y que enfrenta rumores de crisis",
+        "link": "https://www.infobae.com/teleshow/2026/12/30/nicole-neumann-y-manu-urcera-un-amor-que-se-construyo-sobre-los-prejuicios-y-que-enfrenta-rumores-de-crisis/",
+        "imagen": "https://www.infobae.com/resizer/v2/NWEGFM3KORDEVL4I5FJ6RBCASY.JPG?auth=d0489948093b1170ec8a81d14deed820da4eec4424f6b1ad2c67d0f91b79abdf&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 13:58:32 +0000"
+        "fecha": "Wed, 30 Dec 2026 14:59:15 +0000"
       },
       {
         "titulo": "El rapero Sean \"Diddy\" Combs podría salir de prisión antes de lo previsto",
@@ -510,11 +510,11 @@
         "fecha": "Tue, 29 Dec 2026 15:55:21 +0000"
       },
       {
-        "titulo": "El insólito encuentro entre Rodrigo Noya y una mujer que lo confundió con un actor de Hollywood: “Le firmé y me fui”",
-        "link": "https://www.infobae.com/teleshow/2026/12/30/el-insolito-encuentro-entre-rodrigo-noya-y-una-mujer-que-lo-confundio-con-un-actor-de-hollywood-le-firme-y-me-fui/",
-        "imagen": "https://www.infobae.com/resizer/v2/TBFYJVVCRVBUDHRROAZ4MTUSX4.jpg?auth=1c4424081f9e43874b2746461f0ea09e5f77a9fb53d44cd939322dc39dbe3516&smart=true&width=1980&height=1090",
+        "titulo": "María Susini debutó en MasterChef Celebrity con un plato inspirado en Facundo Arana: “Me lo hacía a la parrilla”",
+        "link": "https://www.infobae.com/teleshow/2026/12/30/maria-susini-debuto-en-masterchef-celebrity-con-un-plato-inspirado-en-facundo-arana-me-lo-hacia-a-la-parrilla/",
+        "imagen": "https://www.infobae.com/resizer/v2/KEUWHK6SFZFX3ICSMBLVGELV4Y.jpg?auth=88ac56de2a55243785819fb034185b6703546530278c718a597c079e32956d49&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 13:33:15 +0000"
+        "fecha": "Wed, 30 Dec 2026 13:58:32 +0000"
       }
     ],
     "tecnologia": [
@@ -547,13 +547,6 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/6d7d0f2798dbf987f0cb406b2f0e5b0d/adjuntos/326/imagenes/000/419/0000419557/1200x675/smart/grito-sagrado.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 17:31:00 -0300"
+      },
+      {
+        "titulo": "Inteligencia artificial y automatización: la alternativa para reducir el gasto público en Colombia",
+        "link": "https://www.infobae.com/tecno/2026/12/30/inteligencia-artificial-y-automatizacion-la-alternativa-para-reducir-el-gasto-publico-en-colombia/",
+        "imagen": "https://www.infobae.com/resizer/v2/FL2RJDSPARBYBEL2S3IZUZ3IDY.JPG?auth=a5ea993592aaeb4b6f612e871661d4eccb62d04558367e9aaf40100fd775de5c&smart=true&width=4000&height=2667",
+        "fuente": "Infobae Tecno",
+        "fecha": "Wed, 30 Dec 2026 14:34:54 +0000"
+      },
+      {
+        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
+        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Ponen en venta un histórico castillo bonaerense por US$ 680 mil",
-        "link": "https://www.eldia.com/informacion-general/ponen-en-venta-un-historico-castillo-bonaerense-por-us-680-mil-informacion-general_1798643344",
+        "titulo": "Rivales, fechas y TV: Estudiantes y Gimnasia, con todo confirmado para jugar en Uruguay",
+        "link": "https://www.eldia.com/deportes/rivales-fechas-y-tv-estudiantes-y-gimnasia-con-todo-confirmado-para-jugar-en-uruguay-deportes_1798644096",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 15:09:04 GMT"
+        "fecha": "Wed, 30 Dec 2026 15:23:11 GMT"
       },
       {
         "titulo": "Cayó la actividad turística en La Plata: restaurantes y agencias de viaje fueron los rubros más golpeados",
@@ -870,11 +870,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "La SUBE tendrá un nuevo saldo negativo de $2.000 desde enero de 2027: dónde se podrá utilizar",
-        "link": "https://www.eldia.com/la-ciudad/la-sube-tendra-un-nuevo-saldo-negativo-de-2-000-desde-enero-de-2027-donde-se-podra-utilizar-la-ciudad_1798641297",
+        "titulo": "Una familia de La Plata reclama al IOMA respuestas por la salud de sus hijos",
+        "link": "https://www.eldia.com/la-ciudad/una-familia-de-la-plata-reclama-al-ioma-respuestas-por-la-salud-de-sus-hijos-la-ciudad_1798643492",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 14:34:57 GMT"
+        "fecha": "Wed, 30 Dec 2026 15:11:47 GMT"
       },
       {
         "titulo": "Inauguraron el cartel de acceso a La Plata por Camino Centenario y pusieron en valor el arco de Villa Elisa",
@@ -898,11 +898,11 @@
         "fecha": "Tue, 29 Dec 2026 07:15:00 -0300"
       },
       {
-        "titulo": "Denuncian contratos irregulares con familiares y allegados de jefes de la Fuerza Aérea",
-        "link": "https://www.eldia.com/politica-y-economia/denuncian-contratos-irregulares-con-familiares-y-allegados-de-jefes-de-la-fuerza-aerea-politica-y-economia_1798640693",
+        "titulo": "Wanda Nara coqueteó con la política y manifestó que quiere ser presidenta de la Nación",
+        "link": "https://www.eldia.com/espectaculos/wanda-nara-coqueteo-con-la-politica-y-manifesto-que-quiere-ser-presidenta-de-la-nacion-espectaculos_1798642512",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 14:24:53 GMT"
+        "fecha": "Wed, 30 Dec 2026 15:17:56 GMT"
       }
     ]
   }
