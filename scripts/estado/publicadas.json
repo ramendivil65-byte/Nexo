@@ -1,12 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "China prevé \"caos\" si Donald Trump firma la ley de restricción de chips",
-   "link": "https://www.ambito.com/mundo/china-preve-caos-si-donald-trump-firma-la-ley-restriccion-chips-n6359911",
-   "categoria": "politica",
-   "cuando": "2026-12-26T22:06:31.551039+00:00"
-  },
   {
    "titulo": "El dictador Díaz-Canel asegura que Cuba no se rendirá ante una eventual agresión de Estados Unidos",
    "link": "https://www.infobae.com/cuba/2026/12/26/el-dictador-diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-eventual-agresion-de-estados-unidos/",
@@ -11448,6 +11442,12 @@
    "link": "https://www.clarin.com/economia/banco-nacion-propuesta-impulsar-turismo-interno_0_UOj2t17X6L.html",
    "categoria": "economia",
    "cuando": "2026-12-30T22:08:24.265025+00:00"
+  },
+  {
+   "titulo": "La insólita expulsión de un arquero que tomó la pelota fuera del área tras un bote a tierra: qué dice el reglamento",
+   "link": "https://www.infobae.com/deportes/2026/12/30/la-insolita-expulsion-de-un-arquero-que-tomo-la-pelota-fuera-del-area-tras-un-bote-a-tierra-que-dice-el-reglamento/",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T22:11:46.191849+00:00"
   }
  ]
 }
