@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Costa Rica agiliza el registro de plaguicidas agrícolas con una vía de homologación internacional",
-   "link": "https://www.infobae.com/costa-rica/2026/12/26/costa-rica-agiliza-el-registro-de-plaguicidas-agricolas-con-una-via-de-homologacion-internacional/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T00:12:02.288776+00:00"
-  },
-  {
-   "titulo": "Navidad sangrienta en Honduras: ataques armados y asesinatos dejan varias familias de luto en distintos departamentos",
-   "link": "https://www.infobae.com/honduras/2026/12/26/navidad-sangrienta-en-honduras-ataques-armados-y-asesinatos-dejan-varias-familias-de-luto-en-distintos-departamentos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T00:12:25.808316+00:00"
-  },
   {
    "titulo": "Analía Franchín recordó la operación que atravesó y reveló su fobia a la anestesia: “Me daba terror no volver”",
    "link": "https://www.infobae.com/teleshow/2026/12/26/analia-franchin-recordo-la-operacion-que-atraveso-y-revelo-su-fobia-a-la-anestesia-me-daba-terror-no-volver/",
@@ -10182,6 +10170,12 @@
    "link": "https://www.ambito.com/deportes/el-historico-equipo-estadounidense-donde-jugaron-pele-y-johan-cruyff-que-desaparecera-2027-no-pueden-pagar-sus-facturas-n6360755",
    "categoria": "deportes",
    "cuando": "2026-12-30T00:12:43.290639+00:00"
+  },
+  {
+   "titulo": "Hackearon Ripio: la empresa pausó los retiros pero confirmó que no hubo robo",
+   "link": "https://www.c5n.com/tecnologia/hackearon-ripio-la-empresa-pauso-los-retiros-pero-confirmo-que-no-hubo-robo-n258391",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T00:16:49.409954+00:00"
   }
  ]
 }
