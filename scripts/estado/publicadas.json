@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "La IA gana espacio en la moda y preocupa a las agencias de modelos",
-   "link": "https://www.infobae.com/tecno/2026/12/26/la-ia-gana-espacio-en-la-moda-y-preocupa-a-las-agencias-de-modelos/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-26T16:47:05.182259+00:00"
-  },
   {
    "titulo": "Al menos 19 aviones cisterna de Estados Unidos se desplazan hacia Florida en medio de tensión con Cuba",
    "link": "https://www.infobae.com/cuba/2026/12/26/al-menos-19-aviones-cisterna-de-estados-unidos-se-desplazan-hacia-florida-en-medio-de-tension-con-cuba/",
@@ -11154,6 +11148,30 @@
    "link": "https://www.infobae.com/estados-unidos/2026/12/30/arrestan-a-conductor-de-uber-por-cobrar-mas-de-usd-26500-a-una-pasajera-de-90-anos/",
    "categoria": "internacional",
    "cuando": "2026-12-30T16:46:52.641159+00:00"
+  },
+  {
+   "titulo": "El vendedor de mates que eligió Carlos Tévez, lloró con Martín Palermo y rio con Patrice Evra",
+   "link": "https://www.0221.com.ar/deportes/el-vendedor-mates-que-eligio-carlos-tevez-lloro-martin-palermo-y-rio-patrice-evra-n139769",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T16:52:01.657823+00:00"
+  },
+  {
+   "titulo": "La búsqueda de Lian Flores: un llamado alertó que el menor estaría en Bolivia",
+   "link": "https://www.c5n.com/sociedad/la-busqueda-lian-flores-un-llamado-alerto-que-el-menor-estaria-bolivia-n258441",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T16:52:26.295103+00:00"
+  },
+  {
+   "titulo": "El Niño no da tregua en Reconquista: hay casi 800 evacuados y se intensificaron los operativos de asistencia",
+   "link": "https://www.c5n.com/sociedad/el-nino-no-da-tregua-reconquista-hay-casi-800-evacuados-y-se-intensificaron-los-operativos-asistencia-n258436",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T16:52:49.202451+00:00"
+  },
+  {
+   "titulo": "Diego Santilli definió en el Decreto 1512/2026 si hay feriado el 31 de diciembre",
+   "link": "https://www.c5n.com/sociedad/diego-santilli-definio-el-decreto-15122026-si-hay-feriado-el-31-diciembre-n258437",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T16:53:12.514633+00:00"
   }
  ]
 }
