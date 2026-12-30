@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Sol y temperaturas agradables en La Plata durante el último fin de semana del año",
-   "link": "https://www.0221.com.ar/la-plata/sol-y-temperaturas-agradables-la-plata-el-ultimo-fin-semana-del-ano-n139536",
-   "categoria": "local",
-   "cuando": "2026-12-26T10:56:33.124752+00:00"
-  },
   {
    "titulo": "Nueva encuesta: cómo está la pelea para gobernador en una de los provincias más anti K del país",
    "link": "https://www.clarin.com/politica/nueva-encuesta-pelea-gobernador-provincias-anti-k-pais_0_BnoJJYgUWf.html",
@@ -10536,6 +10530,12 @@
    "link": "https://www.0221.com.ar/deportes/gimnasia-y-estudiantes-parte-un-2026-que-no-dio-tregua-los-tecnicos-del-futbol-argentino-n139695",
    "categoria": "deportes",
    "cuando": "2026-12-30T10:51:50.355255+00:00"
+  },
+  {
+   "titulo": "¿2026, un año para olvidar o recordar? Diez hechos para que saques tus propias conclusiones",
+   "link": "https://www.clarin.com/mundo/2026-ano-olvidar-recordar-hechos-saques-propias-conclusiones_0_4KHDLtdJUd.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T10:56:52.946174+00:00"
   }
  ]
 }
