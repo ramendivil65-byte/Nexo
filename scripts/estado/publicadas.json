@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "“Un dolor que resulta inexplicable”: conmoción en Italia por la muerte de un futbolista de 19 años",
-   "link": "https://www.infobae.com/deportes/2026/12/26/un-dolor-que-resulta-inexplicable-conmocion-en-italia-por-la-muerte-de-un-futbolista-de-19-anos/",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T20:06:54.238093+00:00"
-  },
-  {
-   "titulo": "Cómo un equipo del MIT convirtió residuos de plástico en vitaminas y proteína",
-   "link": "https://www.infobae.com/tecno/2026/12/26/como-un-equipo-del-mit-convirtio-residuos-de-plastico-en-vitaminas-y-proteina/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-26T20:11:49.497584+00:00"
-  },
   {
    "titulo": "El posteo especial de River por ser el club más convocante del mundo",
    "link": "https://www.ole.com.ar/river-plate/river-estadio-monumental-club-convocante-mundo-ranking-di-carlo-frase-movimiento-popular_0_EYfXb78Flg.html",
@@ -11388,6 +11376,12 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/detuvieron-a-dos-menores-de-15-y-16-anos-por-el-crimen-del-empleado-municipal-en-un-cajero-de-mar-del-plata/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-30T20:06:51.724451+00:00"
+  },
+  {
+   "titulo": "El Gobierno creó un nuevo sistema para reducir el costo financiero de los comercios: cómo funcionará",
+   "link": "https://www.infobae.com/economia/2026/12/30/el-gobierno-creo-un-nuevo-sistema-para-reducir-el-costo-financiero-de-los-comercios-como-funcionara/",
+   "categoria": "economia",
+   "cuando": "2026-12-30T20:12:11.745829+00:00"
   }
  ]
 }
