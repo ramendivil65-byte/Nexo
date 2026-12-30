@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Estos serán los salarios y gastos de representación de los altos funcionarios salvadoreños en 2027",
-   "link": "https://www.infobae.com/el-salvador/2026/12/26/estos-seran-los-salarios-y-gastos-de-representacion-de-los-altos-funcionarios-salvadorenos-en-2027/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T19:32:39.808564+00:00"
-  },
-  {
-   "titulo": "Modelo venezolana de 23 años fallece en Panamá tras un accidente de tránsito durante la Navidad",
-   "link": "https://www.infobae.com/panama/2026/12/26/modelo-venezolana-de-23-anos-fallece-en-panama-tras-un-accidente-de-transito-durante-la-navidad/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T19:33:04.242422+00:00"
-  },
   {
    "titulo": "La mudanza de fin de año que disfrutan en River",
    "link": "https://www.ole.com.ar/river-plate/river-plate-museo-copas-trofeo-campeones-clausura-mudanza_0_7O0y2HPFfO.html",
@@ -11364,6 +11352,12 @@
    "link": "https://www.infobae.com/deportes/2026/12/30/brillo-en-paraguay-y-esta-a-un-paso-de-reforzar-a-un-equipo-de-la-liga-profesional-quien-es-el-primer-futbolista-de-mali-que-jugara-en-argentina/",
    "categoria": "deportes",
    "cuando": "2026-12-30T19:33:54.986020+00:00"
+  },
+  {
+   "titulo": "Una mujer fue asesinada y un hombre baleado en la cabeza en la vivienda que alquilaban: detuvieron a los dueños de la casa",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/una-mujer-fue-asesinada-y-un-hombre-baleado-en-la-cabeza-en-la-vivienda-que-alquilaban-detuvieron-a-los-duenos-de-la-casa/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T19:36:32.226774+00:00"
   }
  ]
 }
