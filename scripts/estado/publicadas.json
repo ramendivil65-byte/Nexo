@@ -1,24 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "El hermano de Jimena Barón abandonó de urgencia el reality Atrapados tras la internación de la cantante",
-   "link": "https://www.c5n.com/ratingcero/el-hermano-jimena-baron-abandono-urgencia-el-reality-atrapados-la-internacion-la-cantante-n258126",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-26T16:02:21.063137+00:00"
-  },
-  {
-   "titulo": "Femicidio en Santiago del Estero: discutió con su pareja, le disparó con una escopeta en el pecho y la mató",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/26/femicidio-en-santiago-del-estero-discutio-con-su-pareja-le-disparo-con-una-escopeta-en-el-pecho-y-la-mato/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-26T16:02:43.917478+00:00"
-  },
-  {
-   "titulo": "La crisis de salud en Cuba que redujo a la mitad la disponibilidad de medicamentos y dejó 34,000 médicos menos en cuatro años",
-   "link": "https://www.infobae.com/cuba/2026/12/26/la-crisis-de-salud-en-cuba-que-redujo-a-la-mitad-la-disponibilidad-de-medicamentos-y-dejo-34000-medicos-menos-en-cuatro-anos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T16:03:06.888601+00:00"
-  },
   {
    "titulo": "Panamá tuvo una Navidad entre homicidios, accidentes mortales y operativos policiales",
    "link": "https://www.infobae.com/panama/2026/12/26/panama-tuvo-una-navidad-entre-homicidios-accidentes-mortales-y-operativos-policiales/",
@@ -11136,6 +11118,30 @@
    "link": "https://www.infobae.com/tecno/2026/12/30/google-eliminara-camera-coach-el-asistente-de-ia-para-sacar-fotos-de-los-pixel-10-y-11/",
    "categoria": "tecnologia",
    "cuando": "2026-12-30T16:02:32.305557+00:00"
+  },
+  {
+   "titulo": "Frenaron en la Ruta 2 a una familia que viajaba a Mar del Plata, encontraron droga y la licencia de la conductora era trucha",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/frenaron-en-la-ruta-2-a-una-familia-que-viajaba-a-mar-del-plata-encontraron-droga-y-la-licencia-de-la-conductora-era-trucha/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T16:06:45.061283+00:00"
+  },
+  {
+   "titulo": "Dónde poner la plata en 2027: cómo protegerse de la volatilidad del dólar y hasta cuándo apostar por el peso",
+   "link": "https://www.clarin.com/economia/poner-plata-2027-apostar-peso-protegerse-volatilidad-cambiaria_0_7RkBWHgGzx.html",
+   "categoria": "economia",
+   "cuando": "2026-12-30T16:07:11.345647+00:00"
+  },
+  {
+   "titulo": "Oracle prepara USD 15.700 millones para los chips de OpenAI",
+   "link": "https://www.infobae.com/tecno/2026/12/30/oracle-prepara-usd-15700-millones-para-los-chips-de-openai/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T16:07:37.774086+00:00"
+  },
+  {
+   "titulo": "Aumentan un 5% la prestación por desempleo para los trabajadores rurales",
+   "link": "https://www.clarin.com/rural/aumentan-5-prestacion-desempleo-trabajadores-rurales_0_EKzzTCYqhK.html",
+   "categoria": "economia",
+   "cuando": "2026-12-30T16:08:05.047021+00:00"
   }
  ]
 }
