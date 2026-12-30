@@ -1,12 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Un informe revela que en el Gran La Plata hay más trabajadores que superan los 60 años que jóvenes",
-   "link": "https://www.0221.com.ar/la-plata/los-trabajadores-del-gran-la-plata-60-anos-o-mas-ya-superan-los-jovenes-n139559",
-   "categoria": "local",
-   "cuando": "2026-12-26T21:17:11.057137+00:00"
-  },
   {
    "titulo": "Honduras registra más de 2 mil muertos en accidentes de tránsito y propone instalar radares para frenar la tragedia vial",
    "link": "https://www.infobae.com/honduras/2026/12/26/honduras-registra-mas-de-2-mil-muertos-en-accidentes-de-transito-y-propone-instalar-radares-para-frenar-la-tragedia-vial/",
@@ -11364,6 +11358,36 @@
    "link": "https://www.c5n.com/economia/el-ano-del-dolar-la-relativa-calma-asoma-una-incognita-cara-al-2027-n258120",
    "categoria": "economia",
    "cuando": "2026-12-30T21:11:57.673025+00:00"
+  },
+  {
+   "titulo": "El saludo de fin de año de Mónica Cahen D’Anvers que emocionó a todos: “Tenés que estar listo”",
+   "link": "https://www.infobae.com/teleshow/2026/12/30/el-saludo-de-fin-de-ano-de-monica-cahen-danvers-que-emociono-a-todos-tenes-que-estar-listo/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-30T21:22:02.846513+00:00"
+  },
+  {
+   "titulo": "Entradera fatal en Llavallol: un jubilado de 87 años murió de un infarto después de que le robaran $3 millones",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/entradera-fatal-en-llavallol-un-jubilado-de-87-anos-murio-de-un-infarto-despues-de-que-le-robaran-3-millones/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T21:22:26.684635+00:00"
+  },
+  {
+   "titulo": "La Justicia laboral respaldó la autonomía sindical de la UATRE y limitó la intervención de un juzgado federal",
+   "link": "https://www.ambito.com/politica/la-justicia-laboral-respaldo-la-autonomia-sindical-la-uatre-y-limito-la-intervencion-un-juzgado-federal-n6361129",
+   "categoria": "politica",
+   "cuando": "2026-12-30T21:22:50.435318+00:00"
+  },
+  {
+   "titulo": "Tragedia en India: al menos 28 muertos por las avalanchas generadas por nevadas",
+   "link": "https://www.c5n.com/mundo/tragedia-india-al-menos-28-muertos-las-avalanchas-generadas-nevadas-n258459",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T21:23:14.797480+00:00"
+  },
+  {
+   "titulo": "Argentina sextuplicó la producción de litio en 10 años y las exportaciones mineras siguen rompiendo récords",
+   "link": "https://www.infobae.com/politica/2026/12/30/argentina-sextuplico-la-produccion-de-litio-en-10-anos-y-las-exportaciones-mineras-siguen-rompiendo-records/",
+   "categoria": "politica",
+   "cuando": "2026-12-30T21:23:37.911784+00:00"
   }
  ]
 }
