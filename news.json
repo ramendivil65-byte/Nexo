@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T00:31:19.466236+00:00",
+  "actualizado": "2026-12-30T00:35:44.616024+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "La reacción opositora al ataque a Cuba y el repudio a la postura oficial: \"Hay que reunir a la CELAC ya\"",
         "link": "https://www.c5n.com/politica/la-reaccion-opositora-al-ataque-cuba-y-el-repudio-la-postura-oficial-hay-que-reunir-la-celac-ya-n258390",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c0d235f2eb689c5e0ee6f0dd56e29e96/adjuntos/326/imagenes/000/419/0000419178/1200x675/smart/donald-trump-estados-unidos-conferencia-prensa-ataque-cuba-28-diciembre-2026.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 21:01:01 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Diego Giuliano: \"Los fondos hídricos de la provincia fueron timbeados por el Ministro de Finanzas\"",
         "link": "https://www.c5n.com/politica/diego-giuliano-los-fondos-hidricos-la-provincia-fueron-timbeados-el-ministro-finanzas-n258384",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/7e48746297116a21b4d7a85979761f3f/adjuntos/326/imagenes/000/419/0000419642/1200x675/smart/diego-giuliano-santa-fe.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 20:40:00 -0300"
       },
@@ -777,6 +777,13 @@
     ],
     "vida_sana": [
       {
+        "titulo": "Dormís 10 horas y seguís cansado: las causas que pueden estar afectando tu descanso",
+        "link": "https://www.infobae.com/salud/2026/12/30/dormis-10-horas-y-seguis-cansado-las-causas-que-pueden-estar-afectando-tu-descanso/",
+        "imagen": "https://www.infobae.com/resizer/v2/II7PAFMPAVEMDCJR2FWFJTS2XY.png?auth=050e1df411ee35d92f75fa6c5063dd9ebfb7209afc590e7eeaed9bb3d76c2c4d&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Wed, 30 Dec 2026 00:32:19 +0000"
+      },
+      {
         "titulo": "Un estudio vinculó las colonoscopías más exhaustivas con menos casos de cáncer de colon",
         "link": "https://www.infobae.com/salud/ciencia/2026/12/29/un-estudio-vinculo-las-colonoscopias-mas-exhaustivas-con-menos-casos-de-cancer-de-colon/",
         "imagen": "https://www.infobae.com/resizer/v2/CNWFJPF7EFCFPPAY5XU74ZI7CM.jpg?auth=df1d50e2f68a37da4edf08df2ca99360fae9582c2b14b01a602d545c7938dada&smart=true&width=1920&height=1080",
@@ -810,13 +817,6 @@
         "imagen": "https://www.infobae.com/resizer/v2/7M4SEKBKEZFN7LYVTQGFO7XZ6Y.jpg?auth=93914add154d8244e0b2be04ca4f3cbacbae14aaa37f7eba1838e7710fce2138&smart=true&width=800&height=633",
         "fuente": "Infobae Salud",
         "fecha": "Tue, 29 Dec 2026 19:15:40 +0000"
-      },
-      {
-        "titulo": "Un análisis de sangre detecta el alzhéimer con enorme precisión, según un nuevo estudio",
-        "link": "https://www.infobae.com/salud/2026/12/29/un-analisis-de-sangre-detecta-el-alzheimer-con-enorme-precision-segun-un-nuevo-estudio/",
-        "imagen": "https://www.infobae.com/resizer/v2/NPJ2WE5VPRCYPDQNKI7JVPDI6I.jpg?auth=e7cae93169722ea834c477a6cdebf1025132778ce381381f22fb61071ad6fa5c&smart=true&width=1201&height=800",
-        "fuente": "Infobae Salud",
-        "fecha": "Tue, 29 Dec 2026 17:15:17 +0000"
       }
     ],
     "local": [
