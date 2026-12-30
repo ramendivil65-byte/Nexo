@@ -1,24 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "El río Paraguay marcó un nuevo récord de crecida al alcanzar 9,03 metros y continúa el devastador paso de El Niño",
-   "link": "https://www.infobae.com/america/america-latina/2026/12/26/el-rio-paraguay-marco-un-nuevo-record-de-crecida-al-alcanzar-903-metros-y-continua-el-devastador-paso-de-el-nino/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T11:46:45.907656+00:00"
-  },
-  {
-   "titulo": "Buscan desesperadamente en La Plata a una adolescente de 15 años que desapareció de su casa",
-   "link": "https://www.0221.com.ar/la-plata/buscan-desesperadamente-la-plata-una-adolescente-15-anos-que-desaparecio-su-casa-n139538",
-   "categoria": "local",
-   "cuando": "2026-12-26T11:47:09.623809+00:00"
-  },
-  {
-   "titulo": "El ADN de un ave extinta hace mil años reveló cómo algunas especies cruzaron dos océanos sin que nadie lo supiera",
-   "link": "https://www.infobae.com/america/ciencia-america/2026/12/26/el-adn-de-un-ave-extinta-hace-mil-anos-revelo-como-algunas-especies-cruzaron-dos-oceanos-sin-que-nadie-lo-supiera/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T11:51:36.100831+00:00"
-  },
   {
    "titulo": "Científicos crean una bioimpresora 3D de bajo costo que fabrica materiales que podrían limpiar el agua y degradar plásticos",
    "link": "https://www.infobae.com/tecno/2026/12/26/cientificos-crean-una-bioimpresora-3d-de-bajo-costo-que-fabrica-materiales-que-podrian-limpiar-el-agua-y-degradar-plasticos/",
@@ -10602,6 +10584,24 @@
    "link": "https://www.infobae.com/economia/2026/12/30/polemica-por-el-proyecto-de-pichetto-para-prohibir-los-autos-electricos-e-hibridos-chinos-cuantas-unidades-se-venden-en-el-pais/",
    "categoria": "economia",
    "cuando": "2026-12-30T11:47:18.262738+00:00"
+  },
+  {
+   "titulo": "Un hacker robó código fuente de Gemini en Navidad y Google tardó días en revelarlo: lo que se llevó y lo que aún se desconoce",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/30/un-hacker-robo-codigo-fuente-de-gemini-en-navidad-y-google-tardo-dias-en-revelarlo-lo-que-se-llevo-y-lo-que-aun-se-desconoce/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T11:51:59.576660+00:00"
+  },
+  {
+   "titulo": "Casación anuló el sobreseimiento del Pata Medina en una causa por lavado de dinero y extorsión",
+   "link": "https://www.0221.com.ar/la-plata/casacion-anulo-el-sobreseimiento-del-pata-medina-una-causa-lavado-dinero-y-extorsion-n139733",
+   "categoria": "local",
+   "cuando": "2026-12-30T11:52:23.845779+00:00"
+  },
+  {
+   "titulo": "De Malvinas al acuerdo con EEUU: los proyectos que quedaron pendientes en el Congreso para 2027",
+   "link": "https://www.ambito.com/politica/de-malvinas-al-acuerdo-eeuu-los-proyectos-que-quedaron-pendientes-el-congreso-2027-n6360772",
+   "categoria": "politica",
+   "cuando": "2026-12-30T11:52:47.214446+00:00"
   }
  ]
 }
