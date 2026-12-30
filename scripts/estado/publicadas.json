@@ -1,36 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "\"Avengers: Doomsday\" supera los USD 1.277 millones y prepara el camino para la próxima película de Marvel",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/26/avengers-doomsday-supera-los-usd-1277-millones-y-prepara-el-camino-para-la-proxima-pelicula-de-marvel/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T14:41:53.350876+00:00"
-  },
-  {
-   "titulo": "Tomás Palacios será operado de una lesión en los meniscos: ¿cuándo vuelve?",
-   "link": "https://www.0221.com.ar/estudiantes/tomas-palacios-sera-operado-una-lesion-los-meniscos-cuando-vuelve-n139544",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T14:42:17.995591+00:00"
-  },
-  {
-   "titulo": "La sensible reflexión de Sofía Jujuy tras la primera Navidad que pasó sin sus padres: “Armando mi propia familia”",
-   "link": "https://www.infobae.com/teleshow/2026/12/26/la-sensible-reflexion-de-sofia-jujuy-tras-la-primera-navidad-que-paso-sin-sus-padres-armando-mi-propia-familia/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-26T14:42:41.728673+00:00"
-  },
-  {
-   "titulo": "Un error de la app de Nvidia reescribe un archivo 30.000 veces y desgasta el SSD de la computadora",
-   "link": "https://www.infobae.com/tecno/2026/12/26/un-error-de-la-app-de-nvidia-reescribe-un-archivo-30000-veces-y-desgasta-el-ssd-de-la-computadora/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-26T14:43:06.164742+00:00"
-  },
-  {
-   "titulo": "TN Autos: este domingo probamos la nueva Toyota Hilux",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/26/este-domingo-en-tn-autos-probamos-la-nueva-toyota-hilux-argentina/",
-   "categoria": "autos",
-   "cuando": "2026-12-26T14:43:29.800663+00:00"
-  },
   {
    "titulo": "Lo que hay que saber antes de contar tus macronutrientes",
    "link": "https://www.infobae.com/salud/2026/12/26/lo-que-hay-que-saber-antes-de-contar-tus-macronutrientes/",
@@ -10968,6 +10938,30 @@
    "link": "https://www.infobae.com/tecno/2026/12/30/inteligencia-artificial-y-automatizacion-la-alternativa-para-reducir-el-gasto-publico-en-colombia/",
    "categoria": "tecnologia",
    "cuando": "2026-12-30T14:42:12.417519+00:00"
+  },
+  {
+   "titulo": "Ford lanzó su temporada de verano en Cariló y Pinamar: debut de la Ranger Tremor, Bronco Basecamp y Explorer ST",
+   "link": "https://parabrisas.perfil.com/noticias/novedades/ford-lanzo-su-temporada-de-verano-en-carilo-y-pinamar-debut-de-la-ranger-tremor-bronco-basecamp-y-explorer-st.phtml",
+   "categoria": "autos",
+   "cuando": "2026-12-30T14:46:59.024641+00:00"
+  },
+  {
+   "titulo": "Bajaron las atenciones por lesiones en Navidad, pero los accidentes de tránsito lideraron los casos en República Dominicana",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/30/bajaron-las-atenciones-por-lesiones-en-navidad-pero-los-accidentes-de-transito-lideraron-los-casos-en-republica-dominicana/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T14:47:22.338824+00:00"
+  },
+  {
+   "titulo": "La industria no logra repuntar: volvió a caer en noviembre y acumula una baja del 2% en el año",
+   "link": "https://www.infobae.com/economia/2026/12/30/la-industria-no-logra-repuntar-volvio-a-caer-en-noviembre-y-acumula-una-baja-del-2-en-el-ano/",
+   "categoria": "economia",
+   "cuando": "2026-12-30T14:47:46.742639+00:00"
+  },
+  {
+   "titulo": "Traumas y enfermedades comunes marcaron las atenciones navideñas en Panamá",
+   "link": "https://www.infobae.com/panama/2026/12/30/traumas-y-enfermedades-comunes-marcaron-las-atenciones-navidenas-en-panama/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T14:48:09.569074+00:00"
   }
  ]
 }
