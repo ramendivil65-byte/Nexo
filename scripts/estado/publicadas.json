@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Alerta por El Niño: Paraguay ordenó evacuar una ciudad fronteriza con Argentina por temor a inundaciones",
-   "link": "https://www.c5n.com/mundo/alerta-el-nino-paraguay-ordeno-evacuar-una-ciudad-fronteriza-argentina-temor-inundaciones-n258140",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T20:32:04.072002+00:00"
-  },
   {
    "titulo": "Cómo ver pasar la Estación Espacial y los satélites de Starlink desde tu ciudad",
    "link": "https://www.infobae.com/tecno/2026/12/26/como-ver-pasar-la-estacion-espacial-y-los-satelites-de-starlink-desde-tu-ciudad/",
@@ -11334,6 +11328,12 @@
    "link": "https://www.infobae.com/teleshow/2026/12/30/el-fenomeno-del-k-pop-ya-tiene-su-pared-en-flores-el-detras-de-escena-del-primer-mural-de-bts-en-la-argentina/",
    "categoria": "espectaculos",
    "cuando": "2026-12-30T20:22:06.400591+00:00"
+  },
+  {
+   "titulo": "Surgió de San Lorenzo y Gerardo Martino lo llevó a la MLS: quién es el argentino que se sumó al Inter Miami de Messi",
+   "link": "https://www.infobae.com/deportes/2026/12/30/surgio-de-san-lorenzo-y-gerardo-martino-lo-llevo-a-la-mls-quien-es-el-argentino-que-se-sumo-al-inter-miami-de-messi/",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T20:36:36.312058+00:00"
   }
  ]
 }
