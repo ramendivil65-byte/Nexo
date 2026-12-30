@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Un medio especializado de Wall Street eligió 12 acciones que podrían dar buenos resultados en 2027",
-   "link": "https://www.infobae.com/economia/2026/12/26/un-medio-especializado-de-wall-street-eligio-12-acciones-que-podrian-dar-buenos-resultados-en-2027/",
-   "categoria": "economia",
-   "cuando": "2026-12-26T15:11:49.997967+00:00"
-  },
   {
    "titulo": "Cuba: en medio de crecientes rumores de invasión, avistan un buque de guerra de EE.UU. frente a la isla",
    "link": "https://www.clarin.com/mundo/cuba-medio-crecientes-rumores-invasion-avistan-buque-guerra-eeuu-frente-isla_0_1r3EIVsVOJ.html",
@@ -11064,6 +11058,24 @@
    "link": "https://www.c5n.com/deportes/deportivo-madryn-se-refuerza-un-mundialista-y-campeon-la-copa-libertadores-n258433",
    "categoria": "deportes",
    "cuando": "2026-12-30T15:12:46.330575+00:00"
+  },
+  {
+   "titulo": "Por qué no todas las pantallas reproducen los mismos colores y cómo funciona la tecnología detrás de ellas",
+   "link": "https://www.infobae.com/tecno/2026/12/30/por-que-no-todas-las-pantallas-reproducen-los-mismos-colores-y-como-funciona-la-tecnologia-detras-de-ellas/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T15:16:59.641091+00:00"
+  },
+  {
+   "titulo": "La Justicia de EEUU consideró que Donald Trump podría violar la Constitución al vender información anticipada a Wall Street",
+   "link": "https://www.ambito.com/mundo/la-justicia-eeuu-considero-que-donald-trump-podria-violar-la-constitucion-al-vender-informacion-anticipada-wall-street-n6360963",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T15:17:23.288271+00:00"
+  },
+  {
+   "titulo": "Aumenta el saldo negativo de la SUBE: a cuánto sube el límite de emergencia y en qué transportes aplica",
+   "link": "https://www.infobae.com/economia/2026/12/30/aumenta-el-saldo-negativo-de-la-sube-a-cuanto-sube-el-limite-de-emergencia-y-en-que-transportes-aplica/",
+   "categoria": "economia",
+   "cuando": "2026-12-30T15:17:46.113223+00:00"
   }
  ]
 }
