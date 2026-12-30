@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T20:21:00.057205+00:00",
+  "actualizado": "2026-12-30T20:25:47.668245+00:00",
   "categorias": {
     "politica": [
       {
@@ -126,7 +126,7 @@
       {
         "titulo": "Dólar en el año electoral: el BCRA ratificó las bandas cambiarias, pero evitó fijar una meta de compras",
         "link": "https://www.ambito.com/economia/dolar-el-ano-electoral-el-bcra-ratifico-las-bandas-cambiarias-pero-evito-fijar-una-meta-compras-n6361127",
-        "imagen": "https://media.ambito.com/p/6f052ba61dc5b6284d0cc2e5971150bf/adjuntos/239/imagenes/043/738/0043738937/1200x675/smart/bausili-ok-bcra.jpeg",
+        "imagen": "https://media.ambito.com/p/7b6da25719311fe80bc83c608c177012/adjuntos/239/imagenes/043/738/0043738937/1200x675/918x234:938x254/bausili-ok-bcra.jpeg",
         "fuente": "Ámbito",
         "fecha": "Wed, 30 Dec 2026 15:52:00 -0300"
       },
@@ -303,7 +303,7 @@
         "fecha": "Wed, 30 Dec 2026 19:38:34 +0000"
       },
       {
-        "titulo": "El crimen mafioso del abogado Diego Britos en Córdoba: un tiro en la frente en su Audi TT y la mira en sus últimos pasos",
+        "titulo": "El crimen mafioso del abogado Diego Britos en Córdoba: detienen a un policía como presunto autor del homicidio",
         "link": "https://www.clarin.com/policiales/crimen-mafioso-abogado-diego-britos-cordoba-tiro-frente-audi-tt-mira-ultimos-pasos_0_lwd7urihoy.html",
         "imagen": "https://www.clarin.com/img/2026/12/30/3ntM_8K-4_1200x630__1.jpg",
         "fuente": "Clarín",
@@ -324,7 +324,7 @@
         "fecha": "Wed, 30 Dec 2026 19:34:45 +0000"
       },
       {
-        "titulo": "Detuvieron a un concejal de LLA en San Vicente con autopartes robadas: su antecesor había renunciado por violencia de género",
+        "titulo": "Detuvieron a un concejal de LLA en San Vicente con autopartes robadas y tuvo que renunciar a su banca",
         "link": "https://www.clarin.com/policiales/detuvieron-concejal-lla-san-vicente-autopartes-robadas-antecesor-renunciado-violencia-genero_0_La8x09IoAy.html",
         "imagen": "https://www.clarin.com/img/2026/12/30/pj_1wWRR3_1200x630__1.jpg",
         "fuente": "Clarín",
@@ -547,13 +547,6 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/ec46cb6a85d5d25bdaf96838059173e4/adjuntos/326/imagenes/000/419/0000419639/1200x675/smart/google.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 20:21:00 -0300"
+      },
+      {
+        "titulo": "X promueve usar Grok, Claude o ChatGPT para manejar anuncios, pero su garantía cubre solo campañas nuevas",
+        "link": "https://www.infobae.com/tecno/2026/12/30/x-promueve-usar-grok-claude-o-chatgpt-para-manejar-anuncios-pero-su-garantia-cubre-solo-campanas-nuevas/",
+        "imagen": "https://www.infobae.com/resizer/v2/BIWIJUEWS5GJDAPFBNLE3FDPGM.JPG?auth=b63bcd55616a98310015cc6c99a4cb7882ae67fe79c6aaaeaf7f1e92752f503f&smart=true&width=3000&height=2000",
+        "fuente": "Infobae Tecno",
+        "fecha": "Wed, 30 Dec 2026 19:49:49 +0000"
+      },
+      {
+        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
+        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
