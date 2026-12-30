@@ -1,30 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Honduras registra más de 2 mil muertos en accidentes de tránsito y propone instalar radares para frenar la tragedia vial",
-   "link": "https://www.infobae.com/honduras/2026/12/26/honduras-registra-mas-de-2-mil-muertos-en-accidentes-de-transito-y-propone-instalar-radares-para-frenar-la-tragedia-vial/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T21:22:02.143868+00:00"
-  },
-  {
-   "titulo": "El duro momento del tenista de 24 años que anunció que tendrá que someterse a una cirugía de corazón abierto",
-   "link": "https://www.infobae.com/deportes/2026/12/26/el-duro-momento-del-tenista-de-24-anos-que-anuncio-que-tendra-que-someterse-a-una-cirugia-de-corazon-abierto/",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T21:22:26.051829+00:00"
-  },
-  {
-   "titulo": "Nicaragua sin Ortega en público por 47 días y los movimientos del régimen que nadie anticipó en 2026",
-   "link": "https://www.infobae.com/nicaragua/2026/12/26/nicaragua-sin-ortega-en-publico-por-47-dias-y-los-movimientos-del-regimen-que-nadie-anticipo-en-2026/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T21:22:50.460392+00:00"
-  },
-  {
-   "titulo": "Habló la joven que sufrió un grave ataque de una mujer en un bar de Villa Gesell: “Agradezco no estar ciega”",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/26/hablo-la-joven-que-sufrio-un-grave-ataque-de-una-mujer-en-un-bar-de-villa-gesell-agradezco-no-estar-ciega/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-26T21:26:26.474760+00:00"
-  },
   {
    "titulo": "Un cuerpo envuelto en sábanas aparece junto a una amenaza contra pandilleros en San José Pinula",
    "link": "https://www.infobae.com/guatemala/2026/12/26/un-cuerpo-envuelto-en-sabanas-aparece-junto-a-una-amenaza-contra-pandilleros-en-san-jose-pinula/",
@@ -11388,6 +11364,12 @@
    "link": "https://www.infobae.com/politica/2026/12/30/argentina-sextuplico-la-produccion-de-litio-en-10-anos-y-las-exportaciones-mineras-siguen-rompiendo-records/",
    "categoria": "politica",
    "cuando": "2026-12-30T21:23:37.911784+00:00"
+  },
+  {
+   "titulo": "Horror en San Martín: asesinó desde su moto a dos hombres con disparos en la cabeza y como quedó filmado lo buscan en la Provincia",
+   "link": "https://www.clarin.com/policiales/horror-san-martin-paso-moto-calle-mato-hombres-disparos-cabeza_0_aw4m7wtwd5.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T21:26:50.051919+00:00"
   }
  ]
 }
