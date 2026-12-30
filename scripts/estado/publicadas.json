@@ -1,18 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "El posteo especial de River por ser el club más convocante del mundo",
-   "link": "https://www.ole.com.ar/river-plate/river-estadio-monumental-club-convocante-mundo-ranking-di-carlo-frase-movimiento-popular_0_EYfXb78Flg.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T20:12:12.102226+00:00"
-  },
-  {
-   "titulo": "Guerra en Ucrania: al menos 3.000 edificios quedaron sin calefacción en pleno invierno por ataques rusos tras el fin del alto el fuego",
-   "link": "https://www.clarin.com/mundo/guerra-ucrania-3000-edificios-quedaron-calefaccion-ataques-rusos-fin-alto-fuego_0_REEoRO0kkS.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T20:17:06.790463+00:00"
-  },
   {
    "titulo": "Menú electoral: cómo sigue el plan de Milei con el ajuste, el dólar y las tarifas en 2027",
    "link": "https://www.clarin.com/economia/menu-electoral-sigue-plan-milei-ajuste-dolar-tarifas-2027_0_BiXmshdxsR.html",
@@ -11382,6 +11370,18 @@
    "link": "https://www.infobae.com/economia/2026/12/30/el-gobierno-creo-un-nuevo-sistema-para-reducir-el-costo-financiero-de-los-comercios-como-funcionara/",
    "categoria": "economia",
    "cuando": "2026-12-30T20:12:11.745829+00:00"
+  },
+  {
+   "titulo": "El drama detrás de la muerte Diógenes, arquero del Santos: \"Se lanzó al agua para salvar a su bebé y no sabía nadar\"",
+   "link": "https://www.ambito.com/deportes/el-drama-detras-la-muerte-diogenes-arquero-del-santos-se-lanzo-al-agua-salvar-su-bebe-y-no-sabia-nadar-n6361120",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T20:17:17.211671+00:00"
+  },
+  {
+   "titulo": "Grok, la IA de Elon Musk, habría sido entrenada con Claude sin autorización de Anthropic",
+   "link": "https://www.infobae.com/tecno/2026/12/30/grok-la-ia-de-elon-musk-habria-sido-entrenada-con-claude-sin-autorizacion-de-anthropic/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T20:17:41.248534+00:00"
   }
  ]
 }
