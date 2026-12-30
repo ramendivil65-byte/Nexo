@@ -2,18 +2,6 @@
  "siguiente": 3,
  "publicadas": [
   {
-   "titulo": "Lo que hay que saber antes de contar tus macronutrientes",
-   "link": "https://www.infobae.com/salud/2026/12/26/lo-que-hay-que-saber-antes-de-contar-tus-macronutrientes/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-26T14:51:37.811144+00:00"
-  },
-  {
-   "titulo": "Jimena Barón tuvo que ser internada por una intervención \"delicada\": cómo se encuentra su salud",
-   "link": "https://www.c5n.com/ratingcero/jimena-baron-tuvo-que-ser-internada-una-intervencion-delicada-como-se-encuentra-su-salud-n258122",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-26T14:52:01.302641+00:00"
-  },
-  {
    "titulo": "Rusia atacó Kiev tras el alto el fuego de Navidad: un muerto, 13 heridos y cortes de electricidad",
    "link": "https://www.ambito.com/mundo/rusia-ataco-kiev-el-alto-el-fuego-navidad-un-muerto-13-heridos-y-cortes-electricidad-n6359836",
    "categoria": "politica",
@@ -10962,6 +10950,24 @@
    "link": "https://www.infobae.com/panama/2026/12/30/traumas-y-enfermedades-comunes-marcaron-las-atenciones-navidenas-en-panama/",
    "categoria": "internacional",
    "cuando": "2026-12-30T14:48:09.569074+00:00"
+  },
+  {
+   "titulo": "Una computadora puede ejecutar IA avanzada sin depender de internet: solo necesita 16 GB de RAM",
+   "link": "https://www.infobae.com/tecno/2026/12/30/una-computadora-puede-ejecutar-ia-avanzada-sin-depender-de-internet-solo-necesita-16-gb-de-ram/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T14:52:20.828565+00:00"
+  },
+  {
+   "titulo": "En Panamá la Ciudad Judicial apunta a ahorrar USD 15 millones anuales en alquileres",
+   "link": "https://www.infobae.com/panama/2026/12/30/en-panama-la-ciudad-judicial-apunta-a-ahorrar-usd-15-millones-anuales-en-alquileres/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T14:52:45.030337+00:00"
+  },
+  {
+   "titulo": "Adiós a resolver todo con chatbots: California exigirá que grandes empresas ofrezcan atención humana desde 2027",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/30/adios-a-resolver-todo-con-chatbots-california-exigira-que-grandes-empresas-ofrezcan-atencion-humana-desde-2027/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T14:53:08.876289+00:00"
   }
  ]
 }
