@@ -1,12 +1,6 @@
 {
- "siguiente": 1,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Video: Ramiro Funes Mori sorprendió a los hinchas de Estudiantes con su baile",
-   "link": "https://www.0221.com.ar/estudiantes/video-ramiro-funes-mori-sorprendio-los-hinchas-estudiantes-su-baile-n139558",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T19:21:46.695133+00:00"
-  },
   {
    "titulo": "Este será el requisito de Apple para abrir cuentas a menores de 18 años en California",
    "link": "https://www.infobae.com/tecno/2026/12/26/este-sera-el-requisito-de-apple-para-abrir-cuentas-a-menores-de-18-anos-en-california/",
@@ -11346,6 +11340,18 @@
    "link": "https://www.0221.com.ar/la-plata/proponen-incorporar-las-cinco-sabias-la-plata-al-hemiciclo-del-bosque-n139761",
    "categoria": "local",
    "cuando": "2026-12-30T19:22:59.858711+00:00"
+  },
+  {
+   "titulo": "La Fiscalía se opuso que Piccirillo cumpla su prisión domiciliaria en un country de lujo",
+   "link": "https://www.clarin.com/politica/fiscalia-opuso-piccirillo-cumpla-prision-domiciliaria-country-lujo_0_laGI1iYOLH.html",
+   "categoria": "politica",
+   "cuando": "2026-12-30T19:26:40.635819+00:00"
+  },
+  {
+   "titulo": "El exfutbolista de Racing Coco Reinoso sufrió un infarto: \"Está pasando un momento difícil\"",
+   "link": "https://www.clarin.com/deportes/exfutbolista-racing-coco-reinoso-sufrio-infarto-pasando-momento-dificil_0_IQkX6vtrxK.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T19:27:04.234236+00:00"
   }
  ]
 }
