@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T20:25:47.668245+00:00",
+  "actualizado": "2026-12-30T20:31:22.652597+00:00",
   "categorias": {
     "politica": [
       {
@@ -291,7 +291,7 @@
       {
         "titulo": "Polémica por una foto de La Toretto en una reunión familiar: la querella la definió como \"una provocación\"",
         "link": "https://www.c5n.com/sociedad/polemica-una-foto-la-toretto-una-reunion-familiar-la-querella-la-definio-como-una-provocacion-n258448",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/9342231a90d1a9152c6e876c83eddf01/adjuntos/326/imagenes/000/333/0000333317/1200x675/smart/la-toretto.png",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 16:24:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Detuvieron a un concejal de La Libertad Avanza en un allanamiento a un local de autopartes",
         "link": "https://www.c5n.com/sociedad/detuvieron-un-concejal-la-libertad-avanza-un-allanamiento-un-local-autopartes-n258438",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/29994705a625f0fb21f55816cf13c37d/adjuntos/326/imagenes/000/419/0000419886/1200x675/smart/maximiliano-cristian-fradin-oucinde.png",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 14:09:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/ec46cb6a85d5d25bdaf96838059173e4/adjuntos/326/imagenes/000/419/0000419639/1200x675/smart/google.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 20:21:00 -0300"
-      },
-      {
-        "titulo": "X promueve usar Grok, Claude o ChatGPT para manejar anuncios, pero su garantía cubre solo campañas nuevas",
-        "link": "https://www.infobae.com/tecno/2026/12/30/x-promueve-usar-grok-claude-o-chatgpt-para-manejar-anuncios-pero-su-garantia-cubre-solo-campanas-nuevas/",
-        "imagen": "https://www.infobae.com/resizer/v2/BIWIJUEWS5GJDAPFBNLE3FDPGM.JPG?auth=b63bcd55616a98310015cc6c99a4cb7882ae67fe79c6aaaeaf7f1e92752f503f&smart=true&width=3000&height=2000",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 30 Dec 2026 19:49:49 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -898,11 +898,11 @@
         "fecha": "Tue, 29 Dec 2026 07:15:00 -0300"
       },
       {
-        "titulo": "La industria sigue cayendo y produce 12% menos que antes de la llegada de Milei",
-        "link": "https://www.eldia.com/politica-y-economia/la-industria-sigue-cayendo-y-produce-12-menos-que-antes-de-la-llegada-de-milei-politica-y-economia_1798657133",
+        "titulo": "Estudiantes confirmó la renovación de Alexis Castro hasta diciembre de 2028",
+        "link": "https://www.eldia.com/deportes/campos-y-thaller-pasaron-la-revision-medica-y-se-sumaran-a-la-pretemporada-de-gimnasia-deportes_1798657107",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 18:58:53 GMT"
+        "fecha": "Wed, 30 Dec 2026 19:21:44 GMT"
       }
     ]
   }
