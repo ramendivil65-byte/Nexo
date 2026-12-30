@@ -1,36 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Hackeo a ZeroTier: paso a paso para cambiar tu red sin perder conexión con dispositivos a distancia",
-   "link": "https://www.infobae.com/tecno/2026/12/26/hackeo-a-zerotier-paso-a-paso-para-cambiar-tu-red-sin-perder-conexion-con-dispositivos-a-distancia/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-26T17:21:37.828524+00:00"
-  },
-  {
-   "titulo": "Un científico del Conicet denunció un violento asalto: “Nos quieren sacar del medio”",
-   "link": "https://www.clarin.com/policiales/cientifico-conicet-denuncio-violento-asalto-quieren-sacar-medio_0_jLdjJ0o246.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-26T17:22:01.427232+00:00"
-  },
-  {
-   "titulo": "Al menos dos muertos y 24 heridos por la caída de fragmentos de un misil lanzado por los hutíes contra Riad",
-   "link": "https://www.infobae.com/america/mundo/2026/12/26/al-menos-dos-muertos-y-24-heridos-por-la-caida-de-fragmentos-de-un-misil-lanzado-por-los-huties-contra-riad/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T17:22:24.047481+00:00"
-  },
-  {
-   "titulo": "J.K. Rowling defendió la nueva serie de Harry Potter tras las primeras críticas: \"Esta vez lo hicimos bien\"",
-   "link": "https://www.clarin.com/espectaculos/jk-rowling-defendio-nueva-serie-harry-potter-primeras-criticas-vez-hicimos-bien_0_zsSvST2RF0.html",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-26T17:22:48.037916+00:00"
-  },
-  {
-   "titulo": "Lanús: mellizos de 9 años robaron una camioneta, su abuela los reconoció en un video y los entregó a la Policía",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/26/lanus-mellizos-de-9-anos-robaron-una-camioneta-su-abuela-los-reconocio-en-un-video-y-los-entrego-a-la-policia/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-26T17:23:10.982110+00:00"
-  },
   {
    "titulo": "Tres días de gimnasio por semana pueden alcanzar para mantener o ganar masa muscular",
    "link": "https://www.infobae.com/salud/2026/12/26/tres-dias-de-gimnasio-por-semana-pueden-alcanzar-para-mantener-o-ganar-masa-muscular/",
@@ -11160,6 +11130,66 @@
    "link": "https://www.clarin.com/espectaculos/rating-martes-masterchef-celebrity-arranque-repechaje-regreso-eliminados-caras-nuevas-polemica_0_7OANl2Jz37.html",
    "categoria": "espectaculos",
    "cuando": "2026-12-30T17:07:14.897921+00:00"
+  },
+  {
+   "titulo": "Quién es Alexandr Wang, el joven multimillonario de Meta que dijo que los humanos “somos unos retrasados”",
+   "link": "https://www.infobae.com/tecno/2026/12/30/quien-es-alexandr-wang-el-joven-multimillonario-de-meta-que-dijo-que-los-humanos-somos-unos-retrasados/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T17:27:05.101742+00:00"
+  },
+  {
+   "titulo": "Renault Niágara: la pick up fabricada en la Argentina que combina tecnología, confort y versatilidad",
+   "link": "https://tn.com.ar/autos/2026/12/30/renault-niagara-la-pick-up-fabricada-en-la-argentina-que-combina-tecnologia-confort-y-versatilidad/",
+   "categoria": "autos",
+   "cuando": "2026-12-30T17:27:28.247961+00:00"
+  },
+  {
+   "titulo": "Detuvieron a un concejal de LLA en San Vicente con autopartes robadas: su antecesor había renunciado por violencia de género",
+   "link": "https://www.clarin.com/policiales/detuvieron-concejal-lla-san-vicente-autopartes-robadas-antecesor-renunciado-violencia-genero_0_La8x09IoAy.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T17:27:51.510091+00:00"
+  },
+  {
+   "titulo": "\"No vamos a rendirnos\": Miguel Díaz-Canel desafió a Donald Trump en plena escalada con EEUU",
+   "link": "https://www.ambito.com/mundo/no-vamos-rendirnos-miguel-diaz-canel-desafio-donald-trump-plena-escalada-eeuu-n6361066",
+   "categoria": "politica",
+   "cuando": "2026-12-30T17:28:14.712868+00:00"
+  },
+  {
+   "titulo": "Plazo fijo en dólares: la brecha entre bancos puede duplicar la ganancia mensual",
+   "link": "https://www.ambito.com/economia/plazo-fijo-dolares-la-brecha-bancos-puede-duplicar-la-ganancia-mensual-n6361036",
+   "categoria": "economia",
+   "cuando": "2026-12-30T17:28:39.632367+00:00"
+  },
+  {
+   "titulo": "Fernando Cavenaghi renunció a Racing de Montevideo: del negocio con el Bayern Múnich a las cinco hectáreas para un estadio propio en Maldonado",
+   "link": "https://www.clarin.com/deportes/fernando-cavenaghi-renuncio-racing-montevideo-negocio-bayern-munich-hectareas-estadio-propio-maldonado_0_xTchgPZHPi.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T17:29:03.597418+00:00"
+  },
+  {
+   "titulo": "\"El niño\": cuando lo fantástico destruye la fantasía",
+   "link": "https://www.ambito.com/espectaculos/el-nino-cuando-lo-fantastico-destruye-la-fantasia-n6361052",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-30T17:29:27.492921+00:00"
+  },
+  {
+   "titulo": "Snap pagará USD 350 millones en Estados Unidos y limitará el tiempo en Snapchat de los adolescentes",
+   "link": "https://www.infobae.com/tecno/2026/12/30/snap-pagara-usd-350-millones-en-estados-unidos-y-limitara-el-tiempo-en-snapchat-de-los-adolescentes/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T17:29:52.349794+00:00"
+  },
+  {
+   "titulo": "Pidieron que \"La Toretto\" de La Plata vaya a una cárcel común: la polémica foto que aceleró el planteo",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/pidieron-que-la-toretto-de-la-plata-vaya-a-una-carcel-comun-la-polemica-foto-que-acelero-el-planteo/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T17:30:16.948349+00:00"
+  },
+  {
+   "titulo": "El acuerdo con Estados Unidos tambalea en el Senado: cuáles son los motivos y sus puntos sensibles",
+   "link": "https://www.clarin.com/politica/acuerdo-estados-unidos-tambalea-senado-motivos-puntos-sensibles_0_fERPt3gzjs.html",
+   "categoria": "politica",
+   "cuando": "2026-12-30T17:30:40.767033+00:00"
   }
  ]
 }
