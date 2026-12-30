@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Nueva encuesta: cómo está la pelea para gobernador en una de los provincias más anti K del país",
-   "link": "https://www.clarin.com/politica/nueva-encuesta-pelea-gobernador-provincias-anti-k-pais_0_BnoJJYgUWf.html",
-   "categoria": "politica",
-   "cuando": "2026-12-26T11:16:48.798220+00:00"
-  },
   {
    "titulo": "La fábrica de Fiat termina 2026 sin suspensiones, por la mayor demanda de sus pick ups desde Brasil",
    "link": "https://www.clarin.com/economia/fabrica-fiat-termina-2026-suspensiones-mayor-demanda-pick-ups-brasil_0_ReQ5L1vKcH.html",
@@ -10560,6 +10554,12 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/me-robaron-la-mitad-del-corazon-el-dolor-del-papa-de-mariano-rivero-el-joven-asesinado-en-la-matanza/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-30T11:12:18.409157+00:00"
+  },
+  {
+   "titulo": "A más de 40 años del ascenso de Gimnasia ante Racing: ¿qué fue de la vida de sus protagonistas?",
+   "link": "https://www.0221.com.ar/gimnasia/a-mas-40-anos-del-ascenso-gimnasia-racing-que-fue-la-vida-sus-protagonistas-n139697",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T11:17:19.280197+00:00"
   }
  ]
 }
