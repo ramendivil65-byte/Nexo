@@ -1,18 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "Eduardo Blanco, el actor que rechaza la fama fácil y defiende el diálogo cara a cara: “El éxito no existe”",
-   "link": "https://www.infobae.com/teleshow/2026/12/26/eduardo-blanco-el-actor-que-rechaza-la-fama-facil-y-defiende-el-dialogo-cara-a-cara-el-exito-no-existe/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-26T05:41:45.146615+00:00"
-  },
-  {
-   "titulo": "El Ejército de Israel destruyó cinco túneles con puestos de mando de Hezbollah en el sur de Líbano",
-   "link": "https://www.infobae.com/america/mundo/2026/12/26/el-ejercito-de-israel-destruyo-cinco-tuneles-con-puestos-de-mando-de-hezbollah-en-el-sur-de-libano/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T05:42:09.489701+00:00"
-  },
   {
    "titulo": "El G-20 ha establecido el rumbo de los acontecimientos mundiales",
    "link": "https://www.clarin.com/economia/g-20-establecido-rumbo-acontecimientos-mundiales_0_jQI1uuyxuD.html",
@@ -10374,6 +10362,12 @@
    "link": "https://www.infobae.com/teleshow/2026/12/30/barbie-velez-vuelve-a-carlos-paz-y-repasa-los-veranos-con-su-madre-nazarena-es-parte-de-nuestras-vidas/",
    "categoria": "espectaculos",
    "cuando": "2026-12-30T05:07:24.274917+00:00"
+  },
+  {
+   "titulo": "El Conicet, víctima de la complacencia de la propia comunidad científica frente al deterioro del sistema",
+   "link": "https://www.infobae.com/opinion/2026/12/30/el-conicet-victima-de-la-complacencia-de-la-propia-comunidad-cientifica-frente-al-deterioro-del-sistema/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-30T05:46:47.468944+00:00"
   }
  ]
 }
