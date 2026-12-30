@@ -1,12 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Quiénes son los invitados de Juana Viale para el último programa del año",
-   "link": "https://www.infobae.com/teleshow/2026/12/26/quienes-son-los-invitados-de-juana-viale-para-el-ultimo-programa-del-ano/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-26T13:12:03.707756+00:00"
-  },
   {
    "titulo": "El día en el que un perro intentó morder al árbitro en pleno San Lorenzo-Independiente y después “habló”: “Le tiré a los tobillos”",
    "link": "https://www.infobae.com/deportes/2026/12/26/el-dia-en-el-que-un-perro-intento-morder-al-arbitro-en-pleno-san-lorenzo-independiente-y-al-otro-dia-hablo-le-tire-a-los-tobillos/",
@@ -10788,6 +10782,12 @@
    "link": "https://www.infobae.com/economia/2026/12/30/aceleran-la-baja-de-precios-de-los-autos-electricos-tras-la-quita-de-aranceles-para-2027-los-modelos-que-ya-cuestan-menos/",
    "categoria": "economia",
    "cuando": "2026-12-30T13:12:50.773988+00:00"
+  },
+  {
+   "titulo": "Meta pagará 25 millones de euros a Italia por recoger datos con un recordatorio en Facebook",
+   "link": "https://www.infobae.com/tecno/2026/12/30/meta-pagara-25-millones-de-euros-a-italia-por-recoger-datos-con-un-recordatorio-en-facebook/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T13:17:07.248381+00:00"
   }
  ]
 }
