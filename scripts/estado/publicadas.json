@@ -1,24 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "¿Cuáles son y dónde están los muñecos de fin de año que se quemarán en La Plata?",
-   "link": "https://www.0221.com.ar/la-plata/cuales-son-y-donde-estan-los-munecos-fin-ano-que-se-quemaran-la-plata-n139532",
-   "categoria": "local",
-   "cuando": "2026-12-26T10:22:01.679956+00:00"
-  },
-  {
-   "titulo": "La continuidad de Eros Mancuso, bajo la lupa: ¿cómo están las negociaciones entre Estudiantes y Fortaleza?",
-   "link": "https://www.0221.com.ar/estudiantes/la-continuidad-eros-mancuso-la-lupa-como-estan-las-negociaciones-estudiantes-y-fortaleza-n139529",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T10:22:25.580435+00:00"
-  },
-  {
-   "titulo": "Se demora el llamado a licitación para el nuevo sistema de micros en La Plata y crecen los cuestionamientos",
-   "link": "https://www.0221.com.ar/la-plata/se-demora-el-llamado-licitacion-el-nuevo-sistema-micros-la-plata-y-crecen-los-cuestionamientos-n139515",
-   "categoria": "local",
-   "cuando": "2026-12-26T10:22:50.421017+00:00"
-  },
   {
    "titulo": "LeBron James hizo historia en la NBA al enfrentar a su hijo: el tiro que falló ante la marca de Bronny",
    "link": "https://www.infobae.com/deportes/2026/12/26/lebron-james-hizo-historia-en-la-nba-al-enfrentar-a-su-hijo-el-tiro-que-fallo-ante-la-marca-de-bronny/",
@@ -10500,6 +10482,12 @@
    "link": "https://www.ambito.com/economia/dialogos-wall-street-ni-cuba-ni-china-donde-esta-el-verdadero-riesgo-los-mercados-n6360782",
    "categoria": "economia",
    "cuando": "2026-12-30T10:18:09.795164+00:00"
+  },
+  {
+   "titulo": "Citrix sufrió un robo de datos en su servicio en la nube y pide a las empresas cambiar todas sus claves",
+   "link": "https://www.infobae.com/tecno/2026/12/30/citrix-sufrio-un-robo-de-datos-en-su-servicio-en-la-nube-y-pide-a-las-empresas-cambiar-todas-sus-claves/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T10:26:36.891156+00:00"
   }
  ]
 }
