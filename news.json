@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T21:35:45.224465+00:00",
+  "actualizado": "2026-12-30T21:41:11.686967+00:00",
   "categorias": {
     "politica": [
       {
@@ -38,7 +38,7 @@
         "fecha": "Wed, 30 Dec 2026 21:12:20 +0000"
       },
       {
-        "titulo": "Tras el bombardeo especialistas sostienen que «en Cuba no habrá una Delcy Rodríguez»",
+        "titulo": "Tras el bombardeo, especialistas sostienen que «en Cuba no habrá una Delcy Rodríguez»",
         "link": "https://www.tiempoar.com.ar/ta_article/tras-el-bombardeo-especialistas-sostienen-que-en-cuba-no-va-haber-una-delcy-rodriguez/",
         "imagen": "",
         "fuente": "Tiempo Argentino",
@@ -105,7 +105,7 @@
       {
         "titulo": "El Banco Central presentó su plan para 2027 sin una meta de compra de dólares y admitió la caída del consumo",
         "link": "https://www.c5n.com/economia/el-banco-central-presento-su-plan-2027-una-meta-compra-dolares-y-admitio-la-caida-del-consumo-n258465",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/14b345521bc8a88675f21f0f4707a6aa/adjuntos/326/imagenes/000/022/0000022913/1200x675/smart/banco-central.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 18:30:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "El año del dólar: tras la relativa calma, asoma una incógnita de cara al 2027",
         "link": "https://www.c5n.com/economia/el-ano-del-dolar-la-relativa-calma-asoma-una-incognita-cara-al-2027-n258120",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/5da2cf98e3a101dcb24182ff0ba2669d/adjuntos/326/imagenes/000/419/0000419464/1200x675/smart/nota-dolar-cierre-ano.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 17:59:00 -0300"
       },
@@ -270,7 +270,7 @@
       {
         "titulo": "Quién es Leandro Camani, el \"rey de las fotomultas\" investigado por presunta coacción contra Chiqui Tapia",
         "link": "https://www.c5n.com/sociedad/quien-es-leandro-camani-el-rey-las-fotomultas-investigado-presunta-coaccion-contra-chiqui-tapia-n258464",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/519fb7aba6d376edac688691aa250512/adjuntos/326/imagenes/000/309/0000309627/1200x675/smart/camani-fotowebp.png",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 18:30:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Polémica por una foto de La Toretto en una reunión familiar: la querella la definió como \"una provocación\"",
         "link": "https://www.c5n.com/sociedad/polemica-una-foto-la-toretto-una-reunion-familiar-la-querella-la-definio-como-una-provocacion-n258448",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/9342231a90d1a9152c6e876c83eddf01/adjuntos/326/imagenes/000/333/0000333317/1200x675/smart/la-toretto.png",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 16:24:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Detuvieron a un concejal de La Libertad Avanza en un allanamiento a un local de autopartes",
         "link": "https://www.c5n.com/sociedad/detuvieron-un-concejal-la-libertad-avanza-un-allanamiento-un-local-autopartes-n258438",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/29994705a625f0fb21f55816cf13c37d/adjuntos/326/imagenes/000/419/0000419886/1200x675/smart/maximiliano-cristian-fradin-oucinde.png",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 14:09:00 -0300"
       },
@@ -440,11 +440,11 @@
         "fecha": "Wed, 30 Dec 2026 15:00:00 -0300"
       },
       {
-        "titulo": "Vino francés, lujo y mucho amor: las postales de Mauro Icardi y la China Suárez en Nueva York",
-        "link": "https://www.c5n.com/ratingcero/vino-frances-lujo-y-mucho-amor-las-postales-mauro-icardi-y-la-china-suarez-nueva-york-n258456",
+        "titulo": "Jack Black quiere a Ca7riel y Paco Amoroso en Jumanji: \"Estaríamos encantados de escuchar una canción\"",
+        "link": "https://www.c5n.com/ratingcero/jack-black-quiere-ca7riel-y-paco-amoroso-jumanji-estariamos-encantados-escuchar-una-cancion-n258462",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 18:29:14 -0300"
+        "fecha": "Wed, 30 Dec 2026 18:36:00 -0300"
       },
       {
         "titulo": "Guido Kaczka e Iván de Pineda, los mejores conductores de TV del 2026: respeto al aire, \"vieja escuela\" y sus secretos para el éxito",
@@ -468,11 +468,11 @@
         "fecha": "Wed, 30 Dec 2026 14:06:00 -0300"
       },
       {
-        "titulo": "La inesperada respuesta de Julieta Prandi cuando le preguntaron si volvería con Emanuel Ortega",
-        "link": "https://www.c5n.com/ratingcero/la-inesperada-respuesta-julieta-prandi-cuando-le-preguntaron-si-volveria-emanuel-ortega-n258454",
+        "titulo": "Flavio Mendoza furioso: \"No usen a mi hijo para llenar espacio\", el descargo en redes",
+        "link": "https://www.c5n.com/ratingcero/flavio-mendoza-furioso-no-usen-mi-hijo-llenar-espacio-el-descargo-redes-n258463",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 17:42:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 18:35:00 -0300"
       },
       {
         "titulo": "Cómo es por dentro la fascinación por Marianela Núñez, la rockstar del ballet: ovaciones, banderas y horas de espera para saludarla",
@@ -496,11 +496,11 @@
         "fecha": "Wed, 30 Dec 2026 13:56:00 -0300"
       },
       {
-        "titulo": "Ángela Torres estalló por los comentarios sobre su cuerpo y reveló un tema que arrastra hace años",
-        "link": "https://www.c5n.com/ratingcero/angela-torres-estallo-los-comentarios-su-cuerpo-y-revelo-un-tema-que-arrastra-hace-anos-n258450",
+        "titulo": "Vino francés, lujo y mucho amor: las postales de Mauro Icardi y la China Suárez en Nueva York",
+        "link": "https://www.c5n.com/ratingcero/vino-frances-lujo-y-mucho-amor-las-postales-mauro-icardi-y-la-china-suarez-nueva-york-n258456",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 17:12:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 18:29:00 -0300"
       },
       {
         "titulo": "Rating del martes: ¿cómo le fue a MasterChef Celebrity con el arranque del repechaje, entre el regreso de eliminados y caras nuevas con polémica?",
@@ -842,11 +842,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Mauro Icardi se ofreció en River pero apareció Wanda Nara y podría arruinarle los planes",
-        "link": "https://www.eldia.com/espectaculos/mauro-icardi-se-ofrecio-en-river-pero-aparecio-wanda-nara-y-podria-arruinarle-los-planes-espectaculos_1798665467",
+        "titulo": "Julieta Prandi y Emanuel Ortega: el enojo familiar que podría frustrar la reconciliación",
+        "link": "https://www.eldia.com/espectaculos/julieta-prandi-y-emanuel-ortega-el-enojo-familiar-que-podria-frustrar-la-reconciliacion-espectaculos_1798666791",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 21:17:47 GMT"
+        "fecha": "Wed, 30 Dec 2026 21:39:51 GMT"
       },
       {
         "titulo": "Proponen incorporar a las cinco sabias de La Plata al hemiciclo del Bosque",
@@ -870,11 +870,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "Milei publicó una foto al lado de Trump y Bukele con una picante dedicatoria para los \"zurdos y kukas\"",
-        "link": "https://www.eldia.com/politica-y-economia/milei-publico-una-foto-al-lado-de-trump-y-bukele-con-una-picante-dedicatoria-para-los-zurdos-y-kukas-politica-y-economia_1798664194",
+        "titulo": "Mauro Icardi se ofreció en River pero apareció Wanda Nara y podría arruinarle los planes",
+        "link": "https://www.eldia.com/espectaculos/mauro-icardi-se-ofrecio-en-river-pero-aparecio-wanda-nara-y-podria-arruinarle-los-planes-espectaculos_1798665467",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 21:04:11 GMT"
+        "fecha": "Wed, 30 Dec 2026 21:17:47 GMT"
       },
       {
         "titulo": "Estacionamiento, recolección y más: así funcionarán los servicios municipales el 31 de diciembre y el 1° de enero",
@@ -898,11 +898,11 @@
         "fecha": "Tue, 29 Dec 2026 07:15:00 -0300"
       },
       {
-        "titulo": "Designaron al nuevo presidente del Astillero Río Santiago",
-        "link": "https://www.eldia.com/politica-y-economia/designaron-al-nuevo-presidente-del-astillero-rio-santiago-politica-y-economia_1798663197",
+        "titulo": "Milei publicó una foto al lado de Trump y Bukele con una picante dedicatoria para los \"zurdos y kukas\"",
+        "link": "https://www.eldia.com/politica-y-economia/milei-publico-una-foto-al-lado-de-trump-y-bukele-con-una-picante-dedicatoria-para-los-zurdos-y-kukas-politica-y-economia_1798664194",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 20:39:57 GMT"
+        "fecha": "Wed, 30 Dec 2026 21:04:11 GMT"
       }
     ]
   }
