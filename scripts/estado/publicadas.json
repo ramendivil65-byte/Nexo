@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "Fuerte temporal en Córdoba: árboles caídos, cortes de luz y autos destruidos",
-   "link": "https://www.c5n.com/sociedad/fuerte-temporal-cordoba-arboles-caidos-cortes-luz-y-autos-destruidos-n258115",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-26T13:02:10.955043+00:00"
-  },
   {
    "titulo": "Diez emergencias viales y tres muertes en las carreteras de Costa Rica se registraron en la madrugada de Navidad",
    "link": "https://www.infobae.com/costa-rica/2026/12/25/diez-emergencias-viales-y-tres-muertes-en-las-carreteras-de-costa-rica-se-registraron-en-la-madrugada-de-navidad/",
@@ -10752,6 +10746,30 @@
    "link": "https://www.clarin.com/mundo/cuba-hoy-vivo-sigue-conflicto-estados-unidos-advertencia-trump-posibles-nuevos-ataques_0_OnH10yrTav.html",
    "categoria": "internacional",
    "cuando": "2026-12-30T12:57:00.116338+00:00"
+  },
+  {
+   "titulo": "El Gobierno busca sumar 2.500 MW de potencia eléctrica con inversiones privadas para reducir los cortes de luz",
+   "link": "https://www.infobae.com/economia/2026/12/30/el-gobierno-busca-sumar-2500-mw-de-potencia-electrica-con-inversiones-privadas-para-reducir-los-cortes-de-luz/",
+   "categoria": "economia",
+   "cuando": "2026-12-30T13:02:42.222701+00:00"
+  },
+  {
+   "titulo": "River reordena su plantel, busca refuerzos y proyecta inversiones millonarias para 2027",
+   "link": "https://www.ambito.com/deportes/river-reordena-su-plantel-busca-refuerzos-y-proyecta-inversiones-millonarias-2027-n6360882",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T13:03:05.499440+00:00"
+  },
+  {
+   "titulo": "La filtración en una plataforma de impuestos estadounidense expuso datos de 2,6 millones de clientes",
+   "link": "https://www.infobae.com/tecno/2026/12/30/la-filtracion-en-una-plataforma-de-impuestos-estadounidense-expuso-datos-de-26-millones-de-clientes/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T13:03:28.641378+00:00"
+  },
+  {
+   "titulo": "Indignación de la familia de Walter Armand tras la entrevista de La Toretto: \"Lágrimas de cocodrilo\"",
+   "link": "https://www.0221.com.ar/la-plata/indignacion-la-familia-walter-armand-la-entrevista-la-toretto-lagrimas-cocodrilo-n139740",
+   "categoria": "local",
+   "cuando": "2026-12-30T13:03:52.148762+00:00"
   }
  ]
 }
