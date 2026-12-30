@@ -1,18 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Dron espía, 13 minutos de operativo y un disparo a la avioneta con 480 kilos de cocaína: los detalles de la detención del ex deportista olímpico argentino",
-   "link": "https://www.infobae.com/deportes/2026/12/26/dron-espia-13-minutos-de-operativo-y-un-disparo-a-la-avioneta-con-480-kilos-de-cocaina-los-detalles-de-la-detencion-del-ex-deportista-olimpico-argentino/",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T18:51:58.447721+00:00"
-  },
-  {
-   "titulo": "Los aumentos que llegan en enero y tendrán impacto en el bolsillo de los platenses",
-   "link": "https://www.0221.com.ar/la-plata/los-aumentos-que-llegan-enero-y-tendran-impacto-el-bolsillo-los-platenses-n139545",
-   "categoria": "local",
-   "cuando": "2026-12-26T18:52:23.066643+00:00"
-  },
   {
    "titulo": "USS Hershel \"Woody\" Williams: cómo es el buque de guerra de EEUU que fue avistado cerca de Cuba",
    "link": "https://www.ambito.com/mundo/uss-hershel-woody-williams-como-es-el-buque-guerra-eeuu-que-fue-avistado-cerca-cuba-n6359880",
@@ -11280,6 +11268,42 @@
    "link": "https://www.infobae.com/salud/2026/12/30/el-maltrato-durante-la-infancia-se-asocia-a-un-mayor-riesgo-de-artritis-en-la-edad-adulta/",
    "categoria": "vida_sana",
    "cuando": "2026-12-30T18:47:45.627145+00:00"
+  },
+  {
+   "titulo": "Insólito traspaso de poder en Israel: Netanyahu se niega a mudarse y su sucesor duerme en un hotel",
+   "link": "https://www.clarin.com/mundo/insolito-traspaso-poder-israel-netanyahu-niega-mudarse-sucesor-duerme-hotel_0_kbmIo9FuxT.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T18:56:45.474456+00:00"
+  },
+  {
+   "titulo": "Dólar en el año electoral: el BCRA ratificó las bandas cambiarias, pero evitó fijar una meta de compras",
+   "link": "https://www.ambito.com/economia/dolar-el-ano-electoral-el-bcra-ratifico-las-bandas-cambiarias-pero-evito-fijar-una-meta-compras-n6361127",
+   "categoria": "economia",
+   "cuando": "2026-12-30T18:57:12.030107+00:00"
+  },
+  {
+   "titulo": "A los 48 años, una leyenda del fútbol retomó los estudios tras admitir que compró un título falso: “Le dedico siete horas al día y no duermo”",
+   "link": "https://www.infobae.com/deportes/2026/12/30/a-los-48-anos-una-leyenda-del-futbol-retomo-los-estudios-tras-admitir-que-compro-un-titulo-falso-le-dedico-siete-horas-al-dia-y-no-duermo/",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T18:57:38.930205+00:00"
+  },
+  {
+   "titulo": "Cómo cancelar o pausar tus suscripciones de streaming antes de que suban los precios en enero",
+   "link": "https://www.infobae.com/tecno/2026/12/30/como-cancelar-o-pausar-tus-suscripciones-de-streaming-antes-de-que-suban-los-precios-en-enero/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T18:58:05.396276+00:00"
+  },
+  {
+   "titulo": "Cuba: Díaz-Canel rechazó las exigencias de Trump y prometió que Cuba no se rendirá",
+   "link": "https://www.clarin.com/mundo/cuba-diaz-canel-rechazo-exigencias-trump-prometio-cuba-rendira_0_6lTD3VYgWu.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T18:58:33.926973+00:00"
+  },
+  {
+   "titulo": "El BCRA no fijó un objetivo de compra de divisas para 2027 y explicó por qué la economía creció menos de lo esperado",
+   "link": "https://www.infobae.com/economia/2026/12/30/el-bcra-no-fijo-un-objetivo-de-compra-de-divisas-para-2027-y-explico-por-que-la-economia-crecio-menos-de-lo-esperado/",
+   "categoria": "economia",
+   "cuando": "2026-12-30T18:58:57.522543+00:00"
   }
  ]
 }
