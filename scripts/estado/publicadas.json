@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Los jugadores de River que pasaron la Navidad en Fuerte Apache: asado, potrero y fotos",
-   "link": "https://www.ole.com.ar/river-plate/river-plate-fuerte-apache-andrada-almada-rivero-navidad_0_5pX0Ol0MX4.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T15:06:34.392470+00:00"
-  },
   {
    "titulo": "Un medio especializado de Wall Street eligió 12 acciones que podrían dar buenos resultados en 2027",
    "link": "https://www.infobae.com/economia/2026/12/26/un-medio-especializado-de-wall-street-eligio-12-acciones-que-podrian-dar-buenos-resultados-en-2027/",
@@ -11052,6 +11046,24 @@
    "link": "https://www.c5n.com/sociedad/pami-aclaro-que-mantiene-sus-dos-modalidades-entrega-medicamentos-los-detalles-n258429",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-30T15:08:25.962897+00:00"
+  },
+  {
+   "titulo": "Chile descartó que residuos mineros que contaminaron el río Mapocho hayan afectado la flora y fauna local",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/30/chile-descarto-que-residuos-mineros-que-contaminaron-el-rio-mapocho-hayan-afectado-la-flora-y-fauna-local/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T15:11:59.512470+00:00"
+  },
+  {
+   "titulo": "Mínima baja para las acciones y los bonos argentinos, mientras el riesgo país sube por cuarto día",
+   "link": "https://www.infobae.com/economia/2026/12/30/minima-baja-para-las-acciones-y-los-bonos-argentinos-mientras-el-riesgo-pais-sube-por-cuarto-dia/",
+   "categoria": "economia",
+   "cuando": "2026-12-30T15:12:22.703776+00:00"
+  },
+  {
+   "titulo": "Deportivo Madryn se refuerza con un mundialista y campeón de la Copa Libertadores",
+   "link": "https://www.c5n.com/deportes/deportivo-madryn-se-refuerza-un-mundialista-y-campeon-la-copa-libertadores-n258433",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T15:12:46.330575+00:00"
   }
  ]
 }
