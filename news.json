@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T22:15:58.819787+00:00",
+  "actualizado": "2026-12-30T22:20:59.708931+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "Bomba en River: el club busca a una figura de una selección de Europa y podría sacudir el mercado de pases",
         "link": "https://www.c5n.com/deportes/bomba-river-el-club-busca-una-figura-una-seleccion-europa-y-podria-sacudir-el-mercado-pases-n258471",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a4f15e9d6a2b338d4211a42e87ebdc1f/adjuntos/326/imagenes/000/414/0000414766/1200x675/smart/river-campeon.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 19:11:00 -0300"
       },
@@ -356,7 +356,7 @@
       {
         "titulo": "El Supremo brasileño rechazó rebajarle la condena a Jair Bolsonaro: la mantuvo en 27 años",
         "link": "https://www.c5n.com/mundo/el-supremo-brasileno-rechazo-rebajarle-la-condena-jair-bolsonaro-la-mantuvo-27-anos-n258469",
-        "imagen": "https://media.c5n.com/p/7142e28005181c1f05e8ec5b2fb14fd4/adjuntos/326/imagenes/000/362/0000362465/1200x675/smart/jair-bolsonaro.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 18:54:00 -0300"
       },
@@ -384,7 +384,7 @@
       {
         "titulo": "Tragedia en India: al menos 28 muertos por las avalanchas generadas por nevadas",
         "link": "https://www.c5n.com/mundo/tragedia-india-al-menos-28-muertos-las-avalanchas-generadas-nevadas-n258459",
-        "imagen": "https://media.c5n.com/p/e2bba3f2dfb21c1b842424b6de9afec3/adjuntos/326/imagenes/000/419/0000419929/1200x675/smart/india-avalancha.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 18:11:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Miguel Díaz-Canel desafió a Estados Unidos tras el ataque a Cuba: \"¿Rendirse? Nunca\"",
         "link": "https://www.c5n.com/mundo/miguel-diaz-canel-desafio-estados-unidos-el-ataque-cuba-rendirse-nunca-n258455",
-        "imagen": "https://media.c5n.com/p/4ac096b90b23a5797f1f92777b60dce6/adjuntos/326/imagenes/000/364/0000364072/1200x675/smart/miguel-diaz-canel.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 17:39:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/ec46cb6a85d5d25bdaf96838059173e4/adjuntos/326/imagenes/000/419/0000419639/1200x675/smart/google.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 20:21:00 -0300"
-      },
-      {
-        "titulo": "Grok, la IA de Elon Musk, habría sido entrenada con Claude sin autorización de Anthropic",
-        "link": "https://www.infobae.com/tecno/2026/12/30/grok-la-ia-de-elon-musk-habria-sido-entrenada-con-claude-sin-autorizacion-de-anthropic/",
-        "imagen": "https://www.infobae.com/resizer/v2/MKXPGT2XJBAWHLDLTYNYPLX6WM.JPG?auth=da12a102955de8de2cb450870d5996b7bf20774a18e90362ea09e014d989416c&smart=true&width=3000&height=2000",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 30 Dec 2026 20:07:37 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Cesó el alerta por tormentas en La Plata: ¿cómo seguirá el clima?",
-        "link": "https://www.eldia.com/la-ciudad/la-plata-bajo-alerta-amarillo-por-fuertes-vientos-y-anticipan-un-descenso-de-la-temperatura-la-ciudad_1798582730",
+        "titulo": "Morena Rial recuperó la libertad y comerará garrapiñada en su casa: los detalles del fallo judicial",
+        "link": "https://www.eldia.com/espectaculos/morena-rial-recupero-la-libertad-y-comerara-garrapinada-en-su-casa-los-detalles-del-fallo-judicial-espectaculos_1798668944",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 21:55:29 GMT"
+        "fecha": "Wed, 30 Dec 2026 22:15:44 GMT"
       },
       {
         "titulo": "Rescataron a una galga de 4 meses que se ahogaba en Melchor Romero y piden ayuda para afrontar los gastos",
@@ -870,11 +870,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "En suelo bonaerense se duplicó la cifra de animales con rabia",
-        "link": "https://www.eldia.com/la-ciudad/en-suelo-bonaerense-se-duplico-la-cifra-de-animales-con-rabia-la-ciudad_1798666796",
+        "titulo": "Cesó el alerta por tormentas en La Plata: ¿cómo seguirá el clima?",
+        "link": "https://www.eldia.com/la-ciudad/la-plata-bajo-alerta-amarillo-por-fuertes-vientos-y-anticipan-un-descenso-de-la-temperatura-la-ciudad_1798582730",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 21:39:56 GMT"
+        "fecha": "Wed, 30 Dec 2026 21:55:29 GMT"
       },
       {
         "titulo": "Proponen incorporar a las cinco sabias de La Plata al hemiciclo del Bosque",
@@ -898,11 +898,11 @@
         "fecha": "Tue, 29 Dec 2026 07:15:00 -0300"
       },
       {
-        "titulo": "Loteos ilegales en La Plata: citan a indagatoria a Julio Garro y a otros dos ex funcionarios",
-        "link": "https://www.eldia.com/politica-y-economia/loteos-ilegales-en-la-plata-citan-a-indagatoria-a-julio-garro-y-a-otros-dos-ex-funcionarios-politica-y-economia_1798666217",
+        "titulo": "En suelo bonaerense se duplicó la cifra de animales con rabia",
+        "link": "https://www.eldia.com/la-ciudad/en-suelo-bonaerense-se-duplico-la-cifra-de-animales-con-rabia-la-ciudad_1798666796",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 21:49:34 GMT"
+        "fecha": "Wed, 30 Dec 2026 21:39:56 GMT"
       }
     ]
   }
