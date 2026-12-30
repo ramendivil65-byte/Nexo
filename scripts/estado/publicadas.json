@@ -1,12 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Traigan copas: todos los campeones del fútbol argentino en 2026",
-   "link": "https://www.ole.com.ar/futbol-primera/repaso-campeones-futbol-argentino-2026-primera-ascenso-boca-lanus-river-belgrano-rosario-central-estudiantes-godoy-cruz-san-martin-formosa-excursionsitas-lujan_0_FBDG9qCGLF.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T10:16:55.438924+00:00"
-  },
   {
    "titulo": "¿Cuáles son y dónde están los muñecos de fin de año que se quemarán en La Plata?",
    "link": "https://www.0221.com.ar/la-plata/cuales-son-y-donde-estan-los-munecos-fin-ano-que-se-quemaran-la-plata-n139532",
@@ -10488,6 +10482,24 @@
    "link": "https://www.infobae.com/salud/ciencia/2026/12/30/twixmaxxing-la-presion-por-aprovechar-los-dias-libres-que-puede-dificultar-el-descanso/",
    "categoria": "vida_sana",
    "cuando": "2026-12-30T09:51:56.723714+00:00"
+  },
+  {
+   "titulo": "Estiman que la economía volvió a estancarse en noviembre, con una creciente brecha sectorial",
+   "link": "https://www.ambito.com/economia/estiman-que-la-volvio-estancarse-noviembre-una-creciente-brecha-sectorial-n6360761",
+   "categoria": "economia",
+   "cuando": "2026-12-30T10:17:22.352742+00:00"
+  },
+  {
+   "titulo": "Detuvieron en el aeropuerto de Rosario al financista de la banda narco Los Menores",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/detuvieron-en-el-aeropuerto-de-rosario-al-financista-de-la-banda-narco-los-menores/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T10:17:45.717210+00:00"
+  },
+  {
+   "titulo": "Diálogos de Wall Street: ni Cuba ni China, ¿dónde está el verdadero riesgo para los mercados?",
+   "link": "https://www.ambito.com/economia/dialogos-wall-street-ni-cuba-ni-china-donde-esta-el-verdadero-riesgo-los-mercados-n6360782",
+   "categoria": "economia",
+   "cuando": "2026-12-30T10:18:09.795164+00:00"
   }
  ]
 }
