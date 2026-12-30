@@ -1,24 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Un cuerpo envuelto en sábanas aparece junto a una amenaza contra pandilleros en San José Pinula",
-   "link": "https://www.infobae.com/guatemala/2026/12/26/un-cuerpo-envuelto-en-sabanas-aparece-junto-a-una-amenaza-contra-pandilleros-en-san-jose-pinula/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T21:26:49.858217+00:00"
-  },
-  {
-   "titulo": "Las tiernas fotos de Eva Bargiela, su hijo y el clan Simeone en Punta Cana",
-   "link": "https://www.infobae.com/teleshow/2026/12/26/las-tiernas-fotos-de-eva-bargiela-su-hijo-y-el-clan-simeone-en-punta-cana/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-26T21:32:18.144780+00:00"
-  },
-  {
-   "titulo": "¿Por qué las mujeres emprenden más que los hombres en El Salvador, pero cierran más negocios?",
-   "link": "https://www.infobae.com/el-salvador/2026/12/26/por-que-las-mujeres-emprenden-mas-que-los-hombres-en-el-salvador-pero-cierran-mas-negocios/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T21:32:41.696941+00:00"
-  },
   {
    "titulo": "En Panamá se destinaron más de USD 3.470 millones a juegos de azar y lotería en diez meses",
    "link": "https://www.infobae.com/panama/2026/12/26/en-panama-se-destinaron-mas-de-usd-3470-millones-a-juegos-de-azar-y-loteria-en-diez-meses/",
@@ -11370,6 +11352,18 @@
    "link": "https://www.clarin.com/policiales/horror-san-martin-paso-moto-calle-mato-hombres-disparos-cabeza_0_aw4m7wtwd5.html",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-30T21:26:50.051919+00:00"
+  },
+  {
+   "titulo": "Matías Pellegrini se despidió de Vélez: ¿se puede ilusionar Estudiantes con su regreso?",
+   "link": "https://www.0221.com.ar/deportes/matias-pellegrini-se-despidio-velez-se-puede-ilusionar-estudiantes-su-regreso-n139781",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T21:33:11.018283+00:00"
+  },
+  {
+   "titulo": "Fútbol de Verano: qué equipos argentinos disputarán la Serie Río de la Plata en Uruguay",
+   "link": "https://www.c5n.com/deportes/futbol-verano-que-equipos-argentinos-disputaran-la-serie-rio-la-plata-uruguay-n258460",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T21:33:34.110354+00:00"
   }
  ]
 }
