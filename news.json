@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T21:25:45.514475+00:00",
+  "actualizado": "2026-12-30T21:31:20.905061+00:00",
   "categorias": {
     "politica": [
       {
@@ -105,7 +105,7 @@
       {
         "titulo": "El año del dólar: tras la relativa calma, asoma una incógnita de cara al 2027",
         "link": "https://www.c5n.com/economia/el-ano-del-dolar-la-relativa-calma-asoma-una-incognita-cara-al-2027-n258120",
-        "imagen": "https://media.c5n.com/p/5da2cf98e3a101dcb24182ff0ba2669d/adjuntos/326/imagenes/000/419/0000419464/1200x675/smart/nota-dolar-cierre-ano.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 17:59:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "No repunta: la actividad industrial volvió a caer en noviembre y acumula un baja del 2% en el año",
         "link": "https://www.c5n.com/economia/no-repunta-la-actividad-industrial-volvio-caer-noviembre-y-acumula-un-baja-del-2-el-ano-n258430",
-        "imagen": "https://media.c5n.com/p/416fb19b660be3a051db8c53430ad7c3/adjuntos/326/imagenes/000/373/0000373446/1200x675/smart/produccion-autos.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 11:35:00 -0300"
       },
@@ -189,11 +189,11 @@
         "fecha": "Wed, 30 Dec 2026 17:12:10 +0000"
       },
       {
-        "titulo": "La autocrítica de Franco Colapinto: reconoció cuál fue su peor error del año en la Fórmula 1",
-        "link": "https://www.c5n.com/deportes/la-autocritica-franco-colapinto-reconocio-cual-fue-su-peor-error-del-ano-la-formula-1-n258434",
-        "imagen": "",
+        "titulo": "Fútbol de Verano: qué equipos argentinos disputarán la Serie Río de la Plata en Uruguay",
+        "link": "https://www.c5n.com/deportes/futbol-verano-que-equipos-argentinos-disputaran-la-serie-rio-la-plata-uruguay-n258460",
+        "imagen": "https://media.c5n.com/p/4b547f00b6b5c7664a38254b66e6d289/adjuntos/326/imagenes/000/419/0000419939/1200x675/smart/serie-rio-la-plata.jpg",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 12:25:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 18:24:00 -0300"
       },
       {
         "titulo": "Jorge “Coco” Reinoso sufrió un infarto y permanece internado en estado delicado: el mensaje de su familia",
@@ -231,6 +231,13 @@
         "fecha": "Wed, 30 Dec 2026 16:52:01 GMT"
       },
       {
+        "titulo": "Matías Pellegrini se despidió de Vélez: ¿se puede ilusionar Estudiantes con su regreso?",
+        "link": "https://www.0221.com.ar/deportes/matias-pellegrini-se-despidio-velez-se-puede-ilusionar-estudiantes-su-regreso-n139781",
+        "imagen": "https://media.0221.com.ar/p/73394ad37950dee7da7f386b805a6ec8/adjuntos/357/imagenes/100/228/0100228322/1200x630/841x774:861x794/matias-pellegrini-velezpng.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Wed, 30 Dec 2026 18:28:00 -0300"
+      },
+      {
         "titulo": "Estudiantes anunció la renovación de Alexis Castro por dos años más",
         "link": "https://www.0221.com.ar/estudiantes/estudiantes-anuncio-la-renovacion-alexis-castro-dos-anos-mas-n139778",
         "imagen": "https://media.0221.com.ar/p/869268d61f261e7d91bce2888aa06aca/adjuntos/357/imagenes/100/306/0100306415/1200x630/2041x903:2061x923/estudiantes-palmeiras-final-copa-libertadores-alexis-castro.jpg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/d917d9fa6d9e85245430c22974eae1c4/adjuntos/357/imagenes/100/279/0100279160/1200x630/1170x410:1190x430/etcheverry-tirante.png",
         "fuente": "0221 Deportes",
         "fecha": "Wed, 30 Dec 2026 15:15:00 -0300"
-      },
-      {
-        "titulo": "El vendedor de mates que eligió Carlos Tévez, lloró con Martín Palermo y rio con Patrice Evra",
-        "link": "https://www.0221.com.ar/deportes/el-vendedor-mates-que-eligio-carlos-tevez-lloro-martin-palermo-y-rio-patrice-evra-n139769",
-        "imagen": "https://media.0221.com.ar/p/429da8081ca38a3ce0f3f705257c3204/adjuntos/357/imagenes/100/310/0100310153/1200x630/smart/tevez-museo-del-mate.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Wed, 30 Dec 2026 13:44:00 -0300"
       },
       {
         "titulo": "Los agentes de fútbol movieron u$s1.329 millones en comisiones durante 2026 y quedaron cerca del récord histórico",
@@ -268,11 +268,11 @@
         "fecha": "Wed, 30 Dec 2026 18:44:33 +0000"
       },
       {
-        "titulo": "La justicia de Pilar le volvió a prohibir la salida del país a Leandro Camani por presunta coacción contra Chiqui Tapia",
-        "link": "https://www.c5n.com/sociedad/la-justicia-pilar-le-volvio-prohibir-la-salida-del-pais-leandro-camani-presunta-coaccion-contra-chiqui-tapia-n258453",
+        "titulo": "Quién es Leandro Camani, el \"rey de las fotomultas\" investigado por presunta coacción contra Chiqui Tapia",
+        "link": "https://www.c5n.com/sociedad/quien-es-leandro-camani-el-rey-las-fotomultas-investigado-presunta-coaccion-contra-chiqui-tapia-n258464",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 16:57:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 18:30:00 -0300"
       },
       {
         "titulo": "Entradera fatal en Llavallol: un jubilado de 87 años murió de un infarto después de que le robaran $3 millones",
@@ -289,11 +289,11 @@
         "fecha": "Wed, 30 Dec 2026 16:18:36 +0000"
       },
       {
-        "titulo": "Polémica por una foto de La Toretto en una reunión familiar: la querella la definió como \"una provocación\"",
-        "link": "https://www.c5n.com/sociedad/polemica-una-foto-la-toretto-una-reunion-familiar-la-querella-la-definio-como-una-provocacion-n258448",
-        "imagen": "https://media.c5n.com/p/9342231a90d1a9152c6e876c83eddf01/adjuntos/326/imagenes/000/333/0000333317/1200x675/smart/la-toretto.png",
+        "titulo": "La justicia de Pilar le volvió a prohibir la salida del país a Leandro Camani por presunta coacción contra Chiqui Tapia",
+        "link": "https://www.c5n.com/sociedad/la-justicia-pilar-le-volvio-prohibir-la-salida-del-pais-leandro-camani-presunta-coaccion-contra-chiqui-tapia-n258453",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 16:24:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 16:57:00 -0300"
       },
       {
         "titulo": "Detuvieron a dos menores de 15 y 16 años por el crimen del empleado municipal en un cajero de Mar del Plata",
@@ -310,11 +310,11 @@
         "fecha": "Wed, 30 Dec 2026 16:06:51 +0000"
       },
       {
-        "titulo": "Detuvieron a un concejal de La Libertad Avanza en un allanamiento a un local de autopartes",
-        "link": "https://www.c5n.com/sociedad/detuvieron-un-concejal-la-libertad-avanza-un-allanamiento-un-local-autopartes-n258438",
-        "imagen": "https://media.c5n.com/p/29994705a625f0fb21f55816cf13c37d/adjuntos/326/imagenes/000/419/0000419886/1200x675/smart/maximiliano-cristian-fradin-oucinde.png",
+        "titulo": "Polémica por una foto de La Toretto en una reunión familiar: la querella la definió como \"una provocación\"",
+        "link": "https://www.c5n.com/sociedad/polemica-una-foto-la-toretto-una-reunion-familiar-la-querella-la-definio-como-una-provocacion-n258448",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 14:09:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 16:24:00 -0300"
       },
       {
         "titulo": "Una mujer fue asesinada y un hombre baleado en la cabeza en la vivienda que alquilaban: detuvieron a los dueños de la casa",
@@ -331,11 +331,11 @@
         "fecha": "Wed, 30 Dec 2026 15:25:22 +0000"
       },
       {
-        "titulo": "La búsqueda de Lian Flores: un llamado alertó que el menor estaría en Bolivia",
-        "link": "https://www.c5n.com/sociedad/la-busqueda-lian-flores-un-llamado-alerto-que-el-menor-estaria-bolivia-n258441",
+        "titulo": "Detuvieron a un concejal de La Libertad Avanza en un allanamiento a un local de autopartes",
+        "link": "https://www.c5n.com/sociedad/detuvieron-un-concejal-la-libertad-avanza-un-allanamiento-un-local-autopartes-n258438",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 13:40:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 14:09:00 -0300"
       },
       {
         "titulo": "Cayó otro miembro de la banda que planeaba asesinar a la fiscal que los investigaba por entraderas",
@@ -440,11 +440,11 @@
         "fecha": "Wed, 30 Dec 2026 15:00:00 -0300"
       },
       {
-        "titulo": "La inesperada respuesta de Julieta Prandi cuando le preguntaron si volvería con Emanuel Ortega",
-        "link": "https://www.c5n.com/ratingcero/la-inesperada-respuesta-julieta-prandi-cuando-le-preguntaron-si-volveria-emanuel-ortega-n258454",
+        "titulo": "Vino francés, lujo y mucho amor: las postales de Mauro Icardi y la China Suárez en Nueva York",
+        "link": "https://www.c5n.com/ratingcero/vino-frances-lujo-y-mucho-amor-las-postales-mauro-icardi-y-la-china-suarez-nueva-york-n258456",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 17:42:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 18:29:14 -0300"
       },
       {
         "titulo": "Guido Kaczka e Iván de Pineda, los mejores conductores de TV del 2026: respeto al aire, \"vieja escuela\" y sus secretos para el éxito",
@@ -468,11 +468,11 @@
         "fecha": "Wed, 30 Dec 2026 14:06:00 -0300"
       },
       {
-        "titulo": "Ángela Torres estalló por los comentarios sobre su cuerpo y reveló un tema que arrastra hace años",
-        "link": "https://www.c5n.com/ratingcero/angela-torres-estallo-los-comentarios-su-cuerpo-y-revelo-un-tema-que-arrastra-hace-anos-n258450",
+        "titulo": "La inesperada respuesta de Julieta Prandi cuando le preguntaron si volvería con Emanuel Ortega",
+        "link": "https://www.c5n.com/ratingcero/la-inesperada-respuesta-julieta-prandi-cuando-le-preguntaron-si-volveria-emanuel-ortega-n258454",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 17:12:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 17:42:00 -0300"
       },
       {
         "titulo": "Cómo es por dentro la fascinación por Marianela Núñez, la rockstar del ballet: ovaciones, banderas y horas de espera para saludarla",
@@ -496,11 +496,11 @@
         "fecha": "Wed, 30 Dec 2026 13:56:00 -0300"
       },
       {
-        "titulo": "Escándalo en MasterChef: el video de la brutal patada de María Susini que terminó con Pablo Giralt internado",
-        "link": "https://www.c5n.com/ratingcero/escandalo-masterchef-el-video-la-brutal-patada-maria-susini-que-termino-pablo-giralt-internado-n258447",
+        "titulo": "Ángela Torres estalló por los comentarios sobre su cuerpo y reveló un tema que arrastra hace años",
+        "link": "https://www.c5n.com/ratingcero/angela-torres-estallo-los-comentarios-su-cuerpo-y-revelo-un-tema-que-arrastra-hace-anos-n258450",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 16:12:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 17:12:00 -0300"
       },
       {
         "titulo": "Rating del martes: ¿cómo le fue a MasterChef Celebrity con el arranque del repechaje, entre el regreso de eliminados y caras nuevas con polémica?",
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/ec46cb6a85d5d25bdaf96838059173e4/adjuntos/326/imagenes/000/419/0000419639/1200x675/smart/google.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 20:21:00 -0300"
-      },
-      {
-        "titulo": "Buscar trabajo en Argentina: se multiplican por diez los pedidos de personal que sepa de IA",
-        "link": "https://www.infobae.com/tecno/2026/12/30/buscar-trabajo-en-argentina-se-multiplican-por-diez-los-pedidos-de-personal-que-sepa-de-ia/",
-        "imagen": "https://www.infobae.com/resizer/v2/N56XUO756FHMPC6BVPCSRPHD3I.jpg?auth=897c7b25f3b1556697f6f5ee76cd9c4db9da7165e2deae3b17786603cf25721a&smart=true&width=8192&height=4608",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 30 Dec 2026 19:54:15 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Campos y Thaller superaron la revisión médica y se sumarán a la pretemporada de Gimnasia",
-        "link": "https://www.eldia.com/deportes/campos-y-thaller-deportes_1798664767",
+        "titulo": "Mauro Icardi se ofreció en River pero apareció Wanda Nara y podría arruinarle los planes",
+        "link": "https://www.eldia.com/espectaculos/mauro-icardi-se-ofrecio-en-river-pero-aparecio-wanda-nara-y-podria-arruinarle-los-planes-espectaculos_1798665467",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 21:12:51 GMT"
+        "fecha": "Wed, 30 Dec 2026 21:17:47 GMT"
       },
       {
         "titulo": "Proponen incorporar a las cinco sabias de La Plata al hemiciclo del Bosque",
@@ -870,11 +870,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "Tolosa, un barrio atravesado por la inseguridad: reclamaron más patrullajes y operativo",
-        "link": "https://www.eldia.com/policiales/tolosa-un-barrio-atravesado-por-la-inseguridad-reclamaron-mas-patrullajes-y-operativo-policiales_1798663875",
+        "titulo": "Milei publicó una foto al lado de Trump y Bukele con una picante dedicatoria para los \"zurdos y kukas\"",
+        "link": "https://www.eldia.com/politica-y-economia/milei-publico-una-foto-al-lado-de-trump-y-bukele-con-una-picante-dedicatoria-para-los-zurdos-y-kukas-politica-y-economia_1798664194",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 20:51:15 GMT"
+        "fecha": "Wed, 30 Dec 2026 21:04:11 GMT"
       },
       {
         "titulo": "Estacionamiento, recolección y más: así funcionarán los servicios municipales el 31 de diciembre y el 1° de enero",
@@ -898,11 +898,11 @@
         "fecha": "Tue, 29 Dec 2026 07:15:00 -0300"
       },
       {
-        "titulo": "Tragedia en el Río de la Plata: un hombre murió tras el vuelco de un remolcador del Buquebus",
-        "link": "https://www.eldia.com/policiales/tragedia-en-el-rio-de-la-plata-un-hombre-murio-tras-el-vuelco-de-un-remolcador-del-buquebus-policiales_1798661767",
+        "titulo": "Designaron al nuevo presidente del Astillero Río Santiago",
+        "link": "https://www.eldia.com/politica-y-economia/designaron-al-nuevo-presidente-del-astillero-rio-santiago-politica-y-economia_1798663197",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 20:16:15 GMT"
+        "fecha": "Wed, 30 Dec 2026 20:39:57 GMT"
       }
     ]
   }
