@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T14:56:02.200507+00:00",
+  "actualizado": "2026-12-30T15:01:35.349147+00:00",
   "categorias": {
     "politica": [
       {
@@ -105,7 +105,7 @@
       {
         "titulo": "No repunta: la actividad industrial volvió a caer en noviembre y acumula un baja del 2% en el año",
         "link": "https://www.c5n.com/economia/no-repunta-la-actividad-industrial-volvio-caer-noviembre-y-acumula-un-baja-del-2-el-ano-n258430",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/416fb19b660be3a051db8c53430ad7c3/adjuntos/326/imagenes/000/373/0000373446/1200x675/smart/produccion-autos.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 11:35:00 -0300"
       },
@@ -140,7 +140,7 @@
       {
         "titulo": "Luz y gas: amplían la bonificación del 50% a todo el año y hay un descuento extra en enero",
         "link": "https://www.c5n.com/economia/luz-y-gas-amplian-la-bonificacion-del-50-todo-el-ano-y-hay-un-descuento-extra-enero-n258410",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/bee3ba7e70e9d1043dc5639ec5f43943/adjuntos/326/imagenes/000/044/0000044487/1200x675/smart/subsidios-luz-gas.png",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 08:29:00 -0300"
       },
@@ -191,7 +191,7 @@
       {
         "titulo": "El desolador mensaje de Neymar tras confirmarse la muerte de Diógenes Vinicius",
         "link": "https://www.c5n.com/deportes/el-desolador-mensaje-neymar-confirmarse-la-muerte-diogenes-da-silva-n258427",
-        "imagen": "https://media.c5n.com/p/95792993ce6ac7ea5fdc29f4a6f41355/adjuntos/326/imagenes/000/419/0000419832/1200x675/smart/neymar-diogenes-vinicius-da-silva.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 11:17:00 -0300"
       },
@@ -231,6 +231,13 @@
         "fecha": "Wed, 30 Dec 2026 10:01:59 GMT"
       },
       {
+        "titulo": "Con Gimnasia y Estudiantes como protagonistas, se confirmó el fixture de la Serie Río de la Plata",
+        "link": "https://www.0221.com.ar/gimnasia/con-gimnasia-y-estudiantes-como-protagonistas-se-confirmo-el-fixture-la-serie-rio-la-plata-n139755",
+        "imagen": "https://media.0221.com.ar/p/771570f900f206aed3e1afdea83572f6/adjuntos/357/imagenes/100/310/0100310120/1200x630/smart/serie-rio-la-plata-gimnasia-estudiantes.jpeg",
+        "fuente": "0221 Deportes",
+        "fecha": "Wed, 30 Dec 2026 11:54:00 -0300"
+      },
+      {
         "titulo": "Gimnasia está cerca de hacer historia con Dramané Diarra y ampliar la lista de africanos en Argentina",
         "link": "https://www.0221.com.ar/gimnasia/gimnasia-esta-cerca-hacer-historia-dramane-diarra-y-ampliar-la-lista-africanos-argentina-n139747",
         "imagen": "https://media.0221.com.ar/p/30ebcac431dfb288b6cfa1c3a1945a17/adjuntos/357/imagenes/100/310/0100310097/1200x630/1376x314:1396x334/dramane-diarra-ceerro-porteno.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/336107f344587683f94af5c279577eba/adjuntos/357/imagenes/100/310/0100310092/1200x630/smart/dramane-diarra-cerro-porteno.png",
         "fuente": "0221 Deportes",
         "fecha": "Wed, 30 Dec 2026 10:31:00 -0300"
-      },
-      {
-        "titulo": "Encontraron muerto al arquero del Santos que había desaparecido tras un accidente en Búzios",
-        "link": "https://www.0221.com.ar/deportes/encontraron-muerto-al-arquero-del-santos-que-habia-desaparecido-un-accidente-buzios-n139741",
-        "imagen": "https://media.0221.com.ar/p/c0924a131b93eda3db5c7eb19e705e38/adjuntos/357/imagenes/100/310/0100310091/1200x630/smart/diogenes-vinicius-da-silva-2.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Wed, 30 Dec 2026 10:12:00 -0300"
       },
       {
         "titulo": "San Silvestre 2026: los cortes de calles en el centro porteño por la última carrera del año",
@@ -268,11 +268,11 @@
         "fecha": "Wed, 30 Dec 2026 09:01:34 +0000"
       },
       {
-        "titulo": "Alerta de vientazo en AMBA tras descenso brusco de temperaturas: qué día vuelve el calor con más de 30 grados",
-        "link": "https://www.c5n.com/sociedad/alerta-vientazo-amba-descenso-brusco-temperaturas-que-dia-vuelve-el-calor-mas-30-grados-n258428",
+        "titulo": "Alerta en AMBA por tormentas: a qué hora llegan las lluvias y bajan las temperaturas a 10 grados",
+        "link": "https://www.c5n.com/sociedad/alerta-amba-tormentas-que-hora-llegan-las-lluvias-y-bajan-las-temperaturas-10-grados-n258431",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 11:42:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 11:55:00 -0300"
       },
       {
         "titulo": "El chico de 13 acusado del crimen motochorro en La Matanza es inimputable pero quedó detenido por orden de la Justicia",
@@ -289,11 +289,11 @@
         "fecha": "Wed, 30 Dec 2026 09:01:33 +0000"
       },
       {
-        "titulo": "PAMI aclaró que mantiene sus dos modalidades de entrega de medicamentos: los detalles",
-        "link": "https://www.c5n.com/sociedad/pami-aclaro-que-mantiene-sus-dos-modalidades-entrega-medicamentos-los-detalles-n258429",
+        "titulo": "Alerta de vientazo en AMBA tras descenso brusco de temperaturas: qué día vuelve el calor con más de 30 grados",
+        "link": "https://www.c5n.com/sociedad/alerta-vientazo-amba-descenso-brusco-temperaturas-que-dia-vuelve-el-calor-mas-30-grados-n258428",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 11:18:26 -0300"
+        "fecha": "Wed, 30 Dec 2026 11:42:00 -0300"
       },
       {
         "titulo": "Uruguay: un muerto y dos heridos luego de una balacera en la rambla de Punta del Este",
@@ -310,11 +310,11 @@
         "fecha": "Wed, 30 Dec 2026 00:46:06 +0000"
       },
       {
-        "titulo": "Aumenta el saldo de emergencia de la tarjeta SUBE: cuánto es el monto y cuándo empieza a regir",
-        "link": "https://www.c5n.com/sociedad/aumenta-el-saldo-emergencia-la-tarjeta-sube-cuanto-es-el-monto-y-cuando-empieza-regir-n258423",
+        "titulo": "PAMI aclaró que mantiene sus dos modalidades de entrega de medicamentos: los detalles",
+        "link": "https://www.c5n.com/sociedad/pami-aclaro-que-mantiene-sus-dos-modalidades-entrega-medicamentos-los-detalles-n258429",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 11:06:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 11:18:26 -0300"
       },
       {
         "titulo": "Tiroteo y muerte en Punta del Este: cómo fue el ataque y qué se sabe de los responsables",
@@ -331,11 +331,11 @@
         "fecha": "Tue, 29 Dec 2026 22:53:44 +0000"
       },
       {
-        "titulo": "El dolor del padre de Facundo Herrera: \"Que se aclare si fue un accidente o lo empujaron\"",
-        "link": "https://www.c5n.com/sociedad/el-dolor-del-padre-facundo-herrera-que-se-aclare-si-fue-un-accidente-o-lo-empujaron-n258420",
+        "titulo": "Aumenta el saldo de emergencia de la tarjeta SUBE: cuánto es el monto y cuándo empieza a regir",
+        "link": "https://www.c5n.com/sociedad/aumenta-el-saldo-emergencia-la-tarjeta-sube-cuanto-es-el-monto-y-cuando-empieza-regir-n258423",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Wed, 30 Dec 2026 10:43:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 11:06:00 -0300"
       },
       {
         "titulo": "Uno en la calle y otro en la casa de su novia: así cayeron los adolescentes de 13 y 16 años acusados por el crimen de Mariano Rivero",
@@ -356,7 +356,7 @@
       {
         "titulo": "El papa León XIV instó a Estados Unidos y Cuba a entablar un \"diálogo sincero y constructivo\"",
         "link": "https://www.c5n.com/mundo/el-papa-leon-xiv-insto-estados-unidos-y-cuba-entablar-un-dialogo-sincero-y-constructivo-n258411",
-        "imagen": "https://media.c5n.com/p/c4056d90183307d5f2627a85c68bece7/adjuntos/326/imagenes/000/419/0000419793/1200x675/smart/papa-leon-30-12-26.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 08:46:00 -0300"
       },
@@ -368,11 +368,11 @@
         "fecha": "Wed, 30 Dec 2026 12:30:08 +0000"
       },
       {
-        "titulo": "Se desecharon 15,6 millones de toneladas de baterías en 2024, según un informe de la ONU",
-        "link": "https://www.infobae.com/america/medio-ambiente/2026/12/30/se-desecharon-156-millones-de-toneladas-de-baterias-en-2024-segun-un-informe-de-la-onu/",
-        "imagen": "https://www.infobae.com/resizer/v2/6IIZ6NSBIFHGHEOOIKEMINZNME.png?auth=0bec75d8b9d3fc8e1dabcb2b3af8e40ebb95e54bde2b86e70058695c3bf9bbda&smart=true&width=2752&height=1536",
+        "titulo": "El jefe de IA de Microsoft: “El diagnóstico de la inteligencia artificial superará al de los mejores médicos”, pero advierte que en 2027 la tecnología podría salirse de control",
+        "link": "https://www.infobae.com/america/ciencia-america/2026/12/30/el-jefe-de-ia-de-microsoft-el-diagnostico-de-la-inteligencia-artificial-superara-al-de-los-mejores-medicos-pero-advierte-que-en-2027-la-tecnologia-podria-salirse-de-control/",
+        "imagen": "https://www.infobae.com/resizer/v2/PEICHHW7TJDPREHEQPDRWWC2SA?auth=861dc28a58d192389676f0b0c8cd39e87a430db3c2e9cae17d869da1d2708734&smart=true&width=4790&height=2694",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 14:51:21 +0000"
+        "fecha": "Wed, 30 Dec 2026 14:55:57 +0000"
       },
       {
         "titulo": "Rusia lanzó una nueva ofensiva sobre Ucrania y dejó a 223 mineros atrapados bajo tierra antes de la tregua de Año Nuevo",
@@ -384,7 +384,7 @@
       {
         "titulo": "Una muerte golpea de cerca al papa León XIV: \"Su generoso servicio...\"",
         "link": "https://www.c5n.com/mundo/una-muerte-golpea-cerca-al-papa-leon-xiv-su-generoso-servicio-n258325",
-        "imagen": "https://media.c5n.com/p/b9c1bf2064190c62b87497a8ec18d165/adjuntos/326/imagenes/000/419/0000419419/1200x675/smart/papa-leon-imagen.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 12:48:00 -0300"
       },
@@ -396,11 +396,11 @@
         "fecha": "Wed, 30 Dec 2026 12:06:27 +0000"
       },
       {
-        "titulo": "En Panamá la Ciudad Judicial apunta a ahorrar USD 15 millones anuales en alquileres",
-        "link": "https://www.infobae.com/panama/2026/12/30/en-panama-la-ciudad-judicial-apunta-a-ahorrar-usd-15-millones-anuales-en-alquileres/",
-        "imagen": "https://www.infobae.com/resizer/v2/EXWVMYA36ZH63KBJWEQMFSQFWU.jpeg?auth=e37c8cac7bad1a1214bc66adf44d414a7e33ee71f39264233281345c3ba6728c&smart=true&width=754&height=567",
+        "titulo": "Se desecharon 15,6 millones de toneladas de baterías en 2024, según un informe de la ONU",
+        "link": "https://www.infobae.com/america/medio-ambiente/2026/12/30/se-desecharon-156-millones-de-toneladas-de-baterias-en-2024-segun-un-informe-de-la-onu/",
+        "imagen": "https://www.infobae.com/resizer/v2/6IIZ6NSBIFHGHEOOIKEMINZNME.png?auth=0bec75d8b9d3fc8e1dabcb2b3af8e40ebb95e54bde2b86e70058695c3bf9bbda&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 14:44:27 +0000"
+        "fecha": "Wed, 30 Dec 2026 14:51:21 +0000"
       },
       {
         "titulo": "Miedo en EEUU por el choque e incendio de dos aviones F-16 en el aeropuerto de Tucson",
@@ -412,7 +412,7 @@
       {
         "titulo": "Tras el ataque de Estados Unidos a Cuba, la ONU dejó una advertencia: \"Hay que impedir que la situación se deteriore\"",
         "link": "https://www.c5n.com/mundo/onu-reunion-urgencia-conflicto-estados-unidos-cuba-martes-29-diciembre-2026",
-        "imagen": "https://media.c5n.com/p/65671e8b680e71d6ddf2ce548e59d023/adjuntos/326/imagenes/000/419/0000419433/1200x675/smart/onu-reunion-urgencia-eeuu-cuba-29-diciembre-2026.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 12:41:00 -0300"
       },
@@ -424,20 +424,20 @@
         "fecha": "Wed, 30 Dec 2026 12:02:23 +0000"
       },
       {
-        "titulo": "Adiós a resolver todo con chatbots: California exigirá que grandes empresas ofrezcan atención humana desde 2027",
-        "link": "https://www.infobae.com/estados-unidos/2026/12/30/adios-a-resolver-todo-con-chatbots-california-exigira-que-grandes-empresas-ofrezcan-atencion-humana-desde-2027/",
-        "imagen": "https://www.infobae.com/resizer/v2/PRXFDU7WIBGQHN5W2MEF37EFAY.png?auth=65a352a3b50525a84f03a5ab8db03ddeb3507ee75a5d6d14c4bf049fa857aee0&smart=true&width=2752&height=1536",
+        "titulo": "En Panamá la Ciudad Judicial apunta a ahorrar USD 15 millones anuales en alquileres",
+        "link": "https://www.infobae.com/panama/2026/12/30/en-panama-la-ciudad-judicial-apunta-a-ahorrar-usd-15-millones-anuales-en-alquileres/",
+        "imagen": "https://www.infobae.com/resizer/v2/EXWVMYA36ZH63KBJWEQMFSQFWU.jpeg?auth=e37c8cac7bad1a1214bc66adf44d414a7e33ee71f39264233281345c3ba6728c&smart=true&width=754&height=567",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 14:44:02 +0000"
+        "fecha": "Wed, 30 Dec 2026 14:44:27 +0000"
       }
     ],
     "espectaculos": [
       {
-        "titulo": "El rapero Sean \"Diddy\" Combs podría salir de prisión antes de lo previsto",
-        "link": "https://www.ambito.com/espectaculos/el-rapero-sean-diddy-combs-podria-salir-prision-antes-lo-previsto-n6360921",
-        "imagen": "https://media.ambito.com/p/dffb3abfe1a28b580760a6e1b84330c7/adjuntos/239/imagenes/041/801/0041801822/sean-diddy-combswebp.png",
+        "titulo": "Agenda cultural Córdoba 2027: más de 400 festivales, ópera y Hernán Piquín al frente del Ballet Oficial",
+        "link": "https://www.ambito.com/espectaculos/agenda-cultural-cordoba-2027-mas-400-festivales-opera-y-hernan-piquin-al-frente-del-ballet-oficial-n6360974",
+        "imagen": "https://media.ambito.com/p/41bc55c955271652b85a6ac010353c6d/adjuntos/239/imagenes/043/863/0043863400/1200x675/smart/hernan-piquin-ballet-oficial.jpeg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 30 Dec 2026 10:57:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 11:56:00 -0300"
       },
       {
         "titulo": "El conmovedor gesto de Antonela Roccuzzo con Jimena Barón tras el trasplante de riñón",
@@ -454,18 +454,18 @@
         "fecha": "Wed, 30 Dec 2026 09:03:32 +0000"
       },
       {
-        "titulo": "María Susini debutó en MasterChef Celebrity con un plato inspirado en Facundo Arana: “Me lo hacía a la parrilla”",
-        "link": "https://www.infobae.com/teleshow/2026/12/30/maria-susini-debuto-en-masterchef-celebrity-con-un-plato-inspirado-en-facundo-arana-me-lo-hacia-a-la-parrilla/",
-        "imagen": "https://www.infobae.com/resizer/v2/KEUWHK6SFZFX3ICSMBLVGELV4Y.jpg?auth=88ac56de2a55243785819fb034185b6703546530278c718a597c079e32956d49&smart=true&width=1920&height=1080",
+        "titulo": "Nicole Nemann y Manu Urcera: un amor que se construyó sobre los prejuicios y que enfrenta rumores de crisis",
+        "link": "https://www.infobae.com/teleshow/2026/12/30/nicole-nemann-y-manu-urcera-un-amor-que-se-construyo-sobre-los-prejuicios-y-que-enfrenta-rumores-de-crisis/",
+        "imagen": "https://www.infobae.com/resizer/v2/NWEGFM3KORDEVL4I5FJ6RBCASY.JPG?auth=d0489948093b1170ec8a81d14deed820da4eec4424f6b1ad2c67d0f91b79abdf&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 13:58:32 +0000"
+        "fecha": "Wed, 30 Dec 2026 14:57:49 +0000"
       },
       {
-        "titulo": "Aseguran que Nicole Neumann y Manu Urcera se separaron: \"Es un tipo muy desprolijo\"",
-        "link": "https://www.ambito.com/espectaculos/aseguran-que-nicole-neumann-y-manu-urcera-se-separaron-es-un-tipo-muy-desprolijo-n6360917",
-        "imagen": "https://media.ambito.com/p/a83d2967c53ca8200657f3f749d93355/adjuntos/239/imagenes/041/598/0041598216/nicole-neumann-y-manu-urcerajpg.jpg",
+        "titulo": "El rapero Sean \"Diddy\" Combs podría salir de prisión antes de lo previsto",
+        "link": "https://www.ambito.com/espectaculos/el-rapero-sean-diddy-combs-podria-salir-prision-antes-lo-previsto-n6360921",
+        "imagen": "https://media.ambito.com/p/dffb3abfe1a28b580760a6e1b84330c7/adjuntos/239/imagenes/041/801/0041801822/sean-diddy-combswebp.png",
         "fuente": "Ámbito",
-        "fecha": "Wed, 30 Dec 2026 10:56:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 10:57:00 -0300"
       },
       {
         "titulo": "Dónde ver la serie Cromañón: La noche del incendio, a 22 años de la tragedia: plataforma, capítulos y reparto",
@@ -482,18 +482,18 @@
         "fecha": "Tue, 29 Dec 2026 16:27:15 +0000"
       },
       {
-        "titulo": "El insólito encuentro entre Rodrigo Noya y una mujer que lo confundió con un actor de Hollywood: “Le firmé y me fui”",
-        "link": "https://www.infobae.com/teleshow/2026/12/30/el-insolito-encuentro-entre-rodrigo-noya-y-una-mujer-que-lo-confundio-con-un-actor-de-hollywood-le-firme-y-me-fui/",
-        "imagen": "https://www.infobae.com/resizer/v2/TBFYJVVCRVBUDHRROAZ4MTUSX4.jpg?auth=1c4424081f9e43874b2746461f0ea09e5f77a9fb53d44cd939322dc39dbe3516&smart=true&width=1980&height=1090",
+        "titulo": "María Susini debutó en MasterChef Celebrity con un plato inspirado en Facundo Arana: “Me lo hacía a la parrilla”",
+        "link": "https://www.infobae.com/teleshow/2026/12/30/maria-susini-debuto-en-masterchef-celebrity-con-un-plato-inspirado-en-facundo-arana-me-lo-hacia-a-la-parrilla/",
+        "imagen": "https://www.infobae.com/resizer/v2/KEUWHK6SFZFX3ICSMBLVGELV4Y.jpg?auth=88ac56de2a55243785819fb034185b6703546530278c718a597c079e32956d49&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 13:33:15 +0000"
+        "fecha": "Wed, 30 Dec 2026 13:58:32 +0000"
       },
       {
-        "titulo": "Guillermo Coppola habló sobre su estado de salud tras ser internado: \"Ya pasó lo peor\"",
-        "link": "https://www.ambito.com/espectaculos/guillermo-coppola-hablo-su-estado-salud-ser-internado-ya-paso-lo-peor-n6360900",
-        "imagen": "https://media.ambito.com/p/9b7b68bb4452e979a4908b250a526087/adjuntos/239/imagenes/041/742/0041742484/guillermo-coppolawebp.png",
+        "titulo": "Aseguran que Nicole Neumann y Manu Urcera se separaron: \"Es un tipo muy desprolijo\"",
+        "link": "https://www.ambito.com/espectaculos/aseguran-que-nicole-neumann-y-manu-urcera-se-separaron-es-un-tipo-muy-desprolijo-n6360917",
+        "imagen": "https://media.ambito.com/p/a83d2967c53ca8200657f3f749d93355/adjuntos/239/imagenes/041/598/0041598216/nicole-neumann-y-manu-urcerajpg.jpg",
         "fuente": "Ámbito",
-        "fecha": "Wed, 30 Dec 2026 10:27:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 10:56:00 -0300"
       },
       {
         "titulo": "Dinero, reproches y una separación: los explosivos detalles de la crisis entre Nicole Neumann y Manu Urcera",
@@ -510,11 +510,11 @@
         "fecha": "Tue, 29 Dec 2026 15:55:21 +0000"
       },
       {
-        "titulo": "La desopilante anécdota de Jimena Monteverde en un hotel 5 estrellas durante su luna de miel: “De eso ni hablar”",
-        "link": "https://www.infobae.com/teleshow/2026/12/30/la-desopilante-anecdota-de-jimena-monteverde-en-un-hotel-5-estrellas-durante-su-luna-de-miel-de-eso-ni-hablar/",
-        "imagen": "https://www.infobae.com/resizer/v2/TK4WUQE4PBD5LH4O553JUPGMMU.png?auth=fe4b670bb163067da92f8e7a767cf8033e5169a017f70c60251d6507af2df7a0&smart=true&width=1536&height=1024",
+        "titulo": "El insólito encuentro entre Rodrigo Noya y una mujer que lo confundió con un actor de Hollywood: “Le firmé y me fui”",
+        "link": "https://www.infobae.com/teleshow/2026/12/30/el-insolito-encuentro-entre-rodrigo-noya-y-una-mujer-que-lo-confundio-con-un-actor-de-hollywood-le-firme-y-me-fui/",
+        "imagen": "https://www.infobae.com/resizer/v2/TBFYJVVCRVBUDHRROAZ4MTUSX4.jpg?auth=1c4424081f9e43874b2746461f0ea09e5f77a9fb53d44cd939322dc39dbe3516&smart=true&width=1980&height=1090",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 12:25:53 +0000"
+        "fecha": "Wed, 30 Dec 2026 13:33:15 +0000"
       }
     ],
     "tecnologia": [
@@ -547,13 +547,6 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/6d7d0f2798dbf987f0cb406b2f0e5b0d/adjuntos/326/imagenes/000/419/0000419557/1200x675/smart/grito-sagrado.jpg",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 17:31:00 -0300"
+      },
+      {
+        "titulo": "El precio de Bitcoin para este día",
+        "link": "https://www.infobae.com/tecno/2026/12/30/el-precio-de-bitcoin-para-este-dia/",
+        "imagen": "https://www.infobae.com/resizer/v2/2ZF5HBVUE5AMBA3KXWPYATD4NE.jpg?auth=54e891509b38611f853ce0ca84228242d413832eef074a40bab36ca84a9ca3da&smart=true&width=1920&height=1076",
+        "fuente": "Infobae Tecno",
+        "fecha": "Wed, 30 Dec 2026 14:17:47 +0000"
+      },
+      {
+        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
+        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -781,7 +781,7 @@
         "link": "https://www.infobae.com/salud/ciencia/2026/12/30/que-es-una-supercelda-el-fenomeno-detras-del-temporal-de-lluvia-y-granizo-en-cordoba/",
         "imagen": "https://www.infobae.com/resizer/v2/2NGNL2O52ZAVDDI3YWVYQW7EVQ.png?auth=a1d6d0f2cb964ef013274516e3b8bd7055a785e88945de39b6be8b758342e2f5&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Wed, 30 Dec 2026 13:59:09 +0000"
+        "fecha": "Wed, 30 Dec 2026 14:56:10 +0000"
       },
       {
         "titulo": "Los propósitos de Año Nuevo se cumplen más de lo que se cree, según un estudio",
@@ -821,11 +821,11 @@
     ],
     "local": [
       {
-        "titulo": "Cayó la actividad turística en La Plata: restaurantes y agencias de viaje fueron los rubros más golpeados",
-        "link": "https://www.0221.com.ar/la-plata/cayo-la-actividad-turistica-la-plata-restaurantes-y-agencias-viaje-fueron-los-rubros-mas-golpeados-n139754",
-        "imagen": "https://media.0221.com.ar/p/4d69ba071ef2d1bb921a0814e06841c7/adjuntos/357/imagenes/100/310/0100310111/1200x630/1463x849:1483x869/restaurante-vacio2.jpg",
+        "titulo": "La familia de Lolo Regueiro se manifestó en La Plata para pedir que se revise la sobreseimiento de Aparicio",
+        "link": "https://www.0221.com.ar/la-plata/la-familia-lolo-regueiro-se-manifesto-la-plata-pedir-que-se-revise-la-sobreseimiento-aparicio-n139753",
+        "imagen": "https://media.0221.com.ar/p/c8ad7e284a6f152ea9051a5303880ed1/adjuntos/357/imagenes/100/310/0100310109/1200x630/smart/lolo-regueiro-casacion-justicia-004.jpg",
         "fuente": "0221",
-        "fecha": "Wed, 30 Dec 2026 11:51:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 11:52:00 -0300"
       },
       {
         "titulo": "Dolor en la UNLP por la muerte de Elba Boggiano, docente y directora de la biblioteca museo de Exactas",
@@ -849,11 +849,11 @@
         "fecha": "Wed, 30 Dec 2026 14:34:57 GMT"
       },
       {
-        "titulo": "Inauguraron el cartel de acceso a La Plata por Camino Centenario y pusieron en valor el arco de Villa Elisa",
-        "link": "https://www.0221.com.ar/la-plata/inauguraron-el-cartel-acceso-la-plata-camino-centenario-y-pusieron-valor-el-arco-villa-elisa-n139750",
-        "imagen": "https://media.0221.com.ar/p/00bf2b8880746bdbe69a3a831937114a/adjuntos/357/imagenes/100/310/0100310100/1200x630/800x486:820x506/cartel-la-plata-capital-arco-villa-elisa-3.jpg",
+        "titulo": "Cayó la actividad turística en La Plata: restaurantes y agencias de viaje fueron los rubros más golpeados",
+        "link": "https://www.0221.com.ar/la-plata/cayo-la-actividad-turistica-la-plata-restaurantes-y-agencias-viaje-fueron-los-rubros-mas-golpeados-n139754",
+        "imagen": "https://media.0221.com.ar/p/4d69ba071ef2d1bb921a0814e06841c7/adjuntos/357/imagenes/100/310/0100310111/1200x630/1463x849:1483x869/restaurante-vacio2.jpg",
         "fuente": "0221",
-        "fecha": "Wed, 30 Dec 2026 11:21:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 11:51:00 -0300"
       },
       {
         "titulo": "Dos científicas egresadas de la UNLP quedaron entre las 100 más influyentes del mundo",
@@ -877,11 +877,11 @@
         "fecha": "Wed, 30 Dec 2026 14:24:53 GMT"
       },
       {
-        "titulo": "Habrá rejunte de candombe por las calles de Tolosa para recibir el nuevo año",
-        "link": "https://www.0221.com.ar/que-hago/habra-rejunte-candombe-las-calles-tolosa-recibir-el-nuevo-ano-n139691",
-        "imagen": "https://media.0221.com.ar/p/0071d5fa05ea6d094c59fd8fd113fe2d/adjuntos/357/imagenes/100/293/0100293372/1200x630/1824x1184:1844x1204/1787936490862-llamada-candombe-del-25-mayo-10.jpeg",
+        "titulo": "Inauguraron el cartel de acceso a La Plata por Camino Centenario y pusieron en valor el arco de Villa Elisa",
+        "link": "https://www.0221.com.ar/la-plata/inauguraron-el-cartel-acceso-la-plata-camino-centenario-y-pusieron-valor-el-arco-villa-elisa-n139750",
+        "imagen": "https://media.0221.com.ar/p/00bf2b8880746bdbe69a3a831937114a/adjuntos/357/imagenes/100/310/0100310100/1200x630/800x486:820x506/cartel-la-plata-capital-arco-villa-elisa-3.jpg",
         "fuente": "0221",
-        "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 11:21:00 -0300"
       },
       {
         "titulo": "La UNLP tendrá más de $633 millones de presupuesto para 2027 tras la aprobación del Congreso",
