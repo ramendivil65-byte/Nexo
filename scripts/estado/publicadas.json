@@ -1,24 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "La Justicia frenó al Gobierno y las bodegas locales deberán seguir pagando un aporte obligatorio que querían eliminar",
-   "link": "https://www.infobae.com/economia/2026/12/26/la-justicia-freno-al-gobierno-y-las-bodegas-locales-deberan-seguir-pagando-un-aporte-obligatorio-que-querian-eliminar/",
-   "categoria": "economia",
-   "cuando": "2026-12-26T18:26:41.678533+00:00"
-  },
-  {
-   "titulo": "Cómo saber qué modelo de celular tengo: guía para Android, Samsung, Xiaomi y iPhone",
-   "link": "https://www.infobae.com/tecno/2026/12/26/como-saber-que-modelo-de-celular-tengo-guia-para-android-samsung-xiaomi-y-iphone/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-26T18:27:06.105955+00:00"
-  },
-  {
-   "titulo": "Guatemala exportará frambuesa a Canadá todo el año desde 2027 tras una restricción sanitaria de 27 años",
-   "link": "https://www.infobae.com/guatemala/2026/12/26/guatemala-exportara-frambuesa-a-canada-todo-el-ano-desde-2027-tras-una-restriccion-sanitaria-de-27-anos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T18:27:30.579855+00:00"
-  },
   {
    "titulo": "El río Paraguay crece 7 centímetros por día y las autoridades ordenan evacuaciones preventivas",
    "link": "https://www.ambito.com/mundo/el-rio-paraguay-crece-7-centimetros-dia-y-las-autoridades-ordenan-evacuaciones-preventivas-n6359865",
@@ -11244,6 +11226,24 @@
    "link": "https://www.infobae.com/honduras/2026/12/30/capturan-en-honduras-a-colombiano-vinculado-al-clan-del-golfo/",
    "categoria": "internacional",
    "cuando": "2026-12-30T18:29:14.500411+00:00"
+  },
+  {
+   "titulo": "Quiénes son los motochorros que mataron a Emmanuel Rivero en Isidro Casanova: tienen entre 13 y 16 años",
+   "link": "https://www.clarin.com/policiales/motochorros-mataron-emmanuel-rivero-isidro-casanova-13-16-anos_0_CFTB0t2nLm.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T18:32:24.931987+00:00"
+  },
+  {
+   "titulo": "La herencia, un autobús y dos homicidios: la condena contra un hombre en Nicaragua",
+   "link": "https://www.infobae.com/nicaragua/2026/12/30/la-herencia-un-autobus-y-dos-homicidios-la-condena-contra-un-hombre-en-nicaragua/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T18:32:48.886228+00:00"
+  },
+  {
+   "titulo": "El crimen mafioso del abogado Diego Britos en Córdoba: un tiro en la frente en su Audi TT y la mira en sus últimos pasos",
+   "link": "https://www.clarin.com/policiales/crimen-mafioso-abogado-diego-britos-cordoba-tiro-frente-audi-tt-mira-ultimos-pasos_0_lwd7urihoy.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T18:33:13.222906+00:00"
   }
  ]
 }
