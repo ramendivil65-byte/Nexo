@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Atropellaron y mataron a una joven en Pilar, escaparon y volcaron en Panamericana: hay un detenido",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/26/atropellaron-y-mataron-a-una-joven-en-pilar-escaparon-y-volcaron-en-panamericana-hay-un-detenido/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-26T13:56:35.464038+00:00"
-  },
-  {
-   "titulo": "Robo piraña en Lanús: una abuela entregó a sus dos nietos mellizos",
-   "link": "https://www.c5n.com/sociedad/robo-pirana-lanus-una-abuela-entrego-sus-dos-nietos-mellizos-n258116",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-26T13:56:59.404166+00:00"
-  },
   {
    "titulo": "Tiros, persecución y cinco detenidos en medio de los festejos de Navidad en Punta Lara",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/26/tiros-persecucion-y-cinco-detenidos-en-medio-de-los-festejos-de-navidad-en-punta-lara/",
@@ -10896,6 +10884,42 @@
    "link": "https://www.clarin.com/mundo/leon-xiv-intercede-pueblo-cuba-pide-frenar-violencia-fuerza-ley-ley-fuerza_0_ONmQhmGb9x.html",
    "categoria": "internacional",
    "cuando": "2026-12-30T13:58:15.002155+00:00"
+  },
+  {
+   "titulo": "La Fed publicará los detalles de su última reunión y el mercado busca señales sobre el futuro de las tasas",
+   "link": "https://www.ambito.com/economia/la-fed-publicara-los-detalles-su-ultima-reunion-y-el-mercado-busca-senales-el-futuro-las-tasas-n6360928",
+   "categoria": "economia",
+   "cuando": "2026-12-30T14:02:25.760752+00:00"
+  },
+  {
+   "titulo": "\"No te tengo ningún respeto\": la provocación que desató una brutal pelea entre dos luchadores en plena conferencia de prensa",
+   "link": "https://www.ambito.com/deportes/no-te-tengo-ningun-respeto-la-provocacion-que-desato-una-brutal-pelea-dos-luchadores-plena-conferencia-prensa-n6360909",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T14:02:49.508022+00:00"
+  },
+  {
+   "titulo": "María Susini debutó en MasterChef Celebrity con un plato inspirado en Facundo Arana: “Me lo hacía a la parrilla”",
+   "link": "https://www.infobae.com/teleshow/2026/12/30/maria-susini-debuto-en-masterchef-celebrity-con-un-plato-inspirado-en-facundo-arana-me-lo-hacia-a-la-parrilla/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-30T14:03:12.970020+00:00"
+  },
+  {
+   "titulo": "Un robot humanoide aprendió a hacer trucos de patineta sin cámaras ni sensores de tacto",
+   "link": "https://www.infobae.com/tecno/2026/12/30/un-robot-humanoide-aprendio-a-hacer-trucos-de-patineta-sin-camaras-ni-sensores-de-tacto/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T14:03:37.510608+00:00"
+  },
+  {
+   "titulo": "Qué es una “supercelda”, el fenómeno detrás del temporal de lluvia y granizo en Córdoba",
+   "link": "https://www.infobae.com/salud/ciencia/2026/12/30/que-es-una-supercelda-el-fenomeno-detras-del-temporal-de-lluvia-y-granizo-en-cordoba/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-30T14:04:01.150248+00:00"
+  },
+  {
+   "titulo": "El rapero Sean \"Diddy\" Combs podría salir de prisión antes de lo previsto",
+   "link": "https://www.ambito.com/espectaculos/el-rapero-sean-diddy-combs-podria-salir-prision-antes-lo-previsto-n6360921",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-30T14:04:25.119217+00:00"
   }
  ]
 }
