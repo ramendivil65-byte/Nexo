@@ -1,12 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "LeBron James hizo historia en la NBA al enfrentar a su hijo: el tiro que falló ante la marca de Bronny",
-   "link": "https://www.infobae.com/deportes/2026/12/26/lebron-james-hizo-historia-en-la-nba-al-enfrentar-a-su-hijo-el-tiro-que-fallo-ante-la-marca-de-bronny/",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T10:26:43.240499+00:00"
-  },
   {
    "titulo": "Sol y temperaturas agradables en La Plata durante el último fin de semana del año",
    "link": "https://www.0221.com.ar/la-plata/sol-y-temperaturas-agradables-la-plata-el-ultimo-fin-semana-del-ano-n139536",
@@ -10488,6 +10482,12 @@
    "link": "https://www.infobae.com/tecno/2026/12/30/citrix-sufrio-un-robo-de-datos-en-su-servicio-en-la-nube-y-pide-a-las-empresas-cambiar-todas-sus-claves/",
    "categoria": "tecnologia",
    "cuando": "2026-12-30T10:26:36.891156+00:00"
+  },
+  {
+   "titulo": "Cómo distinguir la hinchazón abdominal de la grasa acumulada y cuáles son las señales que permiten reconocerlas",
+   "link": "https://www.infobae.com/salud/2026/12/30/como-distinguir-la-hinchazon-abdominal-de-la-grasa-acumulada-y-cuales-son-las-senales-que-permiten-reconocerlas/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-30T10:32:12.835303+00:00"
   }
  ]
 }
