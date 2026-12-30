@@ -1,5 +1,5 @@
 {
- "siguiente": 0,
+ "siguiente": 10,
  "publicadas": [
   {
    "titulo": "Sol y temperaturas agradables en La Plata durante el último fin de semana del año",
@@ -10488,6 +10488,36 @@
    "link": "https://www.infobae.com/salud/2026/12/30/como-distinguir-la-hinchazon-abdominal-de-la-grasa-acumulada-y-cuales-son-las-senales-que-permiten-reconocerlas/",
    "categoria": "vida_sana",
    "cuando": "2026-12-30T10:32:12.835303+00:00"
+  },
+  {
+   "titulo": "Llega la hora del veredicto para el docente acusado de abuso sexual infantil en La Plata",
+   "link": "https://www.0221.com.ar/la-plata/llega-la-hora-del-veredicto-el-docente-acusado-abuso-sexual-infantil-la-plata-n139608",
+   "categoria": "local",
+   "cuando": "2026-12-30T10:41:58.964476+00:00"
+  },
+  {
+   "titulo": "Apple corrigió en el iPhone una falla de las copias de seguridad usada en ataques dirigidos",
+   "link": "https://www.infobae.com/tecno/2026/12/30/apple-corrigio-en-el-iphone-una-falla-de-las-copias-de-seguridad-usada-en-ataques-dirigidos/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T10:42:22.140068+00:00"
+  },
+  {
+   "titulo": "Buenos Aires, bajo alerta amarilla por tormentas, granizo y fuertes ráfagas: a qué hora se desata el tormentón",
+   "link": "https://www.c5n.com/sociedad/buenos-aires-alerta-amarilla-tormentas-granizo-y-fuertes-rafagas-que-hora-se-desata-el-tormenton-n258406",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T10:42:46.950706+00:00"
+  },
+  {
+   "titulo": "El conflicto judicial por el Hotel Grand Brizo suma cuestionamientos al manejo de fondos de la Caja de Médicos",
+   "link": "https://www.0221.com.ar/la-plata/el-conflicto-judicial-el-hotel-grand-brizo-suma-cuestionamientos-al-manejo-fondos-la-caja-medicos-n139699",
+   "categoria": "local",
+   "cuando": "2026-12-30T10:43:11.783294+00:00"
+  },
+  {
+   "titulo": "Hallaron a Facundo Herrera, el chico que cayó de un yate durante una fiesta en Tigre",
+   "link": "https://www.c5n.com/sociedad/hallaron-facundo-herrera-el-chico-que-cayo-un-yate-una-fiesta-tigre-n258311",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T10:43:34.833991+00:00"
   }
  ]
 }
