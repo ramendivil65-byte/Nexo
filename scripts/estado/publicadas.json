@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Alerta en Estados Unidos por un potencial \"ciclón bomba\" que amenaza a más de 60 millones de personas",
-   "link": "https://www.c5n.com/mundo/alerta-estados-unidos-un-potencial-ciclon-bomba-que-amenaza-mas-60-millones-personas-n258152",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T23:32:03.391825+00:00"
-  },
   {
    "titulo": "El precio del bitcoin y el miedo cuántico: qué va a pasar con la principal cripto luego de la remontada de los últimos días",
    "link": "https://www.infobae.com/economia/2026/12/26/el-precio-del-bitcoin-y-el-miedo-cuantico-que-va-a-pasar-con-la-principal-cripto-luego-de-la-remontada-de-los-ultimos-dias/",
@@ -11448,6 +11442,18 @@
    "link": "https://www.infobae.com/teleshow/2026/12/30/la-reflexion-de-valentin-yankelevich-luego-de-un-ano-cargado-de-emocion-pude-sacarme-una-mochila-que-nunca-me-correspondio-cargar/",
    "categoria": "espectaculos",
    "cuando": "2026-12-30T23:32:49.704080+00:00"
+  },
+  {
+   "titulo": "Universidad de Helsinki ofrece curso gratuito de IA en español y entrega certificado",
+   "link": "https://www.infobae.com/tecno/2026/12/30/universidad-de-helsinki-ofrece-curso-gratuito-de-ia-en-espanol-y-entrega-certificado/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T23:36:33.940390+00:00"
+  },
+  {
+   "titulo": "Final de la novela: Cristian Tarragona no continuará en Unión",
+   "link": "https://www.ole.com.ar/futbol-primera/cristiantarragona-union-luisspahn-tatengue-diegodabove-leonardomadelon-primeradivision-santafe_0_ptZjGu1n6M.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-30T23:36:58.393317+00:00"
   }
  ]
 }
