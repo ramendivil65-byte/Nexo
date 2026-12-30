@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Las oportunidades que generan las nuevas leyes de Cabotaje y de Mercados de Carbono",
-   "link": "https://www.clarin.com/rural/oportunidades-generan-nuevas-leyes-cabotaje-mercados-carbono_0_KItlQEWgb0.html",
-   "categoria": "economia",
-   "cuando": "2026-12-26T11:26:37.028531+00:00"
-  },
   {
    "titulo": "Precio de ethereum, bitcoin y otras principales criptomonedas para este sábado 26 de diciembre",
    "link": "https://www.infobae.com/tecno/2026/12/26/precio-de-ethereum-bitcoin-y-otras-principales-criptomonedas-para-este-sabado-26-de-diciembre/",
@@ -10554,6 +10548,30 @@
    "link": "https://www.clarin.com/deportes/boca-posibilidad-sumar-nueva-copa-internacional-historia-tradicional-torneo-regresaria-2027_0_f1fhwP5TzY.html",
    "categoria": "deportes",
    "cuando": "2026-12-30T11:27:46.456058+00:00"
+  },
+  {
+   "titulo": "Juego clandestino y lujos: un policía y su pareja ofrecían hasta un helicóptero de premio para ganar millones",
+   "link": "https://www.clarin.com/policiales/juego-clandestino-lujos-policia-pareja-ofrecian-helicoptero-premio-ganar-millones_0_P4Zr15nq0d.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T11:32:20.480999+00:00"
+  },
+  {
+   "titulo": "Tras los hackeos, en el Ejército avanzan en una auditoría interna y por el momento no harán denuncia judicial",
+   "link": "https://www.clarin.com/politica/hackeos-ejercito-avanzan-auditoria-interna-momento-haran-denuncia-judicial_0_hVA3YiBWB1.html",
+   "categoria": "politica",
+   "cuando": "2026-12-30T11:32:43.549166+00:00"
+  },
+  {
+   "titulo": "Bill Vaughan, escritor estadounidense: “Un optimista se queda despierto hasta medianoche para ver llegar el Año Nuevo, un pesimista se queda despierto para asegurarse de que el año viejo se vaya”",
+   "link": "https://www.infobae.com/cultura/2026/12/30/bill-vaughan-escritor-estadounidense-un-optimista-se-queda-despierto-hasta-medianoche-para-ver-llegar-el-ano-nuevo-un-pesimista-se-queda-despierto-para-asegurarse-de-que-el-ano-viejo-se-vaya/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T11:33:07.176472+00:00"
+  },
+  {
+   "titulo": "La economía uruguaya cierra el año con un repunte y señales positivas de las calificadoras de riesgo",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/30/la-economia-uruguaya-cierra-el-ano-con-un-repunte-y-senales-positivas-de-las-calificadoras-de-riesgo/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T11:33:30.676910+00:00"
   }
  ]
 }
