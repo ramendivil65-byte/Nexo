@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "La millonaria apuesta que casi no jugó en River y tiene avanzada su salida en este mercado de pases",
-   "link": "https://www.ole.com.ar/river-plate/river-plate-mauro-arambarri-principio-acuerdo-osasuna-mercado-pases_0_qWSBqlc6xW.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T14:06:57.723887+00:00"
-  },
   {
    "titulo": "Acuerdo con EEUU y ley Malvinas: los temas que podrían llegar al Congreso en febrero",
    "link": "https://www.ambito.com/politica/acuerdo-eeuu-y-ley-malvinas-los-temas-que-podrian-llegar-al-congreso-febrero-n6359826",
@@ -10926,6 +10920,36 @@
    "link": "https://www.ambito.com/espectaculos/aseguran-que-nicole-neumann-y-manu-urcera-se-separaron-es-un-tipo-muy-desprolijo-n6360917",
    "categoria": "espectaculos",
    "cuando": "2026-12-30T14:07:42.311807+00:00"
+  },
+  {
+   "titulo": "OpenAI lanzó una IA que detecta fallas en routers y teléfonos y prueba ataques",
+   "link": "https://www.infobae.com/tecno/2026/12/30/openai-lanzo-una-ia-que-detecta-fallas-en-routers-y-telefonos-y-prueba-ataques/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-30T14:12:08.811840+00:00"
+  },
+  {
+   "titulo": "Detuvieron a un concejal durante un allanamiento en un local de autopartes de Alejandro Korn",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/detuvieron-a-un-concejal-durante-un-allanamiento-en-un-local-de-autopartes-de-alejandro-korn/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T14:12:32.470061+00:00"
+  },
+  {
+   "titulo": "Rusia lanzó una nueva ofensiva sobre Ucrania y dejó a 223 mineros atrapados bajo tierra antes de la tregua de Año Nuevo",
+   "link": "https://www.ambito.com/mundo/rusia-lanzo-una-nueva-ofensiva-ucrania-y-dejo-223-mineros-atrapados-tierra-antes-la-tregua-ano-nuevo-n6360953",
+   "categoria": "politica",
+   "cuando": "2026-12-30T14:12:56.742422+00:00"
+  },
+  {
+   "titulo": "Miedo en EEUU por el choque e incendio de dos aviones F-16 en el aeropuerto de Tucson",
+   "link": "https://www.ambito.com/mundo/miedo-eeuu-el-choque-e-incendio-dos-aviones-f-16-el-aeropuerto-tucson-n6360943",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T14:13:20.878499+00:00"
+  },
+  {
+   "titulo": "La belleza del día: “La Cibeles”, de Francisco Gutiérrez",
+   "link": "https://www.infobae.com/cultura/2021/03/01/la-belleza-del-dia-la-cibeles-de-francisco-gutierrez/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T14:13:45.313136+00:00"
   }
  ]
 }
