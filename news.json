@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T19:05:47.286986+00:00",
+  "actualizado": "2026-12-30T19:11:00.773284+00:00",
   "categorias": {
     "politica": [
       {
@@ -114,7 +114,7 @@
         "link": "https://www.infobae.com/economia/2026/12/30/el-bcra-no-fijo-un-objetivo-de-compra-de-divisas-para-2027-y-explico-por-que-la-economia-crecio-menos-de-lo-esperado/",
         "imagen": "https://www.infobae.com/resizer/v2/R4RH2QBRABH2VKPQXR3EG7PVWU.JPG?auth=cb1d90dfd0644ce15b8d91d5ad56e15a72e765ab89edb474cb3239f8ad6cc25b&smart=true&width=5000&height=3334",
         "fuente": "Infobae",
-        "fecha": "Wed, 30 Dec 2026 19:01:11 +0000"
+        "fecha": "Wed, 30 Dec 2026 19:04:45 +0000"
       },
       {
         "titulo": "El Gobierno estableció restricciones permanentes para las paritarias de los empleados públicos",
@@ -231,6 +231,13 @@
         "fecha": "Wed, 30 Dec 2026 16:29:17 GMT"
       },
       {
+        "titulo": "Estudiantes anunció la renovación de Alexis Castro por dos años más",
+        "link": "https://www.0221.com.ar/estudiantes/estudiantes-anuncio-la-renovacion-alexis-castro-dos-anos-mas-n139778",
+        "imagen": "https://media.0221.com.ar/p/869268d61f261e7d91bce2888aa06aca/adjuntos/357/imagenes/100/306/0100306415/1200x630/2041x903:2061x923/estudiantes-palmeiras-final-copa-libertadores-alexis-castro.jpg",
+        "fuente": "0221 Deportes",
+        "fecha": "Wed, 30 Dec 2026 15:59:00 -0300"
+      },
+      {
         "titulo": "Histórico para La Plata: Tomás Etcheverry y Thiago Tirante fueron convocados para la Copa Davis",
         "link": "https://www.0221.com.ar/deportes/historico-la-plata-tomas-etcheverry-y-thiago-tirante-fueron-convocados-la-copa-davis-n139774",
         "imagen": "https://media.0221.com.ar/p/d917d9fa6d9e85245430c22974eae1c4/adjuntos/357/imagenes/100/279/0100279160/1200x630/1170x410:1190x430/etcheverry-tirante.png",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/429da8081ca38a3ce0f3f705257c3204/adjuntos/357/imagenes/100/310/0100310153/1200x630/smart/tevez-museo-del-mate.png",
         "fuente": "0221 Deportes",
         "fecha": "Wed, 30 Dec 2026 13:44:00 -0300"
-      },
-      {
-        "titulo": "Agustín Marchesín plantó a Estudiantes para jugar en Independiente y el Pincha ya tiene otra opción",
-        "link": "https://www.0221.com.ar/estudiantes/agustin-marchesin-planto-estudiantes-jugar-independiente-y-el-pincha-ya-tiene-otra-opcion-n139766",
-        "imagen": "https://media.0221.com.ar/p/2cfd66f326f6db76b3614965ce76306c/adjuntos/357/imagenes/100/310/0100310144/1200x630/939x476:959x496/agustin-marchesin.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Wed, 30 Dec 2026 13:01:00 -0300"
       },
       {
         "titulo": "El negocio del deporte movió millones: los diez patrocinios que marcaron 2026",
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/ec46cb6a85d5d25bdaf96838059173e4/adjuntos/326/imagenes/000/419/0000419639/1200x675/smart/google.png",
         "fuente": "C5N",
         "fecha": "Tue, 29 Dec 2026 20:21:00 -0300"
-      },
-      {
-        "titulo": "El paso a paso para encontrar todas las suscripciones activas en el celular y evitar cobros inesperados",
-        "link": "https://www.infobae.com/tecno/2026/12/30/el-paso-a-paso-para-encontrar-todas-las-suscripciones-activas-en-el-celular-y-evitar-cobros-inesperados/",
-        "imagen": "https://www.infobae.com/resizer/v2/NZOCH76DZRGHRHVN7MRDPLVJRI.png?auth=8fa53201a78e7632c0ab4fd94f4309f3d15ccce908188c105204f17d0d8db243&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Tecno",
-        "fecha": "Wed, 30 Dec 2026 18:19:52 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -846,7 +846,7 @@
         "link": "https://www.eldia.com/deportes/campos-y-thaller-pasaron-la-revision-medica-y-se-sumaran-a-la-pretemporada-de-gimnasia-deportes_1798657107",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 18:58:27 GMT"
+        "fecha": "Wed, 30 Dec 2026 19:07:18 GMT"
       },
       {
         "titulo": "Un motociclista murió en La Plata tras caérsele un poste de madera encima",
