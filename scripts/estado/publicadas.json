@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Mercados de San Salvador extienden sus puertas hasta las 22:00 para las compras de fin de año",
-   "link": "https://www.infobae.com/el-salvador/2026/12/26/mercados-de-san-salvador-extienden-sus-puertas-hasta-las-2200-para-las-compras-de-fin-de-ano/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T21:36:39.064763+00:00"
-  },
-  {
-   "titulo": "La Cruz Roja Salvadoreña reporta reservas agotadas de sangre O negativo y pide donaciones urgentes",
-   "link": "https://www.infobae.com/el-salvador/2026/12/26/la-cruz-roja-salvadorena-reporta-reservas-agotadas-de-sangre-o-negativo-y-pide-donaciones-urgentes/",
-   "categoria": "internacional",
-   "cuando": "2026-12-26T21:37:03.060061+00:00"
-  },
   {
    "titulo": "El informe de la F1 sobre el “mejor y peor momento” de Alpine en 2026 y el objetivo de la próxima temporada: “No decepcionaron”",
    "link": "https://www.infobae.com/deportes/2026/12/26/el-informe-de-la-f1-sobre-el-mejor-y-peor-momento-de-alpine-en-2026-y-el-objetivo-de-la-proxima-temporada-no-decepcionaron/",
@@ -11358,6 +11346,18 @@
    "link": "https://www.c5n.com/deportes/futbol-verano-que-equipos-argentinos-disputaran-la-serie-rio-la-plata-uruguay-n258460",
    "categoria": "deportes",
    "cuando": "2026-12-30T21:33:34.110354+00:00"
+  },
+  {
+   "titulo": "Quién es Leandro Camani, el \"rey de las fotomultas\" investigado por presunta coacción contra Chiqui Tapia",
+   "link": "https://www.c5n.com/sociedad/quien-es-leandro-camani-el-rey-las-fotomultas-investigado-presunta-coaccion-contra-chiqui-tapia-n258464",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T21:42:08.655589+00:00"
+  },
+  {
+   "titulo": "El Banco Central presentó su plan para 2027 sin una meta de compra de dólares y admitió la caída del consumo",
+   "link": "https://www.c5n.com/economia/el-banco-central-presento-su-plan-2027-una-meta-compra-dolares-y-admitio-la-caida-del-consumo-n258465",
+   "categoria": "economia",
+   "cuando": "2026-12-30T21:42:31.740039+00:00"
   }
  ]
 }
