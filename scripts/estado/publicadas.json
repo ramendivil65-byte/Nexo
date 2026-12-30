@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Tras varios años, el plantel de River Plate tendrá un nuevo centro de operaciones: dónde está ubicado y cuáles son los motivos del cambio",
-   "link": "https://www.infobae.com/deportes/2026/12/26/tras-varios-anos-el-plantel-de-river-plate-tendra-un-nuevo-centro-de-operaciones-donde-esta-ubicado-y-cuales-son-los-motivos-del-cambio/",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T04:41:45.502030+00:00"
-  },
   {
    "titulo": "Los mejores shows en Argentina de 2026: del regreso de AC/DC al fenómeno de Bad Bunny",
    "link": "https://www.infobae.com/teleshow/2026/12/26/los-mejores-shows-en-argentina-de-2026-del-regreso-de-acdc-al-fenomeno-de-bad-bunny/",
@@ -10416,6 +10410,12 @@
    "link": "https://www.infobae.com/cuba/2026/12/30/que-expresaron-bukele-abinader-y-mulino-sobre-cuba-en-la-reunion-con-trump-por-el-escudo-de-las-americas/",
    "categoria": "internacional",
    "cuando": "2026-12-30T04:37:12.926474+00:00"
+  },
+  {
+   "titulo": "Condenaron a un hombre por atacar a su ex pareja, un adolescente y a otras cuatro personas en hechos distintos en Salta",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/30/condenaron-a-un-hombre-por-atacar-a-su-ex-pareja-un-adolescente-y-a-otras-cuatro-personas-en-hechos-distintos-en-salta/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-30T04:46:49.977293+00:00"
   }
  ]
 }
