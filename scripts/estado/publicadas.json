@@ -1,18 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Menú electoral: cómo sigue el plan de Milei con el ajuste, el dólar y las tarifas en 2027",
-   "link": "https://www.clarin.com/economia/menu-electoral-sigue-plan-milei-ajuste-dolar-tarifas-2027_0_BiXmshdxsR.html",
-   "categoria": "economia",
-   "cuando": "2026-12-26T20:17:30.516129+00:00"
-  },
-  {
-   "titulo": "Independiente puso primera: arrancó la era de Gustavo Álvarez en Villa Domínico",
-   "link": "https://www.clarin.com/deportes/independiente-puso-primera-arranco-gustavo-alvarez-villa-dominico_0_EqGSkPquNv.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T20:17:53.527518+00:00"
-  },
   {
    "titulo": "Jimena Barón mostró un video de su recuperación tras el trasplante de riñón: \"No me hagas reír\"",
    "link": "https://www.c5n.com/ratingcero/jimena-baron-mostro-un-video-su-recuperacion-el-trasplante-rinon-no-me-hagas-reir-n258141",
@@ -11382,6 +11370,18 @@
    "link": "https://www.infobae.com/tecno/2026/12/30/grok-la-ia-de-elon-musk-habria-sido-entrenada-con-claude-sin-autorizacion-de-anthropic/",
    "categoria": "tecnologia",
    "cuando": "2026-12-30T20:17:41.248534+00:00"
+  },
+  {
+   "titulo": "El Gobierno sancionó a un buque de bandera rusa por pesca ilegal: la millonaria multa que fijó",
+   "link": "https://www.infobae.com/economia/2026/12/30/el-gobierno-sanciono-a-un-buque-de-bandera-rusa-por-pesca-ilegal-la-millonaria-multa-que-fijo/",
+   "categoria": "economia",
+   "cuando": "2026-12-30T20:21:41.455951+00:00"
+  },
+  {
+   "titulo": "El fenómeno del K-Pop ya tiene su pared en Flores: el detrás de escena del primer mural de BTS en la Argentina",
+   "link": "https://www.infobae.com/teleshow/2026/12/30/el-fenomeno-del-k-pop-ya-tiene-su-pared-en-flores-el-detras-de-escena-del-primer-mural-de-bts-en-la-argentina/",
+   "categoria": "espectaculos",
+   "cuando": "2026-12-30T20:22:06.400591+00:00"
   }
  ]
 }
