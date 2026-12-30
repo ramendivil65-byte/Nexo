@@ -1,18 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "El ex campeón de UFC que se retiró hace 17 meses y realizó una impactante confesión: “Tengo un daño cerebral irreversible”",
-   "link": "https://www.infobae.com/deportes/2026/12/26/el-ex-campeon-de-ufc-que-se-retiro-hace-17-meses-y-dejo-una-impactante-confesion-tengo-un-dano-cerebral-irreversible/",
-   "categoria": "deportes",
-   "cuando": "2026-12-26T00:36:37.644153+00:00"
-  },
-  {
-   "titulo": "Hallan chips de Nvidia en drones iraníes que atacaron a Estados Unidos",
-   "link": "https://www.infobae.com/tecno/2026/12/26/hallan-chips-de-nvidia-en-drones-iranies-que-atacaron-a-estados-unidos/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-26T00:37:01.238609+00:00"
-  },
   {
    "titulo": "Desplante de presidentes a la convocatoria de Donald Trump para reunión del Escudo de las Américas en Mar-a-Lago",
    "link": "https://www.ambito.com/mundo/desplante-presidentes-la-convocatoria-donald-trump-reunion-del-escudo-las-americas-mar-a-lago-n6359772",
@@ -10206,6 +10194,24 @@
    "link": "https://www.infobae.com/salud/2026/12/30/dormis-10-horas-y-seguis-cansado-las-causas-que-pueden-estar-afectando-tu-descanso/",
    "categoria": "vida_sana",
    "cuando": "2026-12-30T00:36:38.477350+00:00"
+  },
+  {
+   "titulo": "Tim Payne, el futbolista que se convirtió en una sensación del Mundial 2026, eligió Costa Rica para cerrar el año",
+   "link": "https://www.infobae.com/costa-rica/2026/12/30/tim-payne-el-futbolista-que-se-convirtio-en-una-sensacion-del-mundial-2026-eligio-costa-rica-para-cerrar-el-ano/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T00:42:01.367206+00:00"
+  },
+  {
+   "titulo": "Cerca de 24 mil estudiantes panameños irán a recuperación académica en enero",
+   "link": "https://www.infobae.com/panama/2026/12/30/cerca-de-24-mil-estudiantes-panamenos-iran-a-recuperacion-academica-en-enero/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T00:42:25.168384+00:00"
+  },
+  {
+   "titulo": "Gobernación revisa cámaras y perfil de víctimas tras ataque armado en restaurante en Ciudad de Guatemala",
+   "link": "https://www.infobae.com/guatemala/2026/12/30/gobernacion-revisa-camaras-y-perfil-de-victimas-tras-ataque-armado-en-restaurante-en-ciudad-de-guatemala/",
+   "categoria": "internacional",
+   "cuando": "2026-12-30T00:42:49.610791+00:00"
   }
  ]
 }
