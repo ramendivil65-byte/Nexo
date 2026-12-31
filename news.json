@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T00:10:56.611597+00:00",
+  "actualizado": "2026-12-31T00:16:02.798379+00:00",
   "categorias": {
     "politica": [
       {
@@ -26,7 +26,7 @@
       {
         "titulo": "Gustavo Menéndez recibió a la primera egresada de Odontología de la Universidad Nacional del Oeste",
         "link": "https://www.c5n.com/politica/gustavo-menendez-recibio-la-primera-egresada-odontologia-la-universidad-nacional-del-oeste-n258488",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c9cd88e599a39f8e7b406cb4aaa1ff77/adjuntos/326/imagenes/000/420/0000420041/1200x675/smart/menendez.png",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 21:06:00 -0300"
       },
@@ -68,7 +68,7 @@
       {
         "titulo": "Ciudadanía en venta: después de la marcha atrás con la Ley de Tierras, el Gobierno ensaya otro camino",
         "link": "https://www.c5n.com/politica/ciudadania-venta-despues-la-marcha-atras-la-ley-tierras-el-gobierno-ensaya-otro-camino-n258468",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/dd0e9460ff6fb159be87e334c1534ebb/adjuntos/326/imagenes/000/396/0000396465/1200x675/smart/milei-caputo.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 18:43:00 -0300"
       },
@@ -191,7 +191,7 @@
       {
         "titulo": "El desgarrador mensaje del Dibu Martínez por la muerte de Diógenes, arquero del Santos",
         "link": "https://www.c5n.com/deportes/el-desgarrador-mensaje-del-dibu-martinez-la-muerte-diogenes-arquero-del-santos-n258487",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/6bc743187c5d847a50c1f5ac4b8bcc00/adjuntos/326/imagenes/000/420/0000420037/1200x675/smart/dibu-martinez-diogenes.png",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 21:09:00 -0300"
       },
@@ -442,7 +442,7 @@
       {
         "titulo": "Clint Eastwood quiso hacer una remake de \"Relatos salvajes\": la revelación de Damián Szifron",
         "link": "https://www.c5n.com/ratingcero/clint-eastwood-quiso-hacer-una-remake-relatos-salvajes-la-revelacion-damian-szifron-n258489",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2985948e7b1a13b1ba1afa45d9d91a13/adjuntos/326/imagenes/000/420/0000420040/1200x675/smart/eastwood-szifron.jpeg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 21:05:26 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Quién era el actor español de La Casa de Papel que falleció en un accidente",
         "link": "https://www.c5n.com/ratingcero/quien-era-el-actor-espanol-la-casa-papel-que-fallecio-un-accidente-n258476",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2f6861f34cd77bfa7b605a652b01a9e1/adjuntos/326/imagenes/000/123/0000123950/1200x675/smart/la-casa-papel-brian-castanojpgjpg.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 19:22:37 -0300"
       },
@@ -547,13 +547,6 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
-        "titulo": "Una investigación de la UNLaM analiza cómo la IA podría optimizar el gasto público social",
-        "link": "https://www.ctys.com.ar/una-investigacion-de-la-unlam-analiza-como-la-ia-podria-optimizar-el-gasto-publico-social/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 18 Dec 2026 17:08:46 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
-        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/6de72233e6e1ac827c59b1cb9505770a/adjuntos/326/imagenes/000/419/0000419906/1200x675/smart/alexandr-wang-ok.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 15:28:00 -0300"
+      },
+      {
+        "titulo": "Universidad de Helsinki ofrece curso gratuito de IA en español y entrega certificado",
+        "link": "https://www.infobae.com/tecno/2026/12/30/universidad-de-helsinki-ofrece-curso-gratuito-de-ia-en-espanol-y-entrega-certificado/",
+        "imagen": "https://www.infobae.com/resizer/v2/43H2RSRGFVHIHMDG742UHO2BBE.jpg?auth=700862b07c8355ffd55b968992adfd9ba5dc663692c25756d945967dc7bdd853&smart=true&width=1920&height=1388",
+        "fuente": "Infobae Tecno",
+        "fecha": "Wed, 30 Dec 2026 23:26:57 +0000"
+      },
+      {
+        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
+        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Wed, 30 Dec 2026 19:32:00 -0300"
       },
       {
-        "titulo": "Dos jóvenes circulaban en una moto robada y los descubrieron en Tolosa",
-        "link": "https://www.eldia.com/policiales/dos-jovenes-circulaban-en-una-moto-robada-y-los-descubrieron-en-tolosa-policiales_1798674551",
+        "titulo": "Recuperaron una moto robada en Abasto y encontraron cocaína, un revólver y municiones",
+        "link": "https://www.eldia.com/policiales/recuperaron-una-moto-robada-en-abasto-y-encontraron-cocaina-un-revolver-y-municiones-policiales_1798674555",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 23:49:11 GMT"
+        "fecha": "Wed, 30 Dec 2026 23:49:15 GMT"
       },
       {
         "titulo": "Cesó el alerta por fuertes vientos en La Plata y mejoran las condiciones de cara al Año Nuevo",
@@ -870,11 +870,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Marta Fort y una publicidad sin ganas que desató una ola de memes",
-        "link": "https://www.eldia.com/espectaculos/marta-fort-y-una-publicidad-sin-ganas-que-desato-una-ola-de-memes-espectaculos_1798673831",
+        "titulo": "Demoraron en la Ruta 2 a turistas que circulaban con un registro de conducir trucho y marihuana",
+        "link": "https://www.eldia.com/policiales/demoraron-en-la-ruta-2-a-turistas-que-circulaban-con-un-registro-de-conducir-trucho-y-marihuana-policiales_1798674279",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 23:37:11 GMT"
+        "fecha": "Wed, 30 Dec 2026 23:44:39 GMT"
       },
       {
         "titulo": "Rescataron a una galga de 4 meses que se ahogaba en Melchor Romero y piden ayuda para afrontar los gastos",
@@ -898,11 +898,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "Alerta por una crecida del Río de la Plata para esta noche y Año Nuevo",
-        "link": "https://www.eldia.com/informacion-general/alerta-por-una-crecida-del-rio-de-la-plata-durante-el-fin-de-ano-informacion-general_1798644140",
+        "titulo": "El empresario platense Agustín Raimondo irá a prisión domiciliaria en la casa de sus padres",
+        "link": "https://www.eldia.com/policiales/el-empresario-platense-agustin-raimondo-ira-a-prision-domiciliaria-en-la-casa-de-sus-padres-policiales_1798673780",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Wed, 30 Dec 2026 23:27:02 GMT"
+        "fecha": "Wed, 30 Dec 2026 23:41:33 GMT"
       }
     ]
   }
