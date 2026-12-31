@@ -1,12 +1,6 @@
 {
- "siguiente": 1,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "La actriz Hilary Swank volvió a ser mamá a los 52 años y emocionó a sus seguidores",
-   "link": "https://www.ambito.com/espectaculos/la-actriz-hilary-swank-volvio-ser-mama-los-52-anos-y-emociono-sus-seguidores-n6359986",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-27T15:36:35.056146+00:00"
-  },
   {
    "titulo": "Traverse y Suburban: los SUV que Chevrolet traerá en 2027",
    "link": "https://tn.com.ar/autos/novedades/2026/12/27/chevrolet-anticipa-en-carilo-sus-proximos-suv-grandes-para-la-argentina-asi-son-los-traverse-y-suburban-que-llegaran-en-2027/",
@@ -11736,6 +11730,30 @@
    "link": "https://www.0221.com.ar/la-plata/la-municipalidad-la-plata-redujo-diez-los-munecos-autorizados-pero-se-van-quemar-mas-100-n139803",
    "categoria": "local",
    "cuando": "2026-12-31T15:33:37.025157+00:00"
+  },
+  {
+   "titulo": "Javier Milei no toma vacaciones: festeja Año Nuevo en Olivos y ya piensa en 2027",
+   "link": "https://www.ambito.com/politica/javier-milei-no-toma-vacaciones-festeja-ano-nuevo-olivos-y-ya-piensa-2027-n6361453",
+   "categoria": "politica",
+   "cuando": "2026-12-31T15:36:53.562592+00:00"
+  },
+  {
+   "titulo": "Asesinan en Honduras al comunicador social Joel Vega en su vivienda",
+   "link": "https://www.infobae.com/honduras/2026/12/31/asesinan-en-honduras-al-comunicador-social-joel-vega-en-su-vivienda/",
+   "categoria": "internacional",
+   "cuando": "2026-12-31T15:37:16.591519+00:00"
+  },
+  {
+   "titulo": "La caída de “El Gordo Sebi”, uno de los pistoleros más temibles de La Matanza",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/31/la-caida-de-el-gordo-sebi-uno-de-los-pistoleros-mas-temibles-de-la-matanza/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-31T15:37:40.129844+00:00"
+  },
+  {
+   "titulo": "Familias de 32 detenidos en Nicaragua cerrarán 2026 sin conocer su paradero",
+   "link": "https://www.infobae.com/nicaragua/2026/12/31/familias-de-32-detenidos-en-nicaragua-cerraran-2026-sin-conocer-su-paradero/",
+   "categoria": "internacional",
+   "cuando": "2026-12-31T15:38:04.282036+00:00"
   }
  ]
 }
