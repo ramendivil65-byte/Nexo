@@ -1,18 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "4 ejercicios suaves para acompañar la regularidad intestinal durante las fiestas",
-   "link": "https://www.infobae.com/salud/2026/12/27/4-ejercicios-suaves-para-acompanar-la-regularidad-intestinal-durante-las-fiestas/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-27T13:51:40.041774+00:00"
-  },
-  {
-   "titulo": "La restauración del “Juicio Final” de Miguel Ángel revela nuevos secretros: un autorretrato, unos pinceles sorprendentes y una técnica que nadie había visto",
-   "link": "https://www.infobae.com/cultura/2026/12/27/la-restauracion-del-juicio-final-de-miguel-angel-revela-nuevos-secretros-un-autorretrato-unos-pinceles-sorprendentes-y-una-tecnica-que-nadie-habia-visto/",
-   "categoria": "internacional",
-   "cuando": "2026-12-27T13:52:03.470411+00:00"
-  },
   {
    "titulo": "¿Quieres entender un diagnostico médico? Así debes usar la IA para hacerlo correctamente",
    "link": "https://www.infobae.com/tecno/2026/12/27/quieres-entender-un-diagnostico-medico-asi-debes-usar-la-ia-para-hacerlo-correctamente/",
@@ -11628,6 +11616,36 @@
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/somos-vos-yo-y-la-piba-que-lo-entrega-los-audios-que-revelan-como-se-planeo-el-robo-a-un-empresario-en-un-country-de-pilar/",
    "categoria": "policiales_actualidad",
    "cuando": "2026-12-31T13:52:39.729867+00:00"
+  },
+  {
+   "titulo": "Por un brote de meningitis y la detección de nuevas infecciones, clausuraron el Hospital Privado de Mendoza",
+   "link": "https://www.infobae.com/salud/2026/12/31/por-un-brote-de-meningitis-y-la-deteccion-de-nuevas-infecciones-clausuraron-el-hospital-privado-de-mendoza/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-31T13:56:39.188524+00:00"
+  },
+  {
+   "titulo": "De intendente a consejero escolar ¿Quiénes son los que vencen mandato en La Plata?",
+   "link": "https://www.0221.com.ar/la-plata/de-intendente-consejero-escolar-quienes-son-los-que-vencen-mandato-la-plata-n139445",
+   "categoria": "local",
+   "cuando": "2026-12-31T13:57:02.944086+00:00"
+  },
+  {
+   "titulo": "Trump abre 2027 con un arancel del 15% al cobre, desata un salto en los mercados y reaviva el temor por el suministro global",
+   "link": "https://www.clarin.com/mundo/trump-abre-2027-arancel-15-cobre-desata-salto-mercados-reaviva-temor-suministro-global_0_mGoeYrnCA4.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-31T13:57:25.792079+00:00"
+  },
+  {
+   "titulo": "Salió a la luz un video de Diógenes Vinícius, el arquero del Santos, con chaleco salvavidas antes de la tragedia en Búzios",
+   "link": "https://www.c5n.com/deportes/salio-la-luz-un-video-diogenes-vinicius-el-arquero-del-santos-chaleco-salvavidas-antes-la-tragedia-buzios-n258513",
+   "categoria": "deportes",
+   "cuando": "2026-12-31T13:57:48.833101+00:00"
+  },
+  {
+   "titulo": "Cuba hoy, EN VIVO: \"No nos arrodillaremos ante el imperio de EE.UU.\", el nuevo desafío de Díaz-Canel a Trump",
+   "link": "https://www.clarin.com/mundo/cuba-hoy-vivo-arrodillaremos-imperio-eeuu-nuevo-desafio-diaz-canel-trump_0_u0CXa981Fk.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-31T13:58:12.192280+00:00"
   }
  ]
 }
