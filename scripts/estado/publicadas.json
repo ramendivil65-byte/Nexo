@@ -1,5 +1,5 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
   {
    "titulo": "Un buque de guerra frente a Cuba elevó la tensión por la presión militar de Estados Unidos",
@@ -11436,6 +11436,30 @@
    "link": "https://www.ole.com.ar/futbol-primera/nuevas-obras-platense-estadio-vicente-lopez_0_fG88cDq35E.html",
    "categoria": "deportes",
    "cuando": "2026-12-31T11:53:40.270095+00:00"
+  },
+  {
+   "titulo": "Una clave publicada por error expuso datos de 76.000 cuentas de empresas de software y mensajería",
+   "link": "https://www.infobae.com/tecno/2026/12/31/una-clave-publicada-por-error-expuso-datos-de-76000-cuentas-de-empresas-de-software-y-mensajeria/",
+   "categoria": "tecnologia",
+   "cuando": "2026-12-31T11:56:53.345642+00:00"
+  },
+  {
+   "titulo": "“Si no sos para mí, no sos para nadie”: el crudo relato de una testigo del femicidio en Santiago del Estero",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/31/si-no-sos-para-mi-no-sos-para-nadie-el-crudo-relato-de-una-testigo-del-femicidio-en-santiago-del-estero/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2026-12-31T11:57:16.752056+00:00"
+  },
+  {
+   "titulo": "El hierro gana espacio en la planificación de quienes entrenan: cómo obtenerlo de forma segura",
+   "link": "https://www.infobae.com/salud/2026/12/31/el-hierro-gana-espacio-en-la-planificacion-de-quienes-entrenan-como-obtenerlo-de-forma-segura/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-31T11:57:40.369085+00:00"
+  },
+  {
+   "titulo": "El cantante argentino, ídolo de jóvenes cubanos, que fue despojado de sus bienes por Fidel y el Che",
+   "link": "https://www.clarin.com/mundo/cantante-argentino-idolo-jovenes-cubanos-despojado-bienes-fidel-che_0_eCX1Sib5VC.html",
+   "categoria": "internacional",
+   "cuando": "2026-12-31T11:58:04.387595+00:00"
   }
  ]
 }
