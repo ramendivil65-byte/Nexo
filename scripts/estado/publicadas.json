@@ -1,24 +1,6 @@
 {
- "siguiente": 8,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "La paradoja del consumo argentino: crece el de los productos más caros en un mercado estancado y con bajas expectativas para 2027",
-   "link": "https://www.infobae.com/economia/2026/12/27/la-paradoja-del-consumo-argentino-crece-el-de-los-productos-mas-caros-en-un-mercado-estancado-y-con-bajas-expectativas-para-2027/",
-   "categoria": "economia",
-   "cuando": "2026-12-27T13:36:38.264204+00:00"
-  },
-  {
-   "titulo": "Paredes y Arruabarrena van por otra racha que Boca quiere cortar en 2026",
-   "link": "https://www.ole.com.ar/boca-juniors/paredes-arruabarrena-van-racha-boca-quiere-cortar-2026_0_wTKQCG49H8.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-27T13:37:02.270394+00:00"
-  },
-  {
-   "titulo": "Buffettología: el credo del legendario inversor que prefería comprar para siempre empresas protegidas como un castillo medieval",
-   "link": "https://www.infobae.com/economia/2026/12/27/buffettologia-el-credo-del-legendario-inversor-que-preferia-comprar-para-siempre-empresas-protegidas-como-un-castillo-medieval/",
-   "categoria": "economia",
-   "cuando": "2026-12-27T13:37:25.771412+00:00"
-  },
   {
    "titulo": "4 ejercicios suaves para acompañar la regularidad intestinal durante las fiestas",
    "link": "https://www.infobae.com/salud/2026/12/27/4-ejercicios-suaves-para-acompanar-la-regularidad-intestinal-durante-las-fiestas/",
@@ -11616,6 +11598,18 @@
    "link": "https://parabrisas.perfil.com/noticias/novedades/estas-fueron-las-motos-mas-vendidas-del-ano.phtml",
    "categoria": "autos",
    "cuando": "2026-12-31T13:36:47.619701+00:00"
+  },
+  {
+   "titulo": "Milei habló con el nuevo primer ministro de Israel, Gadi Eisenkot, y ratificó la alianza estratégica entre ambos países",
+   "link": "https://www.infobae.com/politica/2026/12/31/milei-hablo-con-el-nuevo-primer-ministro-de-israel-gadi-eisenkot-y-ratifico-la-alianza-estrategica-entre-ambos-paises/",
+   "categoria": "politica",
+   "cuando": "2026-12-31T13:42:03.296044+00:00"
+  },
+  {
+   "titulo": "Aguinaldos impagos y 1.500 empleos en riesgo: se agravó la crisis de una histórica cadena de supermercados",
+   "link": "https://www.infobae.com/economia/2026/12/31/aguinaldos-impagos-y-1500-empleos-en-riesgo-se-agravo-la-crisis-de-una-historica-cadena-de-supermercados/",
+   "categoria": "economia",
+   "cuando": "2026-12-31T13:42:26.741104+00:00"
   }
  ]
 }
