@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T22:50:56.866759+00:00",
+  "actualizado": "2026-12-31T22:55:44.637322+00:00",
   "categorias": {
     "politica": [
       {
@@ -231,6 +231,13 @@
         "fecha": "Thu, 31 Dec 2026 18:45:03 GMT"
       },
       {
+        "titulo": "\"Nos vemos a la vuelta\": Santiago Arzamendia se despidió de Estudiantes antes de irse a préstamo a Paraguay",
+        "link": "https://www.0221.com.ar/estudiantes/nos-vemos-la-vuelta-santiago-arzamendia-se-despidio-estudiantes-antes-irse-prestamo-paraguay-n139819",
+        "imagen": "https://media.0221.com.ar/p/94ba75250fe56378dc1610860c326c42/adjuntos/357/imagenes/100/260/0100260889/1200x630/1238x414:1258x434/arzamendia-estudiantes.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Thu, 31 Dec 2026 19:45:00 -0300"
+      },
+      {
         "titulo": "Dramané Diarra habló de su llegada a Gimnasia y lo calificó como \"una gran oportunidad para seguir creciendo\"",
         "link": "https://www.0221.com.ar/gimnasia/dramane-diarra-hablo-su-llegada-gimnasia-y-lo-califico-como-una-gran-oportunidad-seguir-creciendo-n139820",
         "imagen": "https://media.0221.com.ar/p/1586b41a94de8cd503d7ec78f1a6206b/adjuntos/357/imagenes/100/310/0100310358/1200x630/smart/dramane-diarra.jpg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/668613bb4bea7cf25c8b17d97e57d351/adjuntos/357/imagenes/100/310/0100310183/1200x630/smart/18-el-ano-gimnasia.jpg",
         "fuente": "0221 Deportes",
         "fecha": "Thu, 31 Dec 2026 09:59:00 -0300"
-      },
-      {
-        "titulo": "Estudiantes bordó su estrella 20, volvió a la final de la Copa Libertadores y dividió opiniones",
-        "link": "https://www.0221.com.ar/estudiantes/estudiantes-bordo-su-estrella-20-volvio-la-final-la-copa-libertadores-y-dividio-opiniones-n138634",
-        "imagen": "https://media.0221.com.ar/p/3182d61894a718b3b930d4cca704debf/adjuntos/357/imagenes/100/310/0100310220/1200x630/smart/17-el-ano-estudiantes.jpg",
-        "fuente": "0221 Deportes",
-        "fecha": "Thu, 31 Dec 2026 09:30:00 -0300"
       },
       {
         "titulo": "Franco Colapinto cambió el volante por la bicicleta y recorrió más de 200 kilómetros por Buenos Aires",
@@ -368,11 +368,11 @@
         "fecha": "Thu, 31 Dec 2026 19:42:40 +0000"
       },
       {
-        "titulo": "Chile deportó en 10 meses el doble de extranjeros irregulares que durante todo el gobierno de Boric",
-        "link": "https://www.infobae.com/america/america-latina/2026/12/31/chile-deporto-en-10-meses-el-doble-de-extranjeros-irregulares-que-durante-todo-el-gobierno-de-boric/",
-        "imagen": "https://www.infobae.com/resizer/v2/UKO5Z5B7BNBYDEC554X4VULKUU.jpg?auth=8bb227165f81cb90e8efaf501d8928778085073621281526ee7d32de914e2404&smart=true&width=1920&height=1279",
+        "titulo": "Chile calificó como “un deber de justicia” el fondo de USD 100 millones de Anglo American para los afectados por la contaminación del río Mapocho",
+        "link": "https://www.infobae.com/america/america-latina/2026/12/31/chile-califico-como-un-deber-de-justicia-el-fondo-de-usd-100-millones-de-anglo-american-para-los-afectados-por-la-contaminacion-del-rio-mapocho/",
+        "imagen": "https://www.infobae.com/resizer/v2/7P6QOMRTONDCDMWTTEIZRGER4Q.JPG?auth=7dafb8ae439d73ce5029a6ba55be3686e216c9210aff8e7e7684d88e477c91e1&smart=true&width=4448&height=2502",
         "fuente": "Infobae",
-        "fecha": "Thu, 31 Dec 2026 22:43:52 +0000"
+        "fecha": "Thu, 31 Dec 2026 22:46:24 +0000"
       },
       {
         "titulo": "Se conocieron imágenes del arquero del Santos en la embarcación antes del trágico accidente",
@@ -396,11 +396,11 @@
         "fecha": "Thu, 31 Dec 2026 19:10:26 +0000"
       },
       {
-        "titulo": "Descubren bajo Jerusalén un canal de 2.800 años: la obra hidráulica que revela una ciudad planificada",
-        "link": "https://www.infobae.com/america/ciencia-america/2026/12/31/descubren-bajo-jerusalen-un-canal-de-2800-anos-la-obra-hidraulica-que-revela-una-ciudad-planificada/",
-        "imagen": "https://www.infobae.com/resizer/v2/UAJWRZHGIVHRJHYKNJ24D3FJPM.jpg?auth=564c87e9ac58c6b140658619e6186d8dfec24c4728ca7290eb2e92761392b598&smart=true&width=1000&height=563",
+        "titulo": "Chile deportó en 10 meses el doble de extranjeros irregulares que durante todo el gobierno de Boric",
+        "link": "https://www.infobae.com/america/america-latina/2026/12/31/chile-deporto-en-10-meses-el-doble-de-extranjeros-irregulares-que-durante-todo-el-gobierno-de-boric/",
+        "imagen": "https://www.infobae.com/resizer/v2/UKO5Z5B7BNBYDEC554X4VULKUU.jpg?auth=8bb227165f81cb90e8efaf501d8928778085073621281526ee7d32de914e2404&smart=true&width=1920&height=1279",
         "fuente": "Infobae",
-        "fecha": "Thu, 31 Dec 2026 22:41:53 +0000"
+        "fecha": "Thu, 31 Dec 2026 22:43:52 +0000"
       },
       {
         "titulo": "Rusia y Ucrania entraron en tregua por 48 horas por los festejos de Año Nuevo",
@@ -424,11 +424,11 @@
         "fecha": "Thu, 31 Dec 2026 17:36:42 +0000"
       },
       {
-        "titulo": "Yoani Sánchez describe una Cuba en vilo este fin de año con una “mezcla de expectativa y miedo”",
-        "link": "https://www.infobae.com/cuba/2026/12/31/yoani-sanchez-describe-una-cuba-en-vilo-este-fin-de-ano-con-una-mezcla-de-expectativa-y-miedo/",
-        "imagen": "https://www.infobae.com/resizer/v2/XS65IFPVABHD5LSCWXHUWXO5EU.png?auth=377f990b8c22cb1ea09071f77b2f9c6b12fa0b2cf304bae8e975cacbe32b2724&smart=true&width=1324&height=741",
+        "titulo": "Descubren bajo Jerusalén un canal de 2.800 años: la obra hidráulica que revela una ciudad planificada",
+        "link": "https://www.infobae.com/america/ciencia-america/2026/12/31/descubren-bajo-jerusalen-un-canal-de-2800-anos-la-obra-hidraulica-que-revela-una-ciudad-planificada/",
+        "imagen": "https://www.infobae.com/resizer/v2/UAJWRZHGIVHRJHYKNJ24D3FJPM.jpg?auth=564c87e9ac58c6b140658619e6186d8dfec24c4728ca7290eb2e92761392b598&smart=true&width=1000&height=563",
         "fuente": "Infobae",
-        "fecha": "Thu, 31 Dec 2026 22:28:11 +0000"
+        "fecha": "Thu, 31 Dec 2026 22:41:53 +0000"
       }
     ],
     "espectaculos": [
@@ -454,11 +454,11 @@
         "fecha": "Thu, 31 Dec 2026 15:58:32 +0000"
       },
       {
-        "titulo": "José María Muscari le preguntó a su hijo, su nuera y una amiga cómo conseguir un gran amor y recibió tres consejos sorprendentes",
-        "link": "https://www.infobae.com/teleshow/2026/12/31/jose-maria-muscari-le-pregunto-a-su-hijo-su-nuera-y-una-amiga-como-conseguir-un-gran-amor-y-recibio-tres-consejos-sorprendentes/",
-        "imagen": "https://www.infobae.com/resizer/v2/TEYESRARAVBVNDJZNHSYTJVVCI.jpg?auth=f09fd13bf9785b18112714a55fd29e5f821093adc6547800c2dc1b1365642fd3&smart=true&width=1920&height=1079",
+        "titulo": "Marta Fort eligió Punta del Este para cerrar el año: microbikini, nuevo look y tarde de playa",
+        "link": "https://www.infobae.com/teleshow/2026/12/31/marta-fort-eligio-punta-del-este-para-cerrar-el-ano-microbikini-nuevo-look-y-tarde-de-playa/",
+        "imagen": "https://www.infobae.com/resizer/v2/YFFWCJKN5VBBXGP4WIGVQQ5XQI.png?auth=29df7a6937029bb531ecbfa9e8fd44b3ea3174ac916f7550c6c903698cd48b27&smart=true&width=1280&height=720",
         "fuente": "Infobae",
-        "fecha": "Thu, 31 Dec 2026 22:34:44 +0000"
+        "fecha": "Thu, 31 Dec 2026 22:50:08 +0000"
       },
       {
         "titulo": "Wanda Nara volvió a apuntar contra Mauro Icardi y lanzó un polémico apodo para la China Suárez",
@@ -482,11 +482,11 @@
         "fecha": "Thu, 31 Dec 2026 09:25:48 +0000"
       },
       {
-        "titulo": "Mariana Fabbiani se despidió de DDM luego de 12 temporadas: \"Ojalá haya sido una buena compañía\"",
-        "link": "https://www.infobae.com/teleshow/2026/12/31/mariana-fabbiani-se-despidio-de-ddm-luego-de-12-temporadas-ojala-haya-sido-una-buena-compania/",
-        "imagen": "https://www.infobae.com/resizer/v2/3THYFZB365F2BK3BQSACFMND2A.png?auth=31460c551bbf467a31707c88c99fcfbd5275a5781a6e4e785a5077d1f6a9e1a8&smart=true&width=1920&height=1080",
+        "titulo": "José María Muscari le preguntó a su hijo, su nuera y una amiga cómo conseguir un gran amor y recibió tres consejos sorprendentes",
+        "link": "https://www.infobae.com/teleshow/2026/12/31/jose-maria-muscari-le-pregunto-a-su-hijo-su-nuera-y-una-amiga-como-conseguir-un-gran-amor-y-recibio-tres-consejos-sorprendentes/",
+        "imagen": "https://www.infobae.com/resizer/v2/TEYESRARAVBVNDJZNHSYTJVVCI.jpg?auth=f09fd13bf9785b18112714a55fd29e5f821093adc6547800c2dc1b1365642fd3&smart=true&width=1920&height=1079",
         "fuente": "Infobae",
-        "fecha": "Thu, 31 Dec 2026 22:25:50 +0000"
+        "fecha": "Thu, 31 Dec 2026 22:34:44 +0000"
       },
       {
         "titulo": "De las revelaciones a las grandes consagraciones: los artistas que marcaron la música en 2026",
@@ -510,11 +510,11 @@
         "fecha": "Thu, 31 Dec 2026 09:03:47 +0000"
       },
       {
-        "titulo": "Marcelo Tinelli despidió el año con un mensaje de reconciliación: \"Abrácense hasta con los que estén molestos, enojados y peleados\"",
-        "link": "https://www.infobae.com/teleshow/2026/12/31/marcelo-tinelli-despidio-el-ano-con-un-mensaje-de-reconciliacion-abracense-hasta-con-los-que-esten-molestos-enojados-y-peleados/",
-        "imagen": "https://www.infobae.com/resizer/v2/B752LWNYXRFDNII66IWHUKU6NU.png?auth=44631ec9b4b16046c81e85c98bf8d5b01bd791b603b08000bc3af0044054ddd1&smart=true&width=2752&height=1536",
+        "titulo": "Mariana Fabbiani se despidió de DDM luego de 12 temporadas: \"Ojalá haya sido una buena compañía\"",
+        "link": "https://www.infobae.com/teleshow/2026/12/31/mariana-fabbiani-se-despidio-de-ddm-luego-de-12-temporadas-ojala-haya-sido-una-buena-compania/",
+        "imagen": "https://www.infobae.com/resizer/v2/3THYFZB365F2BK3BQSACFMND2A.png?auth=31460c551bbf467a31707c88c99fcfbd5275a5781a6e4e785a5077d1f6a9e1a8&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Thu, 31 Dec 2026 22:10:16 +0000"
+        "fecha": "Thu, 31 Dec 2026 22:25:50 +0000"
       }
     ],
     "tecnologia": [
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/f6dd424e96bac3f81d2114480d2b08a3/adjuntos/326/imagenes/000/394/0000394050/1200x675/smart/hinchadas-boca-y-river.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 23:42:00 -0300"
-      },
-      {
-        "titulo": "Una función de la cámara desaparecerá en teléfonos Píxel: fecha confirmada y modelos afectados",
-        "link": "https://www.infobae.com/tecno/2026/12/31/una-funcion-de-la-camara-desaparecera-en-telefonos-pixel-fecha-confirmada-y-modelos-afectados/",
-        "imagen": "https://www.infobae.com/resizer/v2/4HEWXGB7TRFTPEAZ36PCALV5DY.jpg?auth=27d3247c9d5065706dc6510a20906cbd9b89b1afe9a1288138b914a83ffd22df&smart=true&width=1920&height=1180",
-        "fuente": "Infobae Tecno",
-        "fecha": "Thu, 31 Dec 2026 22:29:32 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
