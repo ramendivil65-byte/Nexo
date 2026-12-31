@@ -1,24 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Fue una figura del deporte y ahora pasa 22 horas en cama por una enfermedad sin cura: “Siento como si todo mi cuerpo se estuviera apagando”",
-   "link": "https://www.infobae.com/deportes/2026/12/27/fue-una-figura-del-deporte-y-ahora-pasa-22-horas-en-cama-por-una-enfermedad-sin-cura-siento-como-si-todo-mi-cuerpo-se-estuviera-apagando/",
-   "categoria": "deportes",
-   "cuando": "2026-12-27T15:21:49.653606+00:00"
-  },
-  {
-   "titulo": "Tuli Acosta mostró un día de relax junto a Luck Ra que despertaron nuevos rumores de romance",
-   "link": "https://www.c5n.com/ratingcero/tuli-acosta-mostro-un-dia-relax-junto-luck-ra-que-despertaron-nuevos-rumores-romance-n258180",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-27T15:22:13.010985+00:00"
-  },
-  {
-   "titulo": "Sebastián Driussi, el goleador de la resiliencia en River: superó seis lesiones para ser bicampeón",
-   "link": "https://www.ole.com.ar/river-plate/river-driussi-ponzio-lucasbeltran_0_kQNGHheeNr.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-27T15:22:37.737711+00:00"
-  },
   {
    "titulo": "La actriz Hilary Swank volvió a ser mamá a los 52 años y emocionó a sus seguidores",
    "link": "https://www.ambito.com/espectaculos/la-actriz-hilary-swank-volvio-ser-mama-los-52-anos-y-emociono-sus-seguidores-n6359986",
@@ -11712,6 +11694,30 @@
    "link": "https://www.ole.com.ar/river-plate/nicolasotamendi-river-seleccion-mundial-benfica_0_ExboamvAIQ.html",
    "categoria": "deportes",
    "cuando": "2026-12-31T15:22:52.039628+00:00"
+  },
+  {
+   "titulo": "Adorni le pidió a la Justicia que lo dejen vender un departamento: dice que necesita la plata para pagar una hipoteca",
+   "link": "https://www.clarin.com/politica/adorni-pidio-justicia-dejen-vender-departamento-dice-necesita-plata-pagar-hipoteca_0_s8f8CR4N9l.html",
+   "categoria": "politica",
+   "cuando": "2026-12-31T15:26:40.797074+00:00"
+  },
+  {
+   "titulo": "EEUU aplicará nuevos cambios migratorios en 2027: qué pasará con la Green Card, las visas y la ciudadanía",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/31/eeuu-aplicara-nuevos-cambios-migratorios-en-2027-que-pasara-con-la-green-card-las-visas-y-la-ciudadania/",
+   "categoria": "internacional",
+   "cuando": "2026-12-31T15:27:05.407554+00:00"
+  },
+  {
+   "titulo": "Una reconocida marca de ropa despidió 40 empleados y adeuda indemnizaciones, sueldos y aguinaldo",
+   "link": "https://www.infobae.com/economia/2026/12/31/una-reconocida-marca-de-ropa-despidio-40-empleados-y-adeuda-indemnizaciones-sueldos-y-aguinaldo/",
+   "categoria": "economia",
+   "cuando": "2026-12-31T15:27:28.928606+00:00"
+  },
+  {
+   "titulo": "Un galardonado escritor australiano enfrenta acusaciones de haber usado inteligencia artificial",
+   "link": "https://www.infobae.com/cultura/2026/12/31/un-galardonado-escritor-australiano-enfrenta-acusaciones-de-haber-usado-inteligencia-artificial/",
+   "categoria": "internacional",
+   "cuando": "2026-12-31T15:27:53.083867+00:00"
   }
  ]
 }
