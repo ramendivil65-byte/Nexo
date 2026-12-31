@@ -1,12 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "El algoritmo detrás del #1 de Spotify en Navidad 2026: por qué Wham! superó a Mariah Carey",
-   "link": "https://www.infobae.com/tecno/2026/12/27/el-algoritmo-detras-del-1-de-spotify-en-navidad-2026-por-que-wham-supero-a-mariah-carey/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-27T13:26:42.720922+00:00"
-  },
   {
    "titulo": "La paradoja del consumo argentino: crece el de los productos más caros en un mercado estancado y con bajas expectativas para 2027",
    "link": "https://www.infobae.com/economia/2026/12/27/la-paradoja-del-consumo-argentino-crece-el-de-los-productos-mas-caros-en-un-mercado-estancado-y-con-bajas-expectativas-para-2027/",
@@ -11598,6 +11592,24 @@
    "link": "https://www.clarin.com/politica/javier-milei-vivo-campora-presento-proyecto-derogar-ciudadania-argentina-inversion_0_PaY21xjyxC.html",
    "categoria": "politica",
    "cuando": "2026-12-31T13:26:28.146524+00:00"
+  },
+  {
+   "titulo": "Las primeras celebraciones de 2027: así recibieron el Año Nuevo en Oceanía",
+   "link": "https://www.ambito.com/mundo/las-primeras-celebraciones-2027-asi-recibieron-el-ano-nuevo-oceania-n6361360",
+   "categoria": "internacional",
+   "cuando": "2026-12-31T13:32:10.088557+00:00"
+  },
+  {
+   "titulo": "El interés de River por Montoro y la bomba de Vélez contra Botafogo: \"Ese club nos estafó\"",
+   "link": "https://www.ole.com.ar/river-plate/river-velez-nelson-pugliese-bomba-denuncia-botafogo-estafo_0_iWVZVmOz8N.html",
+   "categoria": "deportes",
+   "cuando": "2026-12-31T13:32:32.962101+00:00"
+  },
+  {
+   "titulo": "Alerta pirotecnia: cómo cuidar a perros, gatos y personas sensibles al ruido en Año Nuevo",
+   "link": "https://www.infobae.com/perros-y-gatos/2026/12/31/alerta-pirotecnia-como-cuidar-a-perros-gatos-y-personas-sensibles-al-ruido-en-ano-nuevo/",
+   "categoria": "vida_sana",
+   "cuando": "2026-12-31T13:32:57.126838+00:00"
   }
  ]
 }
