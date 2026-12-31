@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T03:25:51.173813+00:00",
+  "actualizado": "2026-12-31T03:31:23.103014+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,13 +547,6 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/131a3c6313fcd7470e5d65d82f53ce69/adjuntos/326/imagenes/000/420/0000420012/1200x675/smart/robot-humanoide-skate-2.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 20:38:00 -0300"
+      },
+      {
+        "titulo": "Maratón de películas por año nuevo: códigos de Netflix para encontrar más rápido tus géneros favoritos",
+        "link": "https://www.infobae.com/tecno/2026/12/31/maraton-de-peliculas-por-ano-nuevo-codigos-de-netflix-para-encontrar-mas-rapido-tus-generos-favoritos/",
+        "imagen": "https://www.infobae.com/resizer/v2/OUEJFI43EZFZ5OPE6V7M7GAVDQ.jpg?auth=c99d010a94770bfe63b098d04553ad374ee6feb29dc4a722d35a14197fdc1eb2&smart=true&width=1920&height=1278",
+        "fuente": "Infobae Tecno",
+        "fecha": "Thu, 31 Dec 2026 02:34:50 +0000"
+      },
+      {
+        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
+        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
