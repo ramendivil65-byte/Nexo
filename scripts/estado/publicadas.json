@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "EEUU reposiciona aviones militares en Florida, cerca de Cuba",
-   "link": "https://www.ambito.com/mundo/eeuu-reposiciona-aviones-militares-florida-cerca-cuba-n6359933",
-   "categoria": "politica",
-   "cuando": "2026-12-27T01:11:51.082205+00:00"
-  },
-  {
-   "titulo": "Miles de manifestantes volvieron a protestar en Tel Aviv contra el gobierno de Israel entre nuevos choques con la policía",
-   "link": "https://www.clarin.com/mundo/miles-manifestantes-volvieron-protestar-tel-aviv-gobierno-israel-nuevos-choques-policia_0_ymK8XGLbdf.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-27T01:16:44.588952+00:00"
-  },
   {
    "titulo": "Buenos Aires es el destino de Sudamérica que más reservan los colombianos para fin de año",
    "link": "https://www.infobae.com/tecno/2026/12/27/buenos-aires-es-el-destino-de-sudamerica-que-mas-reservan-los-colombianos-para-fin-de-ano/",
@@ -11610,6 +11598,12 @@
    "link": "https://www.infobae.com/honduras/2026/12/31/inundaciones-dejan-a-360-familias-en-emergencia-en-honduras/",
    "categoria": "internacional",
    "cuando": "2026-12-31T01:08:22.968717+00:00"
+  },
+  {
+   "titulo": "Pablo Quirno defendió al funcionario de Donald Trump que habló del \"patio trasero\" frente a Javier Milei",
+   "link": "https://www.ambito.com/politica/pablo-quirno-defendio-al-funcionario-donald-trump-que-hablo-del-patio-trasero-frente-javier-milei-n6361292",
+   "categoria": "politica",
+   "cuando": "2026-12-31T01:17:17.868791+00:00"
   }
  ]
 }
