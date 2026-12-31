@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T21:16:01.667897+00:00",
+  "actualizado": "2026-12-31T21:16:54.980098+00:00",
   "categorias": {
     "politica": [
       {
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/f6dd424e96bac3f81d2114480d2b08a3/adjuntos/326/imagenes/000/394/0000394050/1200x675/smart/hinchadas-boca-y-river.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 23:42:00 -0300"
-      },
-      {
-        "titulo": "YouTube exigirá 8.000 horas de reproducción a los canales nuevos para ganar dinero con anuncios",
-        "link": "https://www.infobae.com/tecno/2026/12/31/youtube-exigira-8000-horas-de-reproduccion-a-los-canales-nuevos-para-ganar-dinero-con-anuncios/",
-        "imagen": "https://www.infobae.com/resizer/v2/YTRXAXICW5ADPDKAJKOEVIHZBM.JPG?auth=0f1c108ea364e708d8f57506f6f8517d25d7d89eb393bfc15c495f4cb1b0520b&smart=true&width=3000&height=2001",
-        "fuente": "Infobae Tecno",
-        "fecha": "Thu, 31 Dec 2026 19:41:36 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -842,11 +842,11 @@
         "fecha": "Wed, 30 Dec 2026 19:32:00 -0300"
       },
       {
-        "titulo": "Los autos y motos 0 km pasarán al patentamiento digital obligatorio en 2027",
-        "link": "https://www.eldia.com/informacion-general/los-autos-y-motos-0-km-pasaran-al-patentamiento-digital-obligatorio-en-2027-informacion-general_1798750151",
+        "titulo": "El 2027 arranca con aumentos: servicios, transporte, alquileres y prepagas",
+        "link": "https://www.eldia.com/politica-y-economia/el-2027-arranca-con-aumentos-servicios-transporte-alquileres-y-prepagas-politica-y-economia_1798751433",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 31 Dec 2026 20:49:11 GMT"
+        "fecha": "Thu, 31 Dec 2026 21:11:28 GMT"
       },
       {
         "titulo": "Fuerte ofensiva de la Municipalidad contra los muñecos de fin de año con actas, multas y polémica",
@@ -870,11 +870,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Ciberataque en Argentina: filtraron datos de casi un millón de tarjetas de crédito",
-        "link": "https://www.eldia.com/informacion-general/ciberataque-en-argentina-filtraron-datos-de-casi-un-millon-de-tarjetas-de-credito-en-prisma-informacion-general_1798748894",
+        "titulo": "El Niño golpea a Gualeguaychú: el río superó la cota de evacuación y hay autoevacuados",
+        "link": "https://www.eldia.com/informacion-general/el-nino-golpea-a-gualeguaychu-el-rio-supero-la-cota-de-evacuacion-y-hay-autoevacuados-informacion-general_1798749987",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 31 Dec 2026 20:29:40 GMT"
+        "fecha": "Thu, 31 Dec 2026 20:47:35 GMT"
       },
       {
         "titulo": "La Plata fue copada por los farmeadores de aura, la cumbre de pelados y los furros",
@@ -898,11 +898,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "El salto del combustible llevó a Aerolíneas Argentinas a una pérdida de casi $71 mil millones hasta septiembre",
-        "link": "https://www.eldia.com/politica-y-economia/el-salto-del-combustible-llevo-a-aerolineas-argentinas-a-una-perdida-de-casi-71-mil-millones-hasta-septiembre-politica-y-economia_1798748074",
+        "titulo": "Los jubilados cobrarán con un 1,52% de aumento en enero y se mantiene el bono de $70.000",
+        "link": "https://www.eldia.com/politica-y-economia/los-jubilados-cobraran-con-un-1-52-de-aumento-en-enero-y-se-mantiene-el-bono-de-70-000-politica-y-economia_1798748411",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Thu, 31 Dec 2026 20:14:34 GMT"
+        "fecha": "Thu, 31 Dec 2026 20:20:11 GMT"
       }
     ]
   }
