@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T10:51:21.538059+00:00",
+  "actualizado": "2027-01-01T10:55:39.847696+00:00",
   "categorias": {
     "politica": [
       {
@@ -533,11 +533,11 @@
         "fecha": "Thu, 31 Dec 2026 16:45:00 -0300"
       },
       {
-        "titulo": "Qué relación existe entre IA y pensamiento crítico, según un metaanálisis",
-        "link": "https://www.infobae.com/tecno/2027/01/01/que-relacion-existe-entre-ia-y-pensamiento-critico-segun-un-metaanalisis/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZYDOX6EG3RB5LBG55CLF7KQMZY.png?auth=f89204466806d2a0b65c51ca6fd6c6ce74044942598fa61c596e9ae9fcb0f3b9&smart=true&width=2752&height=1536",
+        "titulo": "Sobornos en efectivo y etiquetas despegadas con secador de pelo: así desviaban chips de Nvidia a China por USD 2.500 millones",
+        "link": "https://www.infobae.com/estados-unidos/2027/01/01/sobornos-en-efectivo-y-etiquetas-despegadas-con-secador-de-pelo-asi-desviaban-chips-de-nvidia-a-china-por-usd-2500-millones/",
+        "imagen": "https://www.infobae.com/resizer/v2/4XWFMSIM6JCTJFGOXDXKGT6EEA.png?auth=22b886041f9dd0a782586511a27a526dd7c77509c1161775766651fbc868b02f&smart=true&width=603&height=302",
         "fuente": "Infobae Tecno",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+        "fecha": "Fri, 01 Jan 2027 10:48:06 +0000"
       },
       {
         "titulo": "“Nunca me imaginé que trabajando en biología molecular iba a hacer algo que puede tener impacto directo en pacientes con una enfermedad hereditaria”",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
+      },
+      {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/f6dd424e96bac3f81d2114480d2b08a3/adjuntos/326/imagenes/000/394/0000394050/1200x675/smart/hinchadas-boca-y-river.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 23:42:00 -0300"
-      },
-      {
-        "titulo": "300 frases de Año Nuevo que no conviene mandar por WhatsApp a ninguna persona",
-        "link": "https://www.infobae.com/tecno/2027/01/01/300-frases-de-ano-nuevo-que-no-conviene-mandar-por-whatsapp-a-ninguna-persona/",
-        "imagen": "https://www.infobae.com/resizer/v2/3O24IJBXKZFAPGY3XF54HBRRZI.JPG?auth=0838450aa966b8f0d356c179e18d9f65d6d10302f97a480e35f028fbc4461c16&smart=true&width=3500&height=2334",
-        "fuente": "Infobae Tecno",
-        "fecha": "Fri, 01 Jan 2027 02:00:00 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -777,6 +777,20 @@
     ],
     "vida_sana": [
       {
+        "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
+        "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
+        "imagen": "https://www.infobae.com/resizer/v2/RG33F4NK7JCSVKJUYJHYNLG26A.png?auth=1f5957328b73df0e3020c92b5ecc4ad3efd57f80390277c0106886067a0a5b6c&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
+        "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
+        "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
+        "imagen": "https://www.infobae.com/resizer/v2/YIAKFVDMRZGYJOAGE4WIQCGGIY.png?auth=5782a99e681f1b50abe5173f2d0cbb34475ede20ef5f379e20dc8f14310be384&smart=true&width=2255&height=1268",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
         "titulo": "Injerto capilar: los errores que se deben evitar durante la recuperación y las señales que requieren atención médica",
         "link": "https://www.infobae.com/salud/2027/01/01/injerto-capilar-los-errores-que-se-deben-evitar-durante-la-recuperacion-y-las-senales-que-requieren-atencion-medica/",
         "imagen": "https://www.infobae.com/resizer/v2/65TADJ43VNDJVGN67QEFOAFBKE.jpeg?auth=4059a13bc38e5f1598112b0f9f0db97f557f7eb97ff4d6a61e8388fc435f7b87&smart=true&width=2720&height=1530",
@@ -794,20 +808,6 @@
         "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
         "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
         "imagen": "https://www.infobae.com/resizer/v2/JVJZRS2ZSNBHDOCT6CG5CEYSLQ.jpeg?auth=44b22411fe43f65af56d68de686910b5a9fe625f9ce3594293b389be77ef7003&smart=true&width=2720&height=1530",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
-        "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
-        "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
-        "imagen": "https://www.infobae.com/resizer/v2/RG33F4NK7JCSVKJUYJHYNLG26A.png?auth=1f5957328b73df0e3020c92b5ecc4ad3efd57f80390277c0106886067a0a5b6c&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
-        "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
-        "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
-        "imagen": "https://www.infobae.com/resizer/v2/YIAKFVDMRZGYJOAGE4WIQCGGIY.png?auth=5782a99e681f1b50abe5173f2d0cbb34475ede20ef5f379e20dc8f14310be384&smart=true&width=2255&height=1268",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       },
