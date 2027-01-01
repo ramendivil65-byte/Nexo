@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "Tres explosiones sacudieron el sur de Beirut: Hezbollah atribuyó los estallidos a una reacción química en una fábrica de zapatos",
-   "link": "https://www.infobae.com/america/mundo/2026/12/28/tres-explosiones-sacudieron-el-sur-de-beirut-hezbollah-atribuyo-los-estallidos-a-una-reaccion-quimica-en-una-fabrica-de-zapatos/",
-   "categoria": "internacional",
-   "cuando": "2026-12-28T04:02:12.327782+00:00"
-  },
-  {
-   "titulo": "El homenaje que la familia de Gaspi le dedicó en el día que cumpliría 24 años: “En memoria de Gaspar”",
-   "link": "https://www.infobae.com/teleshow/2026/12/28/el-homenaje-que-la-familia-de-gaspi-le-dedico-en-el-dia-que-cumpliria-24-anos-en-memoria-de-gaspar/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-28T04:02:38.067657+00:00"
-  },
   {
    "titulo": "Singapur acusó a Megaspeed por dos delitos financieros en una investigación sobre el contrabando de chips de Nvidia al régimen chino",
    "link": "https://www.infobae.com/america/mundo/2026/12/28/singapur-acuso-a-megaspeed-por-dos-delitos-financieros-en-una-investigacion-sobre-el-contrabando-de-chips-de-nvidia-al-regimen-chino/",
@@ -10752,6 +10740,30 @@
    "link": "https://www.ambito.com/deportes/franco-colapinto-cambio-el-volante-la-bicicleta-y-recorrio-mas-200-kilometros-buenos-aires-n6361537",
    "categoria": "deportes",
    "cuando": "2027-01-01T04:04:01.028625+00:00"
+  },
+  {
+   "titulo": "Valentina Cervantes despidió el 2026 junto a Enzo Fernández y sus hijos: \"Menos rencor y más humanidad\"",
+   "link": "https://www.infobae.com/teleshow/2027/01/01/valentina-cervantes-despidio-el-2026-junto-a-enzo-fernandez-y-sus-hijos-menos-rencor-y-mas-humanidad/",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-01T04:04:35.682446+00:00"
+  },
+  {
+   "titulo": "Ushuaia: un conductor que iba en contramano se dio a la fuga, arrastró a un policía y chocó contra un colectivo",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/31/ushuaia-un-conductor-que-iba-en-contramano-se-dio-a-la-fuga-arrastro-a-un-policia-y-choco-contra-un-colectivo/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2027-01-01T04:04:58.536497+00:00"
+  },
+  {
+   "titulo": "En su mensaje de Año Nuevo, Milei prometió menos inflación y recuperación de salarios y jubilaciones: “Lo más difícil ya lo hicimos juntos”",
+   "link": "https://www.infobae.com/politica/2027/01/01/en-su-saludo-de-fin-de-ano-milei-prometio-menos-inflacion-y-recuperacion-de-salarios-y-jubilaciones-lo-mas-dificil-ya-lo-hicimos-juntos/",
+   "categoria": "politica",
+   "cuando": "2027-01-01T04:05:20.984677+00:00"
+  },
+  {
+   "titulo": "Sin MasterChef por Año Nuevo, cómo será la programación de Telefe esta noche y qué pasará mañana",
+   "link": "https://www.clarin.com/espectaculos/masterchef-ano-nuevo-programacion-telefe-noche-pasara-manana_0_A3NnsfYkQI.html",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-01T04:05:44.293416+00:00"
   }
  ]
 }
