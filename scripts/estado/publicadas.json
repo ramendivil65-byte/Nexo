@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Qué revelaron las autopsias de los mellizos de un mes asesinados por su padre en Misiones",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/que-revelaron-las-autopsias-de-los-mellizos-de-un-mes-asesinados-por-su-padre-en-misiones/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-28T21:02:55.149761+00:00"
-  },
   {
    "titulo": "Nuevas pistas de los iPhone en 2027: doble cámara en el iPhone Air 2 y cambiso de diseño",
    "link": "https://www.infobae.com/tecno/2026/12/28/nuevas-pistas-de-los-iphone-en-2027-doble-camara-en-el-iphone-air-2-y-cambiso-de-diseno/",
@@ -9264,6 +9258,30 @@
    "link": "https://www.infobae.com/teleshow/2027/01/01/asi-recibieron-el-2027-los-famosos-vistieron-de-blanco-abrazaron-a-sus-seres-queridos-y-celebraron-el-comienzo-del-ano-desde-distintos-rincones-del-mundo/",
    "categoria": "espectaculos",
    "cuando": "2027-01-01T21:02:30.954835+00:00"
+  },
+  {
+   "titulo": "¿Vas a hacer una videollamada con los Reyes Magos? Esto debes revisar antes de instalar una app",
+   "link": "https://www.infobae.com/tecno/2027/01/01/vas-a-hacer-una-videollamada-con-los-reyes-magos-esto-debes-revisar-antes-de-instalar-una-app/",
+   "categoria": "tecnologia",
+   "cuando": "2027-01-01T21:06:54.640183+00:00"
+  },
+  {
+   "titulo": "Quince disparos en cinco segundos: así asesinaron a un policía de la Ciudad en La Matanza en la noche de Año Nuevo",
+   "link": "https://www.clarin.com/policiales/quince-disparos-segundos-asesinaron-policia-ciudad-matanza-noche-ano-nuevo_0_95q4ggsId7.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2027-01-01T21:07:17.567222+00:00"
+  },
+  {
+   "titulo": "Nvidia se hundió 28% en Wall Street durante 2026 y registró su peor pérdida en cuatro años",
+   "link": "https://www.ambito.com/finanzas/nvidia-se-hundio-28-wall-street-2026-y-registro-su-peor-perdida-cuatro-anos-n6361719",
+   "categoria": "tecnologia",
+   "cuando": "2027-01-01T21:07:40.493112+00:00"
+  },
+  {
+   "titulo": "Elon Musk explicó el bloqueo de Claude en sus empresas y minimizó su uso para entrenar a Grok",
+   "link": "https://www.ambito.com/tecnologia/elon-musk-explico-el-bloqueo-claude-sus-empresas-y-minimizo-su-uso-entrenar-grok-n6361428",
+   "categoria": "tecnologia",
+   "cuando": "2027-01-01T21:08:04.313365+00:00"
   }
  ]
 }
