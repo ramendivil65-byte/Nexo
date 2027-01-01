@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T12:01:30.322778+00:00",
+  "actualizado": "2027-01-01T12:05:42.581781+00:00",
   "categorias": {
     "politica": [
       {
@@ -270,7 +270,7 @@
       {
         "titulo": "El 2027 llega con una alerta total por el calor: se retiran las tormentas y las máximas trepan hasta 40 grados",
         "link": "https://www.c5n.com/sociedad/el-2027-llega-una-alerta-total-el-calor-se-retiran-las-tormentas-y-las-maximas-trepan-40-grados-n258559",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/01e35695d99e773d461c4e572e24df55/adjuntos/326/imagenes/000/420/0000420377/1200x675/smart/calor.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 08:46:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "En qué horarios abren los supermercados en Año Nuevo",
         "link": "https://www.c5n.com/sociedad/en-que-horarios-abren-los-supermercados-ano-nuevo-n258451",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/07d84bb19fbf20e8c59d8949c9d51b96/adjuntos/326/imagenes/000/376/0000376929/1200x675/smart/lacteos-gondola.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 31 Dec 2026 21:00:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Córdoba: cómo anticipar las crecientes en los ríos serranos durante la temporada de lluvias",
         "link": "https://www.c5n.com/sociedad/cordoba-como-anticipar-las-crecientes-los-rios-serranos-la-temporada-lluvias-n258553",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/0849e54886da22345baa39aa0a3e0beb/adjuntos/326/imagenes/000/420/0000420344/1200x675/smart/crecientes-rios-serranos.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 31 Dec 2026 19:59:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "A qué hora sale el último subte y el último premetro en Fin de Año y Año Nuevo",
         "link": "https://www.c5n.com/sociedad/a-que-hora-sale-el-ultimo-subte-y-el-ultimo-premetro-fin-ano-y-ano-nuevo-n258416",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/8abf44ba2f4604558819a86128b56ba3/adjuntos/326/imagenes/000/415/0000415491/1200x675/smart/subte-porteno.jpg",
         "fuente": "C5N",
         "fecha": "Thu, 31 Dec 2026 19:30:00 -0300"
       },
@@ -424,9 +424,9 @@
         "fecha": "Thu, 31 Dec 2026 19:42:40 +0000"
       },
       {
-        "titulo": "5,4 billones de partículas: simularon la Vía Láctea estrella por estrella con IA y tres supercomputadoras",
-        "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/54-billones-de-particulas-simularon-la-via-lactea-estrella-por-estrella-con-ia-y-tres-supercomputadoras/",
-        "imagen": "https://www.infobae.com/resizer/v2/3SFDIXRG2FCMPDB6XH7Z7HG2SU.jpg?auth=ab3e587d5bec72ea611b30aec88f866149dfcb8c6433071f065c7a63d3d3ab8a&smart=true&width=1200&height=675",
+        "titulo": "Un fósil de dos millones de años comparte con los hombres modernos un rasgo que hoy desconcierta a la ciencia",
+        "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/un-fosil-de-dos-millones-de-anos-comparte-con-los-hombres-modernos-un-rasgo-que-hoy-desconcierta-a-la-ciencia/",
+        "imagen": "https://www.infobae.com/resizer/v2/M7YX3E4YAJCUFPJQZMGJKEEDPU.png?auth=2bbc633d705bfb5a68fac5b981257aa7c7153b5e916e8c1d3d13d1a7818aa8b1&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       }
@@ -547,13 +547,6 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/f6dd424e96bac3f81d2114480d2b08a3/adjuntos/326/imagenes/000/394/0000394050/1200x675/smart/hinchadas-boca-y-river.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 23:42:00 -0300"
+      },
+      {
+        "titulo": "Cómo utilizar dos cuentas de WhatsApp en un mismo celular, paso a paso",
+        "link": "https://www.infobae.com/tecno/2027/01/01/como-utilizar-dos-cuentas-de-whatsapp-en-un-mismo-celular-paso-a-paso/",
+        "imagen": "https://www.infobae.com/resizer/v2/PYEQCNETCNEBNPV7NBB3WCPZC4.png?auth=c51df7b421dcc1f116f4d635e0f271df48421ffdfd2730a6c7a91b7d9746c532&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 01 Jan 2027 11:23:21 +0000"
+      },
+      {
+        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
+        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
