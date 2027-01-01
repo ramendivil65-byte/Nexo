@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T14:10:55.902060+00:00",
+  "actualizado": "2027-01-01T14:15:53.784420+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "Brasil: el conductor de la lancha contradijo a los sobrevivientes del accidente en el que murió el arquero de Santos",
         "link": "https://www.c5n.com/deportes/brasil-el-conductor-la-lancha-contradijo-los-sobrevivientes-del-accidente-el-que-murio-el-arquero-santos-n258565",
-        "imagen": "https://media.c5n.com/p/8bb7cb20c716d49bdfa9a2a5465f156f/adjuntos/326/imagenes/000/420/0000420383/1200x675/smart/tragedia-buzios.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 10:29:00 -0300"
       },
@@ -537,7 +537,7 @@
         "link": "https://www.infobae.com/tecno/2027/01/01/hackearon-una-app-de-grabacion-con-ia-y-tardaron-16-dias-en-avisar-a-sus-clientes/",
         "imagen": "https://www.infobae.com/resizer/v2/LQTNVKGGJZEMNNWJGRPJLPXH5Y.png?auth=9c4386ddab9b9a0b26a09fcd8909640cae2471c9fa6d53ee9e75053379f43f96&smart=true&width=2752&height=1536",
         "fuente": "Infobae Tecno",
-        "fecha": "Fri, 01 Jan 2027 14:06:58 +0000"
+        "fecha": "Fri, 01 Jan 2027 14:08:33 +0000"
       },
       {
         "titulo": "“Nunca me imaginé que trabajando en biología molecular iba a hacer algo que puede tener impacto directo en pacientes con una enfermedad hereditaria”",
@@ -756,6 +756,20 @@
     ],
     "vida_sana": [
       {
+        "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
+        "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
+        "imagen": "https://www.infobae.com/resizer/v2/RG33F4NK7JCSVKJUYJHYNLG26A.png?auth=1f5957328b73df0e3020c92b5ecc4ad3efd57f80390277c0106886067a0a5b6c&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
+        "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
+        "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
+        "imagen": "https://www.infobae.com/resizer/v2/YIAKFVDMRZGYJOAGE4WIQCGGIY.png?auth=5782a99e681f1b50abe5173f2d0cbb34475ede20ef5f379e20dc8f14310be384&smart=true&width=2255&height=1268",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
         "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
         "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
         "imagen": "https://www.infobae.com/resizer/v2/JVJZRS2ZSNBHDOCT6CG5CEYSLQ.jpeg?auth=44b22411fe43f65af56d68de686910b5a9fe625f9ce3594293b389be77ef7003&smart=true&width=2720&height=1530",
@@ -773,20 +787,6 @@
         "titulo": "La tristeza que llega cuando se apagan las luces de las fiestas tiene causas reconocibles y abordaje posible",
         "link": "https://www.infobae.com/salud/2027/01/01/la-tristeza-que-llega-cuando-se-apagan-las-luces-de-las-fiestas-tiene-causas-reconocibles-y-abordaje-posible/",
         "imagen": "https://www.infobae.com/resizer/v2/AUJBA5O3GBCWRJNFS33QP4QZSE.png?auth=54a36e1609a2f40bc19b3f4968a9f9c3010cc0b0d34071cf1750e1a9e7c24292&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
-        "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
-        "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
-        "imagen": "https://www.infobae.com/resizer/v2/RG33F4NK7JCSVKJUYJHYNLG26A.png?auth=1f5957328b73df0e3020c92b5ecc4ad3efd57f80390277c0106886067a0a5b6c&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
-        "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
-        "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
-        "imagen": "https://www.infobae.com/resizer/v2/YIAKFVDMRZGYJOAGE4WIQCGGIY.png?auth=5782a99e681f1b50abe5173f2d0cbb34475ede20ef5f379e20dc8f14310be384&smart=true&width=2255&height=1268",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       },
@@ -821,11 +821,11 @@
         "fecha": "Wed, 30 Dec 2026 19:32:00 -0300"
       },
       {
-        "titulo": "Milei es el primer presidente que emitió más DNU que leyes sancionadas y al que se le rechaza alguno",
-        "link": "https://www.eldia.com/politica-y-economia/milei-es-el-primer-presidente-que-emitio-mas-dnu-que-leyes-sancionadas-y-al-que-se-le-rechaza-alguno-politica-y-economia_1798811585",
+        "titulo": "Murió un turista en Mar del Plata tras caer en la costanera durante los festejos de Año Nuevo",
+        "link": "https://www.eldia.com/policiales/murio-un-turista-en-mar-del-plata-tras-caer-en-la-costanera-durante-los-festejos-de-ano-nuevo-policiales_1798812649",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 13:53:05 GMT"
+        "fecha": "Fri, 01 Jan 2027 14:14:18 GMT"
       },
       {
         "titulo": "Los 21 cargos que La Plata elige en 2027 y la incógnita sobre el futuro de Julio Alak",
@@ -849,11 +849,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "¿Qué dice la nueva encuesta sobre un posible balotaje entre Milei y Kicillof?",
-        "link": "https://www.eldia.com/politica-y-economia/que-dice-la-nueva-encuesta-sobre-un-posible-balotaje-entre-milei-y-kicillof-politica-y-economia_1798808207",
+        "titulo": "Delfina, la primera bebé de 2027 en Argentina",
+        "link": "https://www.eldia.com/informacion-general/delfina-la-primera-bebe-de-2027-en-argentina-informacion-general_1798808446",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 12:56:47 GMT"
+        "fecha": "Fri, 01 Jan 2027 13:00:46 GMT"
       },
       {
         "titulo": "Sol, calor y buen clima: así estará el tiempo en La Plata durante el primer fin de semana de 2027",
@@ -877,11 +877,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "Los autos más vendidos en Argentina durante 2026: un 10% menos que en 2025",
-        "link": "https://www.eldia.com/informacion-general/los-autos-mas-vendidos-en-argentina-durante-2026-un-10-menos-que-en-2025-informacion-general_1798806514",
+        "titulo": "Año Nuevo en La Plata, con máxima de 29 grados",
+        "link": "https://www.eldia.com/la-ciudad/ano-nuevo-en-la-plata-con-maxima-de-29-grados-la-ciudad_1798807605",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 12:28:34 GMT"
+        "fecha": "Fri, 01 Jan 2027 12:46:45 GMT"
       }
     ]
   }
