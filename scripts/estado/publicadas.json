@@ -1,12 +1,6 @@
 {
- "siguiente": 7,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "Leo Ponzio, íntimo, tras devolverle la alegría a River: \"No le tenía miedo a nada\"",
-   "link": "https://www.clarin.com/deportes/leo-ponzio-intimo-devolverle-alegria-river-miedo_0_4bjExcFvx9.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-28T09:16:43.780019+00:00"
-  },
   {
    "titulo": "Salarios vs. inflación: qué gremios ganaron y cuáles perdieron poder adquisitivo en 2026",
    "link": "https://www.ambito.com/economia/salarios-vs-inflacion-que-gremios-ganaron-y-cuales-perdieron-poder-adquisitivo-2026-n6360011",
@@ -10746,6 +10740,12 @@
    "link": "https://www.infobae.com/tecno/2027/01/01/que-relacion-existe-entre-ia-y-pensamiento-critico-segun-un-metaanalisis/",
    "categoria": "tecnologia",
    "cuando": "2027-01-01T09:13:21.911561+00:00"
+  },
+  {
+   "titulo": "La tristeza que llega cuando se apagan las luces de las fiestas tiene causas reconocibles y abordaje posible",
+   "link": "https://www.infobae.com/salud/2027/01/01/la-tristeza-que-llega-cuando-se-apagan-las-luces-de-las-fiestas-tiene-causas-reconocibles-y-abordaje-posible/",
+   "categoria": "vida_sana",
+   "cuando": "2027-01-01T09:17:07.981585+00:00"
   }
  ]
 }
