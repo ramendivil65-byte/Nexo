@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T16:46:22.558339+00:00",
+  "actualizado": "2027-01-01T16:50:53.365461+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "Atento Boca: un grande de la Premier League busca a una de las jóvenes figuras del Xeneize",
         "link": "https://www.c5n.com/deportes/atento-boca-un-grande-la-premier-league-busca-una-las-jovenes-figuras-del-xeneize-n258578",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/afbd64c43fbc8e37dd7ca03b42bdcab0/adjuntos/326/imagenes/000/410/0000410822/1200x675/smart/boca-campeon-la-copa-argentina.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 12:56:00 -0300"
       },
@@ -200,7 +200,7 @@
         "link": "https://www.infobae.com/deportes/2027/01/01/conmocion-en-el-futbol-murio-el-delantero-brasileno-que-sufrio-un-accidente-en-una-practica-tras-la-final-intercontinental-contra-psg/",
         "imagen": "https://www.infobae.com/resizer/v2/64RGSIKREJF6NHHRFBTDWEKOSI.jpg?auth=7b03bc25701091499b92298ed9eab554dc46b95e3e6040c46f4343ad19ae8245&smart=true&width=3276&height=1843",
         "fuente": "Infobae",
-        "fecha": "Fri, 01 Jan 2027 16:34:32 +0000"
+        "fecha": "Fri, 01 Jan 2027 16:49:12 +0000"
       },
       {
         "titulo": "La historia de Santiago Espíndola como MVP de un torneo juvenil a los diez años",
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/f6dd424e96bac3f81d2114480d2b08a3/adjuntos/326/imagenes/000/394/0000394050/1200x675/smart/hinchadas-boca-y-river.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 23:42:00 -0300"
-      },
-      {
-        "titulo": "OpenAI, Meta y Anthropic contratan auditores externos para revisar la seguridad de sus modelos de inteligencia artificial",
-        "link": "https://www.infobae.com/tecno/2027/01/01/openai-meta-y-anthropic-contratan-auditores-externos-para-revisar-la-seguridad-de-sus-modelos-de-inteligencia-artificial/",
-        "imagen": "https://www.infobae.com/resizer/v2/LH3BDYO6CNBH5MMB7GGGN3DU6M.png?auth=d45b476ad554b664326dcc308934e0f8321c6992b62a46c5a7bc0d047d7c3d11&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Fri, 01 Jan 2027 15:15:16 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -763,6 +763,13 @@
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       },
       {
+        "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
+        "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
+        "imagen": "https://www.infobae.com/resizer/v2/JVJZRS2ZSNBHDOCT6CG5CEYSLQ.jpeg?auth=44b22411fe43f65af56d68de686910b5a9fe625f9ce3594293b389be77ef7003&smart=true&width=2720&height=1530",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
         "titulo": "Injerto capilar: los errores que se deben evitar durante la recuperación y las señales que requieren atención médica",
         "link": "https://www.infobae.com/salud/2027/01/01/injerto-capilar-los-errores-que-se-deben-evitar-durante-la-recuperacion-y-las-senales-que-requieren-atencion-medica/",
         "imagen": "https://www.infobae.com/resizer/v2/65TADJ43VNDJVGN67QEFOAFBKE.jpeg?auth=4059a13bc38e5f1598112b0f9f0db97f557f7eb97ff4d6a61e8388fc435f7b87&smart=true&width=2720&height=1530",
@@ -777,16 +784,9 @@
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       },
       {
-        "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
-        "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
-        "imagen": "https://www.infobae.com/resizer/v2/JVJZRS2ZSNBHDOCT6CG5CEYSLQ.jpeg?auth=44b22411fe43f65af56d68de686910b5a9fe625f9ce3594293b389be77ef7003&smart=true&width=2720&height=1530",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
-        "titulo": "Empezar el Año Nuevo sin carga negativa: 5 claves para hacer un balance de 2026 más equilibrado",
-        "link": "https://www.infobae.com/salud/2027/01/01/empezar-el-ano-nuevo-sin-carga-negativa-5-claves-para-hacer-un-balance-de-2026-mas-equilibrado/",
-        "imagen": "https://www.infobae.com/resizer/v2/PISSPKE6U5DR3FUV2IH2WBU7NY.png?auth=f31ff3cd36f9e2dccc5f825e98732fb039c3bf15131d920398a8b58eef9ab75c&smart=true&width=2752&height=1536",
+        "titulo": "Por qué viajar ayuda a salir de la rutina y volver a mirar la vida con atención, según la psicología",
+        "link": "https://www.infobae.com/salud/2027/01/01/por-que-viajar-ayuda-a-salir-de-la-rutina-y-volver-a-mirar-la-vida-con-atencion-segun-la-psicologia/",
+        "imagen": "https://www.infobae.com/resizer/v2/DIA27TH6JZD73KCBRKMU4A5C7E.jpg?auth=b2bc4bf0a7e3c2203775af33f1bdc66d12e7642b348ee7eb193dc4ffa5a68b5f&smart=true&width=1456&height=816",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 01 Jan 2027 05:00:00 +0000"
       }
@@ -814,11 +814,11 @@
         "fecha": "Wed, 30 Dec 2026 19:32:00 -0300"
       },
       {
-        "titulo": "Cuba reconoció que fabricaba drones en una instalación militar atacada por Estados Unidos",
-        "link": "https://www.eldia.com/el-mundo/cuba-reconocio-que-fabricaba-drones-en-una-instalacion-militar-atacada-por-estados-unidos-el-mundo_1798821567",
+        "titulo": "El campo ya tiene nuevo esquema de retenciones: cuánto deja de pagar",
+        "link": "https://www.eldia.com/politica-y-economia/el-campo-ya-tiene-nuevo-esquema-de-retenciones-cuanto-deja-de-pagar-politica-y-economia_1798821592",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 16:39:27 GMT"
+        "fecha": "Fri, 01 Jan 2027 16:39:52 GMT"
       },
       {
         "titulo": "Una empresa con presencia en La Plata despidió personal y debe indemnizaciones, sueldos y aguinaldo",
@@ -842,11 +842,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "¡Bomba! Manchester United pagaría U$S 20 millones por la joya de Boca Leonel Flores",
-        "link": "https://www.eldia.com/deportes/bomba-manchester-united-pagaria-u-s-20-millones-por-la-joya-de-boca-leonel-flores-deportes_1798818675",
+        "titulo": "La poderosa tormenta que sacude a California en Año Nuevo",
+        "link": "https://www.eldia.com/el-mundo/la-poderosa-tormenta-que-sacude-a-california-en-ano-nuevo-el-mundo_1798820346",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 15:51:15 GMT"
+        "fecha": "Fri, 01 Jan 2027 16:19:06 GMT"
       },
       {
         "titulo": "Videos: así se vivió la quema de los muñecos de fin de año en las calles de La Plata",
@@ -870,11 +870,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "Mirtha Legrand recibió el 2027 junto a Adrián Suar",
-        "link": "https://www.eldia.com/espectaculos/mirtha-legrand-recibio-el-2027-junto-a-adrian-suar-espectaculos_1798818075",
+        "titulo": "Año Nuevo y los festejos de los jugadores de Gimnasia y Estudiantes",
+        "link": "https://www.eldia.com/deportes/ano-nuevo-y-los-festejos-de-los-jugadores-de-gimnasia-y-estudiantes-deportes_1798818191",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 15:41:15 GMT"
+        "fecha": "Fri, 01 Jan 2027 15:46:10 GMT"
       }
     ]
   }
