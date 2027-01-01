@@ -1,18 +1,6 @@
 {
- "siguiente": 2,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "El mensaje de Donald Trump tras el ataque de Estados Unidos a Cuba: \"Vamos a ayudar a que sean libres\"",
-   "link": "https://www.c5n.com/mundo/el-mensaje-donald-trump-el-ataque-estados-unidos-cuba-vamos-ayudar-que-sean-libres-n258227",
-   "categoria": "internacional",
-   "cuando": "2026-12-28T10:27:05.749606+00:00"
-  },
-  {
-   "titulo": "Por qué cuidar los riñones también ayuda a proteger el corazón y cuáles son los 6 hábitos que recomiendan los nefrólogos",
-   "link": "https://www.infobae.com/salud/2026/12/28/por-que-cuidar-los-rinones-tambien-ayuda-a-proteger-el-corazon-y-cuales-son-los-6-habitos-que-recomiendan-los-nefrologos/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-28T10:32:15.181264+00:00"
-  },
   {
    "titulo": "Cuba respondió al ataque de EEUU con una dura advertencia: \"Patria o muerte, venceremos\"",
    "link": "https://www.ambito.com/mundo/cuba-respondio-al-ataque-eeuu-una-dura-advertencia-patria-o-muerte-venceremos-n6360109",
@@ -10734,6 +10722,12 @@
    "link": "https://www.ambito.com/politica/congreso-2027-una-caja-resonancia-las-internas-y-las-disputas-los-liderazgos-provinciales-n6361239",
    "categoria": "politica",
    "cuando": "2027-01-01T10:07:21.081107+00:00"
+  },
+  {
+   "titulo": "Donald Trump afirmó que “no hay nada inminente” sobre ataques contra Irán, pero lo acusó de “portarse mal”",
+   "link": "https://www.infobae.com/america/mundo/2027/01/01/donald-trump-afirmo-que-no-hay-nada-inminente-sobre-ataques-contra-iran-pero-lo-acuso-de-portarse-mal/",
+   "categoria": "internacional",
+   "cuando": "2027-01-01T10:32:32.198512+00:00"
   }
  ]
 }
