@@ -1,42 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Ejercicio de fuerza: las nuevas guías desaconsejan exigir cada serie al máximo",
-   "link": "https://www.infobae.com/salud/ciencia/2026/12/28/ejercicio-de-fuerza-las-nuevas-guias-desaconsejan-exigir-cada-serie-al-maximo/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-28T20:12:13.228376+00:00"
-  },
-  {
-   "titulo": "Guatemala: un incendio forestal arrasa la meseta y los bosques del volcán Tajumulco, el más alto de Centroamérica",
-   "link": "https://www.infobae.com/guatemala/2026/12/28/guatemala-un-incendio-forestal-arrasa-la-meseta-y-los-bosques-del-volcan-tajumulco-el-mas-alto-de-centroamerica/",
-   "categoria": "internacional",
-   "cuando": "2026-12-28T20:12:36.855353+00:00"
-  },
-  {
-   "titulo": "Un viejo conocido de Alexander Medina se sumó al cuerpo técnico y tiene un antecedente frente a Estudiantes",
-   "link": "https://www.0221.com.ar/estudiantes/un-viejo-conocido-alexander-medina-se-sumo-al-cuerpo-tecnico-y-tiene-un-antecedente-frente-estudiantes-n139646",
-   "categoria": "deportes",
-   "cuando": "2026-12-28T20:13:01.582111+00:00"
-  },
-  {
-   "titulo": "Navidad violenta en República Dominicana: al menos nueve muertos en distintos ataques",
-   "link": "https://www.infobae.com/republica-dominicana/2026/12/28/navidad-violenta-en-republica-dominicana-al-menos-nueve-muertos-en-distintos-ataques/",
-   "categoria": "internacional",
-   "cuando": "2026-12-28T20:13:26.374481+00:00"
-  },
-  {
-   "titulo": "El penal que erró Lionel Messi a los 8 minutos de Argentina-Austria: por qué estuvo bien cobrada la infracción sobre Lautaro Martínez",
-   "link": "https://www.infobae.com/deportes/2026/06/22/el-penal-que-erro-lionel-messi-a-los-8-minutos-de-argentina-austria-por-que-estuvo-bien-cobrada-la-infraccion-sobre-lautaro-martinez/",
-   "categoria": "deportes",
-   "cuando": "2026-12-28T20:16:15.688362+00:00"
-  },
-  {
-   "titulo": "El mensaje de Evangelina Anderson junto a Gisela Dulko antes de Año Nuevo: “Ojo con esta dupla de solteras”",
-   "link": "https://www.infobae.com/teleshow/2026/12/28/el-mensaje-de-evangelina-anderson-junto-a-gisela-dulko-antes-de-ano-nuevo-ojo-con-esta-dupla-de-solteras/",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-28T20:16:53.751143+00:00"
-  },
   {
    "titulo": "Cómo un grupo francés enfrentó el desafío más grande de su historia gracias al GTA VI",
    "link": "https://www.infobae.com/entretenimiento/2026/12/28/como-un-grupo-frances-enfrento-el-desafio-mas-grande-de-su-historia-gracias-al-gta-vi/",
@@ -9258,6 +9222,12 @@
    "link": "https://www.infobae.com/deportes/2027/01/01/los-primeros-goles-oficiales-de-2027-un-provocador-festejo-en-nueva-zelanda-y-el-jugador-de-la-seleccion-que-ya-se-estreno-en-la-red/",
    "categoria": "deportes",
    "cuando": "2027-01-01T20:12:58.073696+00:00"
+  },
+  {
+   "titulo": "Autoridades Dominicanas reportan 43 accidentes, cinco muertes y 98 intoxicaciones por alcohol durante Año Nuevo",
+   "link": "https://www.infobae.com/republica-dominicana/2027/01/01/autoridades-dominicanas-reportan-43-accidentes-cinco-muertes-y-98-intoxicaciones-por-alcohol-durante-ano-nuevo/",
+   "categoria": "internacional",
+   "cuando": "2027-01-01T20:17:05.626832+00:00"
   }
  ]
 }
