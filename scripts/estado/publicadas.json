@@ -1,30 +1,6 @@
 {
- "siguiente": 1,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "El precio de la soja cayó casi 2% en Chicago por las lluvias en Brasil y la tensión comercial entre Estados Unidos y China",
-   "link": "https://www.clarin.com/rural/precio-soja-cayo-2-chicago-lluvias-brasil-tension-comercial-estados-unidos-china_0_JCrhSdWpLY.html",
-   "categoria": "economia",
-   "cuando": "2026-12-28T22:17:24.057773+00:00"
-  },
-  {
-   "titulo": "Cumbre de estrellas en los Globe Soccer Awards: Cristiano Ronaldo recibió el premio The Greatest y le dio su bendición a Mbappé",
-   "link": "https://www.clarin.com/deportes/cumbre-estrellas-globe-soccer-awards-cristiano-ronaldo-recibio-premio-the-greatest-dio-bendicion-mbappe_0_fw4Rni3duG.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-28T22:17:47.319400+00:00"
-  },
-  {
-   "titulo": "Denuncian hackeos al Ejército: habrían vulnerado los mails del ministro de Defensa y de los generales Zarich e Ibañez",
-   "link": "https://www.clarin.com/politica/denuncian-hackeos-ejercito-vulnerado-mails-ministro-defensa-generales-zarich-ibanez_0_9aPryKvrkv.html",
-   "categoria": "politica",
-   "cuando": "2026-12-28T22:18:11.049479+00:00"
-  },
-  {
-   "titulo": "Los ataques de Donald Trump a Cuba son una trampa de la Guerra Fría",
-   "link": "https://www.clarin.com/mundo/ataques-donald-trump-cuba-trampa-guerra-fria_0_q1SluSgkUO.html",
-   "categoria": "internacional",
-   "cuando": "2026-12-28T22:21:59.426924+00:00"
-  },
   {
    "titulo": "Brutal femicidio en La Plata: mató a una mujer a balazos, le confesó el crimen a su sobrino y se suicidó",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/brutal-femicidio-en-la-plata-mato-a-una-mujer-a-balazos-le-confeso-el-crimen-a-su-sobrino-y-se-suicido/",
@@ -9294,6 +9270,12 @@
    "link": "https://www.0221.com.ar/la-plata/video-el-ano-nuevo-arranco-un-gran-susto-un-incendio-pleno-barrio-norte-la-plata-n139851",
    "categoria": "local",
    "cuando": "2027-01-01T22:17:16.237590+00:00"
+  },
+  {
+   "titulo": "Extraña situación en la Premier League: un futbolista dejó de entrenarse hace 13 días y el técnico confesó que no sabe dónde está",
+   "link": "https://www.infobae.com/deportes/2027/01/01/extrana-situacion-en-la-premier-league-un-futbolista-dejo-de-entrenarse-hace-13-dias-y-el-tecnico-confeso-que-no-sabe-donde-esta/",
+   "categoria": "deportes",
+   "cuando": "2027-01-01T22:22:14.963385+00:00"
   }
  ]
 }
