@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T13:46:12.752899+00:00",
+  "actualizado": "2027-01-01T13:50:56.732067+00:00",
   "categorias": {
     "politica": [
       {
@@ -191,7 +191,7 @@
       {
         "titulo": "Brasil: el conductor de la lancha contradijo a los sobrevivientes del accidente en el que murió el arquero de Santos",
         "link": "https://www.c5n.com/deportes/brasil-el-conductor-la-lancha-contradijo-los-sobrevivientes-del-accidente-el-que-murio-el-arquero-santos-n258565",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/8bb7cb20c716d49bdfa9a2a5465f156f/adjuntos/326/imagenes/000/420/0000420383/1200x675/smart/tragedia-buzios.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 10:29:00 -0300"
       },
@@ -270,7 +270,7 @@
       {
         "titulo": "Alcoholemia positiva en una moto: qué pasa en CABA si el acompañante da positivo y el conductor está sobrio",
         "link": "https://www.c5n.com/sociedad/alcoholemia-positiva-una-moto-que-pasa-caba-si-el-acompanante-da-positivo-y-el-conductor-esta-sobrio-n258564",
-        "imagen": "https://media.c5n.com/p/99d2249e9d1bdadd529375b554cc800d/adjuntos/326/imagenes/000/291/0000291650/1200x675/smart/motos-transito-controles-ciudad-buenos-aires.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 10:14:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Controles de alcoholemia por Año Nuevo en CABA: el 2027 comenzó con 44 positivos",
         "link": "https://www.c5n.com/sociedad/controles-alcoholemia-CABA-positivos-viernes-1-enero-2027",
-        "imagen": "https://media.c5n.com/p/7d91be4fc0eae64ccba97d345967501a/adjuntos/326/imagenes/000/420/0000420379/1200x675/smart/control-alcoholemia-caba.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 09:36:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "El 2027 llega con una alerta total por el calor: se retiran las tormentas y las máximas trepan hasta 40 grados",
         "link": "https://www.c5n.com/sociedad/el-2027-llega-una-alerta-total-el-calor-se-retiran-las-tormentas-y-las-maximas-trepan-40-grados-n258559",
-        "imagen": "https://media.c5n.com/p/01e35695d99e773d461c4e572e24df55/adjuntos/326/imagenes/000/420/0000420377/1200x675/smart/calor.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 08:46:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "En qué horarios abren los supermercados en Año Nuevo",
         "link": "https://www.c5n.com/sociedad/en-que-horarios-abren-los-supermercados-ano-nuevo-n258451",
-        "imagen": "https://media.c5n.com/p/07d84bb19fbf20e8c59d8949c9d51b96/adjuntos/326/imagenes/000/376/0000376929/1200x675/smart/lacteos-gondola.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Thu, 31 Dec 2026 21:00:00 -0300"
       },
@@ -547,13 +547,6 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
-      },
-      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -582,13 +575,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
-      },
-      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/f6dd424e96bac3f81d2114480d2b08a3/adjuntos/326/imagenes/000/394/0000394050/1200x675/smart/hinchadas-boca-y-river.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 23:42:00 -0300"
+      },
+      {
+        "titulo": "Cómo cambiar el navegador predeterminado en Android y en iPhone paso a paso",
+        "link": "https://www.infobae.com/tecno/2027/01/01/como-cambiar-el-navegador-predeterminado-en-android-y-en-iphone-paso-a-paso/",
+        "imagen": "https://www.infobae.com/resizer/v2/F7NSZJUZZRGMJBU2RMWJ7KYVI4.png?auth=e20e496824b9a7ca2cd46c10f4af8fe9b39a7253aa83296cce36e5372023d47e&smart=true&width=2720&height=1530",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 01 Jan 2027 12:04:26 +0000"
+      },
+      {
+        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
+        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -770,13 +770,6 @@
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       },
       {
-        "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
-        "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
-        "imagen": "https://www.infobae.com/resizer/v2/JVJZRS2ZSNBHDOCT6CG5CEYSLQ.jpeg?auth=44b22411fe43f65af56d68de686910b5a9fe625f9ce3594293b389be77ef7003&smart=true&width=2720&height=1530",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
         "titulo": "Injerto capilar: los errores que se deben evitar durante la recuperación y las señales que requieren atención médica",
         "link": "https://www.infobae.com/salud/2027/01/01/injerto-capilar-los-errores-que-se-deben-evitar-durante-la-recuperacion-y-las-senales-que-requieren-atencion-medica/",
         "imagen": "https://www.infobae.com/resizer/v2/65TADJ43VNDJVGN67QEFOAFBKE.jpeg?auth=4059a13bc38e5f1598112b0f9f0db97f557f7eb97ff4d6a61e8388fc435f7b87&smart=true&width=2720&height=1530",
@@ -791,9 +784,16 @@
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       },
       {
-        "titulo": "Por qué viajar ayuda a salir de la rutina y volver a mirar la vida con atención, según la psicología",
-        "link": "https://www.infobae.com/salud/2027/01/01/por-que-viajar-ayuda-a-salir-de-la-rutina-y-volver-a-mirar-la-vida-con-atencion-segun-la-psicologia/",
-        "imagen": "https://www.infobae.com/resizer/v2/DIA27TH6JZD73KCBRKMU4A5C7E.jpg?auth=b2bc4bf0a7e3c2203775af33f1bdc66d12e7642b348ee7eb193dc4ffa5a68b5f&smart=true&width=1456&height=816",
+        "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
+        "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
+        "imagen": "https://www.infobae.com/resizer/v2/JVJZRS2ZSNBHDOCT6CG5CEYSLQ.jpeg?auth=44b22411fe43f65af56d68de686910b5a9fe625f9ce3594293b389be77ef7003&smart=true&width=2720&height=1530",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
+        "titulo": "Empezar el Año Nuevo sin carga negativa: 5 claves para hacer un balance de 2026 más equilibrado",
+        "link": "https://www.infobae.com/salud/2027/01/01/empezar-el-ano-nuevo-sin-carga-negativa-5-claves-para-hacer-un-balance-de-2026-mas-equilibrado/",
+        "imagen": "https://www.infobae.com/resizer/v2/PISSPKE6U5DR3FUV2IH2WBU7NY.png?auth=f31ff3cd36f9e2dccc5f825e98732fb039c3bf15131d920398a8b58eef9ab75c&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 01 Jan 2027 05:00:00 +0000"
       }
