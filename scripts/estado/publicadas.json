@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "Un jugador de Lanús jugó un torneo de barrio por dinero en sus vacaciones y casi se lesiona: su respuesta a las críticas",
-   "link": "https://www.infobae.com/deportes/2026/12/28/un-jugador-de-lanus-jugo-un-torneo-de-barrio-por-dinero-en-sus-vacaciones-y-casi-se-lesiona-su-respuesta-a-las-criticas/",
-   "categoria": "deportes",
-   "cuando": "2026-12-28T23:06:40.533739+00:00"
-  },
   {
    "titulo": "Si instalaste Claude Desktop, revisa tu PC ahora: tenía un módulo oculto que revisaba equipos",
    "link": "https://www.infobae.com/tecno/2026/12/28/si-instalaste-claude-desktop-revisa-tu-pc-ahora-tenia-un-modulo-oculto-que-revisaba-equipos/",
@@ -9318,6 +9312,12 @@
    "link": "https://www.infobae.com/cuba/2027/01/01/estados-unidos-extiende-hasta-el-3-de-enero-las-restricciones-aereas-sobre-el-oriente-de-cuba/",
    "categoria": "internacional",
    "cuando": "2027-01-01T23:07:25.494510+00:00"
+  },
+  {
+   "titulo": "Año Nuevo en La Plata: 15 alcoholemias positivas, cuatro aprehendidos y seis motos recuperadas",
+   "link": "https://www.0221.com.ar/la-plata/ano-nuevo-la-plata-15-alcoholemias-positivas-cuatro-aprehendidos-y-seis-motos-recuperadas-n139852",
+   "categoria": "local",
+   "cuando": "2027-01-01T23:12:01.916730+00:00"
   }
  ]
 }
