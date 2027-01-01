@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "Obra pública en PBA: qué municipios resultaron más favorecidos en la asignación de fondos para 2027",
-   "link": "https://www.infobae.com/politica/2026/12/28/obra-publica-en-pba-que-municipios-resultaron-mas-favorecidos-en-la-asignacion-de-fondos-para-2027/",
-   "categoria": "politica",
-   "cuando": "2026-12-28T06:56:53.800346+00:00"
-  },
-  {
-   "titulo": "Senado: el PJ cierra 2026 sin plan y con un Milei al que “le va pésimamente mal, pero políticamente muy bien”",
-   "link": "https://www.infobae.com/politica/2026/12/28/senado-el-pj-cierra-2026-sin-plan-y-con-un-milei-al-que-le-va-pesimamente-mal-pero-politicamente-muy-bien/",
-   "categoria": "politica",
-   "cuando": "2026-12-28T07:02:25.554245+00:00"
-  },
   {
    "titulo": "Los cristianos libaneses y su indefensión desde 1982",
    "link": "https://www.infobae.com/america/opinion/2026/12/28/los-cristianos-libaneses-y-su-indefension-desde-1982/",
@@ -10788,6 +10776,12 @@
    "link": "https://www.infobae.com/america/america-latina/2027/01/01/la-emergencia-por-el-nino-en-ecuador-activa-una-red-empresarial-de-donaciones-para-las-familias-damnificadas/",
    "categoria": "internacional",
    "cuando": "2027-01-01T06:52:07.417508+00:00"
+  },
+  {
+   "titulo": "Imputaron a un hombre como presunto instigador del crimen de Gabriela Pérez, la mujer asesinada durante un acto sindical en Córdoba",
+   "link": "https://www.infobae.com/sociedad/policiales/2027/01/01/imputaron-a-un-hombre-como-presunto-instigador-del-crimen-de-gabriela-perez-la-mujer-asesinada-durante-un-acto-sindical-en-cordoba/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2027-01-01T07:02:49.991757+00:00"
   }
  ]
 }
