@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T19:25:41.700372+00:00",
+  "actualizado": "2027-01-01T19:31:13.377586+00:00",
   "categorias": {
     "politica": [
       {
@@ -270,7 +270,7 @@
       {
         "titulo": "Peajes sin efectivo: qué rutas siguen cobrando manual, qué pasa rumbo a la Costa y de cuánto es la multa",
         "link": "https://www.c5n.com/sociedad/peajes-efectivo-que-rutas-siguen-cobrando-manual-que-pasa-rumbo-la-costa-y-cuanto-es-la-multa-n258597",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/38c18b694a454cc33bfeaadc844465c5/adjuntos/326/imagenes/000/375/0000375262/1200x675/smart/peajes-caba.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 16:20:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "A qué hora llega el primer diluvio del 2027, con lluvias y ráfagas en Buenos Aires: rige alerta por tormentas",
         "link": "https://www.c5n.com/sociedad/a-que-hora-llega-el-primer-diluvio-del-2027-lluvias-y-rafagas-buenos-aires-rige-alerta-tormentas-n258592",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/3135a241102151f52637fe3d25f5a3a8/adjuntos/326/imagenes/000/420/0000420495/lluvias-tormentas-buenos-aires-bahia-blanca.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 15:14:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "La tradicional quema de muñecos en La Plata iluminó la madrugada de Año Nuevo 2027: los videos",
         "link": "https://www.c5n.com/sociedad/la-tradicional-quema-munecos-la-plata-ilumino-la-madrugada-ano-nuevo-2027-los-videos-n258590",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/79ceec08ef3e77cbd42f23ac90174c46/adjuntos/326/imagenes/000/420/0000420472/quema-munecos-la-plata.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 14:51:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "San Justo: mataron a un oficial de la Policía de la Ciudad y arrestaron a dos sospechosos",
         "link": "https://www.c5n.com/sociedad/san-justo-mataron-un-oficial-la-policia-la-ciudad-y-arrestaron-dos-sospechosos-n258581",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/1a0381c464dde70f204459bf6d9d3a1e/adjuntos/326/imagenes/000/420/0000420416/1200x675/smart/oficial-salazar.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 13:53:00 -0300"
       },
@@ -442,7 +442,7 @@
       {
         "titulo": "Tras el compromiso con la China Suárez, resurgió una llamativa confesión de Mauro Icardi sobre Wanda Nara",
         "link": "https://www.c5n.com/ratingcero/tras-el-compromiso-la-china-suarez-resurgio-una-llamativa-confesion-mauro-icardi-wanda-nara-n258595",
-        "imagen": "https://media.c5n.com/p/668edc9c49901c9af3cf6cd19ceb96fd/adjuntos/326/imagenes/000/420/0000420515/1200x675/smart/compromisos.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 16:20:51 -0300"
       },
@@ -470,7 +470,7 @@
       {
         "titulo": "Jimena Barón festejó Año Nuevo y le agradeció a Mari por donarle un riñón: \"Me salvaste la vida\"",
         "link": "https://www.c5n.com/ratingcero/jimena-baron-festejo-ano-nuevo-y-le-agradecio-mari-donarle-un-rinon-me-salvaste-la-vida-n258580",
-        "imagen": "https://media.c5n.com/p/9e5123f9b1ad91ff79ac2b6f68994e69/adjuntos/326/imagenes/000/420/0000420414/1200x675/smart/jimena-baron-1-1-27.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 16:00:00 -0300"
       },
@@ -498,7 +498,7 @@
       {
         "titulo": "Wanda Nara reapareció tras el anuncio de casamiento de Mauro Icardi y la China Suárez: el llamativo detalle",
         "link": "https://www.c5n.com/ratingcero/wanda-nara-reaparecio-el-anuncio-casamiento-mauro-icardi-y-la-china-suarez-el-llamativo-detalle-n258593",
-        "imagen": "https://media.c5n.com/p/4cb2b35a18b6b56e74fea9c5207a2a15/adjuntos/326/imagenes/000/420/0000420506/1200x675/smart/la-china-suarez-y-wanda.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 15:38:51 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
+        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
+      },
+      {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
         "link": "https://www.ambito.com/tecnologia/cuatro-estados-demandan-openai-google-meta-y-otras-empresas-frenar-actividad-ultrapeligrosa-relacionada-la-ia-n6358707",
         "imagen": "https://media.ambito.com/p/eeec7ee8c005a7e0d8b858e4db4fbec5/adjuntos/239/imagenes/043/849/0043849532/1200x675/771x470:791x490/inteligencia-artificial-1500-x-1000.png",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
+        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
+      },
+      {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
         "link": "https://www.ambito.com/tecnologia/acuerdo-prosperidad-tecnologica-que-lugar-le-asigna-eeuu-la-argentina-la-era-la-ia-n6357441",
         "imagen": "https://media.ambito.com/p/ec225614093bc7b17894e37d1e361c6b/adjuntos/239/imagenes/043/845/0043845471/1200x675/524x655:544x675/acuerdo-eeuu-argentina.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/f6dd424e96bac3f81d2114480d2b08a3/adjuntos/326/imagenes/000/394/0000394050/1200x675/smart/hinchadas-boca-y-river.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 23:42:00 -0300"
-      },
-      {
-        "titulo": "350 mensajes divertidos de Feliz Año 2027 por WhatsApp aunque sea tarde",
-        "link": "https://www.infobae.com/tecno/2027/01/01/350-mensajes-divertidos-de-feliz-ano-2027-por-whatsapp-aunque-sea-tarde/",
-        "imagen": "https://www.infobae.com/resizer/v2/GBQZCQPRZRFO5J2Q34KYJHNISM.png?auth=2a9c0decd8904e8b3f3752b2765f1b0f9e9289496161a28f5516ae2e3374e124&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Tecno",
-        "fecha": "Fri, 01 Jan 2027 17:35:41 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
