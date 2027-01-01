@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T23:45:55.348015+00:00",
+  "actualizado": "2027-01-01T23:50:52.639804+00:00",
   "categorias": {
     "politica": [
       {
@@ -356,7 +356,7 @@
       {
         "titulo": "EE.UU. e Israel lanzaron nuevos ataques contra Irán: reportan explosiones en al menos seis ciudades",
         "link": "https://www.c5n.com/mundo/eeuu-e-israel-lanzaron-nuevos-ataques-contra-iran-reportan-explosiones-al-menos-seis-ciudades-n258626",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/4ffc1cd9fd3a7d65902c9e54dc0e2522/adjuntos/326/imagenes/000/261/0000261050/1200x675/smart/bombardeo-iran.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 20:39:00 -0300"
       },
@@ -370,9 +370,9 @@
       {
         "titulo": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
         "link": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
-        "imagen": "https://www.infobae.com/resizer/v2/RXZDOXDS7JEK5OFAIUTFKZHFWI.JPG?auth=ce958f292cb4f027b41ac4d5755e7e014334ea284123a425c0ca37c2c842b078&smart=true&width=2000&height=1333",
+        "imagen": "https://www.infobae.com/resizer/v2/337P33B2MJEIVDM3TJPWW4ZUJA.jpg?auth=8168c0afb764f177873a8787e44ef58aeede4b7725623954181dbdb4f86808a0&smart=true&width=1920&height=1280",
         "fuente": "Infobae",
-        "fecha": "Fri, 01 Jan 2027 23:41:44 +0000"
+        "fecha": "Fri, 01 Jan 2027 23:48:12 +0000"
       },
       {
         "titulo": "María Corina Machado llamó a una movilización mundial para reclamar elecciones presidenciales en Venezuela",
@@ -384,7 +384,7 @@
       {
         "titulo": "Donald Trump subió al 35% los aranceles a los autos de Canadá y reflotó la guerra comercial",
         "link": "https://www.c5n.com/mundo/donald-trump-subio-al-35-los-aranceles-los-autos-canada-y-refloto-la-guerra-comercial-n258620",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/3bf44e2d66a0b6b43a98ee0b6580450f/adjuntos/326/imagenes/000/420/0000420569/1200x675/smart/donald-trump-aranceles.png",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 19:47:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Año Nuevo en Tailandia: se meten dentro de ataúdes para alejar la mala suerte y atraer la prosperidad",
         "link": "https://www.c5n.com/mundo/ano-nuevo-tailandia-se-meten-dentro-ataudes-alejar-la-mala-suerte-y-atraer-la-prosperidad-n258619",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/d6ecd362437216bf5a4941f7c8ec70be/adjuntos/326/imagenes/000/420/0000420566/1200x675/smart/ritual-tailandia-ataudes.png",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 19:46:00 -0300"
       },
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "Una investigación de la UNLaM analiza cómo la IA podría optimizar el gasto público social",
+        "link": "https://www.ctys.com.ar/una-investigacion-de-la-unlam-analiza-como-la-ia-podria-optimizar-el-gasto-publico-social/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 18 Dec 2026 17:08:46 +0000"
+      },
+      {
         "titulo": "Elon Musk explicó el bloqueo de Claude en sus empresas y minimizó su uso para entrenar a Grok",
         "link": "https://www.ambito.com/tecnologia/elon-musk-explico-el-bloqueo-claude-sus-empresas-y-minimizo-su-uso-entrenar-grok-n6361428",
         "imagen": "https://media.ambito.com/p/4a1794ae230fec17fa63a44bd0803865/adjuntos/239/imagenes/043/743/0043743446/1200x675/667x363:687x383/elon-musk.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
+        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
+      },
+      {
         "titulo": "De Elon Musk a Mark Zuckerberg y Sam Altman: los principales CEO de la IA darán explicaciones ante el Congreso de EEUU",
         "link": "https://www.ambito.com/tecnologia/de-elon-musk-mark-zuckerberg-y-sam-altman-los-principales-ceo-la-ia-daran-explicaciones-el-congreso-eeuu-n6360895",
         "imagen": "https://media.ambito.com/p/f17e5c16c74254a526f82dd7467b1fcd/adjuntos/239/imagenes/043/862/0043862835/1200x675/942x278:962x298/ceos-ia.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/409d1de932eaf099ac2970d00abd4097/adjuntos/326/imagenes/000/420/0000420083/1200x675/smart/grupos-whatsapp-imagen-creada-gemini.jpeg",
         "fuente": "C5N",
         "fecha": "Thu, 31 Dec 2026 10:52:00 -0300"
-      },
-      {
-        "titulo": "GTA: San Andreas se puede ejecutar en un Nintendo 3DS gracias a un port no oficial",
-        "link": "https://www.infobae.com/tecno/2027/01/01/gta-san-andreas-se-puede-ejecutar-en-un-nintendo-3ds-gracias-a-un-port-no-oficial/",
-        "imagen": "https://www.infobae.com/resizer/v2/V63FMTWHQVE7NCOL6DIJ2TSMNY.png?auth=2d36800d73f2ab868ca5e3a81231cafbd359918fa0319473086a26bf2a5a0721&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Fri, 01 Jan 2027 20:37:19 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -800,11 +800,11 @@
         "fecha": "Wed, 30 Dec 2026 19:32:00 -0300"
       },
       {
-        "titulo": "Estados Unidos lanzó una nueva ronda de ataques en Irán y se reportaron explosiones en varias ciudades",
-        "link": "https://www.eldia.com/el-mundo/estados-unidos-lanzo-una-nueva-ronda-de-ataques-en-iran-y-se-reportaron-explosiones-en-varias-ciudades-el-mundo_1798844919",
+        "titulo": "Estados Unidos movilizó equipo militar ofensivo cerca de Cuba ante una eventual segunda ola de ataques",
+        "link": "https://www.eldia.com/el-mundo/estados-unidos-movilizo-equipo-militar-ofensivo-cerca-de-cuba-ante-una-eventual-segunda-ola-de-ataques-el-mundo_1798845302",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 23:45:17 GMT"
+        "fecha": "Fri, 01 Jan 2027 23:15:13 GMT"
       },
       {
         "titulo": "Año Nuevo en La Plata: 15 alcoholemias positivas, cuatro aprehendidos y seis motos recuperadas",
@@ -828,11 +828,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "La inflación de 2026 cerraría en el 30,2%",
-        "link": "https://www.eldia.com/politica-y-economia/la-inflacion-de-2026-cerraria-en-el-30-2-politica-y-economia_1798844105",
+        "titulo": "Vecinos de Villa Elisa reclaman la falta de recolección de residuos no habituales desde hace tres meses",
+        "link": "https://www.eldia.com/la-ciudad/vecinos-de-villa-elisa-reclaman-la-falta-de-recoleccion-de-residuos-no-habituales-desde-hace-tres-meses-la-ciudad_1798844800",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 22:55:05 GMT"
+        "fecha": "Fri, 01 Jan 2027 23:06:40 GMT"
       },
       {
         "titulo": "Video: el Año Nuevo arrancó con un gran susto por un incendio en pleno Barrio Norte de La Plata",
@@ -856,11 +856,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "Pintado sigue en Unión y no vuelve a Juventud de Las Piedras",
-        "link": "https://www.eldia.com/deportes/pintado-sigue-en-union-y-no-vuelve-a-juventud-de-las-piedras-deportes_1798843848",
+        "titulo": "¿Wanda Nara hablaba de Evangelina Anderson cuando apuntó contra una vedette por Icardi?",
+        "link": "https://www.eldia.com/espectaculos/wanda-nara-hablaba-de-evangelina-anderson-cuando-apunto-contra-una-vedette-por-icardi-espectaculos_1798843953",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 22:50:48 GMT"
+        "fecha": "Fri, 01 Jan 2027 22:52:33 GMT"
       }
     ]
   }
