@@ -1,24 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "La contundente defensa de una figura del Atlético de Madrid a Julián Álvarez tras su frustrada venta al Barcelona: “Es maravilloso”",
-   "link": "https://www.infobae.com/deportes/2026/12/28/la-contundente-defensa-de-una-figura-del-atletico-de-madrid-a-julian-alvarez-tras-su-frustrada-venta-al-barcelona-es-maravilloso/",
-   "categoria": "deportes",
-   "cuando": "2026-12-28T22:02:50.493459+00:00"
-  },
-  {
-   "titulo": "OpenAI no llegaría a su meta de ingresos y habría perdido USD 13.500 millones en un trimestre",
-   "link": "https://www.infobae.com/tecno/2026/12/28/openai-no-llegaria-a-su-meta-de-ingresos-y-habria-perdido-usd-13500-millones-en-un-trimestre/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-28T22:03:14.171170+00:00"
-  },
-  {
-   "titulo": "Orsi-Gómez, la dupla que hizo historia en Platense, inició su segundo ciclo",
-   "link": "https://www.ole.com.ar/platense/favio-orsi-sergio-gomez-dupla-hizo-historia-inicio-segundo-ciclo-entrenadores-campeones-objetivos_0_7POfc2bXzy.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-28T22:03:38.728756+00:00"
-  },
   {
    "titulo": "Tegucigalpa podría recibir agua cada 12 días en 2027 ante caída de reservas",
    "link": "https://www.infobae.com/honduras/2026/12/28/tegucigalpa-podria-recibir-agua-cada-12-dias-en-2027-ante-caida-de-reservas/",
@@ -9318,6 +9300,12 @@
    "link": "https://www.c5n.com/sociedad/quien-era-el-turista-que-murio-mar-del-plata-caerse-un-murallon-n258613",
    "categoria": "policiales_actualidad",
    "cuando": "2027-01-01T22:02:55.606984+00:00"
+  },
+  {
+   "titulo": "Por fallas en el sistema operativo, hasta 350 millones de celulares Iphone están expuestos a hackeos",
+   "link": "https://www.c5n.com/tecnologia/por-fallas-el-sistema-operativo-350-millones-celulares-iphone-estan-expuestos-hackeos-n258611",
+   "categoria": "tecnologia",
+   "cuando": "2027-01-01T22:06:38.280461+00:00"
   }
  ]
 }
