@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T15:55:41.866973+00:00",
+  "actualizado": "2027-01-01T16:01:32.179709+00:00",
   "categorias": {
     "politica": [
       {
@@ -189,11 +189,11 @@
         "fecha": "Fri, 01 Jan 2027 08:46:01 +0000"
       },
       {
-        "titulo": "Leandro Paredes despidió el año y dejó una frase que ilusiona a los hinchas de Boca para el 2027",
-        "link": "https://www.c5n.com/deportes/leandro-paredes-despidio-el-ano-y-dejo-una-frase-que-ilusiona-los-hinchas-boca-el-2027-n258570",
+        "titulo": "Atento Boca: un grande de la Premier League busca a una de las jóvenes figuras del Xeneize",
+        "link": "https://www.c5n.com/deportes/atento-boca-un-grande-la-premier-league-busca-una-las-jovenes-figuras-del-xeneize-n258578",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 01 Jan 2027 11:28:00 -0300"
+        "fecha": "Fri, 01 Jan 2027 12:56:00 -0300"
       },
       {
         "titulo": "Estalló la crisis en Ferrari: la figura clave que amenaza con renunciar si contratan a Christian Horner",
@@ -210,6 +210,13 @@
         "fecha": "Fri, 01 Jan 2027 13:09:36 +0000"
       },
       {
+        "titulo": "¡Bomba! Manchester United pagaría U$S 20 millones por la joya de Boca Leonel Flores",
+        "link": "https://www.eldia.com/deportes/bomba-manchester-united-pagaria-u-s-20-millones-por-la-joya-de-boca-leonel-flores-deportes_1798818675",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Fri, 01 Jan 2027 15:51:15 GMT"
+      },
+      {
         "titulo": "Año Nuevo y los festejos de los jugadores de Gimnasia y Estudiantes",
         "link": "https://www.eldia.com/deportes/ano-nuevo-y-los-festejos-de-los-jugadores-de-gimnasia-y-estudiantes-deportes_1798818191",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Fri, 01 Jan 2027 12:07:05 GMT"
-      },
-      {
-        "titulo": "“Me rompió en mil pedazos”: el mensaje de Diego García tras conocerse la anulación de su condena",
-        "link": "https://www.eldia.com/deportes/me-rompio-en-mil-pedazos-el-mensaje-de-diego-garcia-tras-conocerse-la-anulacion-de-su-condena-deportes_1798754042",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Fri, 01 Jan 2027 11:12:19 GMT"
       },
       {
         "titulo": "Fue refuerzo en Estudiantes, jugó poco y podría irse a un grande",
@@ -312,7 +312,7 @@
       {
         "titulo": "Inundaciones en Corrientes: el río Paraná creció más de 8 metros y aumentan los evacuados",
         "link": "https://www.c5n.com/sociedad/inundaciones-corrientes-el-rio-parana-crecio-mas-8-metros-y-aumentan-los-evacuados-n258567",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/dbd601f334ad40c3686b1f8180ee93b7/adjuntos/326/imagenes/000/420/0000420386/1200x675/smart/corrientes-ina.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 11:24:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Hubo 26 heridos por quemaduras en los festejos por Año Nuevo en la Ciudad",
         "link": "https://www.c5n.com/sociedad/hubo-26-heridos-quemaduras-los-festejos-ano-nuevo-la-ciudad-n258568",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/dbce07fe4c59c3ecca5a862b6012ba55/adjuntos/326/imagenes/000/420/0000420387/1200x675/smart/hospital-del-quemado.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 11:16:00 -0300"
       },
