@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T19:01:48.550752+00:00",
+  "actualizado": "2027-01-01T19:05:43.377685+00:00",
   "categorias": {
     "politica": [
       {
@@ -210,6 +210,13 @@
         "fecha": "Fri, 01 Jan 2027 17:48:07 +0000"
       },
       {
+        "titulo": "Falleció a los 24 años Arthur Sales, el jugador brasileño accidentado en un entrenamiento",
+        "link": "https://www.eldia.com/deportes/fallecio-a-los-24-anos-arthur-sales-el-jugador-brasileno-accidentado-en-un-entrenamiento-deportes_1798829870",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Fri, 01 Jan 2027 18:57:50 GMT"
+      },
+      {
         "titulo": "Arzamendia fue presentado en su nuevo club tras despedirse de Estudiantes",
         "link": "https://www.eldia.com/deportes/arzamendia-fue-presentado-en-su-nuevo-club-tras-despedirse-de-estudiantes-deportes_1798829419",
         "imagen": "",
@@ -224,11 +231,11 @@
         "fecha": "Fri, 01 Jan 2027 18:51:23 GMT"
       },
       {
-        "titulo": "Gimnasia avanzó por la llegada de Alan Laprida",
-        "link": "https://www.eldia.com/deportes/gimnasia-avanzo-por-la-llegada-de-alan-laprida-deportes_1798822826",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Fri, 01 Jan 2027 17:00:30 GMT"
+        "titulo": "El video viral de Tomás Palacios y su fin de año a puro Estudiantes",
+        "link": "https://www.0221.com.ar/estudiantes/el-video-viral-tomas-palacios-y-su-fin-ano-puro-estudiantes-n139842",
+        "imagen": "https://media.0221.com.ar/p/f880cc3e7d316add4f7daa2ab878548b/adjuntos/357/imagenes/100/310/0100310401/1200x630/smart/tomas-palacios-ano-nuevo-estudiantes.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Fri, 01 Jan 2027 15:58:00 -0300"
       },
       {
         "titulo": "Gimnasia pone primera en Estancia Chica y comienza la pretemporada con muchas novedades",
@@ -245,13 +252,6 @@
         "fecha": "Fri, 01 Jan 2027 15:03:00 -0300"
       },
       {
-        "titulo": "Es fanático de Gimnasia y quedó a un paso de ser el sexto refuerzo del Lobo: ¿de quién se trata?",
-        "link": "https://www.0221.com.ar/es-fanatico-gimnasia-y-quedo-un-paso-ser-el-sexto-refuerzo-del-lobo-de-quien-se-trata-n139835",
-        "imagen": "https://media.0221.com.ar/p/65be5a37d23dd1d67d95d0d0cdfd416d/adjuntos/357/imagenes/100/310/0100310388/1200x630/792x344:812x364/alan-laprida-independiente.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Fri, 01 Jan 2027 13:29:00 -0300"
-      },
-      {
         "titulo": "El negocio detrás de los Golden State Warriors: venden el 7% por u$s700 millones",
         "link": "https://www.ambito.com/deportes/el-negocio-detras-los-golden-state-warriors-venden-el-7-us700-millones-n6360820",
         "imagen": "https://media.ambito.com/p/f6250953816e39daad742bba70e626e5/adjuntos/239/imagenes/043/862/0043862318/1200x675/smart/golden-state-warriors.jpg",
@@ -261,7 +261,7 @@
     ],
     "policiales_actualidad": [
       {
-        "titulo": "La Matanza: asesinaron a tiros a un policía de la Ciudad poco antes del brindis de Año Nuevo",
+        "titulo": "Isidro Casanova: mataron a tiros a un policía de la Ciudad poco antes del brindis de Año Nuevo",
         "link": "https://www.clarin.com/policiales/isidro-casanova-mataron-tiros-policia-ciudad-brindis-ano-nuevo_0_lhjaUewdB2.html",
         "imagen": "https://www.clarin.com/img/2027/01/01/bg8948FnH_1200x630__1.jpg",
         "fuente": "Clarín",
@@ -356,7 +356,7 @@
       {
         "titulo": "Cuba abrió la puerta a un diálogo con Estados Unidos pese a la escalada militar",
         "link": "https://www.c5n.com/mundo/cuba-abrio-la-puerta-un-dialogo-estados-unidos-pese-la-escalada-militar-n258587",
-        "imagen": "https://media.c5n.com/p/10d63a427f9891b151129f778c80e26b/adjuntos/326/imagenes/000/420/0000420442/1200x675/smart/diaz-canel-donald-trump.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 14:42:27 -0300"
       },
@@ -368,11 +368,11 @@
         "fecha": "Fri, 01 Jan 2027 15:21:19 +0000"
       },
       {
-        "titulo": "“Trump o Bukele, tomen el control” : El relato de una madre cubana entre la esperanza política y el miedo a un conflicto",
-        "link": "https://www.infobae.com/cuba/2027/01/01/trump-o-bukele-tomen-el-control-el-relato-de-una-madre-cubana-entre-la-esperanza-politica-y-el-miedo-a-un-conflicto/",
-        "imagen": "https://www.infobae.com/resizer/v2/FK7AL56H3VAN3ANP5PYN63UJUI.jpg?auth=75ce533d2a982e630613f2150b26d28e53f5f43cd8cb35c1d15c3153423e5f17&smart=true&width=1920&height=1089",
+        "titulo": "Manabí inicia 2027 bajo emergencia provincial tras la muerte de 34 personas por las lluvias en Ecuador",
+        "link": "https://www.infobae.com/america/america-latina/2027/01/01/manabi-inicia-2027-bajo-emergencia-provincial-tras-la-muerte-de-34-personas-por-las-lluvias-en-ecuador/",
+        "imagen": "https://www.infobae.com/resizer/v2/74KA56MPLNFRBEJBDPI5JY2WXQ.JPG?auth=a3d26a668a286480b42c7ea95f51474e62788cb5a08a9bbd452c1ac4404b90b1&smart=true&width=6000&height=4000",
         "fuente": "Infobae",
-        "fecha": "Fri, 01 Jan 2027 18:34:22 +0000"
+        "fecha": "Fri, 01 Jan 2027 18:59:15 +0000"
       },
       {
         "titulo": "Año Nuevo 2027: show de luces, drones y fuegos artificiales en todo el mundo",
@@ -396,11 +396,11 @@
         "fecha": "Fri, 01 Jan 2027 13:38:30 +0000"
       },
       {
-        "titulo": "Autoridades dominicanas interceptan un minibús con haitianos sin documentos durante un control nocturno",
-        "link": "https://www.infobae.com/republica-dominicana/2027/01/01/autoridades-dominicanas-interceptan-un-minibus-con-haitianos-sin-documentos-durante-un-control-nocturno/",
-        "imagen": "https://www.infobae.com/resizer/v2/KBZFYPUCHNDBQ7S2I3OTURF7RE.jpg?auth=46a5db48f4ad57be1f2376817d774953976c86e492ca2be75d074335359110ca&smart=true&width=5252&height=3501",
+        "titulo": "Ecuador interceptó un cargamento contaminado con cocaína que iba a Bélgica",
+        "link": "https://www.infobae.com/america/america-latina/2027/01/01/ecuador-intercepto-un-cargamento-contaminado-con-cocaina-que-iba-a-belgica/",
+        "imagen": "https://www.infobae.com/resizer/v2/XP27PBG2BVCVLJRS7GDHL5DFVY.webp?auth=96cd86627832fc73939f23c4d71452eaffc2c1cfa9a0474b07804ae122f360aa&smart=true&width=1200&height=675",
         "fuente": "Infobae",
-        "fecha": "Fri, 01 Jan 2027 18:32:19 +0000"
+        "fecha": "Fri, 01 Jan 2027 18:58:26 +0000"
       },
       {
         "titulo": "Cuba aseguró estar preparada para entablar conversaciones \"serias y responsables\" con EEUU",
@@ -412,7 +412,7 @@
       {
         "titulo": "Donald Trump pidió que la familia Castro abandone Cuba: \"Creo que se irán\"",
         "link": "https://www.c5n.com/mundo/donald-trump-pidio-que-la-familia-castro-abandone-cuba-creo-que-se-iran-n258560",
-        "imagen": "https://media.c5n.com/p/69bbea683f089e2d0aedc275b8836b04/adjuntos/326/imagenes/000/420/0000420376/1200x675/smart/donald-trump-raul-castro.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 09:16:00 -0300"
       },
@@ -424,11 +424,11 @@
         "fecha": "Fri, 01 Jan 2027 12:59:55 +0000"
       },
       {
-        "titulo": "Año Nuevo en Guatemala, un chalet destruido por un incendio en Escuintla: alerta de vecinos evitó una tragedia",
-        "link": "https://www.infobae.com/guatemala/2027/01/01/ano-nuevo-en-guatemala-un-chalet-destruido-por-un-incendio-en-escuintla-alerta-de-vecinos-evito-una-tragedia/",
-        "imagen": "https://www.infobae.com/resizer/v2/KI7ZCTMRBBGDFCPT7DAXVIAAKY.png?auth=554dd9451281d2c24de4331d904cbe1ce005eea6bf02df6d720cf79e6d109013&smart=true&width=1344&height=763",
+        "titulo": "Ecuador elevó a USD 500 el salario mínimo mensual",
+        "link": "https://www.infobae.com/america/america-latina/2027/01/01/ecuador-elevo-a-usd-500-el-salario-minimo-mensual/",
+        "imagen": "https://www.infobae.com/resizer/v2/FJN3QT4RRRD4BB5SWRQ77FQIH4.jpg?auth=c2ccf4cee11a336409fd03f9d1a04d3abcfeb15a9a41a515b4213caadfe8df0d&smart=true&width=5184&height=3456",
         "fuente": "Infobae",
-        "fecha": "Fri, 01 Jan 2027 18:28:40 +0000"
+        "fecha": "Fri, 01 Jan 2027 18:57:51 +0000"
       }
     ],
     "espectaculos": [
@@ -440,11 +440,11 @@
         "fecha": "Fri, 01 Jan 2027 14:36:51 -0300"
       },
       {
-        "titulo": "Wanda Nara reapareció tras el anuncio de casamiento de Mauro Icardi y la China Suárez: el llamativo detalle",
-        "link": "https://www.c5n.com/ratingcero/wanda-nara-reaparecio-el-anuncio-casamiento-mauro-icardi-y-la-china-suarez-el-llamativo-detalle-n258593",
+        "titulo": "Jimena Barón festejó Año Nuevo y le agradeció a Mari por donarle un riñón: \"Me salvaste la vida\"",
+        "link": "https://www.c5n.com/ratingcero/jimena-baron-festejo-ano-nuevo-y-le-agradecio-mari-donarle-un-rinon-me-salvaste-la-vida-n258580",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 01 Jan 2027 15:38:51 -0300"
+        "fecha": "Fri, 01 Jan 2027 16:00:00 -0300"
       },
       {
         "titulo": "Los nuevos Dumbledore, McGonagall, Snape y Hagrid: cómo entrar en un personaje que el público ya cree conocer",
@@ -468,11 +468,11 @@
         "fecha": "Fri, 01 Jan 2027 00:00:00 -0300"
       },
       {
-        "titulo": "Se casan la China Suárez y Mauro Icardi: el impactante precio del anillo de compromiso",
-        "link": "https://www.c5n.com/ratingcero/se-casan-la-china-suarez-y-mauro-icardi-el-impactante-precio-del-anillo-compromiso-n258594",
+        "titulo": "Wanda Nara reapareció tras el anuncio de casamiento de Mauro Icardi y la China Suárez: el llamativo detalle",
+        "link": "https://www.c5n.com/ratingcero/wanda-nara-reaparecio-el-anuncio-casamiento-mauro-icardi-y-la-china-suarez-el-llamativo-detalle-n258593",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 01 Jan 2027 15:25:00 -0300"
+        "fecha": "Fri, 01 Jan 2027 15:38:51 -0300"
       },
       {
         "titulo": "Qué hacer en Buenos Aires y en los centros turísticos el primer fin de semana del año: planes para disfrutar del viernes 1° al domingo 3, con recitales, teatro, cine, streaming y muestras",
@@ -496,11 +496,11 @@
         "fecha": "Thu, 31 Dec 2026 12:51:00 -0300"
       },
       {
-        "titulo": "La fuerte crítica de Fito Páez en Año Nuevo: \"Hay gente pasándola mal\"",
-        "link": "https://www.c5n.com/ratingcero/la-fuerte-critica-fito-paez-ano-nuevo-hay-gente-pasandola-mal-n258589",
+        "titulo": "Se casan la China Suárez y Mauro Icardi: el impactante precio del anillo de compromiso",
+        "link": "https://www.c5n.com/ratingcero/se-casan-la-china-suarez-y-mauro-icardi-el-impactante-precio-del-anillo-compromiso-n258594",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 01 Jan 2027 15:14:18 -0300"
+        "fecha": "Fri, 01 Jan 2027 15:25:00 -0300"
       },
       {
         "titulo": "Entre clásicos monumentales, la huella de Borges y la salida inesperada de Julio Bocca: cómo fue el año del Ballet del Teatro Colón",
@@ -533,11 +533,11 @@
         "fecha": "Thu, 31 Dec 2026 16:45:00 -0300"
       },
       {
-        "titulo": "Por qué Google cambió su logo hoy 1 de enero de 2027 y qué significado tiene",
-        "link": "https://www.infobae.com/tecno/2027/01/01/por-que-google-cambio-su-logo-hoy-1-de-enero-de-2027-y-que-significado-tiene/",
-        "imagen": "https://www.infobae.com/resizer/v2/A2JI6VPMVZHA5KJ4WGFUNRX7FQ.JPG?auth=710c5190868924afb11db9dcce90879717a2aecb628a3cdc197743487f7e918a&smart=true&width=5069&height=2852",
+        "titulo": "Dos robots Optimus de Elon Musk ya juegan fútbol como si fueran humanos",
+        "link": "https://www.infobae.com/tecno/2027/01/01/dos-robots-optimus-de-elon-musk-ya-juegan-futbol-como-si-fueran-humanos/",
+        "imagen": "https://www.infobae.com/resizer/v2/STQCKEHUANBQFDFUGJMYKQOMFU.png?auth=e7320893c67794c847f03b4842e6f89fa3bb1e45ef6e8c1b38cff33564e047b9&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Fri, 01 Jan 2027 18:10:46 +0000"
+        "fecha": "Fri, 01 Jan 2027 19:01:13 +0000"
       },
       {
         "titulo": "“Nunca me imaginé que trabajando en biología molecular iba a hacer algo que puede tener impacto directo en pacientes con una enfermedad hereditaria”",
@@ -545,13 +545,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
-      },
-      {
-        "titulo": "La Agencia CTyS-UNLaM participó de la Reunión Anual de Biociencias",
-        "link": "https://www.ctys.com.ar/divulgacion-cientifica-reunion-anual-biociencias/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 27 Nov 2026 17:43:40 +0000"
       },
       {
         "titulo": "Cuatro estados demandan a OpenAI, Google, Meta y otras empresas para frenar actividad \"ultrapeligrosa\" relacionada con la IA",
@@ -568,11 +561,11 @@
         "fecha": "Thu, 31 Dec 2026 10:52:00 -0300"
       },
       {
-        "titulo": "350 mensajes divertidos de Feliz Año 2027 por WhatsApp aunque sea tarde",
-        "link": "https://www.infobae.com/tecno/2027/01/01/350-mensajes-divertidos-de-feliz-ano-2027-por-whatsapp-aunque-sea-tarde/",
-        "imagen": "https://www.infobae.com/resizer/v2/GBQZCQPRZRFO5J2Q34KYJHNISM.png?auth=2a9c0decd8904e8b3f3752b2765f1b0f9e9289496161a28f5516ae2e3374e124&smart=true&width=2752&height=1536",
+        "titulo": "Por qué Google cambió su logo hoy 1 de enero de 2027 y qué significado tiene",
+        "link": "https://www.infobae.com/tecno/2027/01/01/por-que-google-cambio-su-logo-hoy-1-de-enero-de-2027-y-que-significado-tiene/",
+        "imagen": "https://www.infobae.com/resizer/v2/A2JI6VPMVZHA5KJ4WGFUNRX7FQ.JPG?auth=710c5190868924afb11db9dcce90879717a2aecb628a3cdc197743487f7e918a&smart=true&width=5069&height=2852",
         "fuente": "Infobae Tecno",
-        "fecha": "Fri, 01 Jan 2027 17:35:41 +0000"
+        "fecha": "Fri, 01 Jan 2027 18:10:46 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -580,13 +573,6 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
-      },
-      {
-        "titulo": "Día de la Soberanía Nacional: hallan una carta inédita de Lucio Mansilla escrita durante el combate de Punta Quebracho",
-        "link": "https://www.ctys.com.ar/dia-de-la-soberania-nacional-hallan-una-carta-inedita-de-lucio-mansilla-escrita-durante-el-combate-de-punta-quebracho/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 20 Nov 2026 18:41:08 +0000"
       },
       {
         "titulo": "Acuerdo de Prosperidad Tecnológica: qué lugar le asigna EEUU a la Argentina en la era de la IA",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/f6dd424e96bac3f81d2114480d2b08a3/adjuntos/326/imagenes/000/394/0000394050/1200x675/smart/hinchadas-boca-y-river.jpg",
         "fuente": "C5N",
         "fecha": "Wed, 30 Dec 2026 23:42:00 -0300"
+      },
+      {
+        "titulo": "350 mensajes divertidos de Feliz Año 2027 por WhatsApp aunque sea tarde",
+        "link": "https://www.infobae.com/tecno/2027/01/01/350-mensajes-divertidos-de-feliz-ano-2027-por-whatsapp-aunque-sea-tarde/",
+        "imagen": "https://www.infobae.com/resizer/v2/GBQZCQPRZRFO5J2Q34KYJHNISM.png?auth=2a9c0decd8904e8b3f3752b2765f1b0f9e9289496161a28f5516ae2e3374e124&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 01 Jan 2027 17:35:41 +0000"
+      },
+      {
+        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
+        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -742,20 +742,6 @@
         "fecha": "Fri, 01 Jan 2027 17:20:41 +0000"
       },
       {
-        "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
-        "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
-        "imagen": "https://www.infobae.com/resizer/v2/RG33F4NK7JCSVKJUYJHYNLG26A.png?auth=1f5957328b73df0e3020c92b5ecc4ad3efd57f80390277c0106886067a0a5b6c&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
-        "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
-        "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
-        "imagen": "https://www.infobae.com/resizer/v2/YIAKFVDMRZGYJOAGE4WIQCGGIY.png?auth=5782a99e681f1b50abe5173f2d0cbb34475ede20ef5f379e20dc8f14310be384&smart=true&width=2255&height=1268",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
         "titulo": "Injerto capilar: los errores que se deben evitar durante la recuperación y las señales que requieren atención médica",
         "link": "https://www.infobae.com/salud/2027/01/01/injerto-capilar-los-errores-que-se-deben-evitar-durante-la-recuperacion-y-las-senales-que-requieren-atencion-medica/",
         "imagen": "https://www.infobae.com/resizer/v2/65TADJ43VNDJVGN67QEFOAFBKE.jpeg?auth=4059a13bc38e5f1598112b0f9f0db97f557f7eb97ff4d6a61e8388fc435f7b87&smart=true&width=2720&height=1530",
@@ -773,6 +759,20 @@
         "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
         "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
         "imagen": "https://www.infobae.com/resizer/v2/JVJZRS2ZSNBHDOCT6CG5CEYSLQ.jpeg?auth=44b22411fe43f65af56d68de686910b5a9fe625f9ce3594293b389be77ef7003&smart=true&width=2720&height=1530",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
+        "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
+        "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
+        "imagen": "https://www.infobae.com/resizer/v2/RG33F4NK7JCSVKJUYJHYNLG26A.png?auth=1f5957328b73df0e3020c92b5ecc4ad3efd57f80390277c0106886067a0a5b6c&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
+        "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
+        "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
+        "imagen": "https://www.infobae.com/resizer/v2/YIAKFVDMRZGYJOAGE4WIQCGGIY.png?auth=5782a99e681f1b50abe5173f2d0cbb34475ede20ef5f379e20dc8f14310be384&smart=true&width=2255&height=1268",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       }
@@ -800,11 +800,11 @@
         "fecha": "Wed, 30 Dec 2026 19:32:00 -0300"
       },
       {
-        "titulo": "Ángela Leiva pasó de página y empezó el año blanqueando un nuevo amor",
-        "link": "https://www.eldia.com/espectaculos/angela-leiva-paso-de-pagina-y-empezo-el-ano-blanqueando-un-nuevo-amor-espectaculos_1798829815",
+        "titulo": "Falleció a los 24 años Arthur Sales, el jugador brasileño accidentado en un entrenamiento",
+        "link": "https://www.eldia.com/deportes/fallecio-a-los-24-anos-arthur-sales-el-jugador-brasileno-accidentado-en-un-entrenamiento-deportes_1798829870",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 19:00:36 GMT"
+        "fecha": "Fri, 01 Jan 2027 18:57:50 GMT"
       },
       {
         "titulo": "El 2027 arrancó en La Plata sin heridos por pirotecnia u otras causas vinculadas a los festejos de fin de año",
@@ -828,11 +828,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Un medio inglés eligió a Enzo Fernández como el “Villano del Año” por sus festejos ante Inglaterra",
-        "link": "https://www.eldia.com/deportes/un-medio-ingles-eligio-a-enzo-fernandez-como-el-villano-del-ano-por-sus-festejos-ante-inglaterra-deportes_1798829367",
+        "titulo": "Arzamendia fue presentado en su nuevo club tras despedirse de Estudiantes",
+        "link": "https://www.eldia.com/deportes/arzamendia-fue-presentado-en-su-nuevo-club-tras-despedirse-de-estudiantes-deportes_1798829419",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 18:51:23 GMT"
+        "fecha": "Fri, 01 Jan 2027 18:50:31 GMT"
       },
       {
         "titulo": "El primer nacimiento del 2027 en La Plata fue el de un bebé en el Hospital Gutiérrez",
@@ -856,11 +856,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "El millonario anillo que Icardi le regaló a la China Suárez: ¿otro palo para Wanda Nara?",
-        "link": "https://www.eldia.com/espectaculos/el-millonario-anillo-que-icardi-le-regalo-a-la-china-suarez-otro-palo-para-wanda-nara-espectaculos_1798828274",
+        "titulo": "El duro mensaje de Fito Páez contra los \"monstruos financieros\"",
+        "link": "https://www.eldia.com/espectaculos/fito-paez-llamo-a-ejercer-la-resistencia-y-ejercer-la-libertad-desde-el-lugar-mas-salvaje-espectaculos_1798829098",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 18:38:02 GMT"
+        "fecha": "Fri, 01 Jan 2027 18:49:43 GMT"
       }
     ]
   }
