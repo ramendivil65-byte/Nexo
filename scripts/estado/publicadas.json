@@ -1,18 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "X hará responsables a sus usuarios del contenido que publiquen con IA desde enero",
-   "link": "https://www.infobae.com/tecno/2026/12/28/x-hara-responsables-a-sus-usuarios-del-contenido-que-publiquen-con-ia-desde-enero/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-28T11:07:04.683616+00:00"
-  },
-  {
-   "titulo": "Qué aceite lleva la caja de cambios del auto: las diferencias entre manual, automática y CVT",
-   "link": "https://tn.com.ar/autos/novedades/2026/12/28/que-aceite-lleva-la-caja-de-cambios-del-auto-las-diferencias-entre-manual-automatica-y-cvt/",
-   "categoria": "autos",
-   "cuando": "2026-12-28T11:11:41.169279+00:00"
-  },
   {
    "titulo": "La quinta edición de la Media Maratón de La Plata ya tiene fecha confirmada",
    "link": "https://www.0221.com.ar/la-plata/la-quinta-edicion-la-media-maraton-la-plata-ya-tiene-fecha-confirmada-n139443",
@@ -10728,6 +10716,30 @@
    "link": "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-viernes-1-de-enero-de-2027_0_EydGmHrzVK.html",
    "categoria": "economia",
    "cuando": "2027-01-01T11:08:19.127445+00:00"
+  },
+  {
+   "titulo": "Entre clásicos monumentales, la huella de Borges y la salida inesperada de Julio Bocca: cómo fue el año del Ballet del Teatro Colón",
+   "link": "https://www.clarin.com/espectaculos/clasicos-monumentales-huella-borges-salida-inesperada-julio-bocca-ano-ballet-teatro-colon_0_xNh0O3pWzV.html",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-01T11:12:09.260814+00:00"
+  },
+  {
+   "titulo": "Tuvo que ver a tres familiares asesinados y ahora repudia que le bajen a 15 años la pena al autor de la masacre: \"Es una burla\"",
+   "link": "https://www.clarin.com/policiales/ver-familiares-asesinados-ahora-repudia-bajen-15-anos-pena-autor-masacre-burla_0_NZ44H1sMjC.html",
+   "categoria": "policiales_actualidad",
+   "cuando": "2027-01-01T11:12:32.438943+00:00"
+  },
+  {
+   "titulo": "Accidentes de tránsito en La Plata y la región: un muerto cada cinco días y una avenida trágica durante 2026",
+   "link": "https://www.0221.com.ar/la-plata/accidentes-transito-la-plata-y-la-region-un-muerto-cada-cinco-dias-y-una-avenida-tragica-2026-n139082",
+   "categoria": "local",
+   "cuando": "2027-01-01T11:12:56.007975+00:00"
+  },
+  {
+   "titulo": "La nueva historia de Marcelo Birmajer: En la misma carpa",
+   "link": "https://www.clarin.com/espectaculos/nueva-historia-marcelo-birmajer-misma-carpa_0_bizRc5CJyM.html",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-01T11:13:18.938440+00:00"
   }
  ]
 }
