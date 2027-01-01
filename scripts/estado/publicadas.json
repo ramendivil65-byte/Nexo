@@ -1,12 +1,6 @@
 {
- "siguiente": 4,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "El Gobierno encara la última semana de 2026 y se prepara para un enero electoral",
-   "link": "https://www.infobae.com/politica/2026/12/28/el-gobierno-encara-la-ultima-semana-de-2026-y-se-prepara-para-un-enero-electoral/",
-   "categoria": "politica",
-   "cuando": "2026-12-28T06:51:50.830141+00:00"
-  },
   {
    "titulo": "Fue el “jugador N°27” de Argentina en el título de Qatar 2022, pero lleva casi cuatro años sin jugar y otra vez quedaría libre",
    "link": "https://www.infobae.com/deportes/2026/12/28/fue-el-jugador-n27-de-argentina-en-el-titulo-de-qatar-2022-pero-lleva-casi-cuatro-anos-sin-jugar-y-otra-vez-quedaria-libre/",
@@ -10794,6 +10788,12 @@
    "link": "https://www.infobae.com/economia/2027/01/01/un-chiste-sobre-la-rusia-de-vladimir-putin-es-el-meme-mas-gracioso-de-ano-nuevo/",
    "categoria": "economia",
    "cuando": "2027-01-01T05:51:50.381379+00:00"
+  },
+  {
+   "titulo": "La emergencia por El Niño en Ecuador activa una red empresarial de donaciones para las familias damnificadas",
+   "link": "https://www.infobae.com/america/america-latina/2027/01/01/la-emergencia-por-el-nino-en-ecuador-activa-una-red-empresarial-de-donaciones-para-las-familias-damnificadas/",
+   "categoria": "internacional",
+   "cuando": "2027-01-01T06:52:07.417508+00:00"
   }
  ]
 }
