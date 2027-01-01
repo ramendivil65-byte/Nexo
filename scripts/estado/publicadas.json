@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "Brutal femicidio en La Plata: mató a una mujer a balazos, le confesó el crimen a su sobrino y se suicidó",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/brutal-femicidio-en-la-plata-mato-a-una-mujer-a-balazos-le-confeso-el-crimen-a-su-sobrino-y-se-suicido/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-28T22:22:23.433289+00:00"
-  },
-  {
-   "titulo": "Una familia de La Plata pide donantes de plaquetas para una beba internada en el Hospital de Niños",
-   "link": "https://www.0221.com.ar/la-plata/una-familia-la-plata-pide-donantes-plaquetas-una-beba-internada-el-hospital-ninos-n139651",
-   "categoria": "local",
-   "cuando": "2026-12-28T22:22:47.414632+00:00"
-  },
   {
    "titulo": "Villarruel: \"Hay una intencionalidad para que vayan presos los peronistas porque hasta ahora fueron los únicos\"",
    "link": "https://www.infobae.com/politica/2026/12/28/villarruel-hay-una-intencionalidad-para-que-vayan-presos-los-peronistas-porque-hasta-ahora-fueron-los-unicos/",
@@ -9276,6 +9264,18 @@
    "link": "https://www.infobae.com/deportes/2027/01/01/extrana-situacion-en-la-premier-league-un-futbolista-dejo-de-entrenarse-hace-13-dias-y-el-tecnico-confeso-que-no-sabe-donde-esta/",
    "categoria": "deportes",
    "cuando": "2027-01-01T22:22:14.963385+00:00"
+  },
+  {
+   "titulo": "Los senadores cobrarán hasta $13 millones por una suba en la paritaria legislativa: las escalas y la brecha con Diputados",
+   "link": "https://www.ambito.com/politica/los-senadores-cobraran-13-millones-una-suba-la-paritaria-legislativa-las-escalas-y-la-brecha-diputados-n6361737",
+   "categoria": "politica",
+   "cuando": "2027-01-01T22:27:04.457407+00:00"
+  },
+  {
+   "titulo": "Milei redobló sus acusaciones contra Villarruel tras el mensaje que la vice publicó por Año Nuevo con foco en la crisis laboral: \"Había una cómplice adentro\"",
+   "link": "https://www.clarin.com/politica/milei-redoblo-acusaciones-villarruel-mensaje-vice-publico-ano-nuevo-foco-crisis-laboral-complice-adentro_0_IzHxfjtczq.html",
+   "categoria": "politica",
+   "cuando": "2027-01-01T22:27:28.687548+00:00"
   }
  ]
 }
