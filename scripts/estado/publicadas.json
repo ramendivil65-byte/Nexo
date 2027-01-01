@@ -1,24 +1,6 @@
 {
- "siguiente": 1,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Si instalaste Claude Desktop, revisa tu PC ahora: tenía un módulo oculto que revisaba equipos",
-   "link": "https://www.infobae.com/tecno/2026/12/28/si-instalaste-claude-desktop-revisa-tu-pc-ahora-tenia-un-modulo-oculto-que-revisaba-equipos/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-28T23:12:10.184044+00:00"
-  },
-  {
-   "titulo": "El que avisa no traiciona, Trump II y la dictadura cubana",
-   "link": "https://www.infobae.com/america/opinion/2026/12/28/el-que-avisa-no-traiciona-trump-ii-y-la-dictadura-cubana/",
-   "categoria": "internacional",
-   "cuando": "2026-12-28T23:12:34.451057+00:00"
-  },
-  {
-   "titulo": "Las ventas en supermercados repuntaron en octubre, pero acumulan diez meses de caída interanual",
-   "link": "https://www.clarin.com/economia/ventas-supermercados-repuntaron-octubre-acumulan-meses-caida-interanual_0_smUkzprUZE.html",
-   "categoria": "economia",
-   "cuando": "2026-12-28T23:17:08.195865+00:00"
-  },
   {
    "titulo": "Maniobras con el dólar blue: uno por uno quiénes son los denunciados por el fiscal",
    "link": "https://www.clarin.com/politica/maniobras-dolar-blue-denunciados-fiscal_0_QBh9aqF5Jc.html",
@@ -9318,6 +9300,12 @@
    "link": "https://www.0221.com.ar/la-plata/ano-nuevo-la-plata-15-alcoholemias-positivas-cuatro-aprehendidos-y-seis-motos-recuperadas-n139852",
    "categoria": "local",
    "cuando": "2027-01-01T23:12:01.916730+00:00"
+  },
+  {
+   "titulo": "Ajustes en los salarios mínimos en Costa Rica comienzan a regir este 1 de enero: así quedaron los nuevos montos",
+   "link": "https://www.infobae.com/costa-rica/2027/01/01/ajustes-en-los-salarios-minimos-en-costa-rica-comienzan-a-regir-este-1-de-enero-asi-quedaron-los-nuevos-montos/",
+   "categoria": "internacional",
+   "cuando": "2027-01-01T23:17:37.299915+00:00"
   }
  ]
 }
