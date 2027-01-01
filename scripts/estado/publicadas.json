@@ -1,30 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 7,
  "publicadas": [
-  {
-   "titulo": "Por qué acostarse demasiado temprano puede dificultar el sueño incluso cuando estamos agotados",
-   "link": "https://www.infobae.com/salud/2026/12/28/por-que-acostarse-demasiado-temprano-puede-dificultar-el-sueno-incluso-cuando-estamos-agotados/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-28T09:07:02.830242+00:00"
-  },
-  {
-   "titulo": "La escarola, la hoja amarga que suma fibra y potasio con pocas calorías",
-   "link": "https://www.infobae.com/salud/2026/12/28/la-escarola-la-hoja-amarga-que-suma-fibra-y-potasio-con-pocas-calorias/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-28T09:07:26.197038+00:00"
-  },
-  {
-   "titulo": "Periostitis tibial: la lesión que puede afectar a uno de cada cinco corredores y los ejercicios que ayudan a aliviar el dolor",
-   "link": "https://www.infobae.com/salud/2026/12/28/periostitis-tibial-la-lesion-que-puede-afectar-a-uno-de-cada-cinco-corredores-y-los-ejercicios-que-ayudan-a-aliviar-el-dolor/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-28T09:07:50.739982+00:00"
-  },
-  {
-   "titulo": "El desayuno que combina yogur, nueces y fruta para cuidar el cerebro, el corazón y el intestino",
-   "link": "https://www.infobae.com/salud/2026/12/28/el-desayuno-que-combina-yogur-nueces-y-fruta-para-cuidar-el-cerebro-el-corazon-y-el-intestino/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-28T09:11:43.279428+00:00"
-  },
   {
    "titulo": "Leo Ponzio, íntimo, tras devolverle la alegría a River: \"No le tenía miedo a nada\"",
    "link": "https://www.clarin.com/deportes/leo-ponzio-intimo-devolverle-alegria-river-miedo_0_4bjExcFvx9.html",
@@ -10752,6 +10728,24 @@
    "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
    "categoria": "vida_sana",
    "cuando": "2027-01-01T09:07:47.105930+00:00"
+  },
+  {
+   "titulo": "Por qué el manganeso podría transformar las baterías de litio del futuro",
+   "link": "https://www.infobae.com/tecno/2027/01/01/por-que-el-manganeso-podria-transformar-las-baterias-de-litio-del-futuro/",
+   "categoria": "tecnologia",
+   "cuando": "2027-01-01T09:12:36.999583+00:00"
+  },
+  {
+   "titulo": "Injerto capilar: los errores que se deben evitar durante la recuperación y las señales que requieren atención médica",
+   "link": "https://www.infobae.com/salud/2027/01/01/injerto-capilar-los-errores-que-se-deben-evitar-durante-la-recuperacion-y-las-senales-que-requieren-atencion-medica/",
+   "categoria": "vida_sana",
+   "cuando": "2027-01-01T09:12:59.507314+00:00"
+  },
+  {
+   "titulo": "Qué relación existe entre IA y pensamiento crítico, según un metaanálisis",
+   "link": "https://www.infobae.com/tecno/2027/01/01/que-relacion-existe-entre-ia-y-pensamiento-critico-segun-un-metaanalisis/",
+   "categoria": "tecnologia",
+   "cuando": "2027-01-01T09:13:21.911561+00:00"
   }
  ]
 }
