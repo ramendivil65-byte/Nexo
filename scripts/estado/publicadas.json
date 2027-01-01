@@ -1,18 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "El año en que la tecnología se salió de control: escándalo de Nvidia, locura por GTA 6 y Apple con iPhone Duo",
-   "link": "https://www.infobae.com/tecno/2026/12/28/el-ano-en-que-la-tecnologia-se-salio-de-control-escandalo-de-nvidia-locura-por-gta-6-y-la-apuesta-de-apple-con-iphone-duo/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-28T20:56:44.431107+00:00"
-  },
-  {
-   "titulo": "Revelaron cuáles fueron los dos problemas que afectaron a Colapinto y Alpine durante 2026 en la Fórmula 1",
-   "link": "https://www.infobae.com/deportes/2026/12/28/revelaron-cuales-fueron-los-dos-problemas-que-afectaron-a-colapinto-y-alpine-durante-2026-en-la-formula-1/",
-   "categoria": "deportes",
-   "cuando": "2026-12-28T20:57:07.288439+00:00"
-  },
   {
    "titulo": "Qué revelaron las autopsias de los mellizos de un mes asesinados por su padre en Misiones",
    "link": "https://www.infobae.com/sociedad/policiales/2026/12/28/que-revelaron-las-autopsias-de-los-mellizos-de-un-mes-asesinados-por-su-padre-en-misiones/",
@@ -9270,6 +9258,12 @@
    "link": "https://www.clarin.com/mundo/fabricante-neumaticos-michelin-confirma-victima-ciberataque-puede-afectar-servicios_0_UTx2O1LJwL.html",
    "categoria": "internacional",
    "cuando": "2027-01-01T20:57:42.226605+00:00"
+  },
+  {
+   "titulo": "Así recibieron el 2027 los famosos argentinos: de blanco, con sus seres queridos y desde distintos rincones del mundo",
+   "link": "https://www.infobae.com/teleshow/2027/01/01/asi-recibieron-el-2027-los-famosos-vistieron-de-blanco-abrazaron-a-sus-seres-queridos-y-celebraron-el-comienzo-del-ano-desde-distintos-rincones-del-mundo/",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-01T21:02:30.954835+00:00"
   }
  ]
 }
