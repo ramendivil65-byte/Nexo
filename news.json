@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T19:40:52.567789+00:00",
+  "actualizado": "2027-01-01T19:45:55.693287+00:00",
   "categorias": {
     "politica": [
       {
@@ -210,6 +210,13 @@
         "fecha": "Fri, 01 Jan 2027 19:03:17 +0000"
       },
       {
+        "titulo": "VIDEO | “No tiene hinchas”: Flavio Azzaro volvió a apuntar contra Estudiantes y encendió la polémica",
+        "link": "https://www.eldia.com/deportes/no-tiene-hinchas-flavio-azzaro-volvio-a-apuntar-contra-estudiantes-y-encendio-la-polemica-deportes_1798832224",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Fri, 01 Jan 2027 19:38:59 GMT"
+      },
+      {
         "titulo": "Falleció a los 24 años Arthur Sales, el jugador brasileño accidentado en un entrenamiento",
         "link": "https://www.eldia.com/deportes/fallecio-a-los-24-anos-arthur-sales-el-jugador-brasileno-accidentado-en-un-entrenamiento-deportes_1798829870",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Fri, 01 Jan 2027 18:50:31 GMT"
-      },
-      {
-        "titulo": "Un medio inglés eligió a Enzo Fernández como el “Villano del Año” por sus festejos ante Inglaterra",
-        "link": "https://www.eldia.com/deportes/un-medio-ingles-eligio-a-enzo-fernandez-como-el-villano-del-ano-por-sus-festejos-ante-inglaterra-deportes_1798829367",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Fri, 01 Jan 2027 18:51:23 GMT"
       },
       {
         "titulo": "El sorpresivo mensaje de fin de año de Baltasar Rodríguez que hizo reaccionar a los hinchas de Racing",
@@ -356,7 +356,7 @@
       {
         "titulo": "Raúl Castro se pronunció por primera vez tras el ataque de Estados Unidos a Cuba: \"Saldremos adelante y venceremos\"",
         "link": "https://www.c5n.com/mundo/raul-castro-se-pronuncio-primera-vez-el-ataque-estados-unidos-cuba-saldremos-adelante-y-venceremos-n258599",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ac722c58cceb398391c77c8d007e0c10/adjuntos/326/imagenes/000/397/0000397117/1200x675/smart/raul-castro.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 16:35:00 -0300"
       },
@@ -384,7 +384,7 @@
       {
         "titulo": "Tres hombres murieron por el estallido de un artefacto explosivo durante los festejos de Año Nuevo",
         "link": "https://www.c5n.com/mundo/tres-hombres-murieron-el-estallido-un-artefacto-explosivo-los-festejos-ano-nuevo-n258596",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/42adf3b7c140886fe7073555640e75c7/adjuntos/326/imagenes/000/420/0000420512/1200x675/smart/explosion-y-muerte-brasil.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 16:18:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Cuba abrió la puerta a un diálogo con Estados Unidos pese a la escalada militar",
         "link": "https://www.c5n.com/mundo/cuba-abrio-la-puerta-un-dialogo-estados-unidos-pese-la-escalada-militar-n258587",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/10d63a427f9891b151129f778c80e26b/adjuntos/326/imagenes/000/420/0000420442/1200x675/smart/diaz-canel-donald-trump.jpg",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 14:42:27 -0300"
       },
@@ -800,11 +800,11 @@
         "fecha": "Wed, 30 Dec 2026 19:32:00 -0300"
       },
       {
-        "titulo": "Presentaron un recurso contra la absolución del exrugbier de San Luis acusado de abuso sexual en La Plata",
-        "link": "https://www.eldia.com/policiales/presentaron-un-recurso-contra-la-absolucion-del-exrugbier-de-san-luis-acusado-de-abuso-sexual-en-la-plata-policiales_1798831928",
+        "titulo": "VIDEO | “No tiene hinchas”: Flavio Azzaro volvió a apuntar contra Estudiantes y encendió la polémica",
+        "link": "https://www.eldia.com/deportes/no-tiene-hinchas-flavio-azzaro-volvio-a-apuntar-contra-estudiantes-y-encendio-la-polemica-deportes_1798832224",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 19:32:08 GMT"
+        "fecha": "Fri, 01 Jan 2027 19:38:59 GMT"
       },
       {
         "titulo": "El 2027 arrancó en La Plata sin heridos por pirotecnia u otras causas vinculadas a los festejos de fin de año",
@@ -828,11 +828,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Un motociclista resultó herido tras un choque en la Av. 520",
-        "link": "https://www.eldia.com/policiales/un-motociclista-resulto-herido-tras-un-choque-en-la-av-520-policiales_1798830261",
+        "titulo": "Se pudrió todo otra vez: la reacción de Tini Stoessel tras un picante posteo de su madre",
+        "link": "https://www.eldia.com/espectaculos/se-pudrio-todo-otra-vez-la-reaccion-de-tini-stoessel-tras-un-picante-posteo-de-su-madre-espectaculos_1798830415",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 19:04:21 GMT"
+        "fecha": "Fri, 01 Jan 2027 19:08:59 GMT"
       },
       {
         "titulo": "El primer nacimiento del 2027 en La Plata fue el de un bebé en el Hospital Gutiérrez",
@@ -856,11 +856,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "Ángela Leiva pasó de página y empezó el año blanqueando un nuevo amor",
-        "link": "https://www.eldia.com/espectaculos/angela-leiva-paso-de-pagina-y-empezo-el-ano-blanqueando-un-nuevo-amor-espectaculos_1798829815",
+        "titulo": "Falleció a los 24 años Arthur Sales, el jugador brasileño accidentado en un entrenamiento",
+        "link": "https://www.eldia.com/deportes/fallecio-a-los-24-anos-arthur-sales-el-jugador-brasileno-accidentado-en-un-entrenamiento-deportes_1798829870",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 19:00:36 GMT"
+        "fecha": "Fri, 01 Jan 2027 18:57:50 GMT"
       }
     ]
   }
