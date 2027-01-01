@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T11:10:54.021778+00:00",
+  "actualizado": "2027-01-01T11:15:53.209025+00:00",
   "categorias": {
     "politica": [
       {
@@ -777,16 +777,9 @@
     ],
     "vida_sana": [
       {
-        "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
-        "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
-        "imagen": "https://www.infobae.com/resizer/v2/RG33F4NK7JCSVKJUYJHYNLG26A.png?auth=1f5957328b73df0e3020c92b5ecc4ad3efd57f80390277c0106886067a0a5b6c&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
-        "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
-        "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
-        "imagen": "https://www.infobae.com/resizer/v2/YIAKFVDMRZGYJOAGE4WIQCGGIY.png?auth=5782a99e681f1b50abe5173f2d0cbb34475ede20ef5f379e20dc8f14310be384&smart=true&width=2255&height=1268",
+        "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
+        "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
+        "imagen": "https://www.infobae.com/resizer/v2/JVJZRS2ZSNBHDOCT6CG5CEYSLQ.jpeg?auth=44b22411fe43f65af56d68de686910b5a9fe625f9ce3594293b389be77ef7003&smart=true&width=2720&height=1530",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       },
@@ -805,27 +798,34 @@
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       },
       {
-        "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
-        "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
-        "imagen": "https://www.infobae.com/resizer/v2/JVJZRS2ZSNBHDOCT6CG5CEYSLQ.jpeg?auth=44b22411fe43f65af56d68de686910b5a9fe625f9ce3594293b389be77ef7003&smart=true&width=2720&height=1530",
+        "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
+        "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
+        "imagen": "https://www.infobae.com/resizer/v2/RG33F4NK7JCSVKJUYJHYNLG26A.png?auth=1f5957328b73df0e3020c92b5ecc4ad3efd57f80390277c0106886067a0a5b6c&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       },
       {
-        "titulo": "Empezar el Año Nuevo sin carga negativa: 5 claves para hacer un balance de 2026 más equilibrado",
-        "link": "https://www.infobae.com/salud/2027/01/01/empezar-el-ano-nuevo-sin-carga-negativa-5-claves-para-hacer-un-balance-de-2026-mas-equilibrado/",
-        "imagen": "https://www.infobae.com/resizer/v2/PISSPKE6U5DR3FUV2IH2WBU7NY.png?auth=f31ff3cd36f9e2dccc5f825e98732fb039c3bf15131d920398a8b58eef9ab75c&smart=true&width=2752&height=1536",
+        "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
+        "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
+        "imagen": "https://www.infobae.com/resizer/v2/YIAKFVDMRZGYJOAGE4WIQCGGIY.png?auth=5782a99e681f1b50abe5173f2d0cbb34475ede20ef5f379e20dc8f14310be384&smart=true&width=2255&height=1268",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
+        "titulo": "Por qué viajar ayuda a salir de la rutina y volver a mirar la vida con atención, según la psicología",
+        "link": "https://www.infobae.com/salud/2027/01/01/por-que-viajar-ayuda-a-salir-de-la-rutina-y-volver-a-mirar-la-vida-con-atencion-segun-la-psicologia/",
+        "imagen": "https://www.infobae.com/resizer/v2/DIA27TH6JZD73KCBRKMU4A5C7E.jpg?auth=b2bc4bf0a7e3c2203775af33f1bdc66d12e7642b348ee7eb193dc4ffa5a68b5f&smart=true&width=1456&height=816",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 01 Jan 2027 05:00:00 +0000"
       }
     ],
     "local": [
       {
-        "titulo": "Accidentes de tránsito en La Plata y la región: un muerto cada cinco días y una avenida trágica durante 2026",
-        "link": "https://www.0221.com.ar/la-plata/accidentes-transito-la-plata-y-la-region-un-muerto-cada-cinco-dias-y-una-avenida-tragica-2026-n139082",
-        "imagen": "https://media.0221.com.ar/p/5dbc636b56ddfe5daec75ee450c9fcae/adjuntos/357/imagenes/100/310/0100310178/1200x630/smart/08-accidentes-transito-1.jpg",
+        "titulo": "Cámara de frío, 42 lotes y calles internas: así será el Parque Agroalimentario que se instalará en La Plata",
+        "link": "https://www.0221.com.ar/la-plata/camara-frio-42-lotes-y-calles-internas-asi-sera-el-parque-agroalimentario-que-se-instalara-la-plata-n139792",
+        "imagen": "https://media.0221.com.ar/p/24c9d1660b90ad4036f45d1d08cc87f9/adjuntos/357/imagenes/100/310/0100310046/1200x630/smart/parque-agroalimentario.jpeg",
         "fuente": "0221",
-        "fecha": "Fri, 01 Jan 2027 08:05:00 -0300"
+        "fecha": "Fri, 01 Jan 2027 08:11:00 -0300"
       },
       {
         "titulo": "De la Luna al origen de la vida, los cinco hitos de la UNLP que marcaron el año",
@@ -849,11 +849,11 @@
         "fecha": "Fri, 01 Jan 2027 10:45:43 GMT"
       },
       {
-        "titulo": "Una conocida casa de ropa de La Plata anunció el cierre de otro de sus locales",
-        "link": "https://www.0221.com.ar/la-plata/una-conocida-casa-ropa-la-plata-anuncio-el-cierre-otro-sus-locales-n139818",
-        "imagen": "https://media.0221.com.ar/p/2e95f834079aa7cf5e5541516cd086ed/adjuntos/357/imagenes/100/293/0100293622/1200x630/1210x533:1230x553/local-ropa-mujeres-indumentaria.jpg",
+        "titulo": "Accidentes de tránsito en La Plata y la región: un muerto cada cinco días y una avenida trágica durante 2026",
+        "link": "https://www.0221.com.ar/la-plata/accidentes-transito-la-plata-y-la-region-un-muerto-cada-cinco-dias-y-una-avenida-tragica-2026-n139082",
+        "imagen": "https://media.0221.com.ar/p/5dbc636b56ddfe5daec75ee450c9fcae/adjuntos/357/imagenes/100/310/0100310178/1200x630/smart/08-accidentes-transito-1.jpg",
         "fuente": "0221",
-        "fecha": "Thu, 31 Dec 2026 18:53:00 -0300"
+        "fecha": "Fri, 01 Jan 2027 08:05:00 -0300"
       },
       {
         "titulo": "Dolor en la UNLP por la muerte de Elba Boggiano, docente y directora de la biblioteca museo de Exactas",
@@ -877,11 +877,11 @@
         "fecha": "Thu, 31 Dec 2026 23:13:13 GMT"
       },
       {
-        "titulo": "La atropelló un juez de La Plata y lleva casi 4 años reclamando que se haga justicia",
-        "link": "https://www.0221.com.ar/la-plata/atropellada-un-juez-la-plata-lleva-casi-cuatro-anos-reclamando-justicia-el-fantasma-la-impunidad-n139805",
-        "imagen": "https://media.0221.com.ar/p/7b034f186adda824d3bac69f6f67b913/adjuntos/357/imagenes/100/172/0100172603/1200x630/1579x733:1599x753/expedientes-y-tribunales-la-plata.jpg",
+        "titulo": "El año arrancó con un nuevo aumento del boleto de micros en La Plata y estos son los valores",
+        "link": "https://www.0221.com.ar/la-plata/el-ano-arranco-un-nuevo-aumento-del-boleto-micros-la-plata-y-estos-son-los-valores-n139811",
+        "imagen": "https://media.0221.com.ar/p/e2b229c358b2f7dfe3ab195c4380820d/adjuntos/357/imagenes/100/254/0100254255/1200x630/2106x1341:2126x1361/micros-linea-202-1.jpeg",
         "fuente": "0221",
-        "fecha": "Thu, 31 Dec 2026 16:14:00 -0300"
+        "fecha": "Fri, 01 Jan 2027 08:02:00 -0300"
       },
       {
         "titulo": "Dos científicas egresadas de la UNLP quedaron entre las 100 más influyentes del mundo",
