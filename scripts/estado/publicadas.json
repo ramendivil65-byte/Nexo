@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 2,
  "publicadas": [
-  {
-   "titulo": "El tenis internacional vuelve a la Argentina: tres torneos, dos circuitos y una misma sede",
-   "link": "https://www.infobae.com/deportes/tenis/2026/12/28/el-tenis-internacional-vuelve-a-la-argentina-tres-torneos-dos-circuitos-y-una-misma-sede/",
-   "categoria": "deportes",
-   "cuando": "2026-12-28T21:26:57.744291+00:00"
-  },
   {
    "titulo": "La Semana del Tenis, desde adentro: los detalles y las cifras del mega evento que reunió a toda la familia del deporte",
    "link": "https://www.infobae.com/deportes/tenis/2026/12/19/la-semana-del-tenis-desde-adentro-los-detalles-y-las-cifras-del-mega-evento-que-reunio-a-toda-la-familia-del-deporte/",
@@ -9300,6 +9294,12 @@
    "link": "https://www.infobae.com/teleshow/2027/01/01/la-desopilante-critica-de-dario-barassi-a-los-balances-de-fin-de-ano-no-tuvieron-nauseas/",
    "categoria": "espectaculos",
    "cuando": "2027-01-01T21:27:48.846290+00:00"
+  },
+  {
+   "titulo": "La Unión Europea prohibió las importaciones de gas natural licuado ruso: qué impacto tendrá en el mercado energético",
+   "link": "https://www.ambito.com/mundo/la-union-europea-prohibio-las-importaciones-gas-natural-licuado-ruso-que-impacto-tendra-el-mercado-energetico-n6361729",
+   "categoria": "politica",
+   "cuando": "2027-01-01T21:32:07.744530+00:00"
   }
  ]
 }
