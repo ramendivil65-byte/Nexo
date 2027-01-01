@@ -1,24 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "Caminar antes o después de comer: qué horario puede ayudar más a bajar de peso",
-   "link": "https://www.infobae.com/salud/2026/12/28/caminar-antes-o-despues-de-comer-que-horario-puede-ayudar-mas-a-bajar-de-peso/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-28T09:02:51.349099+00:00"
-  },
-  {
-   "titulo": "Ejercicios de piernas para ganar masa muscular en las pantorrillas: cuáles son los dos más efectivos",
-   "link": "https://www.infobae.com/salud/2026/12/28/ejercicios-de-piernas-para-ganar-masa-muscular-en-las-pantorrillas-cuales-son-los-dos-mas-efectivos/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-28T09:03:15.239857+00:00"
-  },
-  {
-   "titulo": "Cómo mantener el hábito de hacer ejercicio más allá de enero: las claves para no abandonar",
-   "link": "https://www.infobae.com/salud/2026/12/28/como-mantener-el-habito-de-hacer-ejercicio-mas-alla-de-enero-las-claves-para-no-abandonar/",
-   "categoria": "vida_sana",
-   "cuando": "2026-12-28T09:03:38.217065+00:00"
-  },
   {
    "titulo": "Por qué acostarse demasiado temprano puede dificultar el sueño incluso cuando estamos agotados",
    "link": "https://www.infobae.com/salud/2026/12/28/por-que-acostarse-demasiado-temprano-puede-dificultar-el-sueno-incluso-cuando-estamos-agotados/",
@@ -10752,6 +10734,24 @@
    "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/astronomos-proponen-que-un-planeta-similar-a-la-tierra-podria-esconderse-mas-alla-de-neptuno/",
    "categoria": "internacional",
    "cuando": "2027-01-01T09:03:28.819113+00:00"
+  },
+  {
+   "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
+   "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
+   "categoria": "vida_sana",
+   "cuando": "2027-01-01T09:07:00.417279+00:00"
+  },
+  {
+   "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
+   "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
+   "categoria": "vida_sana",
+   "cuando": "2027-01-01T09:07:24.126064+00:00"
+  },
+  {
+   "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
+   "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
+   "categoria": "vida_sana",
+   "cuando": "2027-01-01T09:07:47.105930+00:00"
   }
  ]
 }
