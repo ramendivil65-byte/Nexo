@@ -1,12 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "¿Quién está detrás del desvío de chips de Nvidia? Singapur suma a Megaspeed a la lista de imputados",
-   "link": "https://www.infobae.com/tecno/2026/12/28/quien-esta-detras-del-desvio-de-chips-de-nvidia-singapur-suma-a-megaspeed-a-la-lista-de-imputados/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-28T21:26:32.692105+00:00"
-  },
   {
    "titulo": "El tenis internacional vuelve a la Argentina: tres torneos, dos circuitos y una misma sede",
    "link": "https://www.infobae.com/deportes/tenis/2026/12/28/el-tenis-internacional-vuelve-a-la-argentina-tres-torneos-dos-circuitos-y-una-misma-sede/",
@@ -9288,6 +9282,24 @@
    "link": "https://www.infobae.com/sociedad/policiales/2027/01/01/nuestra-ultima-foto-minutos-antes-de-que-el-mundo-se-me-cayera-la-despedida-de-la-novia-del-policia-asesinado-en-la-matanza/",
    "categoria": "policiales_actualidad",
    "cuando": "2027-01-01T21:22:59.504786+00:00"
+  },
+  {
+   "titulo": "El Pata Medina y su hijo van otra vez a un juicio oral por lavado de dinero y extorsiones a empresarios de la construcción",
+   "link": "https://www.clarin.com/politica/pata-medina-hijo-van-vez-juicio-oral-lavado-dinero-extorsiones-empresarios-construccion_0_QT9g7QdLlA.html",
+   "categoria": "politica",
+   "cuando": "2027-01-01T21:27:02.744106+00:00"
+  },
+  {
+   "titulo": "Ni un cohete, ni un planeta ni una misión espacial: qué muestra la primera foto de la NASA en 2027",
+   "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/ni-un-cohete-ni-un-planeta-ni-una-mision-espacial-que-muestra-la-primera-foto-de-la-nasa-en-2027/",
+   "categoria": "internacional",
+   "cuando": "2027-01-01T21:27:25.512203+00:00"
+  },
+  {
+   "titulo": "La desopilante crítica de Darío Barassi a los balances de fin de año: “¿No tuvieron náuseas?”",
+   "link": "https://www.infobae.com/teleshow/2027/01/01/la-desopilante-critica-de-dario-barassi-a-los-balances-de-fin-de-ano-no-tuvieron-nauseas/",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-01T21:27:48.846290+00:00"
   }
  ]
 }
