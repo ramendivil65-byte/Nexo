@@ -1,12 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 1,
  "publicadas": [
-  {
-   "titulo": "La quinta edición de la Media Maratón de La Plata ya tiene fecha confirmada",
-   "link": "https://www.0221.com.ar/la-plata/la-quinta-edicion-la-media-maraton-la-plata-ya-tiene-fecha-confirmada-n139443",
-   "categoria": "local",
-   "cuando": "2026-12-28T11:12:05.644896+00:00"
-  },
   {
    "titulo": "Lanzan a Kicillof presidente antes que Kicillof: quién puso los carteles en las rutas",
    "link": "https://www.clarin.com/politica/lanzan-kicillof-presidente-kicillof-puso-carteles-rutas_0_Q0kwkLOCZ9.html",
@@ -10740,6 +10734,18 @@
    "link": "https://www.clarin.com/espectaculos/nueva-historia-marcelo-birmajer-misma-carpa_0_bizRc5CJyM.html",
    "categoria": "espectaculos",
    "cuando": "2027-01-01T11:13:18.938440+00:00"
+  },
+  {
+   "titulo": "Cámara de frío, 42 lotes y calles internas: así será el Parque Agroalimentario que se instalará en La Plata",
+   "link": "https://www.0221.com.ar/la-plata/camara-frio-42-lotes-y-calles-internas-asi-sera-el-parque-agroalimentario-que-se-instalara-la-plata-n139792",
+   "categoria": "local",
+   "cuando": "2027-01-01T11:17:05.127141+00:00"
+  },
+  {
+   "titulo": "El año arrancó con un nuevo aumento del boleto de micros en La Plata y estos son los valores",
+   "link": "https://www.0221.com.ar/la-plata/el-ano-arranco-un-nuevo-aumento-del-boleto-micros-la-plata-y-estos-son-los-valores-n139811",
+   "categoria": "local",
+   "cuando": "2027-01-01T11:17:27.962933+00:00"
   }
  ]
 }
