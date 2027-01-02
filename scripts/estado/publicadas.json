@@ -1,18 +1,6 @@
 {
- "siguiente": 0,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Aumenta el colectivo en la Provincia de Buenos Aires y en CABA: a cuánto llegará el boleto mínimo desde enero",
-   "link": "https://www.infobae.com/economia/2026/12/29/aumenta-el-colectivo-en-la-provincia-de-buenos-aires-y-en-caba-a-cuanto-llegara-el-boleto-minimo-desde-enero/",
-   "categoria": "economia",
-   "cuando": "2026-12-29T16:56:59.333485+00:00"
-  },
-  {
-   "titulo": "Ángel de Brito publicó un sugestivo mensaje sobre su futuro: a qué canal se va",
-   "link": "https://www.c5n.com/ratingcero/angel-brito-publico-un-sugestivo-mensaje-su-futuro-que-canal-se-va-n258339",
-   "categoria": "espectaculos",
-   "cuando": "2026-12-29T17:02:30.359995+00:00"
-  },
   {
    "titulo": "Windows 11 recupera el fondo de pantalla más recordado de Windows XP con dos imágenes gratuitas",
    "link": "https://www.infobae.com/tecno/2026/12/29/windows-11-recupera-el-fondo-de-pantalla-mas-recordado-de-windows-xp-con-dos-imagenes-gratuitas/",
@@ -7872,6 +7860,18 @@
    "link": "https://www.infobae.com/salud/2027/01/02/playa-bosque-o-montana-por-que-entrenar-al-aire-libre-puede-beneficiar-el-cerebro/",
    "categoria": "vida_sana",
    "cuando": "2027-01-02T16:57:46.867646+00:00"
+  },
+  {
+   "titulo": "Donald Trump publicó un mapa que muestra la magnitud de los ataques en todo Irán: 159 impactos en 27 provincias",
+   "link": "https://www.c5n.com/mundo/donald-trump-publico-un-mapa-que-muestra-la-magnitud-los-ataques-todo-iran-159-impactos-27-provincias-n258656",
+   "categoria": "internacional",
+   "cuando": "2027-01-02T17:02:42.411933+00:00"
+  },
+  {
+   "titulo": "Dabove, oficializado como nuevo DT de Unión",
+   "link": "https://www.ole.com.ar/union/dabove-nuevo-dt-union-oficializado_0_YZLufb5EpM.html",
+   "categoria": "deportes",
+   "cuando": "2027-01-02T17:03:07.569887+00:00"
   }
  ]
 }
