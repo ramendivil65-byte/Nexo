@@ -1,24 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "Casa Pulsar llevó regalos de Navidad a más de 80 chicos de Berisso con una campaña solidaria",
-   "link": "https://www.0221.com.ar/berisso/casa-pulsar-llevo-regalos-navidad-mas-80-chicos-berisso-una-campana-solidaria-n139653",
-   "categoria": "local",
-   "cuando": "2026-12-29T16:17:10.913880+00:00"
-  },
-  {
-   "titulo": "Carta de Milei a los obispos: destacó el efecto de la visita del papa León XIV y reivindicó el diálogo con la Iglesia",
-   "link": "https://www.infobae.com/politica/2026/12/29/carta-de-milei-a-los-obispos-destaco-el-efecto-de-la-visita-del-papa-leon-xiv-y-reivindico-el-dialogo-con-la-iglesia/",
-   "categoria": "politica",
-   "cuando": "2026-12-29T16:17:33.283211+00:00"
-  },
-  {
-   "titulo": "¿De qué murió Ana Gabriela Amato, la esposa de Julián Quiñones? Reportan hospitalización por desvanecimiento, sin causa oficial",
-   "link": "https://www.clarin.com/estados-unidos/murio-ana-gabriela-amato-esposa-julian-quinones-reportan-hospitalizacion-desvanecimiento-causa-oficial_0_k69M0NYSPw.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-29T16:17:56.691076+00:00"
-  },
   {
    "titulo": "Rating del lunes: con la eliminación de Karina Mazzocco, ¿MasterChef Celebrity pudo recuperar la punta?",
    "link": "https://www.clarin.com/espectaculos/rating-lunes-eliminacion-karina-mazzocco-masterchef-celebrity-pudo-recuperar-punta_0_5fGcV0cXrl.html",
@@ -7728,6 +7710,150 @@
    "link": "https://www.infobae.com/teleshow/2027/01/02/silvia-perez-y-su-hija-julieta-bal-recibieron-el-2027-a-pura-sensualidad-en-bikini-y-a-pleno-sol/",
    "categoria": "espectaculos",
    "cuando": "2027-01-02T01:41:47.324748+00:00"
+  },
+  {
+   "titulo": "Alerta de privacidad en Claude: la IA compartió datos de usuarios con otra empresa por error",
+   "link": "https://www.infobae.com/tecno/2027/01/02/alerta-de-privacidad-en-claude-la-ia-compartio-datos-de-usuarios-con-otra-empresa-por-error/",
+   "categoria": "tecnologia",
+   "cuando": "2027-01-02T16:22:01.626330+00:00"
+  },
+  {
+   "titulo": "Lo mejor de 2026 en TN Autos: tests, lanzamientos y viajes",
+   "link": "https://tn.com.ar/autos/novedades/2027/01/02/especial-fin-de-ano-en-tn-autos-este-domingo-los-mejores-tests-lanzamientos-y-viajes-de-2026/",
+   "categoria": "autos",
+   "cuando": "2027-01-02T16:22:25.651070+00:00"
+  },
+  {
+   "titulo": "Salvaje pelea vecinal en Chaco: golpeó a un chico de 16 años con un fierro en la cabeza y lo mató",
+   "link": "https://www.infobae.com/sociedad/policiales/2027/01/02/salvaje-pelea-vecinal-en-chaco-golpeo-a-un-chico-de-16-anos-con-un-fierro-en-la-cabeza-y-lo-mato/",
+   "categoria": "policiales_actualidad",
+   "cuando": "2027-01-02T16:22:49.043082+00:00"
+  },
+  {
+   "titulo": "Tres alimentos que pueden ayudar a aliviar el estreñimiento",
+   "link": "https://www.infobae.com/salud/2027/01/02/tres-alimentos-que-pueden-ayudar-a-aliviar-el-estrenimiento/",
+   "categoria": "vida_sana",
+   "cuando": "2027-01-02T16:23:12.684351+00:00"
+  },
+  {
+   "titulo": "Cuadrado, la app que muestra los horarios de los micros de La Plata en tiempo real y muchos no conocen",
+   "link": "https://www.0221.com.ar/la-plata/cuadrado-la-app-que-muestra-los-horarios-los-micros-la-plata-tiempo-real-y-muchos-no-conocen-n139864",
+   "categoria": "local",
+   "cuando": "2027-01-02T16:23:36.568856+00:00"
+  },
+  {
+   "titulo": "Pesa casi 10 toneladas y detona antes de tocar el suelo: cómo es la \"madre de todas las bombas\" utilizada por EEUU contra Irán",
+   "link": "https://www.ambito.com/mundo/pesa-casi-10-toneladas-y-detona-antes-tocar-el-suelo-como-es-la-madre-todas-las-bombas-utilizada-eeuu-contra-iran-n6361798",
+   "categoria": "politica",
+   "cuando": "2027-01-02T16:24:00.372451+00:00"
+  },
+  {
+   "titulo": "En una entrevista, Trump afirma que quiere la victoria sobre Irán, no un acuerdo",
+   "link": "https://www.clarin.com/new-york-times-international-weekly/entrevista-trump-afirma-quiere-victoria-iran-acuerdo_0_xgjmK3Oi4e.html",
+   "categoria": "internacional",
+   "cuando": "2027-01-02T16:24:23.700601+00:00"
+  },
+  {
+   "titulo": "Dólar hoy, dólar blue hoy: a cuánto cotiza el 2 de enero",
+   "link": "https://www.c5n.com/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotiza-el-2-enero-n258644",
+   "categoria": "economia",
+   "cuando": "2027-01-02T16:24:46.728039+00:00"
+  },
+  {
+   "titulo": "Racing volvió a las prácticas con tres viejos conocidos",
+   "link": "https://www.ole.com.ar/racing/racing-barros-schelotto-elordi-galvan-barrios_0_8ToKblpNRY.html",
+   "categoria": "deportes",
+   "cuando": "2027-01-02T16:25:10.393776+00:00"
+  },
+  {
+   "titulo": "Fueron pareja por cinco años, se separaron por una escandalosa infidelidad y ahora fueron vistos juntos en Punta del Este",
+   "link": "https://www.c5n.com/ratingcero/fueron-pareja-cinco-anos-se-separaron-una-escandalosa-infidelidad-y-ahora-fueron-vistos-juntos-punta-del-este-n258653",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-02T16:25:33.633721+00:00"
+  },
+  {
+   "titulo": "El estacionamiento medido ya funciona con horario de verano en toda la ciudad",
+   "link": "https://www.0221.com.ar/la-plata/el-estacionamiento-medido-ya-funciona-horario-verano-toda-la-ciudad-n139866",
+   "categoria": "local",
+   "cuando": "2027-01-02T16:25:57.617984+00:00"
+  },
+  {
+   "titulo": "El Gobierno reforzó la seguridad por la guerra en Medio Oriente y mantiene el nivel de alerta \"alto\"",
+   "link": "https://www.ambito.com/politica/el-gobierno-reforzo-la-seguridad-la-guerra-medio-oriente-y-mantiene-el-nivel-alerta-alto-n6361815",
+   "categoria": "politica",
+   "cuando": "2027-01-02T16:26:21.021832+00:00"
+  },
+  {
+   "titulo": "Ataque de Estados Unidos e Israel contra Irán: uno por uno, quiénes son los altos dirigentes asesinados en los bombardeos",
+   "link": "https://www.clarin.com/mundo/ataque-estados-unidos-israel-iran-altos-dirigentes-asesinados-bombardeos_0_y0nbXlNEH6.html",
+   "categoria": "internacional",
+   "cuando": "2027-01-02T16:26:43.670844+00:00"
+  },
+  {
+   "titulo": "Trump se enfrenta ante todo al lobby anti-China, no a los demócratas",
+   "link": "https://www.clarin.com/economia/trump-enfrenta-lobby-anti-china-democratas_0_YPTBMaEQ1H.html",
+   "categoria": "economia",
+   "cuando": "2027-01-02T16:27:06.916622+00:00"
+  },
+  {
+   "titulo": "Newell's puso la mira en Tomás Molina y Estudiantes deberá dar batalla para sumarlo",
+   "link": "https://www.0221.com.ar/estudiantes/newells-puso-la-mira-tomas-molina-y-estudiantes-debera-dar-batalla-sumarlo-n139868",
+   "categoria": "deportes",
+   "cuando": "2027-01-02T16:27:30.098520+00:00"
+  },
+  {
+   "titulo": "Bomba: Maia Reficco fue vista con un famoso deportista y amigo de su expareja Franco Colapinto",
+   "link": "https://www.c5n.com/ratingcero/bomba-maia-reficco-fue-vista-un-famoso-deportista-y-amigo-su-expareja-franco-colapinto-n258651",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-02T16:27:53.358969+00:00"
+  },
+  {
+   "titulo": "Alerta de seguridad para usuarios iPhone: cómo actualizar a iOS 27.3.1 y proteger tus datos",
+   "link": "https://www.infobae.com/tecno/2027/01/02/alerta-de-seguridad-para-usuarios-iphone-como-actualizar-a-ios-2731-y-proteger-tus-datos/",
+   "categoria": "tecnologia",
+   "cuando": "2027-01-02T16:28:16.915971+00:00"
+  },
+  {
+   "titulo": "Donald Trump revindicó la ofensiva contra Irán: \"No vamos a abandonar ninguna guerra\"",
+   "link": "https://www.ambito.com/mundo/donald-trump-el-ataque-iran-estados-unidos-finalmente-esta-respondiendo-n6361802",
+   "categoria": "internacional",
+   "cuando": "2027-01-02T16:28:40.119710+00:00"
+  },
+  {
+   "titulo": "Hackeo de tarjetas de crédito: ya se inició la reimpresión de más de un millón de plásticos",
+   "link": "https://www.infobae.com/economia/2027/01/02/hackeo-de-tarjetas-de-credito-ya-se-inicio-la-reimpresion-de-mas-de-un-millon-de-plasticos/",
+   "categoria": "economia",
+   "cuando": "2027-01-02T16:29:03.155878+00:00"
+  },
+  {
+   "titulo": "Cristian Medina rescindió con Botafogo y podría ser compañero de Messi en Inter Miami",
+   "link": "https://www.infobae.com/deportes/2027/01/02/cristian-medina-rescindio-con-botafogo-y-podria-ser-companero-de-messi-en-inter-miami/",
+   "categoria": "deportes",
+   "cuando": "2027-01-02T16:29:26.168580+00:00"
+  },
+  {
+   "titulo": "Confirmaron cuántos votos recibieron los muñecos de fin de año habilitados y cuál fue el ganador",
+   "link": "https://www.0221.com.ar/la-plata/confirmaron-cuantos-votos-recibieron-los-munecos-fin-ano-habilitados-y-cual-fue-el-ganador-n139860",
+   "categoria": "local",
+   "cuando": "2027-01-02T16:29:49.885481+00:00"
+  },
+  {
+   "titulo": "Qué ver en Netflix después del brindis: 5 películas cortas para arrancar el 2027 sin culpa",
+   "link": "https://www.ambito.com/que-ver-netflix-despues-del-brindis-5-peliculas-cortas-arrancar-el-2027-culpa-n6360997",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-02T16:30:13.756338+00:00"
+  },
+  {
+   "titulo": "Javier Milei, EN VIVO: en medio de la cautela oficial, el Presidente respaldó a Israel y cuestionó a Irán",
+   "link": "https://www.clarin.com/politica/javier-milei-vivo-medio-cautela-oficial-presidente-respaldo-israel-cuestiono-iran-pueda-tener-bomba-nuclear_0_q1iJVwgA8R.html",
+   "categoria": "politica",
+   "cuando": "2027-01-02T16:30:37.660273+00:00"
+  },
+  {
+   "titulo": "Cristina Cosentino y el presente de Las Leonas: del título en el Mundial al gran sueño olímpico de Los Ángeles",
+   "link": "https://www.c5n.com/deportes/cristina-cosentino-y-el-gran-presente-las-leonas-del-titulo-el-mundial-al-gran-sueno-olimpico-los-angeles-n257906",
+   "categoria": "deportes",
+   "cuando": "2027-01-02T16:31:01.046386+00:00"
   }
  ]
 }
