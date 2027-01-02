@@ -1,18 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 3,
  "publicadas": [
-  {
-   "titulo": "Gobierno de Estados Unidos recomienda a sus ciudadanos permanecer refugiados tras la operación militar cerca de La Habana",
-   "link": "https://www.infobae.com/cuba/2026/12/29/gobierno-de-estados-unidos-recomienda-a-sus-ciudadanos-permanecer-refugiados-tras-la-operacion-militar-cerca-de-la-habana/",
-   "categoria": "internacional",
-   "cuando": "2026-12-29T00:36:44.809270+00:00"
-  },
-  {
-   "titulo": "Denuncian que el régimen cubano presionó a trabajadores y estudiantes para asistir a la marcha de Díaz-Canel",
-   "link": "https://www.infobae.com/cuba/2026/12/29/denuncian-que-el-regimen-cubano-presiono-a-trabajadores-y-estudiantes-para-asistir-a-la-marcha-de-diaz-canel/",
-   "categoria": "internacional",
-   "cuando": "2026-12-29T00:41:54.652612+00:00"
-  },
   {
    "titulo": "Gobierno dominicano tiene un registro de 130 ciudadanos en Cuba, aunque investiga cuántos siguen en el país",
    "link": "https://www.infobae.com/republica-dominicana/2026/12/29/gobierno-dominicano-tiene-un-registro-de-130-ciudadanos-en-cuba-aunque-investiga-cuantos-siguen-en-el-pais/",
@@ -9300,6 +9288,24 @@
    "link": "https://www.ole.com.ar/velez/velez-gustavo-quinteros-carlos-bianchi-aniversario-126-idolos_0_NQTt9jXjRf.html",
    "categoria": "deportes",
    "cuando": "2027-01-02T00:32:40.046359+00:00"
+  },
+  {
+   "titulo": "Chocaron dos motos en una ruta en Córdoba durante Año Nuevo: un joven murió y otro perdió una pierna",
+   "link": "https://www.c5n.com/sociedad/chocaron-dos-motos-una-ruta-cordoba-ano-nuevo-un-joven-murio-y-otro-perdio-una-pierna-n258628",
+   "categoria": "policiales_actualidad",
+   "cuando": "2027-01-02T00:42:09.244221+00:00"
+  },
+  {
+   "titulo": "Tensión en Medio Oriente: Cancillería les pidió a los argentinos evitar viajes y extremar las precauciones en la región",
+   "link": "https://www.infobae.com/politica/2027/01/02/tension-en-medio-oriente-cancilleria-les-pidio-a-los-argentinos-evitar-viajes-y-extremar-las-precauciones-en-la-region/",
+   "categoria": "politica",
+   "cuando": "2027-01-02T00:42:32.464336+00:00"
+  },
+  {
+   "titulo": "El régimen iraní amenazó con una respuesta “inmediata y devastadora” contra EEUU e Israel tras los nuevos ataques conjuntos",
+   "link": "https://www.infobae.com/america/mundo/2027/01/02/el-regimen-irani-amenazo-con-una-respuesta-inmediata-y-devastadora-contra-eeuu-e-israel-tras-los-nuevos-ataques-conjuntos/",
+   "categoria": "internacional",
+   "cuando": "2027-01-02T00:42:55.517444+00:00"
   }
  ]
 }
