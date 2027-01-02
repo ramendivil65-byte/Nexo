@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T00:05:44.992667+00:00",
+  "actualizado": "2027-01-02T00:10:54.769720+00:00",
   "categorias": {
     "politica": [
       {
@@ -15,13 +15,6 @@
         "imagen": "https://www.clarin.com/img/2026/12/30/xl-ub8AVP_1200x630__1.jpg",
         "fuente": "Clarín",
         "fecha": "Fri, 01 Jan 2027 21:06:02 +0000"
-      },
-      {
-        "titulo": "Irán respondió con misiles a la ofensiva conjunta de EEUU e Israel, que entró en \"alerta máxima\"",
-        "link": "https://www.ambito.com/mundo/iran-respondio-misiles-la-ofensiva-conjunta-eeuu-e-israel-que-entro-alerta-maxima-n6361745",
-        "imagen": "https://media.ambito.com/p/c3f84a7e924e42a6d39d16e41cc953c9/adjuntos/239/imagenes/043/396/0043396417/iran-eeuu.jpg",
-        "fuente": "Ámbito Mundo",
-        "fecha": "Fri, 01 Jan 2027 21:01:00 -0300"
       },
       {
         "titulo": "Manuel Adorni: la causa por evasión continuará en enero tras la habilitación de la feria judicial",
@@ -59,13 +52,6 @@
         "fecha": "Fri, 01 Jan 2027 20:47:43 +0000"
       },
       {
-        "titulo": "EEUU e Israel lanzaron nuevos ataques contra Irán: reportan explosiones en varias ciudades",
-        "link": "https://www.ambito.com/mundo/eeuu-e-israel-lanzaron-nuevos-ataques-contra-iran-reportan-explosiones-seis-ciudades-n6361742",
-        "imagen": "https://media.ambito.com/p/e5b59e99f4770089fafa629a0d2716aa/adjuntos/239/imagenes/043/868/0043868309/1200x675/smart/iran.png",
-        "fuente": "Ámbito Mundo",
-        "fecha": "Fri, 01 Jan 2027 20:58:00 -0300"
-      },
-      {
         "titulo": "Javier Milei volvió a hablar de Pedro Rosemblat y lo diferenció de \"ratas sucias e inmundas\"",
         "link": "https://www.c5n.com/politica/javier-milei-volvio-hablar-pedro-rosemblat-y-lo-diferencio-ratas-sucias-e-inmundas-n258585",
         "imagen": "",
@@ -85,6 +71,20 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Fri, 01 Jan 2027 20:02:58 +0000"
+      },
+      {
+        "titulo": "Javier Milei prometió ganar las elecciones sin \"plan platita\" y afirmó que la economía puede crecer hasta 8% anual",
+        "link": "https://www.ambito.com/politica/javier-milei-prometio-ganar-las-elecciones-plan-platita-y-proyecto-un-crecimiento-el-8-anual-n6361643",
+        "imagen": "https://media.ambito.com/p/97ee578d2e9f08ef1f2014b7cb4b6723/adjuntos/239/imagenes/043/767/0043767895/1200x675/smart/javier-milei-captura.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Fri, 01 Jan 2027 10:54:00 -0300"
+      },
+      {
+        "titulo": "Milei redobló sus acusaciones contra Villarruel tras el mensaje que la vice publicó por Año Nuevo con foco en la crisis laboral: \"Había una cómplice adentro\"",
+        "link": "https://www.clarin.com/politica/milei-redoblo-acusaciones-villarruel-mensaje-vice-publico-ano-nuevo-foco-crisis-laboral-complice-adentro_0_IzHxfjtczq.html",
+        "imagen": "https://www.clarin.com/img/2027/01/01/jkvPztvyA_1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Fri, 01 Jan 2027 20:03:36 +0000"
       }
     ],
     "economia": [
@@ -270,7 +270,7 @@
       {
         "titulo": "Un nene de 10 años murió electrocutado al treparse a un techo para buscar una pelota",
         "link": "https://www.c5n.com/sociedad/un-nene-10-anos-murio-electrocutado-al-treparse-un-techo-buscar-una-pelota-n258623",
-        "imagen": "https://media.c5n.com/p/f81556f2625399b05918ca06e056f762/adjuntos/326/imagenes/000/420/0000420575/1200x675/smart/nene-pelota-electrocutado-san-luis.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 20:28:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Quién era el turista que murió en Mar del Plata tras caerse de un murallón",
         "link": "https://www.c5n.com/sociedad/quien-era-el-turista-que-murio-mar-del-plata-caerse-un-murallon-n258613",
-        "imagen": "https://media.c5n.com/p/99295a222f568ae77fb926a154bd02c0/adjuntos/326/imagenes/000/420/0000420559/1200x675/smart/fernando-chiappero.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 18:54:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Tragedia en Año Nuevo: murió una joven en Santa Fe tras el vuelco de un auto en una ruta",
         "link": "https://www.c5n.com/sociedad/tragedia-ano-nuevo-murio-una-joven-santa-fe-el-vuelco-un-auto-una-ruta-n258607",
-        "imagen": "https://media.c5n.com/p/2bb44c67a006f6421e4a27e1f661b58d/adjuntos/326/imagenes/000/420/0000420549/1200x675/smart/santa-fe-accidente.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Fri, 01 Jan 2027 18:08:00 -0300"
       },
@@ -346,13 +346,6 @@
       }
     ],
     "internacional": [
-      {
-        "titulo": "Irán respondió con misiles a la ofensiva conjunta de EEUU e Israel, que entró en \"alerta máxima\"",
-        "link": "https://www.ambito.com/mundo/iran-respondio-misiles-la-ofensiva-conjunta-eeuu-e-israel-que-entro-alerta-maxima-n6361745",
-        "imagen": "https://media.ambito.com/p/c3f84a7e924e42a6d39d16e41cc953c9/adjuntos/239/imagenes/043/396/0043396417/iran-eeuu.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Fri, 01 Jan 2027 21:01:00 -0300"
-      },
       {
         "titulo": "EE.UU. e Israel lanzaron nuevos ataques contra Irán: reportan explosiones en al menos seis ciudades",
         "link": "https://www.c5n.com/mundo/eeuu-e-israel-lanzaron-nuevos-ataques-contra-iran-reportan-explosiones-al-menos-seis-ciudades-n258626",
@@ -368,18 +361,11 @@
         "fecha": "Fri, 01 Jan 2027 20:59:53 +0000"
       },
       {
-        "titulo": "Fuerzas de seguridad incautan medicamentos presuntamente falsificados en el mercado La Terminal de Guatemala",
-        "link": "https://www.infobae.com/guatemala/2027/01/02/fuerzas-de-seguridad-incautan-medicamentos-presuntamente-falsificados-en-el-mercado-la-terminal-de-guatemala/",
-        "imagen": "https://www.infobae.com/resizer/v2/LIPXFPBESJA6LKQDL4LNXZG3F4.jpg?auth=c75a69bc692dcdb66764e3c1bbc64afe6cf4b0ebbb28f3d309d822a7f6d8a907&smart=true&width=1600&height=900",
+        "titulo": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
+        "link": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
+        "imagen": "https://www.infobae.com/resizer/v2/337P33B2MJEIVDM3TJPWW4ZUJA.jpg?auth=8168c0afb764f177873a8787e44ef58aeede4b7725623954181dbdb4f86808a0&smart=true&width=1920&height=1280",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 00:00:52 +0000"
-      },
-      {
-        "titulo": "EEUU e Israel lanzaron nuevos ataques contra Irán: reportan explosiones en varias ciudades",
-        "link": "https://www.ambito.com/mundo/eeuu-e-israel-lanzaron-nuevos-ataques-contra-iran-reportan-explosiones-seis-ciudades-n6361742",
-        "imagen": "https://media.ambito.com/p/e5b59e99f4770089fafa629a0d2716aa/adjuntos/239/imagenes/043/868/0043868309/1200x675/smart/iran.png",
-        "fuente": "Ámbito",
-        "fecha": "Fri, 01 Jan 2027 20:58:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 00:06:32 +0000"
       },
       {
         "titulo": "Donald Trump subió al 35% los aranceles a los autos de Canadá y reflotó la guerra comercial",
@@ -396,18 +382,11 @@
         "fecha": "Fri, 01 Jan 2027 20:30:10 +0000"
       },
       {
-        "titulo": "¿Qué reveló un medio nicaragüense sobre la salud de Daniel Ortega a 53 días sin apariciones públicas?",
-        "link": "https://www.infobae.com/nicaragua/2027/01/02/que-revelo-un-medio-nicaraguense-sobre-la-salud-de-daniel-ortega-a-53-dias-sin-apariciones-publicas/",
-        "imagen": "https://www.infobae.com/resizer/v2/HXQVOZVHVFEQFPPKSZ6QDCDALM.jpg?auth=825e3aea884d75852b359f3f75d0630d0062c4e9c6d00fcf62ff0b59f9bde8e5&smart=true&width=790&height=450",
+        "titulo": "Murió a los 82 años António Damásio, el neurocientífico que explicó por qué las emociones son clave para tomar decisiones",
+        "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/murio-a-los-82-anos-antonio-damasio-el-neurocientifico-que-explico-por-que-las-emociones-son-clave-para-tomar-decisiones/",
+        "imagen": "https://www.infobae.com/resizer/v2/J4DV3TVRYJD3HAMLDYJV32I6PA.jpg?auth=202d3967cb5b20a71978d2ce3d0e593b7802303fe17be528dec3c61adb186cfd&smart=true&width=4368&height=2912",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 00:00:48 +0000"
-      },
-      {
-        "titulo": "Donald Trump defendió la nueva ofensiva de EEUU e Israel contra Irán y los acusó de impulsar el terrorismo",
-        "link": "https://www.ambito.com/iran-lanzo-misiles-contra-israel-que-entro-alerta-maxima-la-ofensiva-conjunta-eeuu-n6361743",
-        "imagen": "https://media.ambito.com/p/28f12dbb556d48932a2ed135ef5bc4cb/adjuntos/239/imagenes/043/867/0043867601/1200x675/683x126:703x146/donald-trump.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Fri, 01 Jan 2027 20:38:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 00:02:03 +0000"
       },
       {
         "titulo": "Año Nuevo en Tailandia: se meten dentro de ataúdes para alejar la mala suerte y atraer la prosperidad",
@@ -424,11 +403,32 @@
         "fecha": "Fri, 01 Jan 2027 19:12:22 +0000"
       },
       {
-        "titulo": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
-        "link": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/",
-        "imagen": "https://www.infobae.com/resizer/v2/337P33B2MJEIVDM3TJPWW4ZUJA.jpg?auth=8168c0afb764f177873a8787e44ef58aeede4b7725623954181dbdb4f86808a0&smart=true&width=1920&height=1280",
+        "titulo": "Fuerzas de seguridad incautan medicamentos presuntamente falsificados en el mercado La Terminal de Guatemala",
+        "link": "https://www.infobae.com/guatemala/2027/01/02/fuerzas-de-seguridad-incautan-medicamentos-presuntamente-falsificados-en-el-mercado-la-terminal-de-guatemala/",
+        "imagen": "https://www.infobae.com/resizer/v2/LIPXFPBESJA6LKQDL4LNXZG3F4.jpg?auth=c75a69bc692dcdb66764e3c1bbc64afe6cf4b0ebbb28f3d309d822a7f6d8a907&smart=true&width=1600&height=900",
         "fuente": "Infobae",
-        "fecha": "Fri, 01 Jan 2027 23:55:52 +0000"
+        "fecha": "Sat, 02 Jan 2027 00:00:52 +0000"
+      },
+      {
+        "titulo": "Díaz-Canel advirtió que la Revolución Cubana está \"bajo las peores amenazas y riesgos\" tras el ataque de EE.UU",
+        "link": "https://www.c5n.com/mundo/diaz-canel-advirtio-que-la-revolucion-cubana-esta-bajo-las-peores-amenazas-y-riesgos-el-ataque-eeuu-n258603",
+        "imagen": "https://media.c5n.com/p/8975d6f76791efbcc99afc2293706794/adjuntos/326/imagenes/000/416/0000416662/1200x675/smart/diaz-canel.jpg",
+        "fuente": "C5N",
+        "fecha": "Fri, 01 Jan 2027 17:12:00 -0300"
+      },
+      {
+        "titulo": "Cuba admite que construía drones, pero la CIA descarta que fuera un peligro para EE.UU.",
+        "link": "https://www.clarin.com/mundo/cuba-admite-construia-drones-cia-descarta-peligro-eeuu_0_9cN2oF4XAI.html",
+        "imagen": "https://www.clarin.com/img/2027/01/01/pStAkTB2__1200x630__1.jpg",
+        "fuente": "Clarín",
+        "fecha": "Fri, 01 Jan 2027 18:51:07 +0000"
+      },
+      {
+        "titulo": "¿Qué reveló un medio nicaragüense sobre la salud de Daniel Ortega a 53 días sin apariciones públicas?",
+        "link": "https://www.infobae.com/nicaragua/2027/01/02/que-revelo-un-medio-nicaraguense-sobre-la-salud-de-daniel-ortega-a-53-dias-sin-apariciones-publicas/",
+        "imagen": "https://www.infobae.com/resizer/v2/HXQVOZVHVFEQFPPKSZ6QDCDALM.jpg?auth=825e3aea884d75852b359f3f75d0630d0062c4e9c6d00fcf62ff0b59f9bde8e5&smart=true&width=790&height=450",
+        "fuente": "Infobae",
+        "fecha": "Sat, 02 Jan 2027 00:00:48 +0000"
       }
     ],
     "espectaculos": [
@@ -828,11 +828,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Estados Unidos lanzó una nueva ronda de ataques en Irán y se reportaron explosiones en varias ciudades",
+        "titulo": "EEUU lanzó una nueva ronda de ataques en Irán y se reportaron explosiones en varias ciudades",
         "link": "https://www.eldia.com/el-mundo/estados-unidos-lanzo-una-nueva-ronda-de-ataques-en-iran-y-se-reportaron-explosiones-en-varias-ciudades-el-mundo_1798844919",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Fri, 01 Jan 2027 23:45:31 GMT"
+        "fecha": "Sat, 02 Jan 2027 00:07:17 GMT"
       },
       {
         "titulo": "Video: el Año Nuevo arrancó con un gran susto por un incendio en pleno Barrio Norte de La Plata",
