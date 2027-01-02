@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T11:05:41.435984+00:00",
+  "actualizado": "2027-01-02T11:10:51.687998+00:00",
   "categorias": {
     "politica": [
       {
@@ -372,7 +372,7 @@
         "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
         "imagen": "https://www.infobae.com/resizer/v2/QAIPIXG3WNBENMBHJED2YO56W4.JPG?auth=1bfc8d395d903fc2939f2edaafa8ec640fdbb3a43da2ad8d56ec514d34e1848a&smart=true&width=5500&height=3667",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 10:50:19 +0000"
+        "fecha": "Sat, 02 Jan 2027 11:03:56 +0000"
       },
       {
         "titulo": "Donald Trump defendió la nueva ofensiva de EEUU e Israel contra Irán y los acusó de impulsar el terrorismo",
@@ -547,6 +547,13 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
+        "titulo": "Una investigación de la UNLaM analiza cómo la IA podría optimizar el gasto público social",
+        "link": "https://www.ctys.com.ar/una-investigacion-de-la-unlam-analiza-como-la-ia-podria-optimizar-el-gasto-publico-social/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 18 Dec 2026 17:08:46 +0000"
+      },
+      {
         "titulo": "Elon Musk explicó el bloqueo de Claude en sus empresas y minimizó su uso para entrenar a Grok",
         "link": "https://www.ambito.com/tecnologia/elon-musk-explico-el-bloqueo-claude-sus-empresas-y-minimizo-su-uso-entrenar-grok-n6361428",
         "imagen": "https://media.ambito.com/p/4a1794ae230fec17fa63a44bd0803865/adjuntos/239/imagenes/043/743/0043743446/1200x675/667x363:687x383/elon-musk.jpg",
@@ -575,6 +582,13 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
+        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
+        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
+      },
+      {
         "titulo": "De Elon Musk a Mark Zuckerberg y Sam Altman: los principales CEO de la IA darán explicaciones ante el Congreso de EEUU",
         "link": "https://www.ambito.com/tecnologia/de-elon-musk-mark-zuckerberg-y-sam-altman-los-principales-ceo-la-ia-daran-explicaciones-el-congreso-eeuu-n6360895",
         "imagen": "https://media.ambito.com/p/f17e5c16c74254a526f82dd7467b1fcd/adjuntos/239/imagenes/043/862/0043862835/1200x675/942x278:962x298/ceos-ia.jpg",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/409d1de932eaf099ac2970d00abd4097/adjuntos/326/imagenes/000/420/0000420083/1200x675/smart/grupos-whatsapp-imagen-creada-gemini.jpeg",
         "fuente": "C5N",
         "fecha": "Thu, 31 Dec 2026 10:52:00 -0300"
-      },
-      {
-        "titulo": "¿Vas a hacer una videollamada con los Reyes Magos? Esto debes revisar antes de instalar una app",
-        "link": "https://www.infobae.com/tecno/2027/01/01/vas-a-hacer-una-videollamada-con-los-reyes-magos-esto-debes-revisar-antes-de-instalar-una-app/",
-        "imagen": "https://www.infobae.com/resizer/v2/7JU24KWD2JCJPFT56LVHHDZ3BY.png?auth=afb8a9f6ab402dc9860aea24b4f6957de074e7ec9f7f72a071a6f2715d01305d&smart=true&width=1920&height=1080",
-        "fuente": "Infobae Tecno",
-        "fecha": "Fri, 01 Jan 2027 21:02:29 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -800,11 +800,11 @@
         "fecha": "Wed, 30 Dec 2026 19:32:00 -0300"
       },
       {
-        "titulo": "Las ofertas en El Nene para este fin de semana",
-        "link": "https://www.eldia.com/marcasytendencias/2026-5-9-4-0-0-las-ofertas-en-el-nene-para-este-fin-de-semana-marcasytendencias",
+        "titulo": "Sol y temperatura agradable este sábado en La Plata: ¿cómo sigue el tiempo?",
+        "link": "https://www.eldia.com/la-ciudad/sol-y-temperatura-agradable-este-sabado-en-la-plata-como-sigue-el-tiempo-la-ciudad_1798885414",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 02 Jan 2027 02:09:48 GMT"
+        "fecha": "Sat, 02 Jan 2027 10:24:00 GMT"
       },
       {
         "titulo": "El comercio de La Plata lleva 3 años de caída y la crisis ya golpea a más sectores de la economía",
@@ -828,11 +828,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Puntapié inicial para el Lobo en un año clave",
-        "link": "https://www.eldia.com/deportes/el-lobo-mete-primera-con-seis-incorporaciones-deportes_1798841331",
+        "titulo": "Milei dijo que ganará pero sin ningún “plan platita”",
+        "link": "https://www.eldia.com/politica-y-economia/milei-salio-en-vivo-en-ano-nuevo-vaticino-menos-inflacion-y-crecimiento-en-2027-politica-y-economia_1798813707",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 02 Jan 2027 06:55:34 GMT"
+        "fecha": "Sat, 02 Jan 2027 05:14:40 GMT"
       },
       {
         "titulo": "Las obras de La Plata y la región que quedan pendientes tras ser excluidas por el Gobierno de Javier Milei",
@@ -856,11 +856,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "Espera por Miramón y Pintado sigue en Unión",
-        "link": "https://www.eldia.com/deportes/espera-por-miramon-y-pintado-sigue-en-union-deportes_1798866018",
+        "titulo": "Magallán y Zuculini están lejos en los números",
+        "link": "https://www.eldia.com/deportes/magallan-y-zuculini-estan-lejos-en-los-numeros-deportes_1798866078",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 02 Jan 2027 06:56:23 GMT"
+        "fecha": "Sat, 02 Jan 2027 06:55:52 GMT"
       }
     ]
   }
