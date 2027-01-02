@@ -1,12 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 4,
  "publicadas": [
-  {
-   "titulo": "Gobierno dominicano tiene un registro de 130 ciudadanos en Cuba, aunque investiga cuántos siguen en el país",
-   "link": "https://www.infobae.com/republica-dominicana/2026/12/29/gobierno-dominicano-tiene-un-registro-de-130-ciudadanos-en-cuba-aunque-investiga-cuantos-siguen-en-el-pais/",
-   "categoria": "internacional",
-   "cuando": "2026-12-29T01:02:19.943127+00:00"
-  },
   {
    "titulo": "“Era mi sueño que él me leyera”: la emoción de la niña que le escribió a Messi para que ayude a los evacuados en Corrientes",
    "link": "https://www.infobae.com/deportes/2026/12/29/era-mi-sueno-que-el-me-leyera-la-emocion-de-la-nina-que-le-escribio-a-messi-para-que-ayude-a-los-evacuados-en-corrientes/",
@@ -9336,6 +9330,12 @@
    "link": "https://www.clarin.com/mundo/alemania-esconde-secretos-militares-temor-ultraderecha-llegue-poder-filtre-informacion-rusia_0_aiGFuFgkM4.html",
    "categoria": "internacional",
    "cuando": "2027-01-02T00:57:01.840325+00:00"
+  },
+  {
+   "titulo": "Fraude digital: la Inteligencia Artificial ejecutará el 95% de los ataques este año",
+   "link": "https://www.clarin.com/economia/fraude-digital-inteligencia-artificial-ejecutara-95-ataques-ano_0_OSm5NmlXOX.html",
+   "categoria": "economia",
+   "cuando": "2027-01-02T01:06:45.673735+00:00"
   }
  ]
 }
