@@ -1,12 +1,6 @@
 {
- "siguiente": 5,
+ "siguiente": 10,
  "publicadas": [
-  {
-   "titulo": "El Niño avanza por Argentina: ya son más de 20.000 los evacuados por las inundaciones",
-   "link": "https://www.c5n.com/sociedad/el-nino-avanza-argentina-ya-son-mas-20000-los-evacuados-las-inundaciones-n258340",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-29T17:32:24.182107+00:00"
-  },
   {
    "titulo": "La Iglesia pidió profundizar el diálogo con el Gobierno y evitar la confrontación política en el año electoral",
    "link": "https://www.ambito.com/politica/la-iglesia-pidio-profundizar-el-dialogo-el-gobierno-y-evitar-la-confrontacion-el-ano-electoral-n6360628",
@@ -7818,6 +7812,24 @@
    "link": "https://www.ole.com.ar/river-plate/gonzalo-montiel-cumpleanos-visita-especial-manseros-santiaguenos_0_4UG52kAXN2.html",
    "categoria": "deportes",
    "cuando": "2027-01-02T17:33:05.921076+00:00"
+  },
+  {
+   "titulo": "Chaco bajo el agua: más de 4.000 personas tuvieron que abandonar sus hogares por las inundaciones",
+   "link": "https://www.c5n.com/sociedad/chaco-el-agua-mas-4000-personas-tuvieron-que-abandonar-sus-hogares-las-inundaciones-n258658",
+   "categoria": "policiales_actualidad",
+   "cuando": "2027-01-02T17:36:42.510295+00:00"
+  },
+  {
+   "titulo": "Luto en la literatura: murió una famosa poeta a los 94 años",
+   "link": "https://www.c5n.com/sociedad/luto-la-literatura-murio-una-famosa-poeta-los-94-anos-n258655",
+   "categoria": "policiales_actualidad",
+   "cuando": "2027-01-02T17:37:05.963524+00:00"
+  },
+  {
+   "titulo": "Alerta por hackeo masivo: cómo descubrir si bloquearon tu tarjeta de crédito",
+   "link": "https://www.c5n.com/sociedad/alerta-hackeo-masivo-como-descubrir-si-bloquearon-tu-tarjeta-credito-n258647",
+   "categoria": "policiales_actualidad",
+   "cuando": "2027-01-02T17:37:29.219747+00:00"
   }
  ]
 }
