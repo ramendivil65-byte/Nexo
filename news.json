@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T17:50:52.935745+00:00",
+  "actualizado": "2027-01-02T17:56:05.398548+00:00",
   "categorias": {
     "politica": [
       {
@@ -21,7 +21,7 @@
         "link": "https://www.ambito.com/mundo/medio-oriente-iran-estados-unidos-israel-petroleo-guerra-ormuz-bloqueo-ultimo-momento-en-vivo-2-enero",
         "imagen": "",
         "fuente": "Ámbito Mundo",
-        "fecha": "Sat, 02 Jan 2027 13:53:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 14:53:00 -0300"
       },
       {
         "titulo": "Tras el ataque de EEUU a Irán, el Gobierno reforzó los controles y la seguridad de \"objetivos sensibles\"",
@@ -210,6 +210,13 @@
         "fecha": "Sat, 02 Jan 2027 17:18:51 +0000"
       },
       {
+        "titulo": "Gimnasia comenzó la pretemporada",
+        "link": "https://www.eldia.com/deportes/gimnasia-comenzo-la-pretemporada-deportes_1798912166",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sat, 02 Jan 2027 17:49:26 GMT"
+      },
+      {
         "titulo": "Puntapié inicial para el Lobo en un año clave",
         "link": "https://www.eldia.com/deportes/el-lobo-mete-primera-con-seis-incorporaciones-deportes_1798841331",
         "imagen": "",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sat, 02 Jan 2027 06:55:52 GMT"
-      },
-      {
-        "titulo": "Espera por Miramón y Pintado sigue en Unión",
-        "link": "https://www.eldia.com/deportes/espera-por-miramon-y-pintado-sigue-en-union-deportes_1798866018",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sat, 02 Jan 2027 06:56:23 GMT"
       },
       {
         "titulo": "Gimnasia comenzó la pretemporada en Estancia Chica con un esperado regreso",
@@ -270,7 +270,7 @@
       {
         "titulo": "Chaco bajo el agua: más de 4.000 personas tuvieron que abandonar sus hogares por las inundaciones",
         "link": "https://www.c5n.com/sociedad/chaco-el-agua-mas-4000-personas-tuvieron-que-abandonar-sus-hogares-las-inundaciones-n258658",
-        "imagen": "https://media.c5n.com/p/5ba7789fa97f31bd57a852154498d332/adjuntos/326/imagenes/000/420/0000420698/1200x675/smart/puerto-vilelas-municipio-2-1-27.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 14:28:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Luto en la literatura: murió una famosa poeta a los 94 años",
         "link": "https://www.c5n.com/sociedad/luto-la-literatura-murio-una-famosa-poeta-los-94-anos-n258655",
-        "imagen": "https://media.c5n.com/p/60bab3a8c8da86fbf9e76eac62709581/adjuntos/326/imagenes/000/420/0000420697/1200x675/smart/luto-la-literatura.jpeg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 14:19:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Alerta por hackeo masivo: cómo descubrir si bloquearon tu tarjeta de crédito",
         "link": "https://www.c5n.com/sociedad/alerta-hackeo-masivo-como-descubrir-si-bloquearon-tu-tarjeta-credito-n258647",
-        "imagen": "https://media.c5n.com/p/2f05990d9a01d94687e8ed78ee3ec9ce/adjuntos/326/imagenes/000/420/0000420368/1200x675/smart/tarjeta-credito-computadora-celular.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 11:58:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Inminente arribo de un tormentón con granizo que bajará las temperaturas a 14°: a qué hora llega",
         "link": "https://www.c5n.com/sociedad/inminente-arribo-un-tormenton-granizo-que-bajara-las-temperaturas-14-que-hora-llega-n258642",
-        "imagen": "https://media.c5n.com/p/c78dc8a63f58343baf636577621cefdb/adjuntos/326/imagenes/000/413/0000413483/tormentas-buenos-aires.jpg",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 08:51:00 -0300"
       },
@@ -351,21 +351,21 @@
         "link": "https://www.ambito.com/mundo/medio-oriente-iran-estados-unidos-israel-petroleo-guerra-ormuz-bloqueo-ultimo-momento-en-vivo-2-enero",
         "imagen": "",
         "fuente": "Ámbito",
-        "fecha": "Sat, 02 Jan 2027 13:53:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 14:53:00 -0300"
       },
       {
-        "titulo": "Así fue el aterrizaje de emergencia del avión de JetBlue en el aeropuerto de Fort Lauderdale",
-        "link": "https://www.c5n.com/mundo/asi-fue-el-aterrizaje-emergencia-del-avion-jetblue-el-aeropuerto-fort-lauderdale-n258657",
-        "imagen": "https://media.c5n.com/p/a13509994880e11953370121181e6889/adjuntos/326/imagenes/000/420/0000420673/1200x675/smart/avion.jpg",
+        "titulo": "Gritos, llanto y desesperación: así fue el aterrizaje de emergencia desde adentro del avión",
+        "link": "https://www.c5n.com/mundo/gritos-llanto-y-desesperacion-asi-fue-el-aterrizaje-emergencia-adentro-del-avion-n258659",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sat, 02 Jan 2027 14:08:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 14:53:00 -0300"
       },
       {
-        "titulo": "Ataques masivos y un final incierto",
-        "link": "https://www.clarin.com/new-york-times-international-weekly/ataques-masivos-final-incierto_0_QJnsOMYItS.html",
-        "imagen": "https://www.clarin.com/img/2027/01/02/R0pWFjJd__1200x630__1.jpg",
+        "titulo": "Con guerras aquí y allá, Donald Trump construye un mundo en caos para recibir al nuevo liderazgo demócrata en el Congreso",
+        "link": "https://www.clarin.com/mundo/guerras-alla-donald-trump-construye-mundo-caos-recibir-nuevo-liderazgo-democrata-congreso_0_SQppcc2iFl.html",
+        "imagen": "https://www.clarin.com/img/2027/01/02/PJWb-QbAG_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 02 Jan 2027 14:08:49 +0000"
+        "fecha": "Sat, 02 Jan 2027 15:25:18 +0000"
       },
       {
         "titulo": "Guerra en Medio Oriente EN VIVO | Trump afirmó que los ataques contra Irán eclipsaron a los del año pasado y señaló: “No podemos abandonar esta guerra”",
@@ -382,18 +382,18 @@
         "fecha": "Sat, 02 Jan 2027 13:19:00 -0300"
       },
       {
-        "titulo": "Estados Unidos e Israel atacaron el búnker del líder supremo de Irán, Mojtaba Jameneí",
-        "link": "https://www.c5n.com/mundo/estados-unidos-israel-ataque-bombardeo-iran-donald-trump-sabado-2-enero-2027",
+        "titulo": "Así fue el aterrizaje de emergencia del avión de JetBlue en el aeropuerto de Fort Lauderdale",
+        "link": "https://www.c5n.com/mundo/asi-fue-el-aterrizaje-emergencia-del-avion-jetblue-el-aeropuerto-fort-lauderdale-n258657",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sat, 02 Jan 2027 13:58:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 14:08:00 -0300"
       },
       {
-        "titulo": "Entrevista con The New York Times: Trump afirma que quiere la victoria sobre Irán, no un acuerdo",
-        "link": "https://www.clarin.com/new-york-times-international-weekly/entrevista-trump-afirma-quiere-victoria-iran-acuerdo_0_xgjmK3Oi4e.html",
-        "imagen": "https://www.clarin.com/img/2027/01/02/uIHaQ_CNF_1200x630__1.jpg",
+        "titulo": "Ataques masivos y un final incierto",
+        "link": "https://www.clarin.com/new-york-times-international-weekly/ataques-masivos-final-incierto_0_QJnsOMYItS.html",
+        "imagen": "https://www.clarin.com/img/2027/01/02/R0pWFjJd__1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 02 Jan 2027 13:48:40 +0000"
+        "fecha": "Sat, 02 Jan 2027 14:08:49 +0000"
       },
       {
         "titulo": "Marvel superó los USD 4.390 millones en taquilla en 2026: cuáles fueron sus películas más exitosas",
@@ -410,18 +410,18 @@
         "fecha": "Sat, 02 Jan 2027 12:02:00 -0300"
       },
       {
-        "titulo": "Donald Trump publicó un mapa que muestra la magnitud de los ataques en todo Irán: 159 impactos en 27 provincias",
-        "link": "https://www.c5n.com/mundo/donald-trump-publico-un-mapa-que-muestra-la-magnitud-los-ataques-todo-iran-159-impactos-27-provincias-n258656",
-        "imagen": "https://media.c5n.com/p/9bcdca18d530a9fb369b62a2e4791bf3/adjuntos/326/imagenes/000/391/0000391706/1200x675/smart/donald-trump-enojado.jpg",
+        "titulo": "Estados Unidos e Israel atacaron el búnker del líder supremo de Irán, Mojtaba Jameneí",
+        "link": "https://www.c5n.com/mundo/estados-unidos-israel-ataque-bombardeo-iran-donald-trump-sabado-2-enero-2027",
+        "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sat, 02 Jan 2027 13:50:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 13:58:00 -0300"
       },
       {
-        "titulo": "Ataque de Estados Unidos e Israel contra Irán: uno por uno, quiénes son los altos dirigentes asesinados en los bombardeos",
-        "link": "https://www.clarin.com/mundo/ataque-estados-unidos-israel-iran-altos-dirigentes-asesinados-bombardeos_0_y0nbXlNEH6.html",
-        "imagen": "https://www.clarin.com/img/2027/01/02/xndq8HTf4_1200x630__1.jpg",
+        "titulo": "Entrevista con The New York Times: Trump afirma que quiere la victoria sobre Irán, no un acuerdo",
+        "link": "https://www.clarin.com/new-york-times-international-weekly/entrevista-trump-afirma-quiere-victoria-iran-acuerdo_0_xgjmK3Oi4e.html",
+        "imagen": "https://www.clarin.com/img/2027/01/02/uIHaQ_CNF_1200x630__1.jpg",
         "fuente": "Clarín",
-        "fecha": "Sat, 02 Jan 2027 13:40:45 +0000"
+        "fecha": "Sat, 02 Jan 2027 13:48:40 +0000"
       },
       {
         "titulo": "Danny Boyle estrena su película sobre el nacimiento del sensacionalismo y el camino al clickbait en el periodismo del siglo XXI",
@@ -454,11 +454,11 @@
         "fecha": "Sat, 02 Jan 2027 12:00:22 +0000"
       },
       {
-        "titulo": "Las vacaciones de Nicki Nicole con su novio luego de blanquear el romance: “¿Sos mi bebito o no?“",
-        "link": "https://www.infobae.com/teleshow/2027/01/02/las-vacaciones-de-nicki-nicole-con-su-nuevo-novio-luego-de-blanquear-el-romance-sos-mi-bebito-o-no/",
-        "imagen": "https://www.infobae.com/resizer/v2/ED6IDGCZVBATPEA375ADLKVI2I.png?auth=0fba2d175074c5b4e298e1cf13985399e122eee1bc15a6958c495564b82b5382&smart=true&width=1920&height=1080",
+        "titulo": "El hijo de Maxi López y Daniela Christiansson cumplió un año: las fotos del festejo y el guiño a la tradición sueca",
+        "link": "https://www.infobae.com/teleshow/2027/01/02/el-hijo-de-maxi-lopez-y-daniela-christiansson-cumplio-un-ano-las-fotos-del-festejo-y-el-guino-a-la-tradicion-sueca/",
+        "imagen": "https://www.infobae.com/resizer/v2/4XKWPUYQSRAZLAZYEVEGIFQ7OQ.jpg?auth=4712776a4df3ae06956b6ca93a9eca5f395b317e2b92919e2ff001773e27fe50&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 17:22:41 +0000"
+        "fecha": "Sat, 02 Jan 2027 17:52:48 +0000"
       },
       {
         "titulo": "Qué ver en Netflix después del brindis: 5 películas cortas para arrancar el 2027 sin culpa",
@@ -482,11 +482,11 @@
         "fecha": "Sat, 02 Jan 2027 10:02:21 +0000"
       },
       {
-        "titulo": "A 25 años de su boda secreta, Natalia Oreiro y Ricardo Mollo regresaron con su hijo a la isla donde sellaron su amor",
-        "link": "https://www.infobae.com/teleshow/2027/01/02/a-25-anos-de-su-boda-secreta-natalia-oreiro-y-ricardo-mollo-regresaron-con-su-hijo-a-la-isla-donde-sellaron-su-amor/",
-        "imagen": "https://www.infobae.com/resizer/v2/27ROYW77KZDV7AAK52V2PAODIA.jpg?auth=36ce6a6865b1b9ab6b6142dccbdb9c596779d35b158fc5a9ce0ae721c2792cc3&smart=true&width=3264&height=1836",
+        "titulo": "Las vacaciones de Nicki Nicole con su novio luego de blanquear el romance: “¿Sos mi bebito o no?“",
+        "link": "https://www.infobae.com/teleshow/2027/01/02/las-vacaciones-de-nicki-nicole-con-su-nuevo-novio-luego-de-blanquear-el-romance-sos-mi-bebito-o-no/",
+        "imagen": "https://www.infobae.com/resizer/v2/ED6IDGCZVBATPEA375ADLKVI2I.png?auth=0fba2d175074c5b4e298e1cf13985399e122eee1bc15a6958c495564b82b5382&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 15:10:38 +0000"
+        "fecha": "Sat, 02 Jan 2027 17:22:41 +0000"
       },
       {
         "titulo": "Estrenos 2027: las 10 películas y las 10 series más esperadas en cines y streaming",
@@ -510,11 +510,11 @@
         "fecha": "Sat, 02 Jan 2027 10:02:21 +0000"
       },
       {
-        "titulo": "Álvaro Navia debutó en Carlos Paz y cuenta el secreto de sus 20 años con Vanina Escudero: “Renovamos el amor a diario”",
-        "link": "https://www.infobae.com/teleshow/2027/01/02/alvaro-navia-debuto-en-carlos-paz-y-cuenta-el-secreto-de-sus-20-anos-con-vanina-escudero-renovamos-el-amor-a-diario/",
-        "imagen": "https://www.infobae.com/resizer/v2/3TOBQ6557RA3FCKHRUMSAJGOBE.jpg?auth=f10a0a7308b57f91f924eafc4cf48b3a3916a0647f559f37944b94b61eaf1fe1&smart=true&width=1920&height=1280",
+        "titulo": "A 25 años de su boda secreta, Natalia Oreiro y Ricardo Mollo regresaron con su hijo a la isla donde sellaron su amor",
+        "link": "https://www.infobae.com/teleshow/2027/01/02/a-25-anos-de-su-boda-secreta-natalia-oreiro-y-ricardo-mollo-regresaron-con-su-hijo-a-la-isla-donde-sellaron-su-amor/",
+        "imagen": "https://www.infobae.com/resizer/v2/27ROYW77KZDV7AAK52V2PAODIA.jpg?auth=36ce6a6865b1b9ab6b6142dccbdb9c596779d35b158fc5a9ce0ae721c2792cc3&smart=true&width=3264&height=1836",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 13:20:23 +0000"
+        "fecha": "Sat, 02 Jan 2027 15:10:38 +0000"
       }
     ],
     "tecnologia": [
