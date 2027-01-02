@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T17:11:08.726223+00:00",
+  "actualizado": "2027-01-02T17:15:53.907583+00:00",
   "categorias": {
     "politica": [
       {
@@ -231,6 +231,13 @@
         "fecha": "Sat, 02 Jan 2027 06:56:23 GMT"
       },
       {
+        "titulo": "Gimnasia comenzó la pretemporada en Estancia Chica con un esperado regreso",
+        "link": "https://www.0221.com.ar/gimnasia/gimnasia-comenzo-la-pretemporada-estancia-chica-un-esperado-regreso-n139865",
+        "imagen": "https://media.0221.com.ar/p/366f30b812c43d39f5479dc1d9224f4a/adjuntos/357/imagenes/100/310/0100310483/1200x630/527x472:547x492/gimnasia-pretemporada-estancia-chica-ariel-pereyra.png",
+        "fuente": "0221 Deportes",
+        "fecha": "Sat, 02 Jan 2027 13:45:00 -0300"
+      },
+      {
         "titulo": "La FIFA analiza un cambio que podría beneficiar a Estudiantes rumbo al Mundial de Clubes",
         "link": "https://www.0221.com.ar/estudiantes/la-fifa-analiza-un-cambio-que-podria-beneficiar-estudiantes-rumbo-al-mundial-clubes-n139872",
         "imagen": "https://media.0221.com.ar/p/703b774bd1fba8529d54a54629a401cd/adjuntos/357/imagenes/100/232/0100232395/1200x630/smart/mundial-clubes-4jpg.jpg",
@@ -243,13 +250,6 @@
         "imagen": "https://media.0221.com.ar/p/b735ad3440e6bb5130e42138164fb8d9/adjuntos/357/imagenes/100/308/0100308080/1200x630/691x480:711x500/tomas-molina-argentinos-juniors.png",
         "fuente": "0221 Deportes",
         "fecha": "Sat, 02 Jan 2027 12:42:00 -0300"
-      },
-      {
-        "titulo": "Renzo Giampaoli se despidió de Gimnasia con un sentido mensaje para el club y los hinchas",
-        "link": "https://www.0221.com.ar/gimnasia/renzo-giampaoli-se-despidio-gimnasia-un-sentido-mensaje-al-club-y-los-hinchas-n139862",
-        "imagen": "https://media.0221.com.ar/p/8dbd9c229015f99ed0b14f5b6929a0e2/adjuntos/357/imagenes/100/275/0100275697/1200x630/smart/gimnasia-giampaoli-2.png",
-        "fuente": "0221 Deportes",
-        "fecha": "Sat, 02 Jan 2027 11:20:00 -0300"
       },
       {
         "titulo": "Manchester United evalúa pagar u$s20 millones para llevarse a Leonel Flores, la joya de Boca",
@@ -356,7 +356,7 @@
       {
         "titulo": "Así fue el aterrizaje de emergencia del avión de JetBlue en el aeropuerto de Fort Lauderdale",
         "link": "https://www.c5n.com/mundo/asi-fue-el-aterrizaje-emergencia-del-avion-jetblue-el-aeropuerto-fort-lauderdale-n258657",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a13509994880e11953370121181e6889/adjuntos/326/imagenes/000/420/0000420673/1200x675/smart/avion.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 14:08:00 -0300"
       },
@@ -412,7 +412,7 @@
       {
         "titulo": "Donald Trump publicó un mapa que muestra la magnitud de los ataques en todo Irán: 159 impactos en 27 provincias",
         "link": "https://www.c5n.com/mundo/donald-trump-publico-un-mapa-que-muestra-la-magnitud-los-ataques-todo-iran-159-impactos-27-provincias-n258656",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/9bcdca18d530a9fb369b62a2e4791bf3/adjuntos/326/imagenes/000/391/0000391706/1200x675/smart/donald-trump-enojado.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 13:50:00 -0300"
       },
@@ -663,11 +663,11 @@
     ],
     "turismo": [
       {
-        "titulo": "Central Florida: qué hacer más allá de los parques temáticos de Orlando",
-        "link": "https://argentina.viajando.travel/experiencias/central-florida-que-hacer-mas-alla-los-parques-tematicos-orlando-n111177",
+        "titulo": "Brasil: el nuevo parque de diversiones que prepara Balneario Camboriú para este verano",
+        "link": "https://argentina.viajando.travel/tips/brasil-el-nuevo-parque-diversiones-que-prepara-balneario-camboriu-este-verano-n111228",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Wed, 30 Dec 2026 14:01:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 14:11:00 -0300"
       },
       {
         "titulo": "De Chubut a Chile: 5 experiencias únicas en las rutas de la Patagonia",
@@ -684,11 +684,11 @@
         "fecha": "Thu, 15 Jan 2026 18:38:00 -0300"
       },
       {
-        "titulo": "Brasil: 3 playas del sur con planes alternativos por si llueve",
-        "link": "https://argentina.viajando.travel/vacaciones/brasil-3-playas-del-sur-planes-alternativos-si-llueve-n111145",
+        "titulo": "Central Florida: qué hacer más allá de los parques temáticos de Orlando",
+        "link": "https://argentina.viajando.travel/experiencias/central-florida-que-hacer-mas-alla-los-parques-tematicos-orlando-n111177",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Tue, 29 Dec 2026 19:17:00 -0300"
+        "fecha": "Wed, 30 Dec 2026 14:01:00 -0300"
       },
       {
         "titulo": "Vacaciones en Chubut: 3 lugares increíbles en la Ruta Azul de la Patagonia",
@@ -705,11 +705,11 @@
         "fecha": "Fri, 02 Jan 2026 14:31:00 -0300"
       },
       {
-        "titulo": "Brasil: 10 imperdibles de Curitiba y alrededores",
-        "link": "https://argentina.viajando.travel/experiencias/brasil-10-imperdibles-curitiba-y-alrededores-n111098",
+        "titulo": "Brasil: 3 playas del sur con planes alternativos por si llueve",
+        "link": "https://argentina.viajando.travel/vacaciones/brasil-3-playas-del-sur-planes-alternativos-si-llueve-n111145",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Tue, 29 Dec 2026 15:22:00 -0300"
+        "fecha": "Tue, 29 Dec 2026 19:17:00 -0300"
       },
       {
         "titulo": "El encantador pueblito de Chubut a menos de 100 km de Puerto Madryn que te transporta al pasado",
@@ -726,11 +726,11 @@
         "fecha": "Tue, 30 Dec 2025 14:11:00 -0300"
       },
       {
-        "titulo": "Copa Airlines suspende temporalmente sus vuelos hacia y desde Cuba",
-        "link": "https://argentina.viajando.travel/tips/copa-airlines-suspende-temporalmente-sus-vuelos-y-cuba-n111127",
+        "titulo": "Brasil: 10 imperdibles de Curitiba y alrededores",
+        "link": "https://argentina.viajando.travel/experiencias/brasil-10-imperdibles-curitiba-y-alrededores-n111098",
         "imagen": "",
         "fuente": "Viajando Destinos",
-        "fecha": "Tue, 29 Dec 2026 15:20:22 -0300"
+        "fecha": "Tue, 29 Dec 2026 15:22:00 -0300"
       },
       {
         "titulo": "Vacaciones en Europa: España y Portugal entre capitales, pueblos medievales y paisajes costeros",
