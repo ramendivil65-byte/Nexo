@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T17:56:05.398548+00:00",
+  "actualizado": "2027-01-02T18:01:30.533496+00:00",
   "categorias": {
     "politica": [
       {
@@ -17,7 +17,7 @@
         "fecha": "Sat, 02 Jan 2027 13:57:02 +0000"
       },
       {
-        "titulo": "Guerra de Medio Oriente EN VIVO: Donald Trump prometió una \"victoria total\" sobre Irán, denunció planes para asesinarlo y cargó contra los demócratas",
+        "titulo": "Guerra de Medio Oriente EN VIVO: Donald Trump e Israel anunciaron la muerte de Mojtaba Jameneí, pero Irán asegura que está vivo",
         "link": "https://www.ambito.com/mundo/medio-oriente-iran-estados-unidos-israel-petroleo-guerra-ormuz-bloqueo-ultimo-momento-en-vivo-2-enero",
         "imagen": "",
         "fuente": "Ámbito Mundo",
@@ -270,7 +270,7 @@
       {
         "titulo": "Chaco bajo el agua: más de 4.000 personas tuvieron que abandonar sus hogares por las inundaciones",
         "link": "https://www.c5n.com/sociedad/chaco-el-agua-mas-4000-personas-tuvieron-que-abandonar-sus-hogares-las-inundaciones-n258658",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/5ba7789fa97f31bd57a852154498d332/adjuntos/326/imagenes/000/420/0000420698/1200x675/smart/puerto-vilelas-municipio-2-1-27.png",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 14:28:00 -0300"
       },
@@ -291,7 +291,7 @@
       {
         "titulo": "Luto en la literatura: murió una famosa poeta a los 94 años",
         "link": "https://www.c5n.com/sociedad/luto-la-literatura-murio-una-famosa-poeta-los-94-anos-n258655",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/60bab3a8c8da86fbf9e76eac62709581/adjuntos/326/imagenes/000/420/0000420697/1200x675/smart/luto-la-literatura.jpeg",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 14:19:00 -0300"
       },
@@ -312,7 +312,7 @@
       {
         "titulo": "Alerta por hackeo masivo: cómo descubrir si bloquearon tu tarjeta de crédito",
         "link": "https://www.c5n.com/sociedad/alerta-hackeo-masivo-como-descubrir-si-bloquearon-tu-tarjeta-credito-n258647",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/2f05990d9a01d94687e8ed78ee3ec9ce/adjuntos/326/imagenes/000/420/0000420368/1200x675/smart/tarjeta-credito-computadora-celular.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 11:58:00 -0300"
       },
@@ -333,7 +333,7 @@
       {
         "titulo": "Inminente arribo de un tormentón con granizo que bajará las temperaturas a 14°: a qué hora llega",
         "link": "https://www.c5n.com/sociedad/inminente-arribo-un-tormenton-granizo-que-bajara-las-temperaturas-14-que-hora-llega-n258642",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/c78dc8a63f58343baf636577621cefdb/adjuntos/326/imagenes/000/413/0000413483/tormentas-buenos-aires.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 08:51:00 -0300"
       },
@@ -347,7 +347,7 @@
     ],
     "internacional": [
       {
-        "titulo": "Guerra de Medio Oriente EN VIVO: Donald Trump prometió una \"victoria total\" sobre Irán, denunció planes para asesinarlo y cargó contra los demócratas",
+        "titulo": "Guerra de Medio Oriente EN VIVO: Donald Trump e Israel anunciaron la muerte de Mojtaba Jameneí, pero Irán asegura que está vivo",
         "link": "https://www.ambito.com/mundo/medio-oriente-iran-estados-unidos-israel-petroleo-guerra-ormuz-bloqueo-ultimo-momento-en-vivo-2-enero",
         "imagen": "",
         "fuente": "Ámbito",
@@ -356,7 +356,7 @@
       {
         "titulo": "Gritos, llanto y desesperación: así fue el aterrizaje de emergencia desde adentro del avión",
         "link": "https://www.c5n.com/mundo/gritos-llanto-y-desesperacion-asi-fue-el-aterrizaje-emergencia-adentro-del-avion-n258659",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/4a1871ac4c5257be15df6866a2d5ec91/adjuntos/326/imagenes/000/420/0000420696/1200x675/smart/avion.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 14:53:00 -0300"
       },
@@ -368,11 +368,11 @@
         "fecha": "Sat, 02 Jan 2027 15:25:18 +0000"
       },
       {
-        "titulo": "Guerra en Medio Oriente EN VIVO | Trump afirmó que los ataques contra Irán eclipsaron a los del año pasado y señaló: “No podemos abandonar esta guerra”",
-        "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZVEII3XW4NGLJIZKMBIAIDUSUA.JPG?auth=8ac0db0e25039a90232062f0ce3e48265393083601cf114234acb92c054151ce&smart=true&width=5500&height=3667",
+        "titulo": "«Baratos, accesibles y mortíferos»: EE. UU. advierte que no esperará un ataque con drones del régimen cubano en Miami",
+        "link": "https://www.infobae.com/cuba/2027/01/02/baratos-accesibles-y-mortiferos-ee-uu-advierte-que-no-esperara-un-ataque-con-drones-del-regimen-cubano-en-miami/",
+        "imagen": "https://www.infobae.com/resizer/v2/LT5POAGLKJAFHDY4XZFW6TG4CI.JPG?auth=e54cf4d1efa4b95d9a2a81b0c2d9ad581610a6e41fbe8a19d53c4d4e0c5c1d5e&smart=true&width=5472&height=3648",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 17:44:56 +0000"
+        "fecha": "Sat, 02 Jan 2027 17:55:14 +0000"
       },
       {
         "titulo": "Pesa casi 10 toneladas y detona antes de tocar el suelo: cómo es la \"madre de todas las bombas\" utilizada por EEUU contra Irán",
@@ -384,7 +384,7 @@
       {
         "titulo": "Así fue el aterrizaje de emergencia del avión de JetBlue en el aeropuerto de Fort Lauderdale",
         "link": "https://www.c5n.com/mundo/asi-fue-el-aterrizaje-emergencia-del-avion-jetblue-el-aeropuerto-fort-lauderdale-n258657",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a13509994880e11953370121181e6889/adjuntos/326/imagenes/000/420/0000420673/1200x675/smart/avion.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 14:08:00 -0300"
       },
@@ -396,11 +396,11 @@
         "fecha": "Sat, 02 Jan 2027 14:08:49 +0000"
       },
       {
-        "titulo": "Marvel superó los USD 4.390 millones en taquilla en 2026: cuáles fueron sus películas más exitosas",
-        "link": "https://www.infobae.com/estados-unidos/2027/01/02/marvel-supero-los-usd-4390-millones-en-taquilla-en-2026-cuales-fueron-sus-peliculas-mas-exitosas/",
-        "imagen": "https://www.infobae.com/resizer/v2/SPQY5XHCU5AJ7ED5BANQVMWBGQ.jpg?auth=2c4956cd24172fe5fab22c349c3c40287994a129bbdc4e28789f730ecaced563&smart=true&width=1920&height=1080",
+        "titulo": "Crisis, desabastecimiento y desigualdad: los motores detrás del matrimonio infantil y las uniones precoces en Cuba",
+        "link": "https://www.infobae.com/cuba/2027/01/02/crisis-desabastecimiento-y-desigualdad-los-motores-detras-del-matrimonio-infantil-y-las-uniones-precoces-en-cuba/",
+        "imagen": "https://www.infobae.com/resizer/v2/VZND7FEOQFDBBEZTUCES3YVACA.png?auth=eaee9add15975b9367b607192dfb680324e26f380742bdd6e3f068da5e2df95e&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 17:44:39 +0000"
+        "fecha": "Sat, 02 Jan 2027 17:54:51 +0000"
       },
       {
         "titulo": "Donald Trump reivindicó la ofensiva contra Irán: \"No vamos a abandonar ninguna guerra\"",
@@ -424,11 +424,11 @@
         "fecha": "Sat, 02 Jan 2027 13:48:40 +0000"
       },
       {
-        "titulo": "Danny Boyle estrena su película sobre el nacimiento del sensacionalismo y el camino al clickbait en el periodismo del siglo XXI",
-        "link": "https://www.infobae.com/cultura/2027/01/02/danny-boyle-estrena-su-pelicula-sobre-el-nacimiento-del-sensacionalismo-y-el-camino-al-clickbait-en-el-periodismo-del-siglo-xxi/",
-        "imagen": "https://www.infobae.com/resizer/v2/3H64XSGGOFDUNCCXCOUCEW2J2A.JPG?auth=ff27e96697980ee2f97ab435dbea863698d249acc87cf75af0ac2d1ae77d8db2&smart=true&width=3502&height=2399",
+        "titulo": "Guerra en Medio Oriente EN VIVO | Trump afirmó que los ataques contra Irán eclipsaron a los del año pasado y señaló: “No podemos abandonar esta guerra”",
+        "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
+        "imagen": "https://www.infobae.com/resizer/v2/ZVEII3XW4NGLJIZKMBIAIDUSUA.JPG?auth=8ac0db0e25039a90232062f0ce3e48265393083601cf114234acb92c054151ce&smart=true&width=5500&height=3667",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 17:05:00 +0000"
+        "fecha": "Sat, 02 Jan 2027 17:44:56 +0000"
       }
     ],
     "espectaculos": [
@@ -533,11 +533,11 @@
         "fecha": "Fri, 01 Jan 2027 18:58:00 -0300"
       },
       {
-        "titulo": "El año que cambiará a PS5 y Switch 2: los estrenos imperdibles de 2027",
-        "link": "https://www.infobae.com/tecno/2027/01/02/el-ano-que-cambiara-a-ps5-y-switch-2-los-estrenos-imperdibles-de-2027/",
-        "imagen": "https://www.infobae.com/resizer/v2/6ZZDBTECBFBDJPRY3ROGSWJ5J4.png?auth=5cdda5fd1ddc09ce09f3ce95020b9190c193c25f863e5e9096cdaee4cb1435bf&smart=true&width=1920&height=1080",
+        "titulo": "Los juegos gratis ocultos en Steam que valen la pena descargar hoy en PC",
+        "link": "https://www.infobae.com/tecno/2027/01/02/los-juegos-gratis-ocultos-en-steam-que-valen-la-pena-descargar-hoy-en-pc/",
+        "imagen": "https://www.infobae.com/resizer/v2/UZRHHLCVDNBSRI2XGO2LOLVGUQ.png?auth=db1aaceb9ea4b71607f83077716647c9f8d7b1ee3becf15c9225b876ae9dcbd9&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Sat, 02 Jan 2027 17:01:24 +0000"
+        "fecha": "Sat, 02 Jan 2027 17:50:17 +0000"
       },
       {
         "titulo": "“Nunca me imaginé que trabajando en biología molecular iba a hacer algo que puede tener impacto directo en pacientes con una enfermedad hereditaria”",
@@ -545,6 +545,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
+      },
+      {
+        "titulo": "Una investigación de la UNLaM analiza cómo la IA podría optimizar el gasto público social",
+        "link": "https://www.ctys.com.ar/una-investigacion-de-la-unlam-analiza-como-la-ia-podria-optimizar-el-gasto-publico-social/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Fri, 18 Dec 2026 17:08:46 +0000"
       },
       {
         "titulo": "Elon Musk explicó el bloqueo de Claude en sus empresas y minimizó su uso para entrenar a Grok",
@@ -561,11 +568,11 @@
         "fecha": "Thu, 31 Dec 2026 16:45:00 -0300"
       },
       {
-        "titulo": "Tesla volvió a crecer en 2026: entregó un récord de 1,84 millones de autos tras dos años de caída",
-        "link": "https://www.infobae.com/tecno/2027/01/02/tesla-volvio-a-crecer-en-2026-entrego-un-record-de-184-millones-de-autos-tras-dos-anos-de-caida/",
-        "imagen": "https://www.infobae.com/resizer/v2/E5KJOLATVNHI5H6RSQSRTND57Y.JPG?auth=48d9955dad1e374284206572c4b28fd15875d5c3934fc09035a6e29ae5285cc1&smart=true&width=6000&height=4000",
+        "titulo": "El año que cambiará a PS5 y Switch 2: los estrenos imperdibles de 2027",
+        "link": "https://www.infobae.com/tecno/2027/01/02/el-ano-que-cambiara-a-ps5-y-switch-2-los-estrenos-imperdibles-de-2027/",
+        "imagen": "https://www.infobae.com/resizer/v2/6ZZDBTECBFBDJPRY3ROGSWJ5J4.png?auth=5cdda5fd1ddc09ce09f3ce95020b9190c193c25f863e5e9096cdaee4cb1435bf&smart=true&width=1920&height=1080",
         "fuente": "Infobae Tecno",
-        "fecha": "Sat, 02 Jan 2027 16:29:11 +0000"
+        "fecha": "Sat, 02 Jan 2027 17:01:24 +0000"
       },
       {
         "titulo": "“Calcio a medida”: descubren cómo las plantas regulan ese mensajero interno, algo que podría ayudar a mejorar la formación de semillas y la resiliencia de los cultivos al estrés",
@@ -573,6 +580,13 @@
         "imagen": "",
         "fuente": "Agencia CyTA",
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
+      },
+      {
+        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
+        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
+        "imagen": "",
+        "fuente": "Agencia CTyS",
+        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
       },
       {
         "titulo": "De Elon Musk a Mark Zuckerberg y Sam Altman: los principales CEO de la IA darán explicaciones ante el Congreso de EEUU",
@@ -587,20 +601,6 @@
         "imagen": "https://media.c5n.com/p/409d1de932eaf099ac2970d00abd4097/adjuntos/326/imagenes/000/420/0000420083/1200x675/smart/grupos-whatsapp-imagen-creada-gemini.jpeg",
         "fuente": "C5N",
         "fecha": "Thu, 31 Dec 2026 10:52:00 -0300"
-      },
-      {
-        "titulo": "Alerta de privacidad en Claude: la IA compartió datos de usuarios con otra empresa por error",
-        "link": "https://www.infobae.com/tecno/2027/01/02/alerta-de-privacidad-en-claude-la-ia-compartio-datos-de-usuarios-con-otra-empresa-por-error/",
-        "imagen": "https://www.infobae.com/resizer/v2/3A4BTAALP5BSXG3MOTKH3R5IPM.jpg?auth=31de88f2634ef63302cd6e4646fe1b6cf6fb876e0e5448675936fb9186000baa&smart=true&width=1920&height=1280",
-        "fuente": "Infobae Tecno",
-        "fecha": "Sat, 02 Jan 2027 15:50:29 +0000"
-      },
-      {
-        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
-        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
-        "imagen": "",
-        "fuente": "Agencia CyTA",
-        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
