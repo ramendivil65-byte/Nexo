@@ -1,42 +1,6 @@
 {
- "siguiente": 6,
+ "siguiente": 5,
  "publicadas": [
-  {
-   "titulo": "El Gobierno habilitó para 2027 subsidios adicionales de hasta el 25% en las tarifas de luz y gas",
-   "link": "https://www.clarin.com/economia/gobierno-habilito-2027-subsidios-adicionales-25-tarifas-luz-gas_0_c19eEaNP3l.html",
-   "categoria": "economia",
-   "cuando": "2026-12-29T17:26:43.548635+00:00"
-  },
-  {
-   "titulo": "Mar del Plata: asesinaron a un chofer de la grúa municipal durante un ataque a tiros en un cajero automático",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/29/mar-del-plata-asesinaron-a-un-chofer-de-la-grua-municipal-durante-un-ataque-a-tiros-en-un-cajero-automatico/",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-29T17:27:06.991166+00:00"
-  },
-  {
-   "titulo": "Batalla campal en el centro porteño por una interna gremial en UATRE: hubo tiros y un herido",
-   "link": "https://www.infobae.com/politica/2026/12/29/batalla-campal-en-el-centro-porteno-por-una-interna-gremial-en-uatre-hubo-tiros-y-un-herido/",
-   "categoria": "politica",
-   "cuando": "2026-12-29T17:27:29.853648+00:00"
-  },
-  {
-   "titulo": "Larry Ellison perdió 86.000 millones de dólares en 2026, según Forbes",
-   "link": "https://www.infobae.com/america/mundo/2026/12/29/larry-ellison-perdio-86000-millones-de-dolares-en-2026-segun-forbes/",
-   "categoria": "internacional",
-   "cuando": "2026-12-29T17:27:53.166874+00:00"
-  },
-  {
-   "titulo": "Motochorros mataron a un empleado de una cadena de supermercados en Isidro Casanova",
-   "link": "https://www.clarin.com/policiales/motochorros-mataron-empleado-cadena-supermercados-isidro-casanova_0_RHVSWFKAor.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-29T17:28:17.251619+00:00"
-  },
-  {
-   "titulo": "Quién era Diego Britos, el abogado ejecutado en Córdoba: vida de ensueño, negocios VIP y familia \"de revista\"",
-   "link": "https://www.clarin.com/policiales/diego-britos-abogado-ejecutado-cordoba-vida-ensueno-negocios-vip-familia-revista_0_IV9nFDHlVQ.html",
-   "categoria": "policiales_actualidad",
-   "cuando": "2026-12-29T17:28:40.285017+00:00"
-  },
   {
    "titulo": "El Niño avanza por Argentina: ya son más de 20.000 los evacuados por las inundaciones",
    "link": "https://www.c5n.com/sociedad/el-nino-avanza-argentina-ya-son-mas-20000-los-evacuados-las-inundaciones-n258340",
@@ -7836,6 +7800,24 @@
    "link": "https://www.infobae.com/teleshow/2027/01/02/las-fotos-de-nicki-nicole-con-su-nuevo-novio-luego-de-blanquear-el-romance-sos-mi-bebito-o-no/",
    "categoria": "espectaculos",
    "cuando": "2027-01-02T17:27:01.608479+00:00"
+  },
+  {
+   "titulo": "Volkswagen revive el nombre Up! para su próximo eléctrico",
+   "link": "https://tn.com.ar/autos/novedades/2027/01/02/del-prototipo-a-las-pruebas-en-ruta-volkswagen-confirmo-el-futuro-id-up-electrico-para-2027/",
+   "categoria": "autos",
+   "cuando": "2027-01-02T17:32:18.969366+00:00"
+  },
+  {
+   "titulo": "Tras quedar libre de Boca Juniors, Agustín Marchesín se convirtió en nuevo arquero de Independiente",
+   "link": "https://www.infobae.com/deportes/2027/01/02/tras-quedar-libre-de-boca-juniors-agustin-marchesin-se-convirtio-en-nuevo-arquero-de-independiente/",
+   "categoria": "deportes",
+   "cuando": "2027-01-02T17:32:42.747164+00:00"
+  },
+  {
+   "titulo": "Del vestuario de River campeón a su casa: la visita especial que tuvo Montiel en su cumpleaños",
+   "link": "https://www.ole.com.ar/river-plate/gonzalo-montiel-cumpleanos-visita-especial-manseros-santiaguenos_0_4UG52kAXN2.html",
+   "categoria": "deportes",
+   "cuando": "2027-01-02T17:33:05.921076+00:00"
   }
  ]
 }
