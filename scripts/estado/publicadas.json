@@ -1,30 +1,6 @@
 {
- "siguiente": 10,
+ "siguiente": 6,
  "publicadas": [
-  {
-   "titulo": "La Iglesia pidió profundizar el diálogo con el Gobierno y evitar la confrontación política en el año electoral",
-   "link": "https://www.ambito.com/politica/la-iglesia-pidio-profundizar-el-dialogo-el-gobierno-y-evitar-la-confrontacion-el-ano-electoral-n6360628",
-   "categoria": "politica",
-   "cuando": "2026-12-29T17:42:00.558639+00:00"
-  },
-  {
-   "titulo": "La postura de Independiente Rivadavia ante el interés de River por Alex Arce: \"Quizá es lo que le falte...\"",
-   "link": "https://www.ole.com.ar/river-plate/river-alex-arce-mercado-pases-independiente-rivadavia_0_9nZ8JkOONJ.html",
-   "categoria": "deportes",
-   "cuando": "2026-12-29T17:42:24.428804+00:00"
-  },
-  {
-   "titulo": "A 25 años de su lanzamiento, la Game Boy Advance logra ejecutar Super Mario 64 sin emuladores",
-   "link": "https://www.infobae.com/tecno/2026/12/29/a-25-anos-de-su-lanzamiento-la-game-boy-advance-logra-ejecutar-super-mario-64-sin-emuladores/",
-   "categoria": "tecnologia",
-   "cuando": "2026-12-29T17:42:47.681493+00:00"
-  },
-  {
-   "titulo": "Caso $LIBRA: la Justicia volvió a bloquear a la fiscalía anticorrupción y no podrá apelar los sobreseimientos",
-   "link": "https://www.c5n.com/politica/caso-libra-la-justicia-volvio-bloquear-la-fiscalia-anticorrupcion-y-no-podra-apelar-los-sobreseimientos-n258343",
-   "categoria": "politica",
-   "cuando": "2026-12-29T17:43:10.447187+00:00"
-  },
   {
    "titulo": "La inflación de la zona euro se desaceleró, pero la energía se disparó 18% y los alimentos subieron 5,1%",
    "link": "https://www.ambito.com/economia/la-inflacion-la-zona-euro-se-desacelero-pero-la-energia-se-disparo-18-y-los-alimentos-subieron-51-n6360642",
@@ -7830,6 +7806,18 @@
    "link": "https://www.c5n.com/sociedad/alerta-hackeo-masivo-como-descubrir-si-bloquearon-tu-tarjeta-credito-n258647",
    "categoria": "policiales_actualidad",
    "cuando": "2027-01-02T17:37:29.219747+00:00"
+  },
+  {
+   "titulo": "Cinco postres con fibra y grasas insaturadas para acompañar una alimentación cardiosaludable",
+   "link": "https://www.infobae.com/salud/2027/01/02/cinco-postres-con-fibra-y-grasas-insaturadas-para-acompanar-una-alimentacion-cardiosaludable/",
+   "categoria": "vida_sana",
+   "cuando": "2027-01-02T17:47:20.837986+00:00"
+  },
+  {
+   "titulo": "\"Le acaba de picar una viuda negra\": el drama de un periodista de eltrece en Año Nuevo",
+   "link": "https://www.c5n.com/ratingcero/le-acaba-picar-una-viuda-negra-el-drama-un-periodista-eltrece-ano-nuevo-n258660",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-02T17:47:44.713302+00:00"
   }
  ]
 }
