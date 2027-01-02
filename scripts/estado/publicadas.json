@@ -1,24 +1,6 @@
 {
- "siguiente": 3,
+ "siguiente": 0,
  "publicadas": [
-  {
-   "titulo": "Costa Rica estima invertir USD 53.63 millones en armamento, municiones y equipos para unidades policiales",
-   "link": "https://www.infobae.com/costa-rica/2026/12/29/costa-rica-estima-invertir-usd-5363-millones-en-armamento-municiones-y-equipos-para-unidades-policiales/",
-   "categoria": "internacional",
-   "cuando": "2026-12-29T16:46:50.855264+00:00"
-  },
-  {
-   "titulo": "Retenciones al agro: qué cambia desde enero y cuánto le costará al Estado la baja gradual que anunció Milei",
-   "link": "https://www.infobae.com/economia/2026/12/29/retenciones-al-agro-que-cambia-desde-enero-y-cuanto-le-costara-al-estado-la-baja-gradual-que-anuncio-milei/",
-   "categoria": "economia",
-   "cuando": "2026-12-29T16:47:13.779089+00:00"
-  },
-  {
-   "titulo": "Un total de 23 víctimas afectadas por pólvora en Honduras y alertan por casos en menores",
-   "link": "https://www.infobae.com/honduras/2026/12/29/un-total-de-23-victimas-afectadas-por-polvora-en-honduras-y-alertan-por-casos-en-menores/",
-   "categoria": "internacional",
-   "cuando": "2026-12-29T16:47:37.330340+00:00"
-  },
   {
    "titulo": "Independiente negocia por un goleador de River Plate y un arquero de Boca Juniors",
    "link": "https://www.infobae.com/deportes/2026/12/29/independiente-negocia-por-un-goleador-de-river-plate-y-un-arquero-de-boca-juniors/",
@@ -7902,6 +7884,24 @@
    "link": "https://www.infobae.com/panama/2027/01/02/agroturismo-en-expansion-panama-supera-las-138-fincas-acreditadas/",
    "categoria": "internacional",
    "cuando": "2027-01-02T16:47:36.546756+00:00"
+  },
+  {
+   "titulo": "Ángela Leiva presentó a su novio con una producción de fotos y un mensaje romántico: “Siempre feliz con vos”",
+   "link": "https://www.infobae.com/teleshow/2027/01/02/angela-leiva-presento-a-su-novio-con-una-produccion-de-fotos-y-un-mensaje-romantico-siempre-feliz-con-vos/",
+   "categoria": "espectaculos",
+   "cuando": "2027-01-02T16:51:54.877160+00:00"
+  },
+  {
+   "titulo": "Por qué algunas personas se enferman justo cuando empiezan sus vacaciones",
+   "link": "https://www.infobae.com/salud/2027/01/02/por-que-algunas-personas-se-enferman-justo-cuando-empiezan-sus-vacaciones/",
+   "categoria": "vida_sana",
+   "cuando": "2027-01-02T16:52:18.997154+00:00"
+  },
+  {
+   "titulo": "Ventilar el hogar, una medida clave para mejorar la calidad del aire interior y evitar enfermedades",
+   "link": "https://www.infobae.com/salud/2027/01/02/ventilar-el-hogar-una-medida-clave-para-mejorar-la-calidad-del-aire-interior-y-evitar-enfermedades/",
+   "categoria": "vida_sana",
+   "cuando": "2027-01-02T16:52:42.591621+00:00"
   }
  ]
 }
