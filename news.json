@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T18:05:40.031066+00:00",
+  "actualizado": "2027-01-02T18:10:53.646693+00:00",
   "categorias": {
     "politica": [
       {
@@ -91,7 +91,7 @@
       {
         "titulo": "Martín Menem aseguró que a la inflación \"le queda poco tiempo de vida\" y anticipó meses por debajo del 1%",
         "link": "https://www.ambito.com/economia/martin-menem-aseguro-que-la-inflacion-le-queda-poco-tiempo-vida-y-anticipo-meses-debajo-del-1-n6361807",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/7f1c483e44d6d9bd2a7d58e1f8ea4998/adjuntos/239/imagenes/043/718/0043718826/1200x675/smart/martin-menem.jpg",
         "fuente": "Ámbito",
         "fecha": "Sat, 02 Jan 2027 12:46:00 -0300"
       },
@@ -126,7 +126,7 @@
       {
         "titulo": "Las importaciones de China ganan terreno: las compras de autos crecieron más de 1.600% desde 2023",
         "link": "https://www.ambito.com/economia/las-importaciones-china-ganan-terreno-las-compras-autos-crecieron-mas-1600-2023-n6361735",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/bae678eacfb422f94ea7eb64b7400aad/adjuntos/239/imagenes/042/878/0042878726/1200x675/smart/exportacion-696x348.jpg",
         "fuente": "Ámbito",
         "fecha": "Fri, 01 Jan 2027 18:54:00 -0300"
       },
@@ -161,7 +161,7 @@
       {
         "titulo": "Donald Trump elevó al 35% los aranceles a la industria automotriz canadienses y reaviva la guerra comercial",
         "link": "https://www.ambito.com/economia/donald-trump-elevo-al-35-los-aranceles-la-industria-automotriz-canadienses-y-reaviva-la-guerra-comercial-n6361685",
-        "imagen": "",
+        "imagen": "https://media.ambito.com/p/8adef7d76f25e07dece91fc9aba705c0/adjuntos/239/imagenes/037/179/0037179875/1200x675/2627x1725:2647x1745/industria-automotrizjpg.jpg",
         "fuente": "Ámbito",
         "fecha": "Fri, 01 Jan 2027 14:06:00 -0300"
       },
@@ -191,16 +191,16 @@
       {
         "titulo": "Cristina Cosentino y el presente de Las Leonas: del título en el Mundial al gran sueño olímpico de Los Ángeles",
         "link": "https://www.c5n.com/deportes/cristina-cosentino-y-el-gran-presente-las-leonas-del-titulo-el-mundial-al-gran-sueno-olimpico-los-angeles-n257906",
-        "imagen": "https://media.c5n.com/p/398543e03251145484a4e45b06101f8d/adjuntos/326/imagenes/000/417/0000417939/1200x675/smart/cristina-cosentino.png",
+        "imagen": "",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 11:21:00 -0300"
       },
       {
-        "titulo": "Tras quedar libre de Boca Juniors, Agustín Marchesín se convirtió en nuevo arquero de Independiente",
-        "link": "https://www.infobae.com/deportes/2027/01/02/tras-quedar-libre-de-boca-juniors-agustin-marchesin-se-convirtio-en-nuevo-arquero-de-independiente/",
-        "imagen": "https://www.infobae.com/resizer/v2/6DFCRHN5XZFKDGJ7JT4QX67QTI.JPG?auth=97e2bc0c7a7173bc3341347730a405a8e1aa1c7f46ca87b14abff34a12e8331e&smart=true&width=1629&height=916",
+        "titulo": "Una camiseta de River Plate fue elegida como la mejor del 2026: el top 10 del año y las casacas ganadoras anteriores",
+        "link": "https://www.infobae.com/deportes/2027/01/02/una-camiseta-de-river-plate-fue-elegida-como-la-mejor-del-2026-el-top-10-del-ano-y-las-casacas-ganadoras-anteriores/",
+        "imagen": "https://www.infobae.com/resizer/v2/ISGMGXW7OBGS7JQM7XHM7DMHWE.JPG?auth=5697a10b705a00a74cc653a4cfb789f1e8e2a75b08dd681e0fb22b6ed4639b05&smart=true&width=5946&height=3345",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 17:42:26 +0000"
+        "fecha": "Sat, 02 Jan 2027 17:59:50 +0000"
       },
       {
         "titulo": "Del vestuario de River campeón a su casa: la visita especial que tuvo Montiel en su cumpleaños",
@@ -208,6 +208,13 @@
         "imagen": "https://www.ole.com.ar/images/2027/01/02/n4M31059H_1200x630__1.jpg",
         "fuente": "Olé",
         "fecha": "Sat, 02 Jan 2027 17:18:51 +0000"
+      },
+      {
+        "titulo": "Hackearon el portal deportivo de la AAT con un mensaje irónico para Gastón Gaudio",
+        "link": "https://www.eldia.com/deportes/hackearon-el-portal-deportivo-de-la-aat-con-un-mensaje-ironico-para-gaston-gaudio-deportes_1798913287",
+        "imagen": "",
+        "fuente": "El Día Deportes",
+        "fecha": "Sat, 02 Jan 2027 18:08:07 GMT"
       },
       {
         "titulo": "Gimnasia comenzó la pretemporada",
@@ -222,13 +229,6 @@
         "imagen": "",
         "fuente": "El Día Deportes",
         "fecha": "Sat, 02 Jan 2027 06:55:34 GMT"
-      },
-      {
-        "titulo": "Magallán y Zuculini están lejos en los números",
-        "link": "https://www.eldia.com/deportes/magallan-y-zuculini-estan-lejos-en-los-numeros-deportes_1798866078",
-        "imagen": "",
-        "fuente": "El Día Deportes",
-        "fecha": "Sat, 02 Jan 2027 06:55:52 GMT"
       },
       {
         "titulo": "Gimnasia comenzó la pretemporada en Estancia Chica con un esperado regreso",
@@ -354,11 +354,11 @@
         "fecha": "Sat, 02 Jan 2027 14:53:00 -0300"
       },
       {
-        "titulo": "Donald Trump anunció la muerte de Mojtaba Jamenei, líder supremo de Irán",
-        "link": "https://www.c5n.com/mundo/donald-trump-anuncio-la-muerte-mojtaba-jamenei-lider-supremo-iran-n258662",
+        "titulo": "Estados Unidos e Israel atacaron el búnker del líder supremo de Irán, Mojtaba Jameneí",
+        "link": "https://www.c5n.com/mundo/estados-unidos-israel-ataque-bombardeo-iran-donald-trump-sabado-2-enero-2027",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sat, 02 Jan 2027 15:03:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 15:09:00 -0300"
       },
       {
         "titulo": "Con guerras aquí y allá, Donald Trump construye un mundo en caos para recibir al nuevo liderazgo demócrata en el Congreso",
@@ -368,11 +368,11 @@
         "fecha": "Sat, 02 Jan 2027 15:25:18 +0000"
       },
       {
-        "titulo": "Guerra en Medio Oriente EN VIVO | Irán prometió continuar con los ataques en la región",
-        "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZVEII3XW4NGLJIZKMBIAIDUSUA.JPG?auth=8ac0db0e25039a90232062f0ce3e48265393083601cf114234acb92c054151ce&smart=true&width=5500&height=3667",
+        "titulo": "El feriado de Navidad y Año Nuevo deja 44 muertes en República Dominicana",
+        "link": "https://www.infobae.com/republica-dominicana/2027/01/02/el-feriado-de-navidad-y-ano-nuevo-deja-44-muertes-en-republica-dominicana/",
+        "imagen": "https://www.infobae.com/resizer/v2/VJK5K24UKFHZZIXUA6E2HSRLWY.png?auth=17dee9829d3508e061367c83a0645afc6b643fa5d5545616e052431195682b0a&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 18:04:16 +0000"
+        "fecha": "Sat, 02 Jan 2027 18:08:26 +0000"
       },
       {
         "titulo": "Pesa casi 10 toneladas y detona antes de tocar el suelo: cómo es la \"madre de todas las bombas\" utilizada por EEUU contra Irán",
@@ -382,11 +382,11 @@
         "fecha": "Sat, 02 Jan 2027 13:19:00 -0300"
       },
       {
-        "titulo": "Gritos, llanto y desesperación: así fue el aterrizaje de emergencia desde adentro del avión",
-        "link": "https://www.c5n.com/mundo/gritos-llanto-y-desesperacion-asi-fue-el-aterrizaje-emergencia-adentro-del-avion-n258659",
+        "titulo": "Donald Trump anunció la muerte de Mojtaba Jamenei, líder supremo de Irán",
+        "link": "https://www.c5n.com/mundo/donald-trump-anuncio-la-muerte-mojtaba-jamenei-lider-supremo-iran-n258662",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sat, 02 Jan 2027 14:53:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 15:03:00 -0300"
       },
       {
         "titulo": "Ataques masivos y un final incierto",
@@ -396,11 +396,11 @@
         "fecha": "Sat, 02 Jan 2027 14:08:49 +0000"
       },
       {
-        "titulo": "«Baratos, accesibles y mortíferos»: EE. UU. advierte que no esperará un ataque con drones del régimen cubano en Miami",
-        "link": "https://www.infobae.com/cuba/2027/01/02/baratos-accesibles-y-mortiferos-ee-uu-advierte-que-no-esperara-un-ataque-con-drones-del-regimen-cubano-en-miami/",
-        "imagen": "https://www.infobae.com/resizer/v2/LT5POAGLKJAFHDY4XZFW6TG4CI.JPG?auth=e54cf4d1efa4b95d9a2a81b0c2d9ad581610a6e41fbe8a19d53c4d4e0c5c1d5e&smart=true&width=5472&height=3648",
+        "titulo": "Panamá busca la experiencia de Egipto para preservar el legado milenario de los señores de Coclé",
+        "link": "https://www.infobae.com/panama/2027/01/02/panama-busca-la-experiencia-de-egipto-para-preservar-el-legado-milenario-de-los-senores-de-cocle/",
+        "imagen": "https://www.infobae.com/resizer/v2/FQQFDTQSHNHGLDUBMGMTMSRLKA.PNG?auth=2df56d6a8ee167486af5fc4831e3a56e3408c3bd55de7ac10de7ae2f33d96381&smart=true&width=628&height=479",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 17:55:14 +0000"
+        "fecha": "Sat, 02 Jan 2027 18:08:07 +0000"
       },
       {
         "titulo": "Donald Trump reivindicó la ofensiva contra Irán: \"No vamos a abandonar ninguna guerra\"",
@@ -410,11 +410,11 @@
         "fecha": "Sat, 02 Jan 2027 12:02:00 -0300"
       },
       {
-        "titulo": "Así fue el aterrizaje de emergencia del avión de JetBlue en el aeropuerto de Fort Lauderdale",
-        "link": "https://www.c5n.com/mundo/asi-fue-el-aterrizaje-emergencia-del-avion-jetblue-el-aeropuerto-fort-lauderdale-n258657",
+        "titulo": "Gritos, llanto y desesperación: así fue el aterrizaje de emergencia desde adentro del avión",
+        "link": "https://www.c5n.com/mundo/gritos-llanto-y-desesperacion-asi-fue-el-aterrizaje-emergencia-adentro-del-avion-n258659",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sat, 02 Jan 2027 14:08:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 14:53:00 -0300"
       },
       {
         "titulo": "Entrevista con The New York Times: Trump afirma que quiere la victoria sobre Irán, no un acuerdo",
@@ -424,11 +424,11 @@
         "fecha": "Sat, 02 Jan 2027 13:48:40 +0000"
       },
       {
-        "titulo": "Crisis, desabastecimiento y desigualdad: los motores detrás del matrimonio infantil y las uniones precoces en Cuba",
-        "link": "https://www.infobae.com/cuba/2027/01/02/crisis-desabastecimiento-y-desigualdad-los-motores-detras-del-matrimonio-infantil-y-las-uniones-precoces-en-cuba/",
-        "imagen": "https://www.infobae.com/resizer/v2/VZND7FEOQFDBBEZTUCES3YVACA.png?auth=eaee9add15975b9367b607192dfb680324e26f380742bdd6e3f068da5e2df95e&smart=true&width=2752&height=1536",
+        "titulo": "Guatemala incorporó diez rutas internacionales durante 2026 con destinos en América y el Caribe",
+        "link": "https://www.infobae.com/guatemala/2027/01/02/guatemala-incorporo-diez-rutas-internacionales-durante-2026-con-destinos-en-america-y-el-caribe/",
+        "imagen": "https://www.infobae.com/resizer/v2/JIYDL3PQTFGTVK7O646AGU3BRQ.jpg?auth=3fd1363cce4e69c2c05709cf2e7badaeb8257f8f874bea63b38f931f493dacd1&smart=true&width=678&height=452",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 17:54:51 +0000"
+        "fecha": "Sat, 02 Jan 2027 18:07:47 +0000"
       }
     ],
     "espectaculos": [
@@ -821,11 +821,11 @@
         "fecha": "Wed, 30 Dec 2026 19:32:00 -0300"
       },
       {
-        "titulo": "El Gobierno dispuso un refuerzo preventivo de seguridad en todo el país por la guerra en Medio Oriente",
-        "link": "https://www.eldia.com/politica-y-economia/el-gobierno-dispuso-un-refuerzo-preventivo-de-la-seguridad-en-todo-el-pais-por-la-guerra-en-medio-oriente-politica-y-economia_1798907686",
+        "titulo": "Gimnasia comenzó la pretemporada",
+        "link": "https://www.eldia.com/deportes/gimnasia-comenzo-la-pretemporada-deportes_1798912166",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 02 Jan 2027 16:37:13 GMT"
+        "fecha": "Sat, 02 Jan 2027 17:49:26 GMT"
       },
       {
         "titulo": "El estacionamiento medido ya funciona con horario de verano en toda la ciudad",
@@ -849,11 +849,11 @@
         "fecha": "Wed, 30 Dec 2026 10:54:00 -0300"
       },
       {
-        "titulo": "Rumbo a la Costa: el estado del tránsito este sábado en las rutas principales",
-        "link": "https://www.eldia.com/la-ciudad/rumbo-a-la-costa-el-estado-del-transito-este-sabado-en-rutas-principales-la-ciudad_1798901864",
+        "titulo": "Vacaciones: qué hacer con la heladera y qué alimentos retirar antes de viajar",
+        "link": "https://www.eldia.com/informacion-general/vacaciones-que-hacer-con-la-heladera-y-que-alimentos-retirar-antes-de-viajar-informacion-general_1798907080",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 02 Jan 2027 14:58:45 GMT"
+        "fecha": "Sat, 02 Jan 2027 16:24:40 GMT"
       },
       {
         "titulo": "Confirmaron cuántos votos recibieron los muñecos de fin de año habilitados y cuál fue el ganador",
@@ -877,11 +877,11 @@
         "fecha": "Tue, 29 Dec 2026 10:11:00 -0300"
       },
       {
-        "titulo": "En EEUU los demócratas asumen el control del Congreso y a Trump se le abre un nuevo frente de \"guerra\"",
-        "link": "https://www.eldia.com/el-mundo/en-eeuu-los-democratas-asumen-el-control-del-congreso-y-a-trump-se-le-abre-un-nuevo-frente-de-guerra-el-mundo_1798898746",
+        "titulo": "Trump acusó a Irán de \"violar un acuerdo\" y aseguró que la operación militar provocó un daño \"permanente\"",
+        "link": "https://www.eldia.com/el-mundo/trump-acuso-a-iran-de-violar-un-acuerdo-y-aseguro-que-la-operacion-militar-dano-deforma-permanente-a-iran-el-mundo_1798902937",
         "imagen": "",
         "fuente": "El Día",
-        "fecha": "Sat, 02 Jan 2027 14:06:59 GMT"
+        "fecha": "Sat, 02 Jan 2027 15:20:36 GMT"
       }
     ]
   }
