@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T02:10:57.215248+00:00",
+  "actualizado": "2027-01-02T02:15:55.845447+00:00",
   "categorias": {
     "politica": [
       {
@@ -15,6 +15,13 @@
         "imagen": "https://www.clarin.com/img/2024/05/11/O9jUYc9Nq_1200x630__1.jpg",
         "fuente": "Clarín",
         "fecha": "Fri, 01 Jan 2027 22:12:42 +0000"
+      },
+      {
+        "titulo": "El secretario de Guerra de Donald Trump sobre el ataque a Irán: \"Están descubriendo lo que pasa cuando se amenaza a EEUU\"",
+        "link": "https://www.ambito.com/mundo/el-secretario-guerra-donald-trump-el-ataque-iran-estan-descubriendo-lo-que-pasa-cuando-se-amenaza-eeuu-n6361752",
+        "imagen": "https://media.ambito.com/p/e1c45d4e2e506d6ba8e2180bfe7b97ec/adjuntos/239/imagenes/042/989/0042989398/1200x675/smart/pete-hegseth-donald-trump.jpg",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Fri, 01 Jan 2027 23:02:00 -0300"
       },
       {
         "titulo": "Los senadores cobrarán más de $13 millones en enero: cuánto aumentaron sus dietas",
@@ -52,6 +59,13 @@
         "fecha": "Fri, 01 Jan 2027 21:34:30 +0000"
       },
       {
+        "titulo": "Donald Trump defendió la nueva ofensiva de EEUU e Israel contra Irán y los acusó de impulsar el terrorismo",
+        "link": "https://www.ambito.com/iran-lanzo-misiles-contra-israel-que-entro-alerta-maxima-la-ofensiva-conjunta-eeuu-n6361743",
+        "imagen": "https://media.ambito.com/p/28f12dbb556d48932a2ed135ef5bc4cb/adjuntos/239/imagenes/043/867/0043867601/1200x675/683x126:703x146/donald-trump.jpg",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Fri, 01 Jan 2027 22:52:00 -0300"
+      },
+      {
         "titulo": "Manuel Adorni: la causa por evasión continuará en enero tras la habilitación de la feria judicial",
         "link": "https://www.c5n.com/politica/manuel-adorni-la-causa-evasion-continuara-enero-la-habilitacion-la-feria-judicial-n258624",
         "imagen": "https://media.c5n.com/p/5ca83aa442c7e5f13ff408847b719bd5/adjuntos/326/imagenes/000/388/0000388155/1200x675/smart/manuel-adorni-presento-su-renuncia-indeclinable-milei.jpg",
@@ -71,20 +85,6 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Fri, 01 Jan 2027 20:02:58 +0000"
-      },
-      {
-        "titulo": "Asunción de Lula en Brasil: Axel Kicillof viajará al acto y hay dudas sobre la presencia de Victoria Villarruel",
-        "link": "https://www.ambito.com/politica/asuncion-lula-brasil-axel-kicillof-viajara-al-acto-y-hay-dudas-la-presencia-victoria-villarruel-n6361716",
-        "imagen": "",
-        "fuente": "Ámbito",
-        "fecha": "Fri, 01 Jan 2027 17:55:00 -0300"
-      },
-      {
-        "titulo": "\"Tengo mi propio tuit firmado por Trump\": la anécdota que contó Milei en un streaming de Año Nuevo sobre su mensaje en defensa de los cubanos",
-        "link": "https://www.clarin.com/politica/propio-tuit-firmado-trump-anecdota-conto-milei-streaming-ano-nuevo-mensaje-defensa-cubanos_0_PGsZl5D4z6.html",
-        "imagen": "https://www.clarin.com/img/2026/12/30/xl-ub8AVP_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Fri, 01 Jan 2027 21:06:02 +0000"
       }
     ],
     "economia": [
@@ -547,13 +547,6 @@
         "fecha": "Tue, 29 Dec 2026 13:00:33 +0000"
       },
       {
-        "titulo": "Una investigación de la UNLaM analiza cómo la IA podría optimizar el gasto público social",
-        "link": "https://www.ctys.com.ar/una-investigacion-de-la-unlam-analiza-como-la-ia-podria-optimizar-el-gasto-publico-social/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Fri, 18 Dec 2026 17:08:46 +0000"
-      },
-      {
         "titulo": "Elon Musk explicó el bloqueo de Claude en sus empresas y minimizó su uso para entrenar a Grok",
         "link": "https://www.ambito.com/tecnologia/elon-musk-explico-el-bloqueo-claude-sus-empresas-y-minimizo-su-uso-entrenar-grok-n6361428",
         "imagen": "https://media.ambito.com/p/4a1794ae230fec17fa63a44bd0803865/adjuntos/239/imagenes/043/743/0043743446/1200x675/667x363:687x383/elon-musk.jpg",
@@ -582,13 +575,6 @@
         "fecha": "Mon, 21 Dec 2026 17:08:55 +0000"
       },
       {
-        "titulo": "Nuevos fósiles de un reptil de 236 millones de años confirman su enorme cercanía evolutiva con los primeros dinosaurios",
-        "link": "https://www.ctys.com.ar/nuevos-fosiles-de-un-reptil-de-236-millones-de-anos-confirman-su-enorme-cercania-evolutiva-con-los-primeros-dinosaurios/",
-        "imagen": "",
-        "fuente": "Agencia CTyS",
-        "fecha": "Wed, 16 Dec 2026 13:02:42 +0000"
-      },
-      {
         "titulo": "De Elon Musk a Mark Zuckerberg y Sam Altman: los principales CEO de la IA darán explicaciones ante el Congreso de EEUU",
         "link": "https://www.ambito.com/tecnologia/de-elon-musk-mark-zuckerberg-y-sam-altman-los-principales-ceo-la-ia-daran-explicaciones-el-congreso-eeuu-n6360895",
         "imagen": "https://media.ambito.com/p/f17e5c16c74254a526f82dd7467b1fcd/adjuntos/239/imagenes/043/862/0043862835/1200x675/942x278:962x298/ceos-ia.jpg",
@@ -601,6 +587,20 @@
         "imagen": "https://media.c5n.com/p/409d1de932eaf099ac2970d00abd4097/adjuntos/326/imagenes/000/420/0000420083/1200x675/smart/grupos-whatsapp-imagen-creada-gemini.jpeg",
         "fuente": "C5N",
         "fecha": "Thu, 31 Dec 2026 10:52:00 -0300"
+      },
+      {
+        "titulo": "GTA: San Andreas se puede ejecutar en un Nintendo 3DS gracias a un port no oficial",
+        "link": "https://www.infobae.com/tecno/2027/01/01/gta-san-andreas-se-puede-ejecutar-en-un-nintendo-3ds-gracias-a-un-port-no-oficial/",
+        "imagen": "https://www.infobae.com/resizer/v2/V63FMTWHQVE7NCOL6DIJ2TSMNY.png?auth=2d36800d73f2ab868ca5e3a81231cafbd359918fa0319473086a26bf2a5a0721&smart=true&width=1920&height=1080",
+        "fuente": "Infobae Tecno",
+        "fecha": "Fri, 01 Jan 2027 20:37:19 +0000"
+      },
+      {
+        "titulo": "Un microscopio único en la región para estudiar la plasticidad neuronal de moscas vivas y entender mejor el reloj biológico ya brindó los primeros datos",
+        "link": "https://www.agenciacyta.org.ar/2026/12/un-microscopio-unico-en-la-region-para-estudiar-la-plasticidad-neuronal-de-moscas-vivas-y-entender-mejor-el-reloj-biologico-ya-brindo-los-primeros-datos/",
+        "imagen": "",
+        "fuente": "Agencia CyTA",
+        "fecha": "Thu, 17 Dec 2026 12:30:14 +0000"
       }
     ],
     "autos": [
@@ -749,20 +749,6 @@
         "fecha": "Fri, 01 Jan 2027 17:20:41 +0000"
       },
       {
-        "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
-        "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
-        "imagen": "https://www.infobae.com/resizer/v2/RG33F4NK7JCSVKJUYJHYNLG26A.png?auth=1f5957328b73df0e3020c92b5ecc4ad3efd57f80390277c0106886067a0a5b6c&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
-        "titulo": "Cuáles son las señales que pueden alertar sobre una posible falta de potasio",
-        "link": "https://www.infobae.com/salud/2027/01/01/cuales-son-las-senales-que-pueden-alertar-sobre-una-posible-falta-de-potasio/",
-        "imagen": "https://www.infobae.com/resizer/v2/YIAKFVDMRZGYJOAGE4WIQCGGIY.png?auth=5782a99e681f1b50abe5173f2d0cbb34475ede20ef5f379e20dc8f14310be384&smart=true&width=2255&height=1268",
-        "fuente": "Infobae Salud",
-        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
-      },
-      {
         "titulo": "Injerto capilar: los errores que se deben evitar durante la recuperación y las señales que requieren atención médica",
         "link": "https://www.infobae.com/salud/2027/01/01/injerto-capilar-los-errores-que-se-deben-evitar-durante-la-recuperacion-y-las-senales-que-requieren-atencion-medica/",
         "imagen": "https://www.infobae.com/resizer/v2/65TADJ43VNDJVGN67QEFOAFBKE.jpeg?auth=4059a13bc38e5f1598112b0f9f0db97f557f7eb97ff4d6a61e8388fc435f7b87&smart=true&width=2720&height=1530",
@@ -773,6 +759,20 @@
         "titulo": "La tristeza que llega cuando se apagan las luces de las fiestas tiene causas reconocibles y abordaje posible",
         "link": "https://www.infobae.com/salud/2027/01/01/la-tristeza-que-llega-cuando-se-apagan-las-luces-de-las-fiestas-tiene-causas-reconocibles-y-abordaje-posible/",
         "imagen": "https://www.infobae.com/resizer/v2/AUJBA5O3GBCWRJNFS33QP4QZSE.png?auth=54a36e1609a2f40bc19b3f4968a9f9c3010cc0b0d34071cf1750e1a9e7c24292&smart=true&width=2752&height=1536",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
+        "titulo": "Cuánto tarda en sanar un desgarro muscular y qué cuidados requiere la recuperación para evitar nuevas lesiones al volver a entrenar",
+        "link": "https://www.infobae.com/salud/2027/01/01/cuanto-tarda-en-sanar-un-desgarro-muscular-y-que-cuidados-requiere-la-recuperacion-para-evitar-nuevas-lesiones-al-volver-a-entrenar/",
+        "imagen": "https://www.infobae.com/resizer/v2/JVJZRS2ZSNBHDOCT6CG5CEYSLQ.jpeg?auth=44b22411fe43f65af56d68de686910b5a9fe625f9ce3594293b389be77ef7003&smart=true&width=2720&height=1530",
+        "fuente": "Infobae Salud",
+        "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
+      },
+      {
+        "titulo": "5 hábitos que los médicos recomiendan sostener para cuidar la salud más allá de las consultas",
+        "link": "https://www.infobae.com/salud/ciencia/2027/01/01/5-habitos-que-los-medicos-recomiendan-sostener-para-cuidar-la-salud-mas-alla-de-las-consultas/",
+        "imagen": "https://www.infobae.com/resizer/v2/RG33F4NK7JCSVKJUYJHYNLG26A.png?auth=1f5957328b73df0e3020c92b5ecc4ad3efd57f80390277c0106886067a0a5b6c&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Fri, 01 Jan 2027 09:00:01 +0000"
       }
