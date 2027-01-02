@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T14:40:49.803884+00:00",
+  "actualizado": "2027-01-02T14:45:53.789862+00:00",
   "categorias": {
     "politica": [
       {
@@ -15,6 +15,13 @@
         "imagen": "https://www.clarin.com/img/2026/12/18/7Rg2LZF5c_1200x630__1.jpg",
         "fuente": "Clarín",
         "fecha": "Sat, 02 Jan 2027 11:55:29 +0000"
+      },
+      {
+        "titulo": "Donald Trump reivindicó la ofensiva contra Irán: \"EEUU finalmente está respondiendo\"",
+        "link": "https://www.ambito.com/mundo/donald-trump-el-ataque-iran-estados-unidos-finalmente-esta-respondiendo-n6361802",
+        "imagen": "https://media.ambito.com/p/99ca185b075570f845835afe2f0e3299/adjuntos/239/imagenes/043/868/0043868702/1200x675/828x187:848x207/trump-conferencia-iran.jpg",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Sat, 02 Jan 2027 11:39:00 -0300"
       },
       {
         "titulo": "Elecciones 2027: calendario electoral confirmado en Argentina, arranca en febrero",
@@ -52,6 +59,13 @@
         "fecha": "Sat, 02 Jan 2027 09:00:24 +0000"
       },
       {
+        "titulo": "Guerra de Medio Oriente EN VIVO: Irán sostiene que Mojtaba Jameneí está vivo tras el ataque de EEUU e Israel",
+        "link": "https://www.ambito.com/mundo/medio-oriente-iran-estados-unidos-israel-petroleo-guerra-ormuz-bloqueo-ultimo-momento-en-vivo-2-enero",
+        "imagen": "",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Sat, 02 Jan 2027 11:02:00 -0300"
+      },
+      {
         "titulo": "Los senadores cobrarán más de $13 millones en enero: cuánto aumentaron sus dietas",
         "link": "https://www.c5n.com/politica/los-senadores-cobraran-mas-13-millones-enero-cuanto-aumentaron-sus-dietas-n258629",
         "imagen": "https://media.c5n.com/p/4e8be0030842dd1e8c05c9bd819f40e2/adjuntos/326/imagenes/000/416/0000416068/1200x675/smart/senado.png",
@@ -71,20 +85,6 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Fri, 01 Jan 2027 20:48:31 +0000"
-      },
-      {
-        "titulo": "Los senadores cobrarán hasta $13 millones por una suba en la paritaria legislativa: las escalas y la brecha con Diputados",
-        "link": "https://www.ambito.com/politica/los-senadores-cobraran-13-millones-una-suba-la-paritaria-legislativa-las-escalas-y-la-brecha-diputados-n6361737",
-        "imagen": "",
-        "fuente": "Ámbito",
-        "fecha": "Fri, 01 Jan 2027 19:20:00 -0300"
-      },
-      {
-        "titulo": "Canal 7 suspendió toda la programación de su streaming y el Gobierno evalúa su cierre definitivo",
-        "link": "https://www.clarin.com/politica/canal-7-suspendio-toda-programacion-streaming-gobierno-evalua-cierre-definitivo_0_Cjo1AgV2NE.html",
-        "imagen": "https://www.clarin.com/img/2027/01/01/SL9xpHzUN_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Sat, 02 Jan 2027 09:00:23 +0000"
       }
     ],
     "economia": [
@@ -196,11 +196,11 @@
         "fecha": "Sat, 02 Jan 2027 11:21:00 -0300"
       },
       {
-        "titulo": "Otro traspié para Mauricio Pochettino: Manchester United perdió 4-2, sumó la sexta derrota con el DT argentino y sufre con el descenso en la Premier League",
-        "link": "https://www.infobae.com/deportes/2027/01/02/otro-traspie-para-mauricio-pochettino-manchester-united-perdio-4-2-sumo-la-sexta-derrota-con-el-dt-argentino-y-sufre-con-el-descenso-en-la-premier-league/",
-        "imagen": "https://www.infobae.com/resizer/v2/236EXOENI5EVFDVZIJQFROAXWU.JPG?auth=92e16ff16eb03461ee528db9d17cef069f9facb484527e1e59b3d43861d04762&smart=true&width=2300&height=1294",
+        "titulo": "Pegó una salvaje patada en la nuca de un rival que estaba en el suelo y recibió una sanción ejemplar en el futsal paraguayo",
+        "link": "https://www.infobae.com/deportes/2027/01/02/pego-una-salvaje-patada-en-la-nuca-de-un-rival-que-estaba-en-el-suelo-y-recibio-una-sancion-ejemplar-en-el-futsal-paraguayo/",
+        "imagen": "https://www.infobae.com/resizer/v2/7ZRL2Y7MKRDA5LCQD7AB5ONBJA.jpg?auth=7524006b0632ff6a67c28619851f544a66c75527822d879e5d97db763652b565&smart=true&width=1920&height=1080",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 14:34:55 +0000"
+        "fecha": "Sat, 02 Jan 2027 14:41:22 +0000"
       },
       {
         "titulo": "La baja que tendrá Ponzio para el arranque de la pretemporada de River",
@@ -231,7 +231,7 @@
         "fecha": "Sat, 02 Jan 2027 06:56:23 GMT"
       },
       {
-        "titulo": "Renzo Giampaoli se despidió de Gimnasia con un sentido mensaje al club y los hinchas",
+        "titulo": "Renzo Giampaoli se despidió de Gimnasia con un sentido mensaje para el club y los hinchas",
         "link": "https://www.0221.com.ar/gimnasia/renzo-giampaoli-se-despidio-gimnasia-un-sentido-mensaje-al-club-y-los-hinchas-n139862",
         "imagen": "https://media.0221.com.ar/p/8dbd9c229015f99ed0b14f5b6929a0e2/adjuntos/357/imagenes/100/275/0100275697/1200x630/smart/gimnasia-giampaoli-2.png",
         "fuente": "0221 Deportes",
@@ -347,9 +347,16 @@
     ],
     "internacional": [
       {
+        "titulo": "Donald Trump reivindicó la ofensiva contra Irán: \"EEUU finalmente está respondiendo\"",
+        "link": "https://www.ambito.com/mundo/donald-trump-el-ataque-iran-estados-unidos-finalmente-esta-respondiendo-n6361802",
+        "imagen": "https://media.ambito.com/p/99ca185b075570f845835afe2f0e3299/adjuntos/239/imagenes/043/868/0043868702/1200x675/828x187:848x207/trump-conferencia-iran.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 02 Jan 2027 11:39:00 -0300"
+      },
+      {
         "titulo": "Estados Unidos e Israel abatieron a dos destacados dirigentes del régimen iraní",
         "link": "https://www.c5n.com/mundo/estados-unidos-e-israel-abatieron-dos-destacados-dirigentes-del-regimen-irani-n258649",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/a540feafc9f07917f258dd42b636283f/adjuntos/326/imagenes/000/420/0000420641/1200x675/smart/ataquess.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 11:02:00 -0300"
       },
@@ -361,16 +368,23 @@
         "fecha": "Sat, 02 Jan 2027 11:30:11 +0000"
       },
       {
-        "titulo": "Donald Trump afirmó que los últimos ataques contra Irán “han eclipsado” los del año pasado",
-        "link": "https://www.infobae.com/america/mundo/2027/01/02/donald-trump-afirmo-que-los-ultimos-ataques-contra-iran-han-eclipsado-los-del-ano-pasado/",
-        "imagen": "https://www.infobae.com/resizer/v2/D5XBZC7B2JD7FKCM2BUV2MZPLQ.jpg?auth=30dbf3fe9aaecb096a190d4d29f8a347f81e76adb5baafadffde47c40cbe58d0&smart=true&width=4896&height=2754",
+        "titulo": "Murió Circe Maia, la poeta que le puso palabras cotidianas a la muerte",
+        "link": "https://www.infobae.com/cultura/2027/01/02/murio-circe-maia-la-poeta-que-le-puso-palabras-cotidianas-a-la-muerte/",
+        "imagen": "https://www.infobae.com/resizer/v2/RMN5BTFIGRAQXJRAH2M2VQNDVM.png?auth=e87c8a4347ae7514ed163297d9b566b6fb734d7b7eb88e05b7e63817fee19e07&smart=true&width=1920&height=1079",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 14:35:18 +0000"
+        "fecha": "Sat, 02 Jan 2027 14:39:16 +0000"
+      },
+      {
+        "titulo": "Guerra de Medio Oriente EN VIVO: Irán sostiene que Mojtaba Jameneí está vivo tras el ataque de EEUU e Israel",
+        "link": "https://www.ambito.com/mundo/medio-oriente-iran-estados-unidos-israel-petroleo-guerra-ormuz-bloqueo-ultimo-momento-en-vivo-2-enero",
+        "imagen": "",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 02 Jan 2027 11:02:00 -0300"
       },
       {
         "titulo": "Estados Unidos e Israel atacaron el búnker del líder supremo de Irán, Mojtaba Jameneí",
         "link": "https://www.c5n.com/mundo/estados-unidos-israel-ataque-bombardeo-iran-donald-trump-sabado-2-enero-2027",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/cfc22d937edfa96a46e875d7666d37ac/adjuntos/326/imagenes/000/420/0000420628/1200x675/smart/trump.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 10:55:00 -0300"
       },
@@ -382,16 +396,23 @@
         "fecha": "Sat, 02 Jan 2027 10:13:35 +0000"
       },
       {
-        "titulo": "Fue detenido el manifestante que arrojó pintura roja sobre ‘La noche estrellada’ de van Gogh en el MoMA de Nueva York",
-        "link": "https://www.infobae.com/cultura/2027/01/02/fue-detenido-el-manifestante-que-arrojo-pintura-roja-sobre-la-noche-estrellada-de-van-gogh-en-el-moma-de-nueva-york/",
-        "imagen": "https://www.infobae.com/resizer/v2/XJ4SWJES2FEYJAIGE67GZ7EVUM.jfif?auth=1dd521bf67441c4ea20a2bb0124990b2590bc3895886c604dd9658f564a03585&smart=true&width=738&height=414",
+        "titulo": "Donald Trump afirmó que los últimos ataques contra Irán “han eclipsado” los del año pasado: “No podemos abandonar esta guerra”",
+        "link": "https://www.infobae.com/america/mundo/2027/01/02/donald-trump-afirmo-que-los-ultimos-ataques-contra-iran-han-eclipsado-los-del-ano-pasado/",
+        "imagen": "https://www.infobae.com/resizer/v2/D5XBZC7B2JD7FKCM2BUV2MZPLQ.jpg?auth=30dbf3fe9aaecb096a190d4d29f8a347f81e76adb5baafadffde47c40cbe58d0&smart=true&width=4896&height=2754",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 14:32:57 +0000"
+        "fecha": "Sat, 02 Jan 2027 14:38:49 +0000"
+      },
+      {
+        "titulo": "Un activista arrojó pintura roja sobre \"La noche estrellada\" de Van Gogh",
+        "link": "https://www.ambito.com/mundo/un-activista-arrojo-pintura-roja-la-noche-estrellada-van-gogh-n6361794",
+        "imagen": "https://media.ambito.com/p/c034131741eb3c39bc7acfa8860f3e74/adjuntos/239/imagenes/043/868/0043868658/1200x675/582x587:602x607/noche-estrellada.png",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 02 Jan 2027 10:46:59 -0300"
       },
       {
         "titulo": "Quién es Mojtaba Jamenei, líder supremo de Irán y principal objetivo de los ataques de Estados Unidos e Israel",
         "link": "https://www.c5n.com/mundo/quien-es-mojtaba-jamenei-lider-supremo-iran-y-principal-objetivo-los-ataques-estados-unidos-e-israel-n258648",
-        "imagen": "",
+        "imagen": "https://media.c5n.com/p/ff7f5a013a9ff82c5321b3a26ea50614/adjuntos/326/imagenes/000/420/0000420637/1200x675/smart/mojtaba-jamenei.jpg",
         "fuente": "C5N",
         "fecha": "Sat, 02 Jan 2027 10:24:00 -0300"
       },
@@ -403,32 +424,11 @@
         "fecha": "Sat, 02 Jan 2027 05:40:15 +0000"
       },
       {
-        "titulo": "Guerra en Medio Oriente EN VIVO | El régimen de Irán aseguró que el ayatollah Mojtaba Khamenei está vivo pero Israel dijo que es “demasiado pronto” para saberlo",
-        "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZVEII3XW4NGLJIZKMBIAIDUSUA.JPG?auth=8ac0db0e25039a90232062f0ce3e48265393083601cf114234acb92c054151ce&smart=true&width=5500&height=3667",
+        "titulo": "Fue detenido el manifestante que arrojó pintura roja sobre ‘La noche estrellada’ de van Gogh en el MoMA de Nueva York",
+        "link": "https://www.infobae.com/cultura/2027/01/02/fue-detenido-el-manifestante-que-arrojo-pintura-roja-sobre-la-noche-estrellada-de-van-gogh-en-el-moma-de-nueva-york/",
+        "imagen": "https://www.infobae.com/resizer/v2/XJ4SWJES2FEYJAIGE67GZ7EVUM.jfif?auth=1dd521bf67441c4ea20a2bb0124990b2590bc3895886c604dd9658f564a03585&smart=true&width=738&height=414",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 14:32:54 +0000"
-      },
-      {
-        "titulo": "Cómo funciona la \"madre de todas las bombas\" que Estados Unidos lanzó contra Irán",
-        "link": "https://www.c5n.com/mundo/como-funciona-la-madre-todas-las-bombas-que-estados-unidos-lanzo-contra-iran-n258645",
-        "imagen": "",
-        "fuente": "C5N",
-        "fecha": "Sat, 02 Jan 2027 09:36:00 -0300"
-      },
-      {
-        "titulo": "El ataque de EE.UU. tuvo como objetivo a Mojtaba Khamenei, el misterioso líder supremo de Irán: \"Hay un 70% de probabilidades de que esté muerto\"",
-        "link": "https://www.clarin.com/mundo/ataque-eeuu-objetivo-mojtaba-khamenei-misterioso-lider-supremo-iran-70-probabilidades-muerto_0_JZckNpDiit.html",
-        "imagen": "https://www.clarin.com/img/2027/01/02/HxBt2w93p_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Sat, 02 Jan 2027 04:59:42 +0000"
-      },
-      {
-        "titulo": "Costa Rica supera promedio internacional al vincular la lucha anticorrupción en su estrategia contra el crimen organizado",
-        "link": "https://www.infobae.com/costa-rica/2027/01/02/costa-rica-supera-promedio-internacional-al-vincular-la-lucha-anticorrupcion-en-su-estrategia-contra-el-crimen-organizado/",
-        "imagen": "https://www.infobae.com/resizer/v2/K65FEMMEBVCQDPWNP377INV7O4.png?auth=0d4a517a12f3f899240a74790912143293e2900c9e7377bd922afc200d9c5db5&smart=true&width=1536&height=1024",
-        "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 14:21:34 +0000"
+        "fecha": "Sat, 02 Jan 2027 14:32:57 +0000"
       }
     ],
     "espectaculos": [
@@ -440,11 +440,11 @@
         "fecha": "Sat, 02 Jan 2027 08:00:00 -0300"
       },
       {
-        "titulo": "Conmoción en el cine y la TV: murió un reconocido actor y humorista de forma repentina",
-        "link": "https://www.c5n.com/ratingcero/conmocion-el-cine-y-la-tv-murio-un-reconocido-actor-y-humorista-forma-repentina-n258646",
+        "titulo": "Bomba: Maia Reficco fue vista con un famoso deportista y amigo de su expareja Franco Colapinto",
+        "link": "https://www.c5n.com/ratingcero/bomba-maia-reficco-fue-vista-un-famoso-deportista-y-amigo-su-expareja-franco-colapinto-n258651",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Sat, 02 Jan 2027 09:51:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 11:43:00 -0300"
       },
       {
         "titulo": "Marcelo Moura, entre la rebeldía de Virus y la memoria de un disco cumbre: “Yo no podría vivir engañándome”",
@@ -468,11 +468,11 @@
         "fecha": "Sat, 02 Jan 2027 00:00:00 -0300"
       },
       {
-        "titulo": "Jimena Barón se cansó de las especulaciones y reveló por qué se operó: la advertencia que encendió las alarmas",
-        "link": "https://www.c5n.com/ratingcero/jimena-baron-se-canso-las-especulaciones-y-revelo-que-se-opero-la-advertencia-que-encendio-las-alarmas-n258612",
+        "titulo": "Conmoción en el cine y la TV: murió un reconocido actor y humorista de forma repentina",
+        "link": "https://www.c5n.com/ratingcero/conmocion-el-cine-y-la-tv-murio-un-reconocido-actor-y-humorista-forma-repentina-n258646",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 01 Jan 2027 18:52:00 -0300"
+        "fecha": "Sat, 02 Jan 2027 09:51:00 -0300"
       },
       {
         "titulo": "Los estrenos de cine de las fiestas, de ayer a hoy: de la eterna espera por Tiburón y Atrapado sin salida a estrenar todo ya",
@@ -496,11 +496,11 @@
         "fecha": "Fri, 01 Jan 2027 17:56:00 -0300"
       },
       {
-        "titulo": "El llamativo parecido entre los anillos que Mauro Icardi eligió para Wanda Nara y la China Suárez",
-        "link": "https://www.c5n.com/ratingcero/el-llamativo-parecido-los-anillos-que-mauro-icardi-eligio-wanda-nara-y-la-china-suarez-n258605",
+        "titulo": "Jimena Barón se cansó de las especulaciones y reveló por qué se operó: la advertencia que encendió las alarmas",
+        "link": "https://www.c5n.com/ratingcero/jimena-baron-se-canso-las-especulaciones-y-revelo-que-se-opero-la-advertencia-que-encendio-las-alarmas-n258612",
         "imagen": "",
         "fuente": "C5N",
-        "fecha": "Fri, 01 Jan 2027 18:04:00 -0300"
+        "fecha": "Fri, 01 Jan 2027 18:52:00 -0300"
       },
       {
         "titulo": "Javier Bardem, nuevamente estupendo en El ser querido",
@@ -610,6 +610,13 @@
         "imagen": "https://fotos.perfil.com/2026/12/31/trim/540/304/lotus-presento-el-eletre-x-en-europa-el-hiper-suv-hibrido-de-hasta-952-cv-que-ofrece-1200-km-de-autonomia-2382546.jpg",
         "fuente": "Parabrisas",
         "fecha": "Thu, 31 Dec 2026 14:06:05 GMT"
+      },
+      {
+        "titulo": "Lo mejor de 2026 en TN Autos: tests, lanzamientos y viajes",
+        "link": "https://tn.com.ar/autos/novedades/2027/01/02/especial-fin-de-ano-en-tn-autos-este-domingo-los-mejores-tests-lanzamientos-y-viajes-de-2026/",
+        "imagen": "https://tn.com.ar/resizer/v2/SS4BUXVHHVEXVCLHC3RAPDR3XY.jpg?auth=40dfa86824123f58858803a2eb3fea284c12b035aa400265e6b2c1c96181bebf",
+        "fuente": "TN Autos",
+        "fecha": "2027-01-02T11:39:46-03:00"
       },
       {
         "titulo": "Estas fueron las motos más vendidas del año",
@@ -749,13 +756,6 @@
         "fecha": "Sat, 02 Jan 2027 12:58:59 +0000"
       },
       {
-        "titulo": "Por qué algunas personas se enferman justo cuando empiezan sus vacaciones",
-        "link": "https://www.infobae.com/salud/2027/01/02/por-que-algunas-personas-se-enferman-justo-cuando-empiezan-sus-vacaciones/",
-        "imagen": "https://www.infobae.com/resizer/v2/L3GDGLFZINHE7EMM6CWMEB2UUY.png?auth=94b9725b57e9f58c26693507d8784b6545b5d9556b3489387ed2de5ea18bb7b1&smart=true&width=2752&height=1536",
-        "fuente": "Infobae Salud",
-        "fecha": "Sat, 02 Jan 2027 07:00:00 +0000"
-      },
-      {
         "titulo": "Ventilar el hogar, una medida clave para mejorar la calidad del aire interior y evitar enfermedades",
         "link": "https://www.infobae.com/salud/2027/01/02/ventilar-el-hogar-una-medida-clave-para-mejorar-la-calidad-del-aire-interior-y-evitar-enfermedades/",
         "imagen": "https://www.infobae.com/resizer/v2/NYLP6DID5FCEJB2N3WC5LHH2OU.png?auth=49c942b19002fd76ffa63a0c26cd6794df780cfedf9623c1dbbc064f86026dc7&smart=true&width=2752&height=1536",
@@ -763,16 +763,23 @@
         "fecha": "Sat, 02 Jan 2027 07:00:00 +0000"
       },
       {
-        "titulo": "Playa, bosque o montaña: por qué entrenar al aire libre puede beneficiar el cerebro",
-        "link": "https://www.infobae.com/salud/2027/01/02/playa-bosque-o-montana-por-que-entrenar-al-aire-libre-puede-beneficiar-el-cerebro/",
-        "imagen": "https://www.infobae.com/resizer/v2/FWUHC7ORHZDS3JBODTCPQFVASU.jpg?auth=b0da06994d2207d7f4708dc13e795e3fa7c90cde57c10f53600abe082ab94bc9&smart=true&width=1456&height=816",
+        "titulo": "Por qué algunas personas se enferman justo cuando empiezan sus vacaciones",
+        "link": "https://www.infobae.com/salud/2027/01/02/por-que-algunas-personas-se-enferman-justo-cuando-empiezan-sus-vacaciones/",
+        "imagen": "https://www.infobae.com/resizer/v2/L3GDGLFZINHE7EMM6CWMEB2UUY.png?auth=94b9725b57e9f58c26693507d8784b6545b5d9556b3489387ed2de5ea18bb7b1&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
-        "fecha": "Sat, 02 Jan 2027 05:00:00 +0000"
+        "fecha": "Sat, 02 Jan 2027 07:00:00 +0000"
       },
       {
         "titulo": "Los hombres son lineales, las mujeres circulares: las diferencias en el deseo sexual",
         "link": "https://www.infobae.com/salud/2027/01/02/los-hombres-son-lineales-las-mujeres-circulares-las-diferencias-en-el-deseo-sexual/",
         "imagen": "https://www.infobae.com/resizer/v2/E7BSULWCJVFJDIHSPHMMNDIB7I.jpg?auth=62bdd1aa6cd5c94b1bf826386d7081bc9163f95e96c5efe2cc77ed4ba94dd068&smart=true&width=1456&height=816",
+        "fuente": "Infobae Salud",
+        "fecha": "Sat, 02 Jan 2027 05:00:00 +0000"
+      },
+      {
+        "titulo": "Qué es el “detox social” y por qué algunas personas buscan estar solas después de las fiestas",
+        "link": "https://www.infobae.com/salud/2027/01/02/que-es-el-detox-social-y-por-que-algunas-personas-buscan-estar-solas-despues-de-las-fiestas/",
+        "imagen": "https://www.infobae.com/resizer/v2/I7UCEILRIVCRTLNGX37QM3VRPI.png?auth=44e8c9fc5af20c03856981905d69a191ce8a792c57c2741ada87893faf76947b&smart=true&width=2752&height=1536",
         "fuente": "Infobae Salud",
         "fecha": "Sat, 02 Jan 2027 05:00:00 +0000"
       }
