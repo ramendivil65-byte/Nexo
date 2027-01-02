@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T16:31:17.265187+00:00",
+  "actualizado": "2027-01-02T16:35:40.818827+00:00",
   "categorias": {
     "politica": [
       {
@@ -15,6 +15,13 @@
         "imagen": "https://www.clarin.com/img/2026/12/03/LuIR6726V_1200x630__1.jpg",
         "fuente": "Clarín",
         "fecha": "Sat, 02 Jan 2027 13:57:02 +0000"
+      },
+      {
+        "titulo": "Guerra de Medio Oriente EN VIVO: Donald Trump prometió una \"victoria total\" sobre Irán, denunció planes para asesinarlo y cargó contra los demócratas",
+        "link": "https://www.ambito.com/mundo/medio-oriente-iran-estados-unidos-israel-petroleo-guerra-ormuz-bloqueo-ultimo-momento-en-vivo-2-enero",
+        "imagen": "",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Sat, 02 Jan 2027 13:31:00 -0300"
       },
       {
         "titulo": "Tras el ataque de EEUU a Irán, el Gobierno reforzó los controles y la seguridad de \"objetivos sensibles\"",
@@ -52,6 +59,13 @@
         "fecha": "Sat, 02 Jan 2027 11:55:29 +0000"
       },
       {
+        "titulo": "Pesa casi 10 toneladas y detona antes de tocar el suelo: cómo es la \"madre de todas las bombas\" utilizada por EEUU contra Irán",
+        "link": "https://www.ambito.com/mundo/pesa-casi-10-toneladas-y-detona-antes-tocar-el-suelo-como-es-la-madre-todas-las-bombas-utilizada-eeuu-contra-iran-n6361798",
+        "imagen": "https://media.ambito.com/p/e7eaaa9bb75aed5b99e23d7641f71dcc/adjuntos/239/imagenes/043/705/0043705389/1200x675/431x353:451x373/gbu-43_b-massive-ordnance-air-blast-moab.jpg",
+        "fuente": "Ámbito Mundo",
+        "fecha": "Sat, 02 Jan 2027 13:19:00 -0300"
+      },
+      {
         "titulo": "Elecciones 2027: calendario electoral confirmado en Argentina, arranca en febrero",
         "link": "https://www.c5n.com/politica/elecciones-2027-calendario-electoral-confirmado-argentina-arranca-febrero-n258475",
         "imagen": "https://media.c5n.com/p/59ed9ee3c0c78aec50fbc0917c7de55d/adjuntos/326/imagenes/000/354/0000354310/1200x675/smart/urnas-elecciones-2025.png",
@@ -71,20 +85,6 @@
         "imagen": "",
         "fuente": "Tiempo Argentino",
         "fecha": "Fri, 01 Jan 2027 20:48:31 +0000"
-      },
-      {
-        "titulo": "Elecciones en CABA: las bancas que pondrán en juego el PRO y la oposición en la Legislatura y los nombres que se van",
-        "link": "https://www.ambito.com/politica/elecciones-caba-las-bancas-que-pondran-juego-el-pro-y-la-oposicion-la-legislatura-y-los-nombres-que-se-van-n6361051",
-        "imagen": "https://media.ambito.com/p/05de0246f74320be493429aa81a47e28/adjuntos/239/imagenes/043/750/0043750679/1200x675/718x306:738x326/legiscaba-prensa-legislatura-portena.jpg",
-        "fuente": "Ámbito",
-        "fecha": "Sat, 02 Jan 2027 00:00:00 -0300"
-      },
-      {
-        "titulo": "Sin Milei, el peronismo tendrá su primera oportunidad de mostrar una foto de unidad en la asunción de Lula",
-        "link": "https://www.clarin.com/politica/milei-peronismo-primera-oportunidad-mostrar-foto-unidad-asuncion-lula_0_KstFiGzgIL.html",
-        "imagen": "https://www.clarin.com/img/2026/12/04/EdTdEEu8S_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Sat, 02 Jan 2027 09:00:24 +0000"
       }
     ],
     "economia": [
@@ -110,11 +110,11 @@
         "fecha": "Sat, 02 Jan 2027 09:00:00 -0300"
       },
       {
-        "titulo": "Por qué las tarjetas físicas siguen funcionando y qué pueden y no pueden hacer quienes salen de vacaciones",
-        "link": "https://www.infobae.com/economia/2027/01/02/por-que-las-tarjetas-fisicas-siguen-funcionando-y-que-pueden-y-no-pueden-hacer-quienes-salen-de-vacaciones/",
-        "imagen": "https://www.infobae.com/resizer/v2/GCNTMORW5VDT3FEH7YWPBOGPHI.png?auth=4bd36797a92c30e6c8b1b99a864bb5f9cb3a5d834c38ed4ce679a46cdecf146f&smart=true&width=2752&height=1536",
+        "titulo": "Hackeo de tarjetas de crédito: ya se inició la reimpresión de más de un millón de plásticos",
+        "link": "https://www.infobae.com/economia/2027/01/02/hackeo-de-tarjetas-de-credito-ya-se-inicio-la-reimpresion-de-mas-de-un-millon-de-plasticos/",
+        "imagen": "https://www.infobae.com/resizer/v2/GVGXLNILXJCTVKADG5G426FEAY.png?auth=2112d37ee03d8292ee5b3fcc51ed650b3ac5a24a9c60b66f577e89a52964ae92&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 16:28:45 +0000"
+        "fecha": "Sat, 02 Jan 2027 16:31:44 +0000"
       },
       {
         "titulo": "Los aumentos que se vienen en enero: subte arriba de $2.000, colectivos, prepagas, alquileres, peajes y tarifas",
@@ -145,11 +145,11 @@
         "fecha": "Fri, 01 Jan 2027 12:14:33 -0300"
       },
       {
-        "titulo": "Hackeo de tarjetas de crédito: ya se inició la reimpresión de más de un millón de plásticos",
-        "link": "https://www.infobae.com/economia/2027/01/02/hackeo-de-tarjetas-de-credito-ya-se-inicio-la-reimpresion-de-mas-de-un-millon-de-plasticos/",
-        "imagen": "https://www.infobae.com/resizer/v2/GVGXLNILXJCTVKADG5G426FEAY.png?auth=2112d37ee03d8292ee5b3fcc51ed650b3ac5a24a9c60b66f577e89a52964ae92&smart=true&width=2752&height=1536",
+        "titulo": "Por qué las tarjetas físicas siguen funcionando y qué pueden y no pueden hacer quienes salen de vacaciones",
+        "link": "https://www.infobae.com/economia/2027/01/02/por-que-las-tarjetas-fisicas-siguen-funcionando-y-que-pueden-y-no-pueden-hacer-quienes-salen-de-vacaciones/",
+        "imagen": "https://www.infobae.com/resizer/v2/GCNTMORW5VDT3FEH7YWPBOGPHI.png?auth=4bd36797a92c30e6c8b1b99a864bb5f9cb3a5d834c38ed4ce679a46cdecf146f&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 15:52:43 +0000"
+        "fecha": "Sat, 02 Jan 2027 16:29:02 +0000"
       },
       {
         "titulo": "El Gobierno estableció restricciones permanentes para las paritarias de los empleados públicos",
@@ -347,6 +347,13 @@
     ],
     "internacional": [
       {
+        "titulo": "Guerra de Medio Oriente EN VIVO: Donald Trump prometió una \"victoria total\" sobre Irán, denunció planes para asesinarlo y cargó contra los demócratas",
+        "link": "https://www.ambito.com/mundo/medio-oriente-iran-estados-unidos-israel-petroleo-guerra-ormuz-bloqueo-ultimo-momento-en-vivo-2-enero",
+        "imagen": "",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 02 Jan 2027 13:31:00 -0300"
+      },
+      {
         "titulo": "Estados Unidos e Israel atacaron el búnker del líder supremo de Irán, Mojtaba Jameneí",
         "link": "https://www.c5n.com/mundo/estados-unidos-israel-ataque-bombardeo-iran-donald-trump-sabado-2-enero-2027",
         "imagen": "https://media.c5n.com/p/cfc22d937edfa96a46e875d7666d37ac/adjuntos/326/imagenes/000/420/0000420628/1200x675/smart/trump.jpg",
@@ -361,11 +368,18 @@
         "fecha": "Sat, 02 Jan 2027 13:48:40 +0000"
       },
       {
-        "titulo": "Guerra en Medio Oriente EN VIVO | El régimen de Irán aseguró que el ayatollah Mojtaba Khamenei está vivo pero Israel dijo que es “demasiado pronto” para saberlo",
-        "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
-        "imagen": "https://www.infobae.com/resizer/v2/ZVEII3XW4NGLJIZKMBIAIDUSUA.JPG?auth=8ac0db0e25039a90232062f0ce3e48265393083601cf114234acb92c054151ce&smart=true&width=5500&height=3667",
+        "titulo": "Un estado de EEUU prohíbe desechar ciertos productos con la basura doméstica desde enero de 2027",
+        "link": "https://www.infobae.com/estados-unidos/2027/01/02/un-estado-de-eeuu-prohibe-desechar-ciertos-productos-con-la-basura-domestica-desde-enero-de-2027/",
+        "imagen": "https://www.infobae.com/resizer/v2/MFCWO7BHOVF3BDEIRKA2UBWISQ.png?auth=90c90e91193515093237a630765c15e657fffc581c36cd114636d44c6e3b5b13&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 16:26:16 +0000"
+        "fecha": "Sat, 02 Jan 2027 16:30:59 +0000"
+      },
+      {
+        "titulo": "Pesa casi 10 toneladas y detona antes de tocar el suelo: cómo es la \"madre de todas las bombas\" utilizada por EEUU contra Irán",
+        "link": "https://www.ambito.com/mundo/pesa-casi-10-toneladas-y-detona-antes-tocar-el-suelo-como-es-la-madre-todas-las-bombas-utilizada-eeuu-contra-iran-n6361798",
+        "imagen": "https://media.ambito.com/p/e7eaaa9bb75aed5b99e23d7641f71dcc/adjuntos/239/imagenes/043/705/0043705389/1200x675/431x353:451x373/gbu-43_b-massive-ordnance-air-blast-moab.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 02 Jan 2027 13:19:00 -0300"
       },
       {
         "titulo": "Donald Trump defendió el ataque a Irán: \"No podemos abandonar esta guerra\"",
@@ -382,11 +396,18 @@
         "fecha": "Sat, 02 Jan 2027 13:40:45 +0000"
       },
       {
-        "titulo": "Agroturismo en expansión: Panamá supera las 138 fincas acreditadas",
-        "link": "https://www.infobae.com/panama/2027/01/02/agroturismo-en-expansion-panama-supera-las-138-fincas-acreditadas/",
-        "imagen": "https://www.infobae.com/resizer/v2/NIJQQ5UFGVGZ3KKZJ7BNK4TTKA.png?auth=bd49ffb2420417d3c5159e5b0f49c145488e561fff29c7f56c348ccffbdef13f&smart=true&width=2752&height=1536",
+        "titulo": "Guerra en Medio Oriente EN VIVO | El régimen de Irán aseguró que el ayatollah Mojtaba Khamenei está vivo pero Israel dijo que es “demasiado pronto” para saberlo",
+        "link": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/",
+        "imagen": "https://www.infobae.com/resizer/v2/ZVEII3XW4NGLJIZKMBIAIDUSUA.JPG?auth=8ac0db0e25039a90232062f0ce3e48265393083601cf114234acb92c054151ce&smart=true&width=5500&height=3667",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 16:07:00 +0000"
+        "fecha": "Sat, 02 Jan 2027 16:26:16 +0000"
+      },
+      {
+        "titulo": "Donald Trump revindicó la ofensiva contra Irán: \"No vamos a abandonar ninguna guerra\"",
+        "link": "https://www.ambito.com/mundo/donald-trump-el-ataque-iran-estados-unidos-finalmente-esta-respondiendo-n6361802",
+        "imagen": "https://media.ambito.com/p/99ca185b075570f845835afe2f0e3299/adjuntos/239/imagenes/043/868/0043868702/1200x675/828x187:848x207/trump-conferencia-iran.jpg",
+        "fuente": "Ámbito",
+        "fecha": "Sat, 02 Jan 2027 12:02:00 -0300"
       },
       {
         "titulo": "Estados Unidos e Israel abatieron a dos destacados dirigentes del régimen iraní",
@@ -403,32 +424,11 @@
         "fecha": "Sat, 02 Jan 2027 11:30:11 +0000"
       },
       {
-        "titulo": "Paula Nicho Cúmez y el Premio Carlos Mérida 2026, el reconocimiento a una obra que llevó la cosmovisión maya al mundo",
-        "link": "https://www.infobae.com/guatemala/2027/01/02/paula-nicho-cumez-y-el-premio-carlos-merida-2026-el-reconocimiento-a-una-obra-que-llevo-la-cosmovision-maya-al-mundo/",
-        "imagen": "https://www.infobae.com/resizer/v2/7LOBPLKR45HETJADMQS2FTXBS4.jpg?auth=d70da8bad546ed5a5782903faf86cd829262028347ec0ca3012beac75cedd0bb&smart=true&width=1600&height=1066",
+        "titulo": "Agroturismo en expansión: Panamá supera las 138 fincas acreditadas",
+        "link": "https://www.infobae.com/panama/2027/01/02/agroturismo-en-expansion-panama-supera-las-138-fincas-acreditadas/",
+        "imagen": "https://www.infobae.com/resizer/v2/NIJQQ5UFGVGZ3KKZJ7BNK4TTKA.png?auth=bd49ffb2420417d3c5159e5b0f49c145488e561fff29c7f56c348ccffbdef13f&smart=true&width=2752&height=1536",
         "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 16:06:06 +0000"
-      },
-      {
-        "titulo": "Quién es Mojtaba Jamenei, líder supremo de Irán y principal objetivo de los ataques de Estados Unidos e Israel",
-        "link": "https://www.c5n.com/mundo/quien-es-mojtaba-jamenei-lider-supremo-iran-y-principal-objetivo-los-ataques-estados-unidos-e-israel-n258648",
-        "imagen": "https://media.c5n.com/p/ff7f5a013a9ff82c5321b3a26ea50614/adjuntos/326/imagenes/000/420/0000420637/1200x675/smart/mojtaba-jamenei.jpg",
-        "fuente": "C5N",
-        "fecha": "Sat, 02 Jan 2027 10:24:00 -0300"
-      },
-      {
-        "titulo": "Guerra en Irán, EN VIVO: tras el ataque con EE.UU., ahora Israel bombardea el mayor centro de enriquecimiento de uranio",
-        "link": "https://www.clarin.com/mundo/guerra-iran-vivo-eeuu-israel-confirman-objetivo-ataque-matar-lider-supremo-irani_0_mVnY9daMns.html",
-        "imagen": "https://www.clarin.com/img/2027/01/02/GEu57qcQR_1200x630__1.jpg",
-        "fuente": "Clarín",
-        "fecha": "Sat, 02 Jan 2027 10:13:35 +0000"
-      },
-      {
-        "titulo": "Donald Trump afirmó que los ataques contra Irán eclipsaron a los del año pasado y señaló: “No podemos abandonar esta guerra”",
-        "link": "https://www.infobae.com/america/mundo/2027/01/02/donald-trump-afirmo-que-los-ultimos-ataques-contra-iran-han-eclipsado-los-del-ano-pasado/",
-        "imagen": "https://www.infobae.com/resizer/v2/H3UQYFNX3FDSDAIUOGVBMYZNZ4.JPG?auth=dd0b54f6bc3c2710f96d013e632e2190d4277c738df691880f719105bbce8f2a&smart=true&width=5616&height=3744",
-        "fuente": "Infobae",
-        "fecha": "Sat, 02 Jan 2027 15:40:55 +0000"
+        "fecha": "Sat, 02 Jan 2027 16:07:00 +0000"
       }
     ],
     "espectaculos": [
